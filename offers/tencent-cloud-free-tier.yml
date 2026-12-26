@@ -1,0 +1,15 @@
+name: Tencent Cloud Free Tier
+provider: Tencent Cloud
+category: cloud
+kind: trial
+status: open
+what: Free trials of about 30 products, such as a 2-core Lighthouse server for 3 months and 50 GB of object storage for 6 months
+duration: 1 to 6 months for most trials; some quotas renew monthly
+who: [everyone]
+conditions: Each trial is only for people who have never bought or tried that product, including through another account in their name. Completing identity verification unlocks more trials.
+limits: Lighthouse 2 cores 2 GB for 3 months; CVM S5 2 cores 4 GB for 3 months; COS 50 GB standard storage for 6 months; TokenHub 1 million tokens per model for 90 days; TRTC 10,000 minutes a month; EdgeOne 14 days.
+after: The product expires unless you renew it in the console before the end.
+card: unknown
+official_countries: unknown
+source: https://www.tencentcloud.com/act/pro/FreeTier?lang=en
+last_checked: 2026-12-26

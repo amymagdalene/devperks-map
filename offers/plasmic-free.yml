@@ -1,0 +1,15 @@
+name: Plasmic Free
+provider: Plasmic
+category: design
+kind: free-plan
+status: open
+what: Visual page builder with 3 collaborators, unlimited projects and a headless CMS
+duration: No end date
+who: [everyone]
+conditions: Sites hosted by Plasmic show a Plasmic badge. Community forum support.
+limits: 3 collaborators, unlimited projects, unlimited headless CMS, custom domains on Plasmic hosting, deploys to other servers.
+after: Starter is $39 a month.
+card: no
+official_countries: unknown
+source: https://www.plasmic.app/pricing
+last_checked: 2026-12-26

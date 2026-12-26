@@ -1,0 +1,14 @@
+name: Kaggle Notebooks
+provider: Kaggle
+category: ai
+kind: free-plan
+status: open
+what: Free notebooks with about 30 GPU hours a week on a Tesla P100 or two T4s, plus free TPUs
+duration: No end date
+who: [everyone]
+conditions: The weekly GPU quota is 30 hours or sometimes higher, depending on demand. Free TPU availability is limited at busy times.
+limits: 12 hours per CPU or GPU session, 9 hours per TPU session. 4 CPU cores with 30 GB RAM, or 29 GB with a GPU. 20 GB of saved output. Idle sessions are stopped. The GPU quota resets weekly.
+card: unknown
+official_countries: unknown
+source: https://www.kaggle.com/docs/notebooks
+last_checked: 2026-12-26

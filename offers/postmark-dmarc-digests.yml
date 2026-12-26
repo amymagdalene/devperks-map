@@ -1,0 +1,15 @@
+name: Postmark DMARC weekly digests
+provider: Postmark
+category: email
+kind: free-plan
+status: open
+what: Free weekly email that summarises the DMARC reports for your domain
+duration: No end date
+who: [everyone]
+conditions: A free tool from Postmark. The paid DMARC product with a dashboard is separate.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+how: Enter your email and domain on the page, then add the DMARC record it gives you to your DNS.
+source: https://dmarc.postmarkapp.com/
+last_checked: 2026-12-26

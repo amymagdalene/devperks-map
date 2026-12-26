@@ -1,0 +1,14 @@
+name: NetBird Free
+provider: NetBird
+category: security
+kind: free-plan
+status: open
+what: WireGuard-based private network for up to 5 users and 100 machines; the self-hosted Community Edition is free without limits
+duration: No end date
+who: [everyone]
+conditions: Includes peer-to-peer encryption, access controls, private DNS and sign-in with Google, Microsoft or GitHub. Community support.
+limits: 5 users, 100 machines on the hosted plan.
+card: unknown
+official_countries: unknown
+source: https://netbird.io/pricing
+last_checked: 2026-12-26

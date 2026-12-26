@@ -1,0 +1,14 @@
+name: HubSpot free CRM
+provider: HubSpot
+category: teamwork
+kind: free-plan
+status: open
+what: CRM with contact management, deals, tasks and reporting dashboards for up to 2 users and 1,000 contacts
+duration: No end date
+who: [everyone]
+conditions: The free tools have no expiry. More users, contacts and advanced features are in the paid editions.
+limits: 2 users. 1,000 contacts.
+card: no
+official_countries: unknown
+source: https://www.hubspot.com/products/crm
+last_checked: 2026-12-26

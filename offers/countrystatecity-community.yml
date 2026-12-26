@@ -1,0 +1,14 @@
+name: Country State City API Community
+provider: Country State City
+category: apis
+kind: free-plan
+status: open
+what: 3,000 requests a month to a countries, states and cities API; the full database is free to download
+duration: No end date
+who: [everyone]
+conditions: For personal projects and exploration. Basic fields only, without translations or premium data.
+limits: 3,000 requests a month, 100 a day.
+card: no
+official_countries: unknown
+source: https://countrystatecity.in/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: AWS always-free services
+provider: AWS
+category: cloud
+kind: free-plan
+status: open
+what: 30+ services free within monthly limits, such as Lambda with 1 million requests and 400,000 GB-seconds a month
+duration: No end date
+who: [everyone]
+conditions: For new and existing customers. A new account on the Free plan closes after 6 months or when its credit runs out; to keep using these services after that you need the Paid plan, which asks for a payment method.
+limits: "Lambda: 1 million requests and 400,000 GB-seconds of compute a month. Each always-free service has its own monthly limit."
+after: Over a limit, any AWS credit is used first. After that, Free plan accounts must upgrade to continue and Paid plan accounts are billed at standard rates.
+card: no
+official_countries: unknown
+source: https://aws.amazon.com/free/free-tier-faqs/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Sovereign Tech Fund
+provider: Sovereign Tech Agency
+category: tools
+kind: program
+status: open
+what: Paid work commissions above 50,000 euros for established open source base technologies
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: An established component that other software depends on, not a prototype or recent launch. OSI or FSF license. No past or current public funding for the same work. You belong to its community or have its backing and can sign a contract.
+how: Register on the application platform and send an expression of interest in German or English. The full process takes about six months.
+card: unknown
+official_countries: all
+source: https://www.sovereign.tech/programs/fund
+last_checked: 2026-12-26

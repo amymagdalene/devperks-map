@@ -1,0 +1,14 @@
+name: Mergify Free and Open Source plans
+provider: Mergify
+category: devops
+kind: free-plan
+status: open
+what: Merge queue and test tooling for GitHub, free for open-source projects and private teams of up to 5
+duration: No end date
+who: [everyone]
+conditions: Free for open-source projects, and for private repositories with up to 5 active contributors. The two free plans do not have the same features.
+limits: "Private repositories: up to 5 users, counted when they open a pull request or push commits to one in the last 30 days. 7 days of data retention."
+card: unknown
+official_countries: unknown
+source: https://mergify.com/pricing
+last_checked: 2026-12-26

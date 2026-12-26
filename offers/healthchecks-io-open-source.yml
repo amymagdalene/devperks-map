@@ -1,0 +1,15 @@
+name: Healthchecks.io for open source and nonprofits
+provider: Healthchecks.io
+category: monitoring
+kind: program
+status: open
+what: "The $20 a month Business plan at no charge: cron job monitoring for 100 jobs"
+duration: Not stated on the offer page
+who: [maintainers, nonprofits]
+conditions: For open-source projects and nonprofits. The page gives no detailed criteria.
+limits: 100 jobs. 1,000 log entries kept per job. 50 SMS and WhatsApp credits. 20 phone call credits. Email support.
+how: Contact Healthchecks.io and ask for the free Business plan.
+card: unknown
+official_countries: unknown
+source: https://healthchecks.io/pricing/
+last_checked: 2026-12-26

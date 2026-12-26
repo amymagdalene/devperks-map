@@ -1,0 +1,15 @@
+name: Mapy.com API Basic tariff
+provider: Mapy.com
+category: apis
+kind: free-plan
+status: open
+what: 250,000 free credits every month for map tiles, geocoding and routing APIs
+duration: No end date
+who: [everyone]
+conditions: You get this tariff when you register a project. Meant for testing or smaller projects. Projects that meet the listed conditions can get a subsidized tariff with 10,000,000 free credits a month.
+limits: 250,000 credits a month; each API call costs a set number of credits.
+after: Use above the free credits costs 1.60 CZK per 1,000 credits, charged only if you agreed to paid use.
+card: unknown
+official_countries: unknown
+source: https://developer.mapy.com/en/pricing/
+last_checked: 2026-12-26

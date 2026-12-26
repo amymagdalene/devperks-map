@@ -1,0 +1,14 @@
+name: Tiingo Starter plan
+provider: Tiingo
+category: apis
+kind: free-plan
+status: open
+what: Market data API with 1,000 requests a day and 500 unique symbols a month
+duration: No end date
+who: [everyone]
+conditions: "For individuals, for internal use only: the data may not be passed on to others. Businesses need a paid plan."
+limits: 50 requests an hour, 1,000 a day, 500 unique symbols a month, 1 GB of bandwidth a month.
+card: unknown
+official_countries: unknown
+source: https://www.tiingo.com/about/pricing
+last_checked: 2026-12-26

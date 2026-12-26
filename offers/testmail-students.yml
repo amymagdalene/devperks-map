@@ -1,0 +1,15 @@
+name: testmail.app for students
+provider: Testmail
+category: testing
+kind: program
+status: open
+what: Essential plan for email testing (normally $12 a month)
+duration: While you are a verified student
+who: [students, teachers]
+conditions: Students need the GitHub Student Developer Pack (age 13 or older, accredited school). Teachers and researchers use the GitHub Teacher Toolbox offer. Accounts turned to commercial use beyond a side project can be revoked.
+limits: Unlimited use under the fair usage policy.
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: no
+official_countries: unknown
+source: https://testmail.app/github-students/
+last_checked: 2026-12-26

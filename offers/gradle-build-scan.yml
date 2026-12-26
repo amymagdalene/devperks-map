@@ -1,0 +1,14 @@
+name: Gradle Build Scan
+provider: Gradle
+category: devops
+kind: free-plan
+status: open
+what: Free hosted build reports for Gradle builds, created with the --scan flag
+duration: No end date
+who: [everyone]
+conditions: You run the build with --scan and activate the report with an email address. It is a free feature of the paid Develocity product.
+how: Run gradle build --scan, then confirm with your email address to open the report.
+card: unknown
+official_countries: unknown
+source: https://develocity.ai/scans/gradle/
+last_checked: 2026-12-26

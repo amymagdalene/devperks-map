@@ -1,0 +1,14 @@
+name: ZenRows Free
+provider: ZenRows
+category: apis
+kind: free-plan
+status: open
+what: 5,000 credits a month on a web scraping API, with every feature unlocked
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Only successful requests use credits.
+limits: 5,000 credits a month on one shared balance.
+card: no
+official_countries: unknown
+source: https://www.zenrows.com/pricing
+last_checked: 2026-12-26

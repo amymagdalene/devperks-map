@@ -1,0 +1,13 @@
+name: Opsgenie Free
+provider: Atlassian
+category: monitoring
+kind: free-plan
+status: closed
+what: On-call and alerting plan that can no longer be started
+duration: Sales ended on 4 June 2025
+who: [everyone]
+conditions: Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 15 December 2027. Atlassian points users to Jira Service Management instead.
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/software/opsgenie/migration
+last_checked: "2026-12-26"

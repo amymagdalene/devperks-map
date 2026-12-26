@@ -1,0 +1,15 @@
+name: Pollinations free image route
+provider: Pollinations
+category: ai-api
+kind: free-plan
+status: open
+what: "Image generation by URL with no key and no sign-in: one image every 45 seconds per IP address"
+duration: No end date
+who: [everyone]
+conditions: Only the classic image route is free, and it uses one fixed model. Other models and text, audio and video generation are pay as you go from an account balance.
+limits: 1 image per 45 seconds per IP, scaled to fit inside 768x768 pixels.
+how: Request image.pollinations.ai/prompt/ followed by your prompt.
+card: no
+official_countries: unknown
+source: https://gen.pollinations.ai/llms.txt
+last_checked: 2026-12-26

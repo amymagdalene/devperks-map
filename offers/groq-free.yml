@@ -1,0 +1,16 @@
+name: Groq free plan
+provider: Groq
+category: ai-api
+kind: free-plan
+status: open
+what: "Free API use of hosted open models such as gpt-oss-120b and Whisper: 10 requests a minute, 100 a day per model"
+duration: No end date
+who: [everyone]
+conditions: Limits are per organization, not per user. Groq may not train on inputs or outputs. They are not kept by default; logs for abuse or error checks may be kept up to 30 days.
+limits: "gpt-oss-120b, gpt-oss-20b, qwen3.8-27b: 10 RPM, 100 RPD, 8K TPM, 200K TPD. gpt-oss-safeguard-20b: only 3 RPM, 2K TPM. Orpheus speech: 1.2K TPM, 3.6K TPD. Whisper: 10 RPM, 100 RPD, 1,800 audio seconds an hour, 7,200 a day. Cached tokens do not count."
+after: Requests over a limit get error 429. The Developer tier lifts the limits and needs a payment method.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://console.groq.com/docs/rate-limits
+last_checked: 2026-12-26

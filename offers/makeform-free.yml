@@ -1,0 +1,14 @@
+name: Makeform Free
+provider: Makeform
+category: backend
+kind: free-plan
+status: open
+what: Form builder with unlimited forms and unlimited responses
+duration: No end date
+who: [everyone]
+conditions: A fair use policy applies. Free forms carry a Makeform badge.
+limits: Unlimited forms and responses, skip logic, file upload and signature fields, Stripe payments, integrations with Google Sheets, Slack and Notion.
+card: no
+official_countries: unknown
+source: https://www.makeform.ai/pricing
+last_checked: 2026-12-26

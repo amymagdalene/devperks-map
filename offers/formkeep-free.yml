@@ -1,0 +1,15 @@
+name: FormKeep Free
+provider: FormKeep
+category: backend
+kind: free-plan
+status: open
+what: Form backend with unlimited forms and 100 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For testing and small sites. One seat. Spam does not count toward the limit.
+limits: 100 submissions a month per account, unlimited forms, 1 seat, 100 MB file storage, 30 days of history.
+after: Submissions over the limit are kept but shown only after you upgrade. Starter is $15 a month for 2,000 submissions.
+card: no
+official_countries: unknown
+source: https://formkeep.com/pricing
+last_checked: 2026-12-26

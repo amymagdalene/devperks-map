@@ -1,0 +1,15 @@
+name: TPU Research Cloud (TRC)
+provider: Google
+category: cloud
+kind: program
+status: open
+what: Access to Cloud TPU devices at no charge for machine learning research
+duration: Temporary; length not stated on the page
+who: [researchers]
+conditions: Accepted researchers are expected to share their results publicly (papers, open source code or blog posts) and give Google feedback. The page lists no formal eligibility rules.
+limits: "Only the TPUs are free: the virtual machines and storage used with them are billed at normal Google Cloud prices. The quota does not work with Vertex AI."
+how: Use the Express interest form linked from the page. Invitations go out on a rolling basis.
+card: unknown
+official_countries: unknown
+source: https://sites.research.google/trc/about/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: SAS OnDemand for Academics
+provider: SAS
+category: tools
+kind: free-plan
+status: open
+what: SAS Studio in the cloud for statistics and SAS programming, with up to 5 GB of your own data
+duration: No end date
+who: [everyone]
+conditions: For learning and teaching. Open to students, teachers and independent learners with no school. Enterprise Guide access needs a teacher to register the course.
+limits: 5 GB of data upload per user. Teachers can upload 3 GB more of course data to share with students.
+card: unknown
+official_countries: unknown
+source: https://www.sas.com/en_us/software/on-demand-for-academics.html
+last_checked: 2026-12-26

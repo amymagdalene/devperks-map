@@ -1,0 +1,15 @@
+name: Vercel Open Source Program
+provider: Vercel
+category: hosting
+kind: credit
+status: closed
+what: $3,600 in Vercel platform credits over 3 years, plus credits from partner services
+duration: 3 years
+who: [maintainers]
+conditions: "Applications are closed at the moment; no reopening date is given. When open: active open source project with a code of conduct, hosted on Vercel or meant to be, with real impact or growth. Projects are picked in cohorts."
+limits: Credits do not cover Vercel Marketplace providers.
+after: After 3 years the project leaves the program.
+card: unknown
+official_countries: unknown
+source: https://vercel.com/open-source-program
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: MotherDuck Lite
+provider: MotherDuck
+category: database
+kind: free-plan
+status: open
+what: DuckDB cloud data warehouse with 10 GB of storage and 10 compute hours a month
+duration: No end date
+who: [everyone]
+conditions: Up to 3 active users and 2 service accounts. No card is needed for the Lite plan.
+card: no
+official_countries: unknown
+limits: 10 GB storage, 10 hours of Pulse compute a month, 3 internal active users, 2 service accounts.
+source: https://motherduck.com/product/pricing/
+last_checked: 2026-12-26

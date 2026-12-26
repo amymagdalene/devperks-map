@@ -1,0 +1,15 @@
+name: forms.app Free
+provider: forms.app
+category: backend
+kind: free-plan
+status: open
+what: Online form builder with 5 forms, unlimited responses and unlimited team members
+duration: No end date
+who: [everyone]
+conditions: Forms carry forms.app branding; removing it needs a paid plan.
+limits: 5 forms, unlimited responses and team members, 10 MB file storage.
+after: Grow raises the limits to 25 forms and 100 GB of file storage.
+card: no
+official_countries: unknown
+source: https://forms.app/en/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Wraps Free
+provider: Wraps
+category: email
+kind: free-plan
+status: open
+what: Email platform that sends through Amazon SES in your own AWS account, at $0 from Wraps
+duration: No end date
+who: [everyone]
+conditions: You need an AWS account, and Amazon bills you directly for sending. Wraps adds nothing per email.
+card: unknown
+official_countries: unknown
+limits: Unlimited sends, domains and contacts, 2 automations, 30-day history.
+source: https://wraps.dev/
+last_checked: 2026-12-26

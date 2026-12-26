@@ -1,0 +1,14 @@
+name: Whereby Meetings Free
+provider: Whereby
+category: teamwork
+kind: free-plan
+status: open
+what: Browser video meetings with 1 host, 1 room link, up to 4 attendees and 30 minutes per meeting
+duration: No end date
+who: [everyone]
+conditions: One host and one room. Larger or longer meetings need the Pro plan.
+limits: 1 host. 1 room. 4 participants per meeting. 30 minutes per meeting.
+card: unknown
+official_countries: unknown
+source: https://whereby.com/information/meetings/pricing
+last_checked: 2026-12-26

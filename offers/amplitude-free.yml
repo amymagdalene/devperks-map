@@ -1,0 +1,15 @@
+name: Amplitude Free
+provider: Amplitude
+category: monitoring
+kind: free-plan
+status: open
+what: Product analytics with 2 million events and 10,000 session replays a month
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+limits: 2 million events a month, 10,000 session replays a month.
+source: https://amplitude.com/pricing
+last_checked: 2026-12-26

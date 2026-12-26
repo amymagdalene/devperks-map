@@ -1,0 +1,14 @@
+name: Qodana Community
+provider: JetBrains
+category: testing
+kind: free-plan
+status: open
+what: Static code analysis for CI with JVM, Android, Python, .NET, C and C++ linters
+duration: No end date
+who: [everyone]
+conditions: Limited language coverage and no framework support. PHP, JavaScript, TypeScript and Go need the paid Ultimate plan.
+limits: Project-level reporting only.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/qodana/buy/
+last_checked: 2026-12-26

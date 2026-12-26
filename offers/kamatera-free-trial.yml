@@ -1,0 +1,15 @@
+name: "Kamatera 30-day free trial"
+provider: "Kamatera"
+category: cloud
+kind: trial
+status: open
+what: "One cloud server of any configuration worth up to $100 for 30 days, with 1 TB of traffic"
+duration: "30 days"
+who: [everyone]
+conditions: "A valid credit card is required. A refundable $10 deposit is sometimes requested as well."
+limits: "1 cloud server valued up to $100, NVMe SSD storage, 1 TB traffic."
+after: "After 30 days the server is charged unless you terminate it first. Use above the trial limits is also charged to the card."
+card: yes
+official_countries: unknown
+source: https://www.kamatera.com/free-trial/
+last_checked: 2026-12-26

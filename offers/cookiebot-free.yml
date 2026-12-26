@@ -1,0 +1,14 @@
+name: Cookiebot CMP Free
+provider: Usercentrics
+category: security
+kind: free-plan
+status: open
+what: Cookie consent banner for 1 domain with up to 50 subpages
+duration: No end date
+who: [everyone]
+conditions: Sign-up starts a 14-day Premium trial. A site under 50 subpages that uses no Premium features can choose the Free plan afterwards.
+limits: 1 domain, 50 subpages. A subdomain counts as a separate domain.
+card: unknown
+official_countries: unknown
+source: https://www.cookiebot.com/en/pricing/
+last_checked: 2026-12-26

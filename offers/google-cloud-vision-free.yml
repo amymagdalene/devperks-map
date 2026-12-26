@@ -1,0 +1,16 @@
+name: Google Cloud Vision API Free Units
+provider: Google Cloud
+category: ai-api
+kind: free-plan
+status: open
+what: First 1,000 units a month free on Vision API features such as text detection (OCR) and label detection
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Cloud project with billing turned on, which means a card or another payment method on file.
+limits: 1,000 units a month. Each feature applied to an image is one unit.
+after: Units 1,001 and up are billed per 1,000 units.
+card: yes
+trains_on_data: unknown
+official_countries: unknown
+source: https://cloud.google.com/vision/pricing
+last_checked: 2026-12-26

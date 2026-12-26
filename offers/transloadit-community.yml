@@ -1,0 +1,15 @@
+name: Transloadit Community plan
+provider: Transloadit
+category: backend
+kind: free-plan
+status: open
+what: File upload and media encoding API with 5,120 credits (about 5 GB of processing) a month
+duration: No end date
+who: [everyone]
+conditions: One credit is 1 MiB of processing after each Robot's rate. Meant for trying the service; paid plans start at $29 a month.
+limits: 5,120 credits a month, 0.5 GB file size limit, 2 collaborators, 200 priority slots per region.
+after: Processing stops when the 5,120 credits are used and resumes when they reset the next month.
+card: no
+official_countries: unknown
+source: https://transloadit.com/pricing/
+last_checked: 2026-12-26

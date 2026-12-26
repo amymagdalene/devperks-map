@@ -1,0 +1,14 @@
+name: Hightouch Basic Reverse ETL
+provider: Hightouch
+category: backend
+kind: free-plan
+status: open
+what: Reverse ETL from a data warehouse to business tools with up to 2 active syncs
+duration: No end date
+who: [everyone]
+conditions: Free tier for teams with limited use cases.
+limits: "2 active syncs, unlimited destinations."
+card: unknown
+official_countries: unknown
+source: https://hightouch.com/pricing
+last_checked: "2026-12-26"

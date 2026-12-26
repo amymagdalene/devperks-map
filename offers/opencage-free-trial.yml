@@ -1,0 +1,15 @@
+name: OpenCage free trial
+provider: OpenCage
+category: apis
+kind: free-plan
+status: open
+what: 2,500 geocoding requests a day at 1 request a second, with no time limit
+duration: No end date
+who: [everyone]
+conditions: For testing only, not for production. One account per user. No card needed.
+limits: 2,500 requests a day, 1 request a second, spreadsheet files up to 100 rows.
+after: Free trial accounts that are not used for three months are deleted.
+card: no
+official_countries: unknown
+source: https://opencagedata.com/pricing
+last_checked: 2026-12-26

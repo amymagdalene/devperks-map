@@ -1,0 +1,17 @@
+name: Exa for Startups
+provider: Exa
+category: ai-api
+kind: program
+status: open
+what: "$2,500 in Exa web search API credit, plus up to $5,000 more matched 1:1 with credit you buy"
+duration: 6 months for the first credit; 12 months for matched
+who: [startups]
+conditions: Pre-seed to Series A startups building with AI and new to Exa's paid plans. One per company. Partner programs can reach $15,000 in total. Queries may be used to train Exa models.
+limits: Covers Exa API use only and cannot be combined with other offers, including the standard free credit.
+how: Fill in the form on the startups page; most teams hear back within minutes.
+after: Unused credit expires. Matched credit must be unlocked within 12 months of joining.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://exa.ai/startups
+last_checked: 2026-12-26

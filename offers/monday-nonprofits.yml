@@ -1,0 +1,16 @@
+name: monday.com for Nonprofits
+provider: monday.com
+category: teamwork
+kind: program
+status: open
+what: First 10 seats free, then 70% off each further seat
+duration: Yearly; eligibility must be reconfirmed each year
+who: [nonprofits]
+conditions: Recognized charity, nonprofit or NGO with legal proof, on a one-year subscription. Not for schools and universities, hospitals, UK CICs, trade groups, government-run nonprofits or political groups.
+limits: 10 free seats. Extra seats come in lots of 5. The Enterprise plan is 33% off instead, with no free seats.
+how: Apply from the nonprofits eligibility page. Documents are checked against the per-country rules of the partner Goodstack.
+after: If you do not reconfirm on time or stop being eligible, you are charged the full price unless you cancel before the subscription year ends.
+card: no
+official_countries: unknown
+source: https://monday.com/nonprofits/eligibility
+last_checked: 2026-12-26

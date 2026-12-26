@@ -1,0 +1,17 @@
+name: BytePlus ModelArk free tokens
+provider: BytePlus
+category: ai-api
+kind: credit
+status: open
+what: About 500,000 free inference tokens for each eligible model on ModelArk for new users
+duration: Not stated; any expiry date is shown in the console
+who: [everyone]
+conditions: Needs a BytePlus account with the enterprise information form filled in. The exact amount per model is whatever the Model Activation page shows; BytePlus can change or stop the campaign at any time.
+limits: "Counted separately per model and shared by the main account and its sub-accounts. Covers pay-as-you-go online inference only: not batch inference, plugins, knowledge bases or context cache storage."
+how: Register, then turn on Free Tokens Only mode when activating a model so calls stop instead of being billed.
+after: In Free Tokens Only mode calls fail once the quota is used. With a model service activated, further use is billed.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://docs.byteplus.com/docs/en/modelark/free-inference-quota.md
+last_checked: 2026-12-26

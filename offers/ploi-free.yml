@@ -1,0 +1,14 @@
+name: Ploi Free
+provider: Ploi
+category: devops
+kind: free-plan
+status: open
+what: Server management panel for 1 server and 1 site with 5 site deployments a month
+duration: No end date
+who: [everyone]
+conditions: You bring your own server from a cloud provider. A new account starts with a 5-day trial of the Pro plan and then moves to Free.
+limits: 1 server. 1 site. 5 deployments a month.
+card: no
+official_countries: unknown
+source: https://ploi.io/pricing
+last_checked: 2026-12-26

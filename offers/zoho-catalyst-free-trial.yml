@@ -1,0 +1,15 @@
+name: Zoho Catalyst Free Trial
+provider: Zoho
+category: backend
+kind: credit
+status: open
+what: A free development environment with no end date, plus up to $250 in wallet credit when a first project goes to production
+duration: Development access does not expire; credit lasts 180 days
+who: [everyone]
+conditions: For new Catalyst customers who have never had a Catalyst account or wallet credits. An email address is enough to start; the credit is given after you add a card. Nothing is charged until you move a project to production.
+limits: A monthly free tier also renews each month. If a project goes over its free tier, a minimum monthly bill per project applies.
+after: After the credit, production use is billed by usage. If an invoice is unpaid for 15 days the production environment is disabled; the development environment stays. Accounts idle for 180 days can be suspended.
+card: no
+official_countries: unknown
+source: https://catalyst.zoho.com/catalyst-free-trial.html
+last_checked: 2026-12-26

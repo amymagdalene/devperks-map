@@ -1,0 +1,16 @@
+name: TRAE Free
+provider: TRAE
+category: ai
+kind: free-plan
+status: open
+what: The TRAE AI code editor with 5,000 autocompletions a month and limited agent use
+duration: No end date
+who: [everyone]
+conditions: Auto model mode only; choosing a model needs Pro at $20 a month. The amount of agent use is not published. Chats and snippets may be used for training unless you turn on Privacy mode.
+limits: 5,000 autocompletions a month, 2 concurrent cloud tasks, standard queue, limited usage in Auto mode.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://www.trae.ai/pricing
+last_checked: 2026-12-26

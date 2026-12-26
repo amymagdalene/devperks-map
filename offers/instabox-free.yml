@@ -1,0 +1,14 @@
+name: "InstaBox Free"
+provider: "InstaBox"
+category: cloud
+kind: free-plan
+status: open
+what: "One cloud Linux machine with 4 vCPUs, 8 GiB RAM and 20 GiB disk, paused when idle"
+duration: "No end date"
+who: [everyone]
+conditions: "Not always on: each run is time-limited, and CPU can be throttled when the shared server is busy."
+limits: "1 machine, 20 GiB disk, 5 snapshots, 200 GiB stored data, 100 GiB egress a month, 3 members. Pauses after 30 idle minutes. Runs last 120 minutes, growing with use to 480, with a cooldown afterwards."
+card: unknown
+official_countries: unknown
+source: https://instabox.sh/docs/account/limits.md
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: WhoisFreaks Free Credits
+provider: WhoisFreaks
+category: apis
+kind: credit
+status: open
+what: 500 API credits for WHOIS, DNS and domain lookup APIs
+duration: No time limit (credits do not expire)
+who: [everyone]
+conditions: Given once when you sign up.
+limits: 10 live, 5 bulk and 1 historical or reverse request a minute. Not valid for the bulk web tools, monitoring or database downloads.
+card: no
+official_countries: unknown
+source: https://whoisfreaks.com/pricing/api-plans
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Visual Studio Code
+provider: Microsoft
+category: tools
+kind: free-plan
+status: open
+what: Code editor for Windows, macOS and Linux, free for private and commercial use
+duration: No end date
+who: [everyone]
+conditions: The Microsoft build is under a Microsoft product licence; the source code is MIT-licensed. AI features use GitHub Copilot, which has its own free plan and limits.
+card: no
+official_countries: unknown
+source: https://code.visualstudio.com/docs/supporting/faq
+last_checked: 2026-12-26

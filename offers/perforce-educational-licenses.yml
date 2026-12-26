@@ -1,0 +1,13 @@
+name: Perforce P4 educational licenses
+provider: Perforce
+category: devops
+kind: program
+status: open
+what: Perforce P4 version control licenses for courses and capstone projects
+duration: Not stated on the offer page
+who: [teachers]
+conditions: "Given to instructors and institutions for teaching, for example game, film or engineering programs. Students do not need this license: Perforce points them to its free version control for up to 5 people."
+card: unknown
+official_countries: unknown
+source: https://www.perforce.com/educational-licenses
+last_checked: 2026-12-26

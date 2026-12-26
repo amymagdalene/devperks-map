@@ -1,0 +1,14 @@
+name: Filestack Free plan
+provider: Filestack
+category: backend
+kind: free-plan
+status: open
+what: File upload and transformation API with 500 uploads, 1,000 transformations and 1 GB of bandwidth
+duration: No end date
+who: [everyone]
+conditions: For 1 team member. The page does not say how often the limits reset. Paid plans start at $69 a month.
+limits: 500 uploads, 1,000 transformations, 1 GB bandwidth, 1 GB storage, 20 MB maximum file size, 1 workflow, 1 team member.
+card: no
+official_countries: unknown
+source: https://www.filestack.com/signup-free/
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Google AI Studio app building
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: Build web and Android apps by prompt and publish up to 10 of them on free .ai.studio subdomains
+duration: No end date
+who: [everyone]
+conditions: Runs on a Google-managed Starter Tier project. Content on the free tier is used to improve Google products. Paid models can add costs.
+limits: Up to 10 published apps. Each runs at most 1 instance and scales to zero when idle. No custom domains, Firebase Storage or Secret Manager. Gemini API calls count toward your usage limits.
+after: To go past the limits you attach a Cloud Billing account to the project, which upgrades it in place.
+card: unknown
+trains_on_data: yes
+official_countries: gemini-api
+source: https://aistudio.google.com/docs/aistudio-build-mode
+last_checked: 2026-12-26

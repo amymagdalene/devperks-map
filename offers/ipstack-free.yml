@@ -1,0 +1,14 @@
+name: ipstack Free plan
+provider: APILayer
+category: apis
+kind: free-plan
+status: open
+what: 100 IP geolocation requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. No commercial use. Location fields only.
+limits: 100 requests a month.
+card: no
+official_countries: unknown
+source: https://ipstack.com/pricing
+last_checked: 2026-12-26

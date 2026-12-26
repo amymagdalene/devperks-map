@@ -1,0 +1,16 @@
+name: Mixedbread free credits
+provider: Mixedbread
+category: ai-api
+kind: credit
+status: open
+what: $5 in one-time credits for Mixedbread search, embedding and reranking APIs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: One-time credit on the Starter plan. The Scale plan is $20 a month, given back as $20 of credits. The Toast 1 model needs Scale or higher.
+limits: 3 workspace users, 3 stores, 100 queries and 6,000 upload requests a minute.
+after: When the credits are used up, you upgrade to the Scale plan to keep going.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.mixedbread.com/pricing
+last_checked: 2026-12-26

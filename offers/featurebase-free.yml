@@ -1,0 +1,14 @@
+name: Featurebase Free
+provider: Featurebase
+category: teamwork
+kind: free-plan
+status: open
+what: Support inbox with live chat, ticketing, unlimited conversations and a help center for 1 seat
+duration: No end date
+who: [everyone]
+conditions: One seat, meant for individuals. The email channel, API, integrations, reports and AI agent need a paid plan.
+limits: 1 seat. Live chat only, no email channel.
+card: unknown
+official_countries: unknown
+source: https://www.featurebase.app/pricing
+last_checked: 2026-12-26

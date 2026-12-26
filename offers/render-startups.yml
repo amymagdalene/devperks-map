@@ -1,0 +1,17 @@
+name: Render for Startups
+provider: Render
+category: hosting
+kind: credit
+status: open
+what: $500 in credits for any qualified startup; $2,500 to $100,000 through partner accelerators and VCs
+duration: 1 year from approval
+who: [startups]
+conditions: "Base tier: new Render customer with at least $25K seed funding, under 4 years in operation and under $50M raised. Higher tiers need an application through an enrolled accelerator or VC partner."
+limits: "Partner tiers: $2,500 or $5K (Build), $10K under $1M funding or $25K above it (Scale), $100K with at least $2.5M from an enrolled top-tier VC (AI)."
+how: Create a Render account, then complete the short application on the startups page. Credits are applied after approval.
+after: Your setup and data stay, and usage is billed at normal Render prices.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://render.com/startups
+last_checked: 2026-12-26

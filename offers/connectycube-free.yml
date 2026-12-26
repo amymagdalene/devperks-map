@@ -1,0 +1,14 @@
+name: "ConnectyCube Free"
+provider: "ConnectyCube"
+category: email
+kind: free-plan
+status: open
+what: "Chat, voice and video call backend for apps with up to 1,000 users and 5 GB storage"
+duration: "No end date"
+who: [everyone]
+conditions: "Runs on the shared public cloud with community support only. Video recording is client-side only."
+limits: "1,000 users, 5 GB storage, messages and files kept for 1 month, up to 10 people per group chat, peer-to-peer audio and video calls."
+card: unknown
+official_countries: unknown
+source: https://connectycube.com/pricing/
+last_checked: 2026-12-26

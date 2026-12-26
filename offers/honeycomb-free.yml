@@ -1,0 +1,14 @@
+name: Honeycomb Free
+provider: Honeycomb
+category: monitoring
+kind: free-plan
+status: open
+what: Observability with up to 20 million events and 100 million metric data points a month
+duration: No end date
+who: [everyone]
+conditions: Meant as an introductory plan. The next plan starts at $150 a month.
+limits: 20 million events a month. 100 million metric data points a month. 2 triggers. No SLOs.
+card: unknown
+official_countries: unknown
+source: https://www.honeycomb.io/pricing
+last_checked: 2026-12-26

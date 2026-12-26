@@ -1,0 +1,14 @@
+name: Ethereal Email
+provider: Nodemailer
+category: testing
+kind: free-plan
+status: open
+what: Free fake SMTP service that catches test emails and never delivers them
+duration: No end date
+who: [everyone]
+conditions: Aimed at Nodemailer users but works with any SMTP client. Accounts are throwaway and can be created from the Nodemailer API.
+card: no
+official_countries: unknown
+how: Call nodemailer.createTestAccount() or create an account on the site, then send through the SMTP details it gives.
+source: https://ethereal.email/
+last_checked: 2026-12-26

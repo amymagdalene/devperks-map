@@ -1,0 +1,15 @@
+name: Claude External Researcher Access Program
+provider: Anthropic
+category: ai-api
+kind: program
+status: open
+what: "$1,000 in Claude API credit for AI safety and alignment research"
+duration: Not stated on the offer page
+who: [researchers]
+conditions: For researchers working on AI safety and alignment topics Anthropic rates as high priority. Applications are reviewed on the first Monday of each month; rejected ones get no individual reply.
+limits: Credit is for the API only, not the Claude apps. A larger amount is approved only in rare cases.
+how: Fill in the application form linked from the program page with your team and research topic.
+card: unknown
+official_countries: claude-api
+source: https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program
+last_checked: 2026-12-26

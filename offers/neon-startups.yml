@@ -1,0 +1,15 @@
+name: Databricks Startup Program (Neon)
+provider: Neon
+category: database
+kind: credit
+status: open
+what: Up to $1,000 in Neon credits for self-funded startups; up to $200,000 in Neon and Databricks credits for VC-backed ones
+duration: 12 months from acceptance
+who: [startups]
+conditions: Self-funded startups need under $1M in funding and an early-stage product. The larger tier needs at least $1M raised from VCs or a place in a recognized accelerator. Existing Neon and Databricks users can apply. The amount depends on stage.
+how: Apply with the link on the startups page. The team usually answers within a few business days and adds the credits to your account.
+after: When credits run out or expire after 12 months, the account stays on its plan and usage is billed normally.
+card: unknown
+official_countries: unknown
+source: https://neon.com/startups
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Mattermost Entry
+provider: Mattermost
+category: teamwork
+kind: free-plan
+status: open
+what: Self-hosted team chat with the Enterprise Advanced feature set in a free, limited mode
+duration: No end date
+who: [everyone]
+conditions: You run the server yourself. Every install starts as Entry until a licence is added. Mattermost says it suits teams of fewer than 50 users.
+limits: "10,000 messages of viewable channel history on the whole server. Announced, not yet enforced: 1,000 board cards, 5 playbook runs, 250 agent queries and 10,000 push notifications a month, 40-minute calls. Community support only."
+after: Older messages stay in the database but cannot be viewed or searched without a licence.
+card: no
+official_countries: unknown
+source: https://docs.mattermost.com/product-overview/editions-and-offerings.html
+last_checked: 2026-12-26

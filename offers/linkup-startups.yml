@@ -1,0 +1,15 @@
+name: Linkup for Startups
+provider: Linkup
+category: apis
+kind: program
+status: open
+what: Up to $20,000 in one-time credits for the Linkup web search API, more than 4 million searches
+duration: Not stated on the offer page
+who: [startups]
+conditions: You need a Linkup account and a company email, and you describe what you are building. The team decides who fits. Client data, including prompts, may be used for training.
+how: Fill in the form on the startup page with your Linkup organization ID; accepted teams hear back within a week.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.linkup.so/startups
+last_checked: 2026-12-26

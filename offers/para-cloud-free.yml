@@ -1,0 +1,14 @@
+name: "Para Cloud Free"
+provider: "Erudika"
+category: backend
+kind: free-plan
+status: open
+what: "Hosted Para backend API (data, search, auth) for one app with up to 10,000 stored objects"
+duration: "No end date"
+who: [everyone]
+conditions: "For prototypes and small apps on a shared database. Para itself is open source."
+limits: "1 app, shared database, 10,000 objects, failover, encryption at rest, community and email support."
+card: no
+official_countries: unknown
+source: https://paraio.org/cloud-hosting/
+last_checked: 2026-12-26

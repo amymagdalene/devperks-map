@@ -1,0 +1,13 @@
+name: Red Hat Developer Sandbox
+provider: Red Hat
+category: cloud
+kind: trial
+status: open
+what: An OpenShift cluster with trials of OpenShift, OpenShift Dev Spaces and OpenShift AI
+duration: 30 days
+who: [everyone]
+conditions: Needs a Red Hat account. When the 30 days end you can start another 30-day trial and import work you exported.
+card: no
+official_countries: unknown
+source: https://developers.redhat.com/developer-sandbox/faq
+last_checked: 2026-12-26

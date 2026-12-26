@@ -1,0 +1,16 @@
+name: GitHub Free
+provider: GitHub
+category: devops
+kind: free-plan
+status: open
+what: Unlimited public and private repositories, 2,000 CI/CD minutes a month and 500 MB of Packages storage
+duration: No end date
+who: [everyone]
+conditions: For personal accounts and organizations. The paid Team plan adds repository rules, code owners, required reviewers and draft pull requests.
+limits: The 2,000 minutes are for private repositories; GitHub's docs now give the same allowance as $12 of compute a month. 500 MB shared by Actions artifacts and Packages. 10 GB cache per repository. Personal accounts get 60 Codespaces hours a month on a 2-core machine. Dependabot updates included.
+after: With no payment method on file, Actions and Packages stop once the included amount is used. With one, extra usage is billed.
+card: no
+official_countries: unknown
+excluded_countries: [KP]
+source: https://github.com/pricing
+last_checked: 2026-12-26

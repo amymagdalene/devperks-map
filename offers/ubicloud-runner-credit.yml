@@ -1,0 +1,16 @@
+name: Ubicloud free runner minutes
+provider: Ubicloud
+category: devops
+kind: credit
+status: open
+what: $2.50 of credit a month, equal to 1,250 minutes on a 2 vCPU premium GitHub Actions runner
+duration: No end date
+who: [everyone]
+conditions: For Ubicloud's managed GitHub Actions runners, hosted in Germany. Setup includes adding a credit card.
+limits: 1,250 minutes at $0.002 a minute (2 vCPU premium, the default for new users). Standard 2 vCPU runners cost $0.00125 a minute. 30 GB of cache per repository.
+how: Install the Ubicloud GitHub App, add a credit card and change one line in the workflow file.
+after: Use above the credit is charged to your card. New accounts get a $250 usage alert and a $1,000 spending cutoff.
+card: yes
+official_countries: unknown
+source: https://www.ubicloud.com/docs/about/pricing
+last_checked: 2026-12-26

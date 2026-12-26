@@ -1,0 +1,13 @@
+name: jsDelivr
+provider: jsDelivr
+category: hosting
+kind: free-plan
+status: open
+what: Free CDN that serves files from npm packages and GitHub repositories
+duration: No end date
+who: [everyone]
+conditions: "For open-source projects: any file published on npm or GitHub can be loaded by URL, with no account."
+card: no
+official_countries: unknown
+source: https://www.jsdelivr.com/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Paddle Pay-as-you-go
+provider: Paddle
+category: backend
+kind: free-plan
+status: open
+what: Merchant of record payments and billing with no monthly fee; 5% plus 50 cents per checkout transaction
+duration: No end date
+who: [everyone]
+conditions: "Not free of fees: no monthly or migration fee, but each checkout sale costs 5% plus 50 cents. Products under $10 can ask for other pricing. Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia are not served."
+limits: Includes checkout, billing, tax compliance, fraud protection and chargeback handling.
+card: unknown
+official_countries: all
+excluded_countries: [AF, AQ, BY, CD, CF, CU, HT, IQ, IR, KP, LY, ML, MM, NI, RU, SD, SO, SS, SY, VE, YE, ZW]
+source: https://www.paddle.com/pricing
+last_checked: 2026-12-26

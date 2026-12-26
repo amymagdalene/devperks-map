@@ -1,0 +1,13 @@
+name: freeCodeCamp
+provider: freeCodeCamp
+category: learning
+kind: free-plan
+status: open
+what: Full coding curriculum with verifiable certifications, run by a charity
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Paid for by donors, so the lessons and the certifications cost nothing.
+card: unknown
+official_countries: unknown
+source: https://www.freecodecamp.org/
+last_checked: 2026-12-26

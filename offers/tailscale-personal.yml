@@ -1,0 +1,14 @@
+name: Tailscale Personal
+provider: Tailscale
+category: security
+kind: free-plan
+status: open
+what: Private mesh VPN for up to 6 users with unlimited user devices
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. Accounts made with a public email domain such as Gmail get this plan. A custom domain starts on a business trial, but can switch to Personal for personal use.
+limits: 6 users. 50 tagged resources to start. 1,000 minutes a month for ephemeral resources. 3 ACL groups. Tailscale SSH for up to 5 hosts.
+card: unknown
+official_countries: unknown
+source: https://tailscale.com/pricing
+last_checked: 2026-12-26

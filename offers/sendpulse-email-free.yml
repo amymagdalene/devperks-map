@@ -1,0 +1,14 @@
+name: SendPulse Email Free
+provider: SendPulse
+category: email
+kind: free-plan
+status: open
+what: Email marketing for up to 500 subscribers and 15,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed to create an account. Online chat support only for the first 30 days.
+card: no
+official_countries: unknown
+limits: 500 subscribers, 15,000 emails a month.
+source: https://sendpulse.com/pricing
+last_checked: 2026-12-26

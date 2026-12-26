@@ -1,0 +1,14 @@
+name: IncidentHub Free
+provider: IncidentHub
+category: monitoring
+kind: free-plan
+status: open
+what: Outage alerts for 5 cloud and SaaS vendors by watching their status pages
+duration: No end date
+who: [everyone]
+conditions: Free tier with Discord and Slack alerts and no status page of your own.
+limits: "5 monitors, Discord and Slack integration."
+card: unknown
+official_countries: unknown
+source: https://incidenthub.cloud/pricing
+last_checked: "2026-12-26"

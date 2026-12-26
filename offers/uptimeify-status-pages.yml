@@ -1,0 +1,14 @@
+name: Uptimeify status pages
+provider: Uptimeify
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted status pages that stay free, including use on your own domain
+duration: No end date
+who: [everyone]
+conditions: "Status pages only: monitoring is paid and its 14-day trial needs a card. Showing third-party provider status automatically also uses paid quota. Hosted in the EU."
+limits: Custom domain with automatic HTTPS, nine layouts, incident and maintenance posts, no provider branding.
+card: no
+official_countries: unknown
+source: https://uptimeify.io/pricing
+last_checked: "2026-12-26"

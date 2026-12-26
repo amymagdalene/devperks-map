@@ -1,0 +1,16 @@
+name: Tailscale for Startups
+provider: Tailscale
+category: security
+kind: program
+status: open
+what: One year of the Standard or Premium plan free, for up to 30 seats
+duration: 1 year
+who: [startups]
+conditions: New to Tailscale (no current or past paid plan), Series A or earlier or bootstrapped, building its own product, with a work email on the company domain. Not for agencies, consultancies or shops. 30 or fewer employees get priority.
+limits: Up to 30 seats, with the chosen plan's normal features and usage limits.
+how: Apply on the startup program page with your work email. If accepted, you pick a plan and add a credit card to switch the benefit on.
+after: When the free year ends the account moves to paid billing on the plan you chose. Tailscale says it contacts you beforehand.
+card: yes
+official_countries: unknown
+source: https://tailscale.com/startup-program
+last_checked: 2026-12-26

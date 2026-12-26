@@ -1,0 +1,14 @@
+name: Hook Relay Free
+provider: Hook Relay
+category: backend
+kind: free-plan
+status: open
+what: Webhook delivery service with 100 deliveries a day and 3 hook endpoints
+duration: No end date
+who: [everyone]
+conditions: Meant for trying the service before paying.
+limits: 100 deliveries a day, 14-day retention, 3 hook endpoints.
+card: unknown
+official_countries: unknown
+source: https://www.hookrelay.dev/pricing/
+last_checked: 2026-12-26

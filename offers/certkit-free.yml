@@ -1,0 +1,15 @@
+name: CertKit Homelab (free)
+provider: CertKit
+category: security
+kind: free-plan
+status: open
+what: Certificate issuance, renewal and monitoring for 2 certificates with 1 agent and 1 seat
+duration: No end date
+who: [everyone]
+conditions: Personal, non-commercial use only, one account per person. Use for a business or for clients needs a paid plan.
+limits: 2 certificates, 1 agent, 1 seat.
+after: "CertKit stops at the limit: you cannot add another certificate or agent until you upgrade."
+card: unknown
+official_countries: unknown
+source: https://www.certkit.io/pricing
+last_checked: 2026-12-26

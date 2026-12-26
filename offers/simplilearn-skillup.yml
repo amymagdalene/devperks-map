@@ -1,0 +1,13 @@
+name: Simplilearn SkillUp
+provider: Simplilearn
+category: learning
+kind: free-plan
+status: open
+what: A library of free online courses in AI, business and technology, each with a completion certificate
+duration: No end date
+who: [everyone]
+conditions: Open to anyone who enrols.
+card: no
+official_countries: unknown
+source: https://www.simplilearn.com/skillup-free-online-courses
+last_checked: 2026-12-26

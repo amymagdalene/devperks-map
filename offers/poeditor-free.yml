@@ -1,0 +1,15 @@
+name: POEditor Free
+provider: POEditor
+category: tools
+kind: free-plan
+status: open
+what: Translation management platform free for up to 1,000 strings
+duration: No end date
+who: [everyone]
+conditions: For small projects. The limit counts terms plus translations over all projects in the account.
+limits: 1,000 strings, unlimited projects, 5 contributors, 20 images, API with up to 100 requests a minute and 2,000 an hour. No Git integrations, glossary or webhooks.
+after: The Start plan raises the limit to 3,000 strings.
+card: no
+official_countries: unknown
+source: https://poeditor.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Capsule CRM Free
+provider: Capsule
+category: teamwork
+kind: free-plan
+status: open
+what: CRM for up to 2 users with 250 contacts, 1 sales pipeline and 5 custom fields
+duration: No end date
+who: [everyone]
+conditions: Basics only. AI, automations and more contacts need a paid plan.
+limits: 2 users. 250 contacts. 1 sales pipeline. 5 custom fields.
+card: no
+official_countries: unknown
+source: https://capsulecrm.com/pricing/
+last_checked: 2026-12-26

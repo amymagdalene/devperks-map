@@ -1,0 +1,13 @@
+name: Hydraulic Conveyor for open source
+provider: Hydraulic
+category: devops
+kind: free-plan
+status: open
+what: Free use of the Conveyor desktop app packaging and update tool for open-source projects
+duration: No end date
+who: [maintainers]
+conditions: Any project released under an OSI-approved license qualifies. Other projects pay $45 a month for three apps once the update site is not localhost.
+card: unknown
+official_countries: unknown
+source: https://hydraulic.dev/pricing.html
+last_checked: 2026-12-26

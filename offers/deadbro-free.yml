@@ -1,0 +1,15 @@
+name: DeadBro Free
+provider: DeadBro
+category: monitoring
+kind: free-plan
+status: open
+what: Rails performance monitoring and error tracking for 50,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: For Ruby on Rails apps. One app only.
+limits: "50,000 tracked requests a month, up to 25% sample rate, 7-day retention, 1 app, 1 seat, 1 uptime check, email alerts."
+after: The allowance is spread over the month. At the daily cap tracking pauses until the next day, with no extra charge.
+card: no
+official_countries: unknown
+source: https://www.deadbro.com/pricing
+last_checked: "2026-12-26"

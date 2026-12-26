@@ -1,0 +1,15 @@
+name: Typebot Free
+provider: Typebot
+category: backend
+kind: free-plan
+status: open
+what: Chatbot and conversational form builder with unlimited typebots and 200 chats a month
+duration: No end date
+who: [everyone]
+conditions: For one person. Typebot branding stays on, and file collection, folders and custom domains need a paid plan. Community support only.
+limits: Unlimited typebots, 200 chats a month, native integrations, webhooks, custom JavaScript and CSS.
+after: Starter is $39 a month with 2,000 chats and 2 seats.
+card: unknown
+official_countries: unknown
+source: https://typebot.com/pricing
+last_checked: 2026-12-26

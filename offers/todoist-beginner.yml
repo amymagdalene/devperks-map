@@ -1,0 +1,14 @@
+name: Todoist Beginner
+provider: Doist
+category: teamwork
+kind: free-plan
+status: open
+what: Task manager with 5 personal projects, 5 team projects, reminders, recurring tasks, API and integrations
+duration: No end date
+who: [everyone]
+conditions: Free for personal use and for a team workspace. Calendar layout, task durations, deadlines, custom reminders and backups need a paid plan.
+limits: 5 personal projects, 5 people each. 5 team projects. 1,000 people per team, at most 5 guests. 300 active tasks per project. 5 MB per file. 3 filter views. 1 connected calendar. 1 week of activity history. 10 voice or text capture sessions a month.
+card: unknown
+official_countries: unknown
+source: https://www.todoist.com/pricing
+last_checked: 2026-12-26

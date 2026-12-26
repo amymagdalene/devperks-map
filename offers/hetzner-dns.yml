@@ -1,0 +1,14 @@
+name: "Hetzner DNS"
+provider: "Hetzner"
+category: domains
+kind: free-plan
+status: open
+what: "Free DNS zone and record management in the Hetzner Console and through an API, up to 25 zones"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs a free Hetzner account. More than 25 zones can be requested with a support ticket."
+limits: "25 zones by default."
+card: unknown
+official_countries: unknown
+source: https://www.hetzner.com/dns/
+last_checked: 2026-12-26

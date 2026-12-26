@@ -1,0 +1,14 @@
+name: Sherlo Free
+provider: Sherlo
+category: testing
+kind: free-plan
+status: open
+what: "Visual regression testing for React Native apps on iOS and Android: 1,000 snapshots a month"
+duration: No end date
+who: [everyone]
+conditions: Builds run in a low-priority queue. Unlimited projects and users are included.
+limits: 1,000 snapshots a month.
+card: no
+official_countries: unknown
+source: https://sherlo.io/
+last_checked: 2026-12-26

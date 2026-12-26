@@ -1,0 +1,14 @@
+name: CORE API
+provider: CORE
+category: apis
+kind: free-plan
+status: open
+what: "Search and download API for open access research papers: 100 tokens a day with no sign-up, 1,000 with a free key"
+duration: No end date
+who: [everyone]
+conditions: Works without an account. Commercial use is allowed under CORE's terms. Organisations that register for faster rates usually pay.
+limits: "No sign-up: 100 tokens a day, 10 a minute. Registered personal users: 1,000 a day, 25 a minute. Registered academics: 5,000 a day, 10 a minute. A simple query costs 1 token, complex ones 3 to 5."
+card: no
+official_countries: unknown
+source: https://api.core.ac.uk/docs/v3
+last_checked: 2026-12-26

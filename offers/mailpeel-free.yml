@@ -1,0 +1,15 @@
+name: MailPeel Free plan
+provider: MailPeel
+category: backend
+kind: free-plan
+status: open
+what: 50 emails a month parsed into structured JSON
+duration: No end date
+who: [everyone]
+conditions: No card needed. Reads the email body only; PDF attachments need a paid plan.
+limits: "50 emails a month, 2 parsers."
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://mailpeel.com/
+last_checked: 2026-12-26

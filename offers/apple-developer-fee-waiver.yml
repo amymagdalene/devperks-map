@@ -1,0 +1,15 @@
+name: Apple Developer Program Fee Waiver
+provider: Apple
+category: devops
+kind: program
+status: open
+what: Apple Developer Program membership without the $99 yearly fee
+duration: Yearly; eligibility is confirmed again at each renewal
+who: [nonprofits, teachers]
+conditions: Legal entity that is a nonprofit, accredited educational institution or government body. Not for individuals or one-person businesses. You must not offer paid apps or in-app purchases or sell digital goods in your apps.
+how: Choose the fee waiver option when enrolling, or the account holder sends a waiver request before the membership expires.
+after: If you stop meeting the rules the waiver is removed and the $99 yearly fee applies. Fees already paid are not refunded.
+card: unknown
+official_countries: unknown
+source: https://developer.apple.com/help/account/membership/fee-waivers/
+last_checked: 2026-12-26

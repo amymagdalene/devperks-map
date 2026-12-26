@@ -1,0 +1,15 @@
+name: CodeTrain free tier
+provider: CodeTrain
+category: learning
+kind: free-plan
+status: open
+what: 10 coding lessons a month on courses and public repositories
+duration: No end date
+who: [everyone]
+conditions: For people learning on their own. One lesson can be tried without an account. Private repositories and real Linux or router labs need the paid Pro plan.
+limits: 10 lessons a month.
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://codetrain.ai/
+last_checked: 2026-12-26

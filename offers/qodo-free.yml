@@ -1,0 +1,14 @@
+name: Qodo free plan
+provider: Qodo
+category: ai
+kind: free-plan
+status: closed
+what: A permanent free plan for AI code review
+duration: No longer offered
+who: [everyone]
+conditions: Qodo says it has no permanent free tier. New users get a 14-day trial with no card, then Pro Team from $30 a month. Open-source projects can apply for a separate free program.
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://www.qodo.ai/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: BigDataCloud Free
+provider: BigDataCloud
+category: apis
+kind: free-plan
+status: open
+what: 10,000 requests a month on each API package (IP geolocation, reverse geocoding and more)
+duration: No end date
+who: [everyone]
+conditions: Free tier exists on every API package and includes all endpoints and response fields of that package.
+limits: 10,000 requests a month per package.
+after: At the monthly limit the API answers HTTP 403 until the quota resets, unless you switch on pay-as-you-go.
+card: no
+official_countries: unknown
+source: https://www.bigdatacloud.com/pricing
+last_checked: 2026-12-26

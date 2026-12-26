@@ -1,0 +1,15 @@
+name: Descript Free
+provider: Descript
+category: ai
+kind: free-plan
+status: open
+what: "Text-based audio and video editor: 60 media minutes a month and 100 one-time AI credits"
+duration: No end date
+who: [everyone]
+conditions: Video export is limited to 720p, and watermark-free export needs a paid plan. The AI credits do not renew. Descript trains its models only on data of users who allow data sharing, a choice made at sign-up.
+limits: 60 minutes of imported or recorded media a month, 100 AI credits once, 720p export.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.descript.com/pricing
+last_checked: 2026-12-26

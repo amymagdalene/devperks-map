@@ -1,0 +1,15 @@
+name: ip-api Free
+provider: ip-api
+category: apis
+kind: free-plan
+status: open
+what: IP geolocation API at up to 45 requests a minute, without an API key
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. HTTPS and commercial use are part of the paid plan.
+limits: 45 requests a minute from one IP address.
+after: Going over the limit blocks you for a short time; doing it repeatedly bans the IP address for up to 1 hour.
+card: no
+official_countries: unknown
+source: https://ip-api.com/docs/legal
+last_checked: 2026-12-26

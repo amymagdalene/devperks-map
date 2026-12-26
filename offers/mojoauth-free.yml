@@ -1,0 +1,14 @@
+name: MojoAuth Free
+provider: MojoAuth
+category: security
+kind: free-plan
+status: open
+what: Passwordless sign-in (email one-time codes, Google and Facebook login) for up to 25,000 monthly active users
+duration: No end date
+who: [everyone]
+conditions: Passkeys and SMS one-time codes are only in the paid Business Pro plan, whose first tier covers 2,500 users from $150 a month.
+limits: 25,000 monthly active users, unlimited total users.
+card: no
+official_countries: unknown
+source: https://mojoauth.com/pricing/
+last_checked: 2026-12-26

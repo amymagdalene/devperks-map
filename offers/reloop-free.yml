@@ -1,0 +1,15 @@
+name: Reloop Free
+provider: Reloop
+category: email
+kind: free-plan
+status: open
+what: Transactional email API and SMTP with 6,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. The software is open source and can also be self-hosted.
+card: no
+official_countries: unknown
+limits: 6,000 emails a month, 200 emails a day, 3 custom domains, 3 agent inboxes, 3 webhooks.
+after: Sending pauses at the monthly or daily limit until the next period.
+source: https://reloop.sh/pricing
+last_checked: 2026-12-26

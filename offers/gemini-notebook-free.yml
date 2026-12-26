@@ -1,0 +1,15 @@
+name: Gemini Notebook (formerly NotebookLM)
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: Up to 100 notebooks with 50 sources each for research, summaries and audio overviews
+duration: No end date
+who: [everyone]
+conditions: Sign up with a Gmail account. You must be above the age of consent in a supported country. Your data is not used for training unless you send feedback.
+limits: 100 notebooks per user and 50 sources per notebook without a paid plan. Daily quotas reset after 24 hours. Limits may change.
+card: unknown
+trains_on_data: no
+official_countries: notebooklm
+source: https://support.google.com/gemininotebook/answer/16213268?hl=en
+last_checked: 2026-12-26

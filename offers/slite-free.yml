@@ -1,0 +1,13 @@
+name: Slite free plan
+provider: Slite
+category: teamwork
+kind: free-plan
+status: closed
+what: Slite no longer has a free plan; new accounts get a 14-day trial of the paid plans
+duration: End date not stated on the pricing page
+who: [everyone]
+conditions: Closed. After the 14-day trial a paid subscription is needed to keep using Slite.
+card: unknown
+official_countries: unknown
+source: https://slite.com/pricing
+last_checked: 2026-12-26

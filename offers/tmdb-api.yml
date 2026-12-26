@@ -1,0 +1,15 @@
+name: TMDB API
+provider: The Movie Database (TMDB)
+category: apis
+kind: free-plan
+status: open
+what: Free movie and TV data API for non-commercial projects
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, with credit to TMDB as the source. A project whose main purpose is to earn revenue needs a commercial licence.
+limits: No fixed quota; an upper limit of roughly 40 requests a second, which can change.
+after: Too many requests get a 429 response.
+card: unknown
+official_countries: unknown
+source: https://developer.themoviedb.org/docs/faq
+last_checked: 2026-12-26

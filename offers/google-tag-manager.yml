@@ -1,0 +1,13 @@
+name: Google Tag Manager
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: Tag management for websites and apps without editing code, at no charge
+duration: No end date
+who: [everyone]
+conditions: Needs a Google account. Tags are managed without editing the site code.
+card: unknown
+official_countries: unknown
+source: https://marketingplatform.google.com/about/tag-manager/
+last_checked: "2026-12-26"

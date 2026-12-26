@@ -1,0 +1,15 @@
+name: Slack Free
+provider: Slack
+category: teamwork
+kind: free-plan
+status: open
+what: Team chat with 90 days of searchable message history, up to 10 apps and 1:1 huddles
+duration: No end date
+who: [everyone]
+conditions: Only the last 90 days of messages can be read or searched. Group huddles and unlimited history need a paid plan.
+limits: 90 days of message and file history. 10 apps. 1:1 meetings and 1:1 external messages only.
+after: Messages, files and other data more than 1 year old are deleted. History between 90 days and 1 year reappears if you upgrade.
+card: unknown
+official_countries: unknown
+source: https://slack.com/pricing
+last_checked: 2026-12-26

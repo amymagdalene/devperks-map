@@ -1,0 +1,14 @@
+name: Cacher Free
+provider: Cacher
+category: tools
+kind: free-plan
+status: open
+what: Code snippet library holding 15 private snippets and 3 private labels
+duration: No end date
+who: [everyone]
+conditions: Shows ads. The VS Code and IntelliJ plugins are on the paid plans. Public snippets can be indexed by search engines.
+limits: Unlimited public snippets, 15 private snippets, 3 private labels, 10 MB per attachment, 50 MB of uploads a month.
+card: no
+official_countries: unknown
+source: https://www.cacher.io/pricing
+last_checked: 2026-12-26

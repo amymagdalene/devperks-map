@@ -1,0 +1,14 @@
+name: "Glide Free"
+provider: "Glide"
+category: tools
+kind: free-plan
+status: open
+what: "No-code app builder for building and testing: 10 projects, 2 team members and 1 enabled workflow"
+duration: "No end date"
+who: [everyone]
+conditions: "Apps cannot be published on the Free plan; publishing starts with Basic at $25 a month. Includes a small number of credits, with no figure given."
+limits: "0 published apps, 10 projects, 2 team members, 1 enabled workflow."
+card: unknown
+official_countries: unknown
+source: https://www.glideapps.com/pricing
+last_checked: 2026-12-26

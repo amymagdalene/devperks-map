@@ -1,0 +1,15 @@
+name: OpenWeather One Call free daily calls
+provider: OpenWeather
+category: apis
+kind: free-plan
+status: open
+what: 1,000 free API calls a day across the One Call family of weather APIs
+duration: No end date
+who: [everyone]
+conditions: Payment details are required when you subscribe. There is no fixed monthly fee, and one subscription covers all One Call APIs. Commercial use is allowed with credit to OpenWeather.
+limits: 1,000 free calls a day.
+after: Each call above the daily free amount costs US$0.0015. Set a daily limit of 1,000 calls in the account to avoid charges.
+card: yes
+official_countries: unknown
+source: https://openweathermap.org/price
+last_checked: 2026-12-26

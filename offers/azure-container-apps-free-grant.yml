@@ -1,0 +1,15 @@
+name: "Azure Container Apps monthly free grant"
+provider: "Microsoft"
+category: hosting
+kind: free-plan
+status: open
+what: "Serverless containers: 180,000 vCPU-seconds, 360,000 GiB-seconds and 2 million requests free a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs an Azure subscription. The grant is per subscription, for the Consumption plan."
+limits: "Per month: 180,000 vCPU-seconds, 360,000 GiB-seconds, 2 million requests."
+after: "Use above the grant is billed per second and per million requests."
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/container-apps/
+last_checked: 2026-12-26

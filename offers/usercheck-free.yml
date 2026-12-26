@@ -1,0 +1,14 @@
+name: UserCheck Free
+provider: UserCheck
+category: apis
+kind: free-plan
+status: open
+what: API that detects disposable email addresses, 1,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Free plan with no end date.
+card: no
+official_countries: unknown
+limits: 1,000 requests a month, 1 request a second, unlimited user seats.
+source: https://www.usercheck.com/
+last_checked: 2026-12-26

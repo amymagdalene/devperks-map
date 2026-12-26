@@ -1,0 +1,14 @@
+name: Veriphone Free
+provider: Veriphone
+category: apis
+kind: free-plan
+status: open
+what: 1,000 phone number validations a month, with carrier and line type data
+duration: No end date
+who: [everyone]
+conditions: Every account gets the credits. They work with the API and with bulk CSV uploads.
+limits: 1,000 credits a month.
+card: no
+official_countries: unknown
+source: https://veriphone.io/pricing
+last_checked: 2026-12-26

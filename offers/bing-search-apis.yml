@@ -1,0 +1,13 @@
+name: Bing Search APIs
+provider: Microsoft
+category: apis
+kind: free-plan
+status: closed
+what: Bing Search APIs for developers
+duration: Ended on 2025-08-11
+who: [everyone]
+conditions: "Closed: retired on August 11, 2025. Existing instances were shut down and new sign-ups are not possible."
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement
+last_checked: 2026-12-26

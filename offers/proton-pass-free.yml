@@ -1,0 +1,14 @@
+name: Proton Pass Free
+provider: Proton
+category: security
+kind: free-plan
+status: open
+what: Open-source password manager with unlimited logins and devices, passkeys and 10 email aliases
+duration: No end date
+who: [everyone]
+conditions: Vault sharing and unlimited aliases need the paid plan, from $2.99 a month billed yearly.
+limits: 10 hide-my-email aliases. 2 vaults.
+card: no
+official_countries: unknown
+source: https://proton.me/pass/pricing
+last_checked: 2026-12-26

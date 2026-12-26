@@ -1,0 +1,14 @@
+name: ApiFlash Free
+provider: ApiFlash
+category: apis
+kind: free-plan
+status: open
+what: 100 website screenshots a month through a screenshot API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 100 screenshots a month. The rate limit of 1,200 requests a minute is the same on every plan; requests above it are queued.
+card: no
+official_countries: unknown
+source: https://apiflash.com/
+last_checked: 2026-12-26

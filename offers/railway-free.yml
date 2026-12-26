@@ -1,0 +1,16 @@
+name: Railway Free plan
+provider: Railway
+category: hosting
+kind: free-plan
+status: open
+what: $5 of resource usage every month for 1 project with up to 3 services, plus 1 volume (0.5 GB) and 1 bucket (10 GB)
+duration: No end date
+who: [everyone]
+conditions: No credit card needed. Services and databases sleep after 5 to 10 minutes without outbound traffic and wake on the next request. Static websites never sleep. The $5 does not roll over.
+limits: Each service gets up to 1 vCPU and 0.5 GB RAM. $5 covers about 500 MB RAM, or 0.25 vCPU, or 100 GB egress for a month. No cron jobs, region choice or custom domains for container services.
+how: "Sign up; a 30-day trial with a one-time $5 comes first. When it ends, services stop: choose the Free plan on the Plans page and redeploy."
+after: When the $5 runs out, services stop until the next billing cycle or an upgrade. Volumes and bucket files are kept.
+card: no
+official_countries: unknown
+source: https://docs.railway.com/pricing/free-plan
+last_checked: 2026-12-26

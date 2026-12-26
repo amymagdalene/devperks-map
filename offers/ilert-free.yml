@@ -1,0 +1,15 @@
+name: ilert Free
+provider: ilert
+category: monitoring
+kind: free-plan
+status: open
+what: On-call alerting for up to 5 users with 1 status page and 100 SMS or voice notifications a month
+duration: No end date
+who: [everyone]
+conditions: One free plan per company.
+limits: Up to 5 users, 1 status page, 100 SMS or voice notifications a month (resets monthly), push and messenger notifications.
+after: The SMS and voice quota is a hard limit. None are sent until it resets the next month.
+card: unknown
+official_countries: unknown
+source: https://www.ilert.com/pricing
+last_checked: 2026-12-26

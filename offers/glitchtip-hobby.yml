@@ -1,0 +1,15 @@
+name: GlitchTip Hobby
+provider: GlitchTip
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted open source error tracking with up to 1,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Meant for side projects and for testing before an upgrade. Can also be self-hosted.
+limits: "1,000 events a month, 30 days of event retention. Errors and transactions count as one event each, ten uptime checks or logs as one. US or EU hosting."
+after: Over the limit about 10% of events are dropped at first, then more, and everything at twice the limit.
+card: unknown
+official_countries: unknown
+source: https://glitchtip.com/pricing/
+last_checked: "2026-12-26"

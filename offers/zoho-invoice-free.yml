@@ -1,0 +1,14 @@
+name: Zoho Invoice
+provider: Zoho
+category: tools
+kind: free-plan
+status: open
+what: Free invoicing software for freelancers and small businesses, up to 500 invoices a year
+duration: No end date
+who: [everyone]
+conditions: Free for small business owners, freelancers and entrepreneurs. Invoices carry a Powered by Zoho Invoice mark.
+limits: 2 users, 3 projects, 500 invoices a year, up to 2 organizations per account.
+card: unknown
+official_countries: unknown
+source: https://www.zoho.com/invoice/pricing/
+last_checked: 2026-12-26

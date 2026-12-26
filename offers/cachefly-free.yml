@@ -1,0 +1,14 @@
+name: CacheFly free account
+provider: CacheFly
+category: cloud
+kind: free-plan
+status: open
+what: Free CDN developer account with 100 GB of traffic and one domain
+duration: No end date
+who: [everyone]
+conditions: A way to start without a contract. The page does not say whether the 100 GB is monthly. Paid tiers start at $299 a month.
+limits: 100 GB, 1 domain.
+card: unknown
+official_countries: unknown
+source: https://www.cachefly.com/cdn-pricing/
+last_checked: 2026-12-26

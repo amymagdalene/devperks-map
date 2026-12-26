@@ -1,0 +1,13 @@
+name: "ElephantSQL free plan"
+provider: "ElephantSQL"
+category: database
+kind: free-plan
+status: closed
+what: "Hosted PostgreSQL as a service"
+duration: "Ended"
+who: [everyone]
+conditions: "New sign-ups stopped on 1 May 2024 and the service was shut down on 27 January 2025, when the company moved its focus to CloudAMQP."
+card: unknown
+official_countries: unknown
+source: https://www.elephantsql.com/blog/end-of-life-announcement.html
+last_checked: 2026-12-26

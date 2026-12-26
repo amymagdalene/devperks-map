@@ -1,0 +1,15 @@
+name: Formcarry Free
+provider: Formcarry
+category: backend
+kind: free-plan
+status: open
+what: Form endpoint with 1 form and 50 submissions a month
+duration: No end date
+who: [everyone]
+conditions: The free plan is called Baby on the pricing page. One team member.
+limits: 1 form, 50 submissions a month, 1 team member.
+after: Starter is $6 a month, or $5 a month billed yearly, for 500 submissions.
+card: unknown
+official_countries: unknown
+source: https://formcarry.com/pricing
+last_checked: 2026-12-26

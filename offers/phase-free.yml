@@ -1,0 +1,14 @@
+name: Phase Free
+provider: Phase
+category: security
+kind: free-plan
+status: open
+what: Secrets manager with all core features for up to 5 users or service accounts, 3 apps and 3 environments
+duration: No end date
+who: [everyone]
+conditions: Aimed at personal and hobby projects. More users and apps need Pro at $10 a user a month. The free self-hosted version has no limit on users or apps.
+limits: 5 users or service accounts, 3 apps, 3 environments (dev, staging, prod).
+card: unknown
+official_countries: unknown
+source: https://phase.dev/pricing/
+last_checked: 2026-12-26

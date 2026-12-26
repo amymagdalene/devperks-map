@@ -1,0 +1,14 @@
+name: Raycast Free
+provider: Raycast
+category: tools
+kind: free-plan
+status: open
+what: App launcher for macOS and Windows with clipboard history, snippets, window management and 3,000+ extensions
+duration: No end date
+who: [everyone]
+conditions: Free for personal and organizational use. Raycast AI, Cloud Sync and unlimited clipboard history are part of paid Pro plans.
+limits: Clipboard history goes back 3 months. The free Teams plan allows 30 shared Snippets, 30 shared Quicklinks and 5 Commands.
+card: no
+official_countries: unknown
+source: https://www.raycast.com/pricing
+last_checked: 2026-12-26

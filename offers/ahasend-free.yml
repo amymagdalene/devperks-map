@@ -1,0 +1,15 @@
+name: AhaSend Free
+provider: AhaSend
+category: email
+kind: free-plan
+status: open
+what: Transactional email API and SMTP with 1,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed and no expiry. You must send from a domain you own. Inbound and outbound emails both count toward the monthly total.
+card: no
+official_countries: unknown
+limits: 1,000 emails a month, counting each recipient and each received email, bounces included.
+after: Above 1,000 emails a month you need the paid Pro plan.
+source: https://ahasend.com/pricing
+last_checked: 2026-12-26

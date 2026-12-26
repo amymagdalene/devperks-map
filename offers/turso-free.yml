@@ -1,0 +1,14 @@
+name: Turso Free
+provider: Turso
+category: database
+kind: free-plan
+status: open
+what: "SQLite-compatible cloud databases: 100 databases, 5 GB storage, 500 million row reads a month"
+duration: No end date
+who: [everyone]
+conditions: No card needed. Community support only. Turso is now part of Supabase, and the Supabase terms of service apply.
+card: no
+official_countries: unknown
+limits: 100 databases, 5 GB storage, 500 million rows read and 10 million rows written a month, 3 GB of syncs a month, 1 day of point-in-time restore.
+source: https://turso.tech/pricing
+last_checked: 2026-12-26

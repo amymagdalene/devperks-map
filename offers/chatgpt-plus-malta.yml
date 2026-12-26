@@ -1,0 +1,15 @@
+name: ChatGPT Plus for Malta (AI for All)
+provider: "OpenAI"
+category: ai
+kind: program
+status: open
+what: "One year of ChatGPT Plus at no cost for Maltese citizens and residents who finish the national AI literacy course"
+duration: 1 year
+who: [everyone]
+conditions: "For Maltese citizens and residents, including citizens living abroad. You must first complete the AI course made by the University of Malta, part of Malta's AI for All initiative. The first phase began in May 2026."
+how: "Complete the national AI course. The Malta Digital Innovation Authority then gives out the ChatGPT Plus access."
+card: unknown
+trains_on_data: unknown
+official_countries: [MT]
+source: https://openai.com/index/malta-chatgpt-plus-partnership/
+last_checked: 2026-12-26

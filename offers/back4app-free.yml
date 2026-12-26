@@ -1,0 +1,14 @@
+name: "Back4app Free"
+provider: "Back4app"
+category: backend
+kind: free-plan
+status: open
+what: "Backend as a service with 25,000 requests a month and 250 MB of data storage"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for trying the platform before a paid plan. Up to five projects on the free tier."
+limits: "25,000 requests a month, 250 MB database, 1 GB data transfer, 1 GB file storage, up to 5 projects."
+card: no
+official_countries: unknown
+source: https://www.back4app.com/pricing/backend-as-a-service
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Peekalink Free
+provider: Peekalink
+category: apis
+kind: free-plan
+status: open
+what: Link preview API at up to 50 requests an hour
+duration: No end date
+who: [everyone]
+conditions: Anyone who gets an API key. Basic access to the API.
+limits: 50 requests an hour, with no extra requests allowed.
+card: unknown
+official_countries: unknown
+source: https://www.peekalink.io/pricing
+last_checked: 2026-12-26

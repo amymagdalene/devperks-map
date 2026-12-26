@@ -1,0 +1,14 @@
+name: Nx Cloud CI Hobby plan
+provider: Nx
+category: devops
+kind: free-plan
+status: open
+what: Up to $30 of Nx Cloud CI usage included free, with remote caching and all features
+duration: No end date
+who: [everyone]
+conditions: Nx Cloud CI is in public beta. Above $30 of usage you need the CI Team plan, which bills by usage. The page does not say how often the $30 resets.
+limits: Up to $30 of usage, 25 concurrent workers, unlimited members and workspaces, basic analytics, email support.
+card: no
+official_countries: unknown
+source: https://nx.dev/pricing
+last_checked: 2026-12-26

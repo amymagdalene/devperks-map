@@ -1,0 +1,15 @@
+name: Datawrapper Free
+provider: Datawrapper
+category: design
+kind: free-plan
+status: open
+what: Unlimited published charts, maps and tables with unlimited views
+duration: No end date
+who: [everyone]
+conditions: Graphics carry a Created with Datawrapper credit. Non-profits and academic researchers get 20% off paid plans; teachers can ask for a free Business workspace for a course.
+limits: "PNG export only (no PDF or SVG). 30 days of edit history. Waterfall and dual-axis charts need Business. API calls included each month: 500 operations, 1,000 publishes and 3,000 exports."
+after: Published charts stay online, also after an account goes back to Free.
+card: unknown
+official_countries: unknown
+source: https://www.datawrapper.de/pricing
+last_checked: 2026-12-26

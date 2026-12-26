@@ -1,0 +1,14 @@
+name: Runpod Startup Program
+provider: Runpod
+category: ai
+kind: program
+status: open
+what: $1,000 in GPU cloud credits for startups that raised under $1M, or $5,000 with a verified VC and under $5M raised
+duration: 1 year from the day the credits are issued
+who: [startups]
+conditions: Not for existing Runpod customers. One offer per company, and each application is reviewed. Verified VCs are a16z, Neo and South Park Commons. Above $5M raised, bonus credits need a spending commitment.
+how: Apply with the form on the page; no Runpod account is needed. Approved startups get a credit code by email.
+card: unknown
+official_countries: unknown
+source: https://www.runpod.io/startup-program
+last_checked: 2026-12-26

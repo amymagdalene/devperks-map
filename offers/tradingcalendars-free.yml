@@ -1,0 +1,14 @@
+name: TradingCalendars Free plan
+provider: TradingCalendars
+category: apis
+kind: free-plan
+status: open
+what: 10 API calls a day to market holiday and trading calendars
+duration: No end date
+who: [everyone]
+conditions: No card needed. Every calendar is included.
+limits: 10 API calls a day.
+card: no
+official_countries: unknown
+source: https://tradingcalendars.com/
+last_checked: 2026-12-26

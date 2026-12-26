@@ -1,0 +1,15 @@
+name: Hotjar Free (Contentsquare)
+provider: Contentsquare
+category: monitoring
+kind: free-plan
+status: open
+what: Session replays, heatmaps, funnels and basic surveys for 200,000 sessions a month on 1 project
+duration: No end date
+who: [everyone]
+conditions: One project only and 1 month of data access. Hotjar now sits inside Contentsquare, and new accounts start on a 15-day trial of the paid Growth plan.
+limits: "200k monthly sessions, 1 project, 1 month of data access. Includes error and performance monitoring."
+after: At the monthly session limit no new heatmap or funnel data is collected until the reset date.
+card: no
+official_countries: unknown
+source: https://contentsquare.com/pricing/
+last_checked: "2026-12-26"

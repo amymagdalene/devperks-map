@@ -1,0 +1,14 @@
+name: Expose Hobby
+provider: Beyond Code
+category: devops
+kind: free-plan
+status: open
+what: Tunnels that share local HTTP and HTTPS sites on random public URLs
+duration: No end date
+who: [everyone]
+conditions: Runs on one server in Frankfurt, Germany, with a time limit per connection. Sharing TCP ports needs Pro at $79 a user a year.
+limits: Random URLs only, one server region, a time limit per connection.
+card: no
+official_countries: unknown
+source: https://expose.dev/
+last_checked: 2026-12-26

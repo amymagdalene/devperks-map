@@ -1,0 +1,15 @@
+name: SendRaven Free
+provider: SendRaven
+category: email
+kind: free-plan
+status: open
+what: Email API for transactional and marketing email, 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: A payment method is required before you can send, to prevent abuse. The Free plan is never charged or upgraded automatically. A second workspace needs a paid plan.
+card: yes
+official_countries: unknown
+limits: 3,000 emails a month, unlimited contacts, 1 workspace, 1 sending domain, 7-day history.
+after: Sending pauses when the monthly limit is reached.
+source: https://sendraven.ai/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Cypress Cloud for open source
+provider: Cypress
+category: testing
+kind: program
+status: open
+what: Test recording and analytics with 100,000 test results a month for 5 users
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Every project in the organization must be non-commercial, public in Cypress Cloud and under an OSI-approved license. You must first record at least 500 tests on the free Starter plan.
+limits: 5 users. 100,000 test results a month. Parallel runs with load balancing included.
+how: Create a Cypress Cloud organization, then use the open-source plan link at the bottom of its Billing page.
+card: no
+official_countries: unknown
+source: https://docs.cypress.io/cloud/account-management/billing-and-usage
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Kintone Developer License
+provider: Kintone (Cybozu)
+category: tools
+kind: program
+status: open
+what: A free Kintone environment for building and testing apps and integrations, with up to 5 users and 25 GB of storage
+duration: 1 year, extended a year at a time while the domain is active
+who: [everyone]
+conditions: Only for developing applications on the Kintone platform, not for running a business on it. No technical support. The home page says no credit card is required.
+limits: 5 users at most, 25 GB per subdomain. Not valid for other Cybozu services.
+how: Fill in the developer license registration form on kintone.dev.
+after: A domain that is inactive for three months may be closed; its data and settings are then erased and cannot be restored.
+card: no
+official_countries: unknown
+source: https://kintone.dev/en/developer-license-registration-form/
+last_checked: 2026-12-26

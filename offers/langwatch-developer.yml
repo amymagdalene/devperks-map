@@ -1,0 +1,15 @@
+name: LangWatch Developer
+provider: LangWatch
+category: ai
+kind: free-plan
+status: open
+what: LLM monitoring, evaluations and agent testing in the cloud with 50,000 events a month
+duration: No end date
+who: [everyone]
+conditions: The paid Growth plan is 29 euros per core seat a month plus usage. The software can also be self-hosted.
+limits: 50k events a month.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://langwatch.ai/pricing
+last_checked: 2026-12-26

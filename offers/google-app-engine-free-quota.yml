@@ -1,0 +1,15 @@
+name: "Google App Engine free quota"
+provider: "Google"
+category: hosting
+kind: free-plan
+status: open
+what: "28 free instance hours a day on F1 instances in the App Engine standard environment"
+duration: "No end date"
+who: [everyone]
+conditions: "Standard environment only. App Engine requires billing to be enabled on every project, even if you stay inside the free quota."
+limits: "Per day: 28 hours of F1 instances, 9 hours of B1 instances, 1 GB outgoing data. First 1 GB of code and static data storage is free."
+after: "Use above a free quota is billed."
+card: yes
+official_countries: unknown
+source: https://cloud.google.com/appengine/docs/standard/quotas
+last_checked: 2026-12-26

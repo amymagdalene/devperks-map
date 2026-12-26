@@ -1,0 +1,16 @@
+name: UI Verify Free
+provider: UI Verify
+category: testing
+kind: free-plan
+status: open
+what: "Visual regression testing for Storybook, Playwright and Vitest: 10,000 snapshots a month, or 50,000 for open source projects"
+duration: No end date
+who: [everyone]
+conditions: Open source projects get the larger amount without applying. 100 AI reviews a month are included.
+limits: 10,000 snapshots a month (50,000 for open source), 100 AI reviews a month.
+after: On the Free plan snapshots pause until the next cycle unless you upgrade.
+card: no
+official_countries: unknown
+trains_on_data: no
+source: https://uiverify.ai/
+last_checked: 2026-12-26

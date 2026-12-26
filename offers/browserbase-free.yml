@@ -1,0 +1,15 @@
+name: Browserbase Free plan
+provider: Browserbase
+category: ai-api
+kind: free-plan
+status: open
+what: "Hosted headless browsers for agents: 1 browser hour, 1,000 search calls and 1,000 fetch calls a month"
+duration: No end date
+who: [everyone]
+conditions: Meant for exploring and prototyping. The plan costs $0 a month.
+limits: "Each month: 1 browser hour, 3 agent runs, 1,000 Search calls, 1,000 Fetch calls. 3 concurrent browsers, 15 minutes per session, 5 new sessions a minute. $5 in model tokens. 7-day data retention. No proxies or captcha solving."
+after: Extra use is not sold on the Free plan; paid plans start at $20 a month.
+card: no
+official_countries: unknown
+source: https://docs.browserbase.com/account/billing/plans
+last_checked: 2026-12-26

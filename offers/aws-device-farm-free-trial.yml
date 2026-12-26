@@ -1,0 +1,14 @@
+name: AWS Device Farm free trial
+provider: AWS
+category: testing
+kind: credit
+status: open
+what: 1,000 device minutes for testing mobile and web apps on real devices, given once
+duration: One-time allowance
+who: [everyone]
+conditions: Given once per account, not every month. AWS calls the 1,000 minutes a limited-time amount; the usual trial is 250 minutes.
+after: After the 1,000 minutes, use costs $0.17 per device minute.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/device-farm/pricing/
+last_checked: 2026-12-26

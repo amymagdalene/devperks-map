@@ -1,0 +1,14 @@
+name: Gemfury Public plan
+provider: Gemfury
+category: devops
+kind: free-plan
+status: open
+what: Free hosted package repository for public packages, with unlimited collaborators
+duration: No end date
+who: [everyone]
+conditions: Covers public packages only. Private packages need a paid plan, which starts at $9 a month after a 14-day trial.
+limits: Unlimited versions on every plan. No private packages on the Public plan.
+card: unknown
+official_countries: unknown
+source: https://fury.co/pricing/
+last_checked: 2026-12-26

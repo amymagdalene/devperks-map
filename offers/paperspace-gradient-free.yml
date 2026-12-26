@@ -1,0 +1,14 @@
+name: Paperspace Gradient Free
+provider: DigitalOcean
+category: tools
+kind: free-plan
+status: open
+what: Hosted notebooks on free basic instances, including a free GPU type, with 5 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Notebooks on free machines are always public. Machines outside the free tier are billed by the hour.
+limits: 5 GB storage, 1 notebook on a free machine at a time, stopped after 1 idle hour. Maximum session is 12 hours on the pricing page but 6 hours in the docs. The free plan covers the C4 CPU and M4000 GPU machines.
+card: unknown
+official_countries: unknown
+source: https://www.paperspace.com/pricing
+last_checked: 2026-12-26

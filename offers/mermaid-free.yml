@@ -1,0 +1,14 @@
+name: Mermaid Basic
+provider: Mermaid Chart
+category: design
+kind: free-plan
+status: open
+what: Hosted Mermaid diagram editor with 3 saved diagrams and 15 AI credits
+duration: No end date
+who: [everyone]
+conditions: The core Mermaid syntax is open source and always free. The hosted editor limits diagram size on the free plan.
+limits: 3 diagrams, diagram size limited to 60, 15 AI credits, 15 workflow runs a month, 1 team and project.
+card: unknown
+official_countries: unknown
+source: https://mermaid.ai/pricing
+last_checked: 2026-12-26

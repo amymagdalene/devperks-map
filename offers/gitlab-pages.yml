@@ -1,0 +1,15 @@
+name: GitLab Pages
+provider: GitLab
+category: hosting
+kind: free-plan
+status: open
+what: Static site hosting from a GitLab repository, up to 1 GB per site, on the Free tier
+duration: No end date
+who: [everyone]
+conditions: No credit card needed to sign up, but GitLab asks for card details before you can use its shared CI runners, which build the site. Not needed if you bring your own runner.
+limits: "Site up to 1 GB. Up to 150 custom domains per site. Free tier: 400 compute minutes a month per top-level group, 10 GiB storage per project, 5 users per top-level group."
+card: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://docs.gitlab.com/user/project/pages/
+last_checked: 2026-12-26

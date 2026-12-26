@@ -1,0 +1,15 @@
+name: "ttl.sh"
+provider: "ttl.sh"
+category: devops
+kind: free-plan
+status: open
+what: "Anonymous container image registry for short-lived images, with no sign-up"
+duration: "No end date"
+who: [everyone]
+conditions: "There is no login, so anyone who knows an image name can pull it. Only suitable for CI and tests."
+limits: "Image lifetime is set by the tag, 24 hours at most."
+after: "When the time is up the image is removed for good."
+card: no
+official_countries: unknown
+source: https://ttl.sh/
+last_checked: 2026-12-26

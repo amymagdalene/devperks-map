@@ -1,0 +1,15 @@
+name: "DigitalOcean Functions free allowance"
+provider: "DigitalOcean"
+category: hosting
+kind: free-plan
+status: open
+what: "Serverless functions with 90,000 GiB-seconds of compute free a month per account"
+duration: "No end date"
+who: [everyone]
+conditions: "A payment method must be added before you can create resources. The allowance is shared by the whole account or team and does not roll over."
+limits: "90,000 GiB-seconds a month."
+after: "Above the allowance, extra GiB-seconds cost $0.0000185 each."
+card: yes
+official_countries: unknown
+source: https://www.digitalocean.com/pricing/functions
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Comet Opik Free Cloud
+provider: Comet
+category: ai-api
+kind: free-plan
+status: open
+what: "Hosted LLM tracing and evaluation: 25,000 spans a month for up to 10 team members"
+duration: No end date
+who: [everyone]
+conditions: Aimed at individuals. Opik is also open source and can be self-hosted at no cost.
+limits: 25,000 spans a month. 60-day data retention. Up to 10 team members.
+card: unknown
+official_countries: unknown
+source: https://www.comet.com/site/pricing/
+last_checked: 2026-12-26

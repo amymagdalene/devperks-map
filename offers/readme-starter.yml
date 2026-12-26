@@ -1,0 +1,14 @@
+name: ReadMe Starter
+provider: ReadMe
+category: tools
+kind: free-plan
+status: open
+what: Hosted API documentation site with 1 project, 1 published version and a custom domain
+duration: No end date
+who: [everyone]
+conditions: Open to everyone. Branches, private docs, multiplayer editing and the changelog are on the paid plans.
+limits: 1 project, 1 version. Documentation metrics cover the last 7 days.
+card: unknown
+official_countries: unknown
+source: https://readme.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Codemagic Patch free tier
+provider: Codemagic
+category: devops
+kind: free-plan
+status: open
+what: Over-the-air updates for React Native apps, free for up to 100,000 monthly active users
+duration: No end date
+who: [everyone]
+conditions: No subscription is needed. Above 100,000 MAU each further block of up to 100,000 costs $99 a month.
+limits: 100,000 monthly active users. Self-hosting is free up to 1 million MAU.
+card: unknown
+official_countries: unknown
+source: https://docs.codemagic.io/billing/pricing/
+last_checked: 2026-12-26

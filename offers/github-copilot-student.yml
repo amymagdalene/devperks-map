@@ -1,0 +1,18 @@
+name: GitHub Copilot Student
+provider: GitHub
+category: ai
+kind: program
+status: open
+what: Unlimited code completions and an allowance of AI credits, with limited chat and agent use
+duration: While you are a verified student
+who: [students]
+conditions: "Students verified through GitHub Education: age 13 or older and enrolled in a course that leads to a degree or diploma."
+limits: Unlimited code completions. Chat and agents draw on a monthly AI credit allowance whose size GitHub does not give. Models are picked automatically. No third-party agents.
+how: Get verified on GitHub Education, then activate Copilot Student from your education benefits. It can take several days to switch on.
+after: Student status lasts 2 years, then you have to verify again. Unused AI credits do not carry over to the next month.
+card: unknown
+trains_on_data: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://docs.github.com/en/copilot/get-started/plans
+last_checked: 2026-12-26

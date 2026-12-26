@@ -1,0 +1,15 @@
+name: Crowdin for Open Source
+provider: Crowdin
+category: tools
+kind: program
+status: open
+what: Crowdin translation platform free of charge for the project
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: You lead a project under an OSI-approved license, worked on for at least three months, with public source code, an active community, up-to-date news, regular releases and no commercial product tied to it.
+limits: By applying you join the Crowdin beta group, and your translations are added to Crowdin's shared translation memory.
+how: Create a translation project in Crowdin, then send the open-source request form.
+card: unknown
+official_countries: unknown
+source: https://crowdin.com/product/for-open-source
+last_checked: 2026-12-26

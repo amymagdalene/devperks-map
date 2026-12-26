@@ -1,0 +1,14 @@
+name: Labelixa Free
+provider: Labelixa
+category: apis
+kind: free-plan
+status: open
+what: ZPL label rendering API with 5,000 labels and 10,000 requests a month, usable without a key
+duration: No end date
+who: [everyone]
+conditions: API access needs no key. A free account adds 5 saved labels.
+limits: 5,000 labels and 10,000 requests a month, 3 requests a second, up to 50 labels per request. No watermark.
+card: no
+official_countries: unknown
+source: https://labelixa.com/
+last_checked: 2026-12-26

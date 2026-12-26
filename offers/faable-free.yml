@@ -1,0 +1,15 @@
+name: "Faable Free"
+provider: "Faable"
+category: hosting
+kind: free-plan
+status: open
+what: "App hosting for Node, Python and PHP: 60 GiB-hours of compute and 10 GB egress a month per project"
+duration: "No end date"
+who: [everyone]
+conditions: "Priced per project. Free projects have no managed database, and Docker builds need a paid plan. No credit card is asked for on the Free plan."
+limits: "Up to 3 projects, 0.6 vCPU and 512 MB per app, 50 deployments a day, build artifacts up to 512 MB, 10 GB egress a month (1 GB a day), 60 GiB-hours of compute a month. Apps sleep after 30 minutes idle and wake in a few seconds."
+after: "Going over the compute budget sends a warning at 80% and 100% and never a bill."
+card: no
+official_countries: unknown
+source: https://faable.com/pricing
+last_checked: 2026-12-26

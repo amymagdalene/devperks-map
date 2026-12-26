@@ -1,0 +1,14 @@
+name: TheNewsAPI Free plan
+provider: TheNewsAPI
+category: apis
+kind: free-plan
+status: open
+what: 25 news API requests a day with 3 articles per request
+duration: No end date
+who: [everyone]
+conditions: Includes top stories, real-time and historical data. The headlines data is only in paid plans.
+limits: 25 requests a day, 3 articles per request.
+card: unknown
+official_countries: unknown
+source: https://www.thenewsapi.com/pricing
+last_checked: 2026-12-26

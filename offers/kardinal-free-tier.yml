@@ -1,0 +1,14 @@
+name: Kardinal free tier
+provider: Kardinal
+category: apis
+kind: credit
+status: open
+what: 1,000 free stops to test a route optimization API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: No card needed. Every constraint is available on the free tier. After the free stops, use is paid per stop.
+limits: 1,000 stops.
+card: no
+official_countries: unknown
+source: https://kardinal.ai/
+last_checked: 2026-12-26

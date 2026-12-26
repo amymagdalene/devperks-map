@@ -1,0 +1,14 @@
+name: Creem (no monthly fee)
+provider: Creem
+category: backend
+kind: free-plan
+status: open
+what: Merchant of record payments with no monthly or setup fee; 3.9% plus 40 cents per transaction
+duration: No end date
+who: [everyone]
+conditions: "Not free of fees: each sale costs 3.9% plus $0.40. There is no monthly or setup fee and no extra fee for international cards. Bank payouts cost 7 EUR/USD or 1%, whichever is higher."
+limits: Includes sales tax handling, invoices, subscriptions, usage billing and chargeback handling. Payouts run on the 1st and 15th of each month.
+card: unknown
+official_countries: creem
+source: https://www.creem.io/pricing
+last_checked: 2026-12-26

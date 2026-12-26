@@ -1,0 +1,14 @@
+name: Resend Free
+provider: Resend
+category: email
+kind: free-plan
+status: open
+what: Email API with 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Limited to 100 emails a day.
+card: no
+official_countries: unknown
+limits: 3,000 emails a month, 100 emails a day, 3 domains, 30 days of data retention.
+source: https://resend.com/pricing
+last_checked: 2026-12-26

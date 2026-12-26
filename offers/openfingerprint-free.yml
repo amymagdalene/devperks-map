@@ -1,0 +1,14 @@
+name: OpenFingerprint Free plan
+provider: OpenFingerprint
+category: security
+kind: free-plan
+status: open
+what: Hosted browser fingerprinting API for 500 active visitors a month
+duration: No end date
+who: [everyone]
+conditions: Repeat checks on the same visitor in a month count once. The code is open source (MIT) and free to host yourself.
+limits: "500 active visitors a month, 1 dashboard seat, shared domain."
+card: unknown
+official_countries: unknown
+source: https://openfingerprint.com/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Read the Docs Community
+provider: Read the Docs
+category: hosting
+kind: free-plan
+status: open
+what: Free documentation hosting and builds for open-source projects
+duration: No end date
+who: [maintainers]
+conditions: "For free and open-source projects only: public repositories and public documentation. Hosting is supported by ads shown on the docs. Commercial projects need a Business plan."
+limits: 15 minutes per build, 2 builds at a time, 7 GB of memory and 5 GB of disk (soft limit). More build time can be requested by email.
+card: unknown
+official_countries: unknown
+source: https://about.readthedocs.com/pricing/
+last_checked: 2026-12-26

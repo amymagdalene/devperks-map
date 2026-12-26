@@ -1,0 +1,14 @@
+name: GraphHopper Free plan
+provider: GraphHopper
+category: apis
+kind: free-plan
+status: open
+what: 500 credits a day for routing, route optimization, matrix, geocoding and map matching APIs
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. No card needed. Fewer vehicle profiles and no flexible mode.
+limits: 500 credits a day with a limited number of credits a minute. No guarantees on the free plan.
+card: no
+official_countries: unknown
+source: https://www.graphhopper.com/pricing/
+last_checked: 2026-12-26

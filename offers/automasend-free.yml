@@ -1,0 +1,14 @@
+name: automasend Free
+provider: automasend
+category: email
+kind: free-plan
+status: open
+what: Email forwarding for 2 custom domains to Gmail, Slack or Discord
+duration: No end date
+who: [everyone]
+conditions: No card needed. Catch-all addresses, web inbox replies and the sending API are on paid plans.
+card: no
+official_countries: unknown
+limits: 2 domains, 1,000 forwarded emails a month, unlimited aliases.
+source: https://automasend.com/
+last_checked: 2026-12-26

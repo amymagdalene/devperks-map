@@ -1,0 +1,14 @@
+name: EU.org subdomain
+provider: EU.org
+category: domains
+kind: free-plan
+status: open
+what: A free yourname.eu.org subdomain
+duration: No end date
+who: [everyone]
+conditions: A person approves each request, which can take a few days. Gmail addresses cannot be validated. You need working nameservers for the name first. No support is given.
+how: Set up DNS for the name at a DNS host, create an account on nic.eu.org, request the domain, then wait for the approval email.
+card: unknown
+official_countries: unknown
+source: https://nic.eu.org/register.html
+last_checked: 2026-12-26

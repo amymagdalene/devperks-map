@@ -1,0 +1,14 @@
+name: Aikido Developer
+provider: Aikido Security
+category: security
+kind: free-plan
+status: open
+what: Security scanning for 2 users and 10 repositories, covering dependencies, code, secrets, cloud and containers
+duration: No end date
+who: [everyone]
+conditions: 2 users included. Repository count is subject to fair-use limits.
+limits: 10 repositories, 1 cloud account, 2 container images, 1 domain. Rescans run every 3 days.
+card: no
+official_countries: unknown
+source: https://www.aikido.dev/pricing
+last_checked: 2026-12-26

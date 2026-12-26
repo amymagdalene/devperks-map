@@ -1,0 +1,13 @@
+name: Mistral free API tier
+provider: Mistral AI
+category: ai-api
+kind: free-plan
+status: closed
+what: Free API calls to Mistral models without paying
+duration: Ended; date not stated
+who: [everyone]
+conditions: Free mode now covers only a monthly allowance in Vibe and Studio. API calls made with a free key fail with error 402 until you add prepaid credit or take a Pro, Max or Team plan.
+card: unknown
+official_countries: unknown
+source: https://docs.mistral.ai/admin/billing-usage/usage-limits
+last_checked: 2026-12-26

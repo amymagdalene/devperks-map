@@ -1,0 +1,15 @@
+name: Grok Free
+provider: SpaceXSI (xAI)
+category: ai
+kind: free-plan
+status: open
+what: Limited Grok chat and image generation on the web, iOS and Android
+duration: No end date
+who: [everyone]
+conditions: One plan covers Grok chat, the Grok Build coding tool and X. Chats may be used for training unless you turn off Improve the Model in settings. Video generation and API access start on paid plans.
+limits: The pricing page only says limited for chat, images and agent requests, with no numbers. No video generation, Grok API access, cloud agents or code hosting.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://grok.com/pricing
+last_checked: 2026-12-26

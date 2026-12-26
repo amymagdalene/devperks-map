@@ -1,0 +1,13 @@
+name: Hex.pm for open source
+provider: Hex.pm
+category: devops
+kind: free-plan
+status: open
+what: Free hosting of public open-source Elixir and Erlang packages
+duration: No end date
+who: [everyone]
+conditions: Public open-source packages are free. Private packages need a paid organization, which has a 30-day trial.
+card: unknown
+official_countries: unknown
+source: https://hex.pm/pricing
+last_checked: 2026-12-26

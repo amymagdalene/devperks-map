@@ -1,0 +1,14 @@
+name: Ona for Open Source
+provider: Ona (formerly Gitpod)
+category: ai
+kind: credit
+status: closed
+what: "Up to $200 a month in Ona credits for open source maintainers; Ona Cloud, where they were used, has shut down"
+duration: "Ended"
+who: [maintainers]
+conditions: "Ona Cloud shut down on 31 October 2026 after Ona joined OpenAI, and new sign-ups were closed before that. The application page is still online, but there is no Ona Cloud to spend credits on. Ona points users to Codex Cloud."
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://ona.com/stories/ona-core-shutdown
+last_checked: 2026-12-26

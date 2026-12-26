@@ -1,0 +1,15 @@
+name: Devin with ChatGPT cloud credit
+provider: Cognition
+category: ai
+kind: credit
+status: open
+what: "$200 of Devin Cloud credit, with Devin running on your own ChatGPT plan"
+duration: 30 days
+who: [everyone]
+conditions: You need a ChatGPT plan to power Devin and a connected GitHub account. The page does not say which ChatGPT plans count. Runs on a standard Linux machine.
+how: Press View offer on the Devin pricing page, sign up, then connect GitHub and your ChatGPT plan.
+card: no
+trains_on_data: yes
+official_countries: unknown
+source: https://devin.ai/pricing
+last_checked: 2026-12-26

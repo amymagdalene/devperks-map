@@ -1,0 +1,14 @@
+name: Mailkube Free
+provider: Mailkube
+category: email
+kind: free-plan
+status: open
+what: Email sending service with 4,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. The plan has a daily cap as well as the monthly one.
+card: no
+official_countries: unknown
+limits: 4,000 emails a month, 140 emails a day, unlimited users and domains.
+source: https://mailkube.com/pricing/
+last_checked: 2026-12-26

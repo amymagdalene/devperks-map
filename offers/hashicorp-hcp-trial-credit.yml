@@ -1,0 +1,16 @@
+name: HashiCorp Cloud Platform trial credit
+provider: HashiCorp
+category: devops
+kind: credit
+status: open
+what: $500 of credit for HCP services such as Vault Dedicated, Boundary and Packer
+duration: 6 months
+who: [everyone]
+conditions: Given to every new HCP organization. A card is recommended but not needed to use the credit.
+limits: "While on trial: 1 Vault Dedicated cluster, and up to 3 resources of each other HCP service."
+how: Create an HCP organization; the credit is added by itself.
+after: Without a card, services are shut down when the credit runs out. With one, usage past the credit is charged.
+card: no
+official_countries: unknown
+source: https://developer.hashicorp.com/hcp/docs/hcp/admin/billing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Cognito Forms Individual
+provider: Cognito Forms
+category: backend
+kind: free-plan
+status: open
+what: Form builder with unlimited forms, 100 entries a month and 100 MB of storage for 1 user
+duration: No end date
+who: [everyone]
+conditions: One user; more users cannot be added and there is no guest access. Forms carry Cognito Forms branding.
+limits: 1 user, unlimited forms, 100 entries a month, 100 MB storage.
+card: unknown
+official_countries: unknown
+source: https://www.cognitoforms.com/pricing
+last_checked: 2026-12-26

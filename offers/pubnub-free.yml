@@ -1,0 +1,14 @@
+name: PubNub Free
+provider: PubNub
+category: backend
+kind: free-plan
+status: open
+what: Realtime messaging API, free for 200 monthly active users or 1 million transactions
+duration: No end date
+who: [everyone]
+conditions: No card needed. Single-region processing. Functions deployed on the free plan are stopped after 7 days.
+card: no
+official_countries: unknown
+limits: 200 MAU or 1M transactions a month, whichever comes first; 1 GB storage with 7-day retention, 5 Function deployments, up to 10 keysets.
+source: https://www.pubnub.com/pricing/
+last_checked: 2026-12-26

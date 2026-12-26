@@ -1,0 +1,13 @@
+name: "Hurricane Electric Free DNS"
+provider: "Hurricane Electric"
+category: domains
+kind: free-plan
+status: open
+what: "Hosted forward and reverse DNS for your own domains, with dynamic DNS records, managed at dns.he.net"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs a free account. The portal page gives no zone or record limits."
+card: unknown
+official_countries: unknown
+source: https://dns.he.net/
+last_checked: 2026-12-26

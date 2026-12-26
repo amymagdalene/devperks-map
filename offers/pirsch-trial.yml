@@ -1,0 +1,13 @@
+name: Pirsch Analytics trial
+provider: Pirsch
+category: monitoring
+kind: trial
+status: open
+what: Full web analytics for 30 days
+duration: "30 days"
+who: [everyone]
+conditions: Paid after the trial. Plans start at $6 a month for 10,000 monthly page views.
+card: no
+official_countries: unknown
+source: https://pirsch.io/pricing
+last_checked: "2026-12-26"

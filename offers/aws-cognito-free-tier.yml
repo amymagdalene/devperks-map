@@ -1,0 +1,14 @@
+name: Amazon Cognito free tier
+provider: AWS
+category: security
+kind: free-plan
+status: open
+what: 10,000 monthly active users free for direct and social sign-in, plus 50 for SAML or OIDC federation
+duration: No end date
+who: [everyone]
+conditions: Applies to user pools on the Lite or Essentials tier, counted per account or per AWS organization. The Plus tier and machine-to-machine token requests have no free tier. Not offered in AWS GovCloud (US) Regions.
+after: Users above the free amount are billed per monthly active user; the page's Essentials example uses $0.015 per user.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/cognito/pricing/
+last_checked: 2026-12-26

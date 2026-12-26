@@ -1,0 +1,16 @@
+name: Claude for Open Source
+provider: Anthropic
+category: ai
+kind: program
+status: open
+what: Claude Ultra subscription
+duration: 6 months
+who: [maintainers]
+conditions: Aged 18 or older, a GitHub account at least two years old, public open source activity in the last 90 days, an OSI-licensed project, and one of the routes below. Meeting them does not guarantee a place. Capped at 10,000 people.
+limits: "Routes: 500 dependent repos or 100 packages; 200,000 monthly downloads; committer on a recognized project; 100 merged PRs in others' repos or 20 outside contributors with merged PRs, in 12 months; OpenSSF criticality score 0.4. Or explain why the ecosystem depends on your project."
+how: Sign in with GitHub on the form and say in up to 500 words why you qualify. Only approved people hear back. Activate within 90 days of the email.
+after: Ends after 6 months without renewing. A paid plan you already had is paused, then billing resumes unless you cancel. Use beyond the plan's limits can be charged.
+card: unknown
+official_countries: claude-ai
+source: https://claude.com/contact-sales/claude-for-oss
+last_checked: 2026-12-26

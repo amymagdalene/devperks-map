@@ -1,0 +1,15 @@
+name: AWS CloudShell
+provider: AWS
+category: cloud
+kind: free-plan
+status: open
+what: Browser-based shell for AWS at no additional charge, with 1 GB of storage per region
+duration: No end date
+who: [everyone]
+conditions: Needs an AWS account. You pay for any other AWS resources you create or use from the shell, and data transfer is billed at standard rates.
+limits: 1 GB of persistent storage per region, up to 10 shells at once per region and a monthly usage quota. Sessions end after 20 to 30 minutes without activity or about 12 hours of running.
+after: Files in a region are removed 120 days after your last session there.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/cloudshell/pricing/
+last_checked: 2026-12-26

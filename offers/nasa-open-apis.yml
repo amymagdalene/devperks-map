@@ -1,0 +1,15 @@
+name: NASA Open APIs key
+provider: NASA
+category: apis
+kind: free-plan
+status: open
+what: Free developer key for NASA data APIs with 1,000 requests an hour
+duration: No end date
+who: [everyone]
+conditions: The APIs can be tried without a key by using DEMO_KEY, which has much lower limits.
+limits: "1,000 requests an hour per key across all api.nasa.gov APIs. DEMO_KEY: 30 requests an hour and 50 a day per IP address."
+after: Over the limit the key is blocked until an hour has passed.
+card: unknown
+official_countries: unknown
+source: https://api.nasa.gov/
+last_checked: 2026-12-26

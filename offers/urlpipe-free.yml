@@ -1,0 +1,15 @@
+name: URLpipe Free plan
+provider: URLpipe
+category: apis
+kind: free-plan
+status: open
+what: 1,000 credits a month for reading web pages as Markdown, screenshots and audits
+duration: No end date
+who: [everyone]
+conditions: No card needed. The key works after you confirm your email address.
+limits: "1,000 credits a month, one request at a time, one user."
+after: Requests are refused with HTTP 429 until the monthly allowance resets.
+card: no
+official_countries: unknown
+source: https://urlpipe.dev/
+last_checked: 2026-12-26

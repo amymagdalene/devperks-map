@@ -1,0 +1,14 @@
+name: LanguageTool public HTTP API
+provider: LanguageTool
+category: apis
+kind: free-plan
+status: open
+what: Free grammar and spell check API at 20 requests a minute per IP address
+duration: No end date
+who: [everyone]
+conditions: No account needed. No guarantee of performance or availability. Constant use at the peak rate can get your address blocked.
+limits: 20 requests a minute, 75 KB of text a minute and 20 KB per request, per IP address.
+card: no
+official_countries: unknown
+source: https://dev.languagetool.org/public-http-api
+last_checked: 2026-12-26

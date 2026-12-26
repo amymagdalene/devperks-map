@@ -1,0 +1,14 @@
+name: Zipcodebase Free plan
+provider: Zipcodebase
+category: apis
+kind: free-plan
+status: open
+what: 5,000 postal code API requests a month
+duration: No end date
+who: [everyone]
+conditions: Private use only. Commercial use starts with the paid Developer plan.
+limits: 5,000 requests a month, 1 concurrent request, 10-mile radius or distance searches.
+card: unknown
+official_countries: unknown
+source: https://zipcodebase.com/pricing
+last_checked: 2026-12-26

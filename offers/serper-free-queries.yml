@@ -1,0 +1,13 @@
+name: Serper free queries
+provider: Serper
+category: apis
+kind: credit
+status: open
+what: 2,500 free Google search API queries for a new account
+duration: Not stated on the offer page
+who: [everyone]
+conditions: One-time credits. After them the API is paid by top-up, from $50 for 50,000 queries, and bought credits last 6 months.
+card: no
+official_countries: unknown
+source: https://serper.dev/
+last_checked: 2026-12-26

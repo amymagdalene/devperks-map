@@ -1,0 +1,15 @@
+name: HeyGen Free
+provider: HeyGen
+category: ai
+kind: free-plan
+status: open
+what: "AI avatar videos: 3 watermarked videos a month, each up to 1 minute, with one custom avatar"
+duration: No end date
+who: [everyone]
+conditions: Videos carry a watermark. The terms let HeyGen use free-plan content for training, including by third parties; you can ask to opt out. Creator is $29 a month.
+limits: 3 videos a month, 1 minute each, 1 custom video avatar, 30+ languages.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://www.heygen.com/pricing
+last_checked: 2026-12-26

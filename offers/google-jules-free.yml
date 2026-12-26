@@ -1,0 +1,14 @@
+name: Jules free plan
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: 15 coding agent tasks a day on your GitHub repositories, up to 3 at a time
+duration: No end date
+who: [everyone]
+conditions: Age 18 or older. The free plan runs on Gemini 2.5 Pro; newer models come with Google AI Pro or Ultra. Google says Jules does not train on private repositories.
+limits: 15 tasks in any rolling 24 hours, 3 concurrent tasks. At the limit you cannot start new tasks until it resets, but existing tasks stay open.
+card: unknown
+official_countries: unknown
+source: https://jules.google/docs/usage-limits/
+last_checked: 2026-12-26

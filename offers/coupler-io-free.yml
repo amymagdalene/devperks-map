@@ -1,0 +1,14 @@
+name: Coupler.io Free plan
+provider: Coupler.io
+category: backend
+kind: free-plan
+status: open
+what: Data sync from 1 account to 1 destination with manual refresh and 100 rows per run
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 7-day Pro trial with no card, then can stay on the Free plan. Scheduled refresh is off.
+limits: 1 account from 1 source app, 1 destination, manual refresh only, 100 rows per run.
+card: no
+official_countries: unknown
+source: https://www.coupler.io/pricing
+last_checked: 2026-12-26

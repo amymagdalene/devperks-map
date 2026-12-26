@@ -1,0 +1,13 @@
+name: Codeanywhere
+provider: Codeanywhere
+category: tools
+kind: free-plan
+status: closed
+what: Cloud IDE and workspaces; the service was switched off on 1 July 2026
+duration: Ended 1 July 2026
+who: [everyone]
+conditions: New signups stopped on 7 June 2026. Users could export data until 30 June 2026; after that workspaces and data are no longer reachable.
+card: unknown
+official_countries: unknown
+source: https://codeanywhere.com/blog/codeanywhere-is-sunsetting
+last_checked: 2026-12-26

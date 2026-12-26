@@ -1,0 +1,14 @@
+name: Brandfetch Free
+provider: Brandfetch
+category: apis
+kind: free-plan
+status: open
+what: Company logo API with 1 million logo renders and 500,000 brand searches a month
+duration: No end date
+who: [everyone]
+conditions: For trials and startups. Commercial use inside your own app is allowed; passing the data on to customers needs an agreement. Full brand fetches are limited to 100, given once.
+limits: 1 million logo renders a month, 500,000 brand searches a month, 100 one-time brand fetches.
+card: no
+official_countries: unknown
+source: https://brandfetch.com/developers/pricing
+last_checked: 2026-12-26

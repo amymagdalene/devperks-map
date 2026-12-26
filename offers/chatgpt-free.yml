@@ -1,0 +1,15 @@
+name: ChatGPT Free
+provider: OpenAI
+category: ai
+kind: free-plan
+status: open
+what: Unlimited text chats with GPT-6, plus limited uploads, images, voice, deep research and Codex
+duration: No end date
+who: [everyone]
+conditions: Text chats are unlimited within abuse guardrails. Chats may be used to train models unless you switch that off under Settings, Data controls.
+limits: Limited messages with uploads, image creation, voice chats, deep research, memory and context. Limited Codex access in the desktop app only. OpenAI gives no numbers. Ads may appear in some countries.
+card: unknown
+trains_on_data: yes
+official_countries: chatgpt
+source: https://chatgpt.com/pricing/
+last_checked: 2026-12-26

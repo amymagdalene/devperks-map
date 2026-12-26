@@ -1,0 +1,13 @@
+name: Inkscape
+provider: Inkscape
+category: design
+kind: free-plan
+status: open
+what: Free, open-source vector graphics editor for Linux, Windows and macOS
+duration: No end date
+who: [everyone]
+conditions: Licensed under the GNU General Public License. Files you make with it belong to you.
+card: no
+official_countries: unknown
+source: https://inkscape.org/about/license/
+last_checked: 2026-12-26

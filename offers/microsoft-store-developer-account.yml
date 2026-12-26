@@ -1,0 +1,14 @@
+name: Microsoft Store developer account
+provider: Microsoft
+category: devops
+kind: free-plan
+status: open
+what: Free developer account in Partner Center for publishing Windows apps and games to the Microsoft Store
+duration: No end date
+who: [everyone]
+conditions: Only the new sign-up flow is free of a registration fee, for both Individual and Company accounts. Individual accounts verify identity with a government ID and a selfie.
+how: Start at storedeveloper.microsoft.com, choose Get started for free, then Individual developer or Company account.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/windows/apps/publish/partner-center/open-a-developer-account
+last_checked: 2026-12-26

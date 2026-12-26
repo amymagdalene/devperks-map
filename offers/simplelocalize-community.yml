@@ -1,0 +1,15 @@
+name: SimpleLocalize Community
+provider: SimpleLocalize
+category: tools
+kind: free-plan
+status: open
+what: Translation management with 500 translation keys, 10 projects and 10 languages for one team member
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 14-day Team trial and then move to the free Community plan unless a paid plan is chosen. The key limit is shared by all projects.
+limits: 500 translation keys, 10 projects, 10 languages, 1 team member, 90 days of activity history. Outside contributors who only suggest translations are unlimited.
+after: Over the key limit nothing is deleted, but creating keys, importing and exporting pause until keys are removed or the plan is raised.
+card: no
+official_countries: unknown
+source: https://simplelocalize.io/pricing/
+last_checked: 2026-12-26

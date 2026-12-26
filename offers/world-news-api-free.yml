@@ -1,0 +1,15 @@
+name: World News API Free plan
+provider: World News API
+category: apis
+kind: free-plan
+status: open
+what: 50 API points a day for news search
+duration: No end date
+who: [everyone]
+conditions: For testing and hobby projects. No card needed. Your site or app must link to worldnewsapi.com.
+limits: 50 points a day, about 45 searches of 10 results. 1 request a second. Covers the last month of news.
+after: The API returns a 402 error until midnight UTC.
+card: no
+official_countries: unknown
+source: https://worldnewsapi.com/pricing/
+last_checked: 2026-12-26

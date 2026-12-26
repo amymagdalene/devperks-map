@@ -1,0 +1,14 @@
+name: "dynv6 dynamic DNS"
+provider: "dynv6 (Digineo)"
+category: domains
+kind: free-plan
+status: open
+what: "Free dynamic DNS hostnames for IPv4 and IPv6 addresses, or delegate your own domain; has an API and webhooks"
+duration: "No end date"
+who: [everyone]
+conditions: "Free for everyone. No enterprise-grade DDoS protection and no SLA: the site says not to use it for critical services."
+after: "Inactive accounts may be deleted, in particular ones whose IP address does not change regularly. Accounts with a disposable email address are deleted."
+card: unknown
+official_countries: unknown
+source: https://dynv6.com/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: LogSnag Free
+provider: LogSnag
+category: monitoring
+kind: free-plan
+status: open
+what: Event tracking and push notifications for your product, 2,500 events a month
+duration: No end date
+who: [everyone]
+conditions: Free forever plan.
+limits: "2,500 events a month, 3 seats."
+card: no
+official_countries: unknown
+source: https://logsnag.com/pricing
+last_checked: "2026-12-26"

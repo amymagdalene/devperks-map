@@ -1,0 +1,14 @@
+name: Reclaim Lite
+provider: Reclaim.ai
+category: teamwork
+kind: free-plan
+status: open
+what: Calendar assistant that schedules focus time, habits and buffer time around your events
+duration: No end date
+who: [everyone]
+conditions: For one person. Team use, longer scheduling and more integrations start on the Starter plan.
+limits: 5 scheduling agents. 1 user. Schedules 1 week ahead. 1 calendar sync. 1 scheduling link. Integrations limited to Google Tasks, Slack, Zoom and Google Meet.
+card: no
+official_countries: unknown
+source: https://reclaim.ai/pricing
+last_checked: 2026-12-26

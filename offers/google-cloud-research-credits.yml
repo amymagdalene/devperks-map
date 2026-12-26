@@ -1,0 +1,16 @@
+name: Google Cloud Research Credits
+provider: Google
+category: cloud
+kind: credit
+status: open
+what: "Google Cloud credits: up to $5,000 for faculty and postdocs, up to $1,000 a year for PhD students"
+duration: 1 year from redemption
+who: [researchers]
+conditions: Faculty, postdocs and PhD students at accredited universities or eligible nonprofit research institutes in the listed countries. Master's students cannot apply. Faculty and postdocs get one award; PhD students can apply once a year.
+limits: Activate within 60 days of the project start date you gave. Not for commercial or personal use.
+how: Create a Google Cloud billing account, then send the form with your research proposal. Reviews usually take 6-8 weeks.
+after: Credits expire 365 days after redemption or when used up.
+card: unknown
+official_countries: [AR, AU, AT, BE, BO, BR, BG, CM, CA, CL, CO, CY, CZ, DK, EC, EG, EE, ET, FI, FR, DE, GH, GR, HK, HU, IN, ID, IE, IL, IT, JP, KE, KW, LV, LT, LU, MO, MY, MT, MX, MA, NA, NL, NZ, NG, NO, OM, PK, PY, PE, PH, PL, PT, QA, RO, RW, SA, SN, SG, SK, ZA, KR, ES, SE, CH, TW, TH, TN, TR, AE, GB, US, UY, VE, VN, ZW]
+source: https://edu.google.com/programs/credits/research/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: API Ninjas Free
+provider: API Ninjas
+category: apis
+kind: free-plan
+status: open
+what: 3,000 API calls a month across a collection of utility and data APIs
+duration: No end date
+who: [everyone]
+conditions: "For evaluation and demos only: no commercial use, no storing of the data, and attribution is required."
+limits: 3,000 API calls a month, 100 an hour.
+card: no
+official_countries: unknown
+source: https://api-ninjas.com/pricing
+last_checked: 2026-12-26

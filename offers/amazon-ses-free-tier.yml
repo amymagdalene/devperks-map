@@ -1,0 +1,15 @@
+name: Amazon SES free tier
+provider: AWS
+category: email
+kind: trial
+status: closed
+what: 3,000 free email message charges a month for the first 12 months of using SES
+duration: Closed to new customers
+who: [everyone]
+conditions: Closed to new customers since 21 July 2026. Customers already on it keep it until their 12 months end. New AWS accounts can spend the general AWS Free Tier credit on SES instead.
+card: unknown
+official_countries: unknown
+limits: 3,000 message charges a month.
+after: Standard SES rates apply after the 12 months or above the monthly amount.
+source: https://aws.amazon.com/blogs/messaging-and-targeting/introducing-amazon-simple-email-service-ses-pricing-plans/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: "Nile Free"
+provider: "Nile"
+category: database
+kind: free-plan
+status: open
+what: "Serverless Postgres for multi-tenant apps: unlimited databases, 1 GB storage and 50 million query tokens"
+duration: "No end date"
+who: [everyone]
+conditions: "For prototypes and side projects. Databases are not paused when idle."
+limits: "Per workspace: 1 GB storage, 50 million query tokens, 500 connections, 1 branch, 1 region, 1 day of tenant insights."
+after: "Nile notifies you at 70% of the limits. Extra use can be paid for: $0.06 per million tokens and $1.50 per GB."
+card: unknown
+official_countries: unknown
+source: https://www.thenile.dev/pricing
+last_checked: 2026-12-26

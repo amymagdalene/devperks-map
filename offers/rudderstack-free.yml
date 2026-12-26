@@ -1,0 +1,15 @@
+name: RudderStack Free
+provider: RudderStack
+category: backend
+kind: free-plan
+status: open
+what: Customer event pipeline with 250,000 events a month to 200+ destinations
+duration: No end date
+who: [everyone]
+conditions: For startups and small teams. Described as free forever.
+limits: 250K events a month, 16 SDK sources, 200+ cloud destinations, 10 reverse ETL connections, 5 transformations, 1 tracking plan, 3-hour warehouse sync.
+after: Processing stops after a second month in a row over the limit.
+card: unknown
+official_countries: unknown
+source: https://www.rudderstack.com/pricing/
+last_checked: 2026-12-26

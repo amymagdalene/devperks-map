@@ -1,0 +1,15 @@
+name: Qovery Free plan
+provider: Qovery
+category: devops
+kind: free-plan
+status: open
+what: "Deployment platform for your own Kubernetes cluster: 3 users and 1,000 deployment minutes a month"
+duration: No end date
+who: [everyone]
+conditions: Works with one cluster that you supply (EKS, GKE, AKS, k3s or on-premise), so the infrastructure cost is yours.
+limits: 3 users, 1 Kubernetes cluster, 1,000 deployment minutes a month, community support.
+after: New deployments pause until the next month or an upgrade. The free plan never bills for extra minutes.
+card: no
+official_countries: unknown
+source: https://www.qovery.com/pricing
+last_checked: 2026-12-26

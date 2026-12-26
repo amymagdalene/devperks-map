@@ -1,0 +1,14 @@
+name: Zulip Cloud Standard for Open Source
+provider: Zulip
+category: teamwork
+kind: program
+status: open
+what: Zulip Cloud Standard plan free for the project's chat community
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Open source projects, including ones with a small paid team. Zulip says such projects are generally eligible and reviews each request.
+how: In your Zulip Cloud organization, open the gear menu and choose Request sponsorship.
+card: unknown
+official_countries: unknown
+source: https://zulip.com/for/open-source/
+last_checked: 2026-12-26

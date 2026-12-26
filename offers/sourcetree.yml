@@ -1,0 +1,13 @@
+name: Sourcetree
+provider: Atlassian
+category: devops
+kind: free-plan
+status: open
+what: Desktop Git client for Windows and Mac, free to download
+duration: No end date
+who: [everyone]
+conditions: Windows and Mac only.
+card: unknown
+official_countries: unknown
+source: https://www.sourcetreeapp.com/
+last_checked: 2026-12-26

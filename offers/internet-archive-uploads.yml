@@ -1,0 +1,14 @@
+name: Internet Archive uploads
+provider: Internet Archive
+category: hosting
+kind: free-plan
+status: open
+what: Free account for uploading and hosting audio, video, software, images and other files
+duration: No end date
+who: [everyone]
+conditions: You need a free archive.org account to upload. The Internet Archive's terms of use and rights rules apply, and you can attach a license to each item.
+how: Register a free account on archive.org, sign in and use Upload Files.
+card: unknown
+official_countries: unknown
+source: https://help.archive.org/help/uploading-a-basic-guide/
+last_checked: 2026-12-26

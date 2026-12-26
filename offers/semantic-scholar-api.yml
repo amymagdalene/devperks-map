@@ -1,0 +1,15 @@
+name: Semantic Scholar API
+provider: Allen Institute for AI
+category: apis
+kind: free-plan
+status: open
+what: Free research paper data API; a free key gives 1 request a second on all endpoints
+duration: No end date
+who: [everyone]
+conditions: Most endpoints work without a key but share one rate limit among all keyless users. Some endpoints need a key. Credit to Semantic Scholar is required.
+limits: "Without a key: 1,000 requests a second shared by all unauthenticated users. With a key: 1 request a second to start."
+how: Request an API key with the form; it arrives by email.
+card: unknown
+official_countries: unknown
+source: https://www.semanticscholar.org/product/api
+last_checked: 2026-12-26

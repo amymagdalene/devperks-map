@@ -1,0 +1,14 @@
+name: Doppio Free
+provider: Doppio
+category: apis
+kind: free-plan
+status: open
+what: 400 PDFs or screenshots a month rendered from HTML or a URL
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. No commitment.
+limits: 400 documents a month, 1 template.
+card: no
+official_countries: unknown
+source: https://doppio.sh/pricing
+last_checked: 2026-12-26

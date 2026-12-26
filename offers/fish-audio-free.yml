@@ -1,0 +1,15 @@
+name: Fish Audio Free
+provider: Fish Audio
+category: ai
+kind: free-plan
+status: open
+what: Text to speech with 8,000 credits a month, about 7 minutes of generated audio
+duration: No end date
+who: [everyone]
+conditions: "No commercial use: that licence starts with the paid plans. Content may be used to train models. API use is billed separately. Plus is $15 a month, or $11 billed yearly."
+limits: 8,000 credits a month, 500 characters per generation, 3 public voice slots, standard speed. Unused credits do not roll over.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://fish.audio/plan/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: AlphAI Free plan
+provider: AlphAI
+category: apis
+kind: free-plan
+status: open
+what: Financial news API with 20 requests a minute and 100 a day
+duration: No end date
+who: [everyone]
+conditions: For evaluation and non-commercial use; production needs a paid plan. No card needed.
+limits: "20 requests a minute and 100 a day, counted per account; 30-day news archive."
+card: no
+official_countries: unknown
+source: https://alphai.io/developers
+last_checked: 2026-12-26

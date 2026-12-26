@@ -1,0 +1,14 @@
+name: Sync Free plan
+provider: Sync.com
+category: tools
+kind: free-plan
+status: open
+what: 5 GB of end-to-end encrypted cloud storage with file sync and sharing
+duration: No end date
+who: [everyone]
+conditions: Sharing is limited. Sync may close a free account without notice if it is not used for 6 months.
+limits: 5 GB storage, 5 devices, 3 password-protected links, 3 team shared folders.
+card: unknown
+official_countries: unknown
+source: https://www.sync.com/free-cloud-storage/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Inngest Free
+provider: Inngest
+category: backend
+kind: free-plan
+status: open
+what: Workflow and background job engine with 50,000 executions a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Each step counts as an execution.
+card: no
+official_countries: unknown
+limits: 50,000 executions a month, 5 concurrent steps, 5 seats.
+after: Execution pauses when the free quota is used up; an upgrade is needed to resume.
+source: https://www.inngest.com/pricing
+last_checked: 2026-12-26

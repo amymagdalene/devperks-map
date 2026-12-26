@@ -1,0 +1,16 @@
+name: GitHub Codespaces free usage
+provider: GitHub
+category: hosting
+kind: free-plan
+status: open
+what: 120 core-hours of compute (60 hours on a 2-core machine) and 15 GB-months of storage every month
+duration: No end date
+who: [everyone]
+conditions: For personal accounts. GitHub Pro raises this to 180 core-hours and 20 GB-months. Organizations get no free quota.
+limits: "Each hour uses as many core-hours as the machine has cores: 2 on a 2-core machine, up to 32 on a 32-core machine. Storage counts for as long as the codespace exists."
+after: With no payment method on file, use is blocked when the quota is used up, until it resets at the next monthly cycle. With a payment method, extra use is billed.
+card: no
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/billing/concepts/product-billing/github-codespaces
+last_checked: 2026-12-26

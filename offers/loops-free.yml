@@ -1,0 +1,15 @@
+name: Loops Free
+provider: Loops
+category: email
+kind: free-plan
+status: open
+what: "Marketing and transactional email: 4,000 sends per 30 days to your first 1,000 contacts"
+duration: No end date
+who: [everyone]
+conditions: No card needed. Emails carry a Powered by Loops footer.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, RU, SY]
+limits: Unlimited stored contacts, but sends go only to the first 1,000. 4,000 marketing and transactional sends per rolling 30 days.
+source: https://loops.so/pricing
+last_checked: 2026-12-26

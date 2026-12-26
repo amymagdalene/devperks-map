@@ -1,0 +1,14 @@
+name: Concord Free
+provider: Concord
+category: security
+kind: free-plan
+status: open
+what: Cookie banner and privacy center for 1 domain with up to 5,000 sessions a month
+duration: No end date
+who: [everyone]
+conditions: One user and one regulation. Cookie and script scans are run by hand; scheduled scans are paid.
+limits: 5,000 sessions and 1,000 actions a month, 1 domain, 1 user, 1 regulation, consent logs kept 90 days.
+card: unknown
+official_countries: unknown
+source: https://www.concord.tech/pricing/privacy
+last_checked: 2026-12-26

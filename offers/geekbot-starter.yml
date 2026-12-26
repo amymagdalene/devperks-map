@@ -1,0 +1,14 @@
+name: Geekbot Starter
+provider: Geekbot
+category: teamwork
+kind: free-plan
+status: open
+what: Asynchronous stand-ups, reports, polls and surveys in team chat for teams of up to 10 users
+duration: No end date
+who: [everyone]
+conditions: Free for teams of up to 10 users. Anonymous reports, API access and CSV export are on the paid plans.
+limits: 10 users.
+card: no
+official_countries: unknown
+source: https://geekbot.com/pricing/
+last_checked: 2026-12-26

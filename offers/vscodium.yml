@@ -1,0 +1,13 @@
+name: VSCodium
+provider: VSCodium
+category: tools
+kind: free-plan
+status: open
+what: Community builds of the VS Code source under the MIT licence, with telemetry switched off
+duration: No end date
+who: [everyone]
+conditions: A community project, not a Microsoft product. It is built from the MIT-licensed vscode repository without Microsoft's own additions.
+card: no
+official_countries: unknown
+source: https://vscodium.com/
+last_checked: 2026-12-26

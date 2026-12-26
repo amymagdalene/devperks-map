@@ -1,0 +1,13 @@
+name: Together AI signup credits
+provider: Together AI
+category: ai-api
+kind: credit
+status: closed
+what: Free credit when you sign up for the Together AI API
+duration: Ended; date not stated
+who: [everyone]
+conditions: Together says its signup credit promotions have ended and it has no free trial. A new organization cannot run inference or create API keys until a first credit purchase of at least $15.
+card: unknown
+official_countries: unknown
+source: https://support.together.ai/articles/7378830629-how-many-free-credits-do-i-get-when-i-sign-up
+last_checked: 2026-12-26

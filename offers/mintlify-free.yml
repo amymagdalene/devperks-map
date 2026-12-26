@@ -1,0 +1,15 @@
+name: Mintlify Free
+provider: Mintlify
+category: tools
+kind: free-plan
+status: open
+what: Hosted docs site for up to 5 editors with a custom domain, search, Git sync and an API playground
+duration: No end date
+who: [everyone]
+conditions: For individuals and small teams. The writing agent is on Starter, from $150 a month billed yearly. The AI assistant needs Pro.
+limits: 5 editor seats.
+after: New accounts start with a 14-day Pro trial. When it ends, the docs stay live on the Free plan.
+card: no
+official_countries: unknown
+source: https://www.mintlify.com/pricing
+last_checked: 2026-12-26

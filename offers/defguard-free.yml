@@ -1,0 +1,14 @@
+name: Defguard free tiers
+provider: Defguard
+category: security
+kind: free-plan
+status: open
+what: "WireGuard VPN with built-in multi-factor sign-in: open source edition for unlimited users; Business features free up to 10 users"
+duration: No end date
+who: [everyone]
+conditions: Self-hosted. The open source edition has the core features; Business adds external SSO and is free only within 10 users and 1 location.
+limits: "Business package: 10 users, 1 location."
+card: unknown
+official_countries: unknown
+source: https://defguard.net/pricing/
+last_checked: 2026-12-26

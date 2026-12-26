@@ -1,0 +1,15 @@
+name: Cloudmersive Free Tier
+provider: Cloudmersive
+category: apis
+kind: free-plan
+status: open
+what: 600 API calls a month on Cloudmersive's utility APIs
+duration: No end date
+who: [everyone]
+conditions: "Meant for trying the service, not for production: lower availability than paid plans."
+limits: 600 calls a month, 1 call a second, one request at a time, files up to 3.5 MB.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, LR, LB, MM, SY, IQ, AF, KP, SD, SO, LY, ER, VE]
+source: https://cloudmersive.com/pricing-small-business
+last_checked: 2026-12-26

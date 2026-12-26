@@ -1,0 +1,13 @@
+name: PortSwigger Web Security Academy
+provider: PortSwigger
+category: learning
+kind: free-plan
+status: open
+what: Free online web application security training with interactive labs and progress tracking
+duration: No end date
+who: [everyone]
+conditions: Made by the company behind Burp Suite. An account is used to track progress.
+card: unknown
+official_countries: unknown
+source: https://portswigger.net/web-security
+last_checked: 2026-12-26

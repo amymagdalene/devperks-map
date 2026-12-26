@@ -1,0 +1,15 @@
+name: HERE Base plan
+provider: HERE
+category: apis
+kind: free-plan
+status: open
+what: "30,000 free transactions a month on most location APIs, 5,000 on search and time-aware routing, and 20 GB of Data IO"
+duration: No end date
+who: [everyone]
+conditions: A payment method must be entered at sign-up. Asset tracking, telematics and most route optimization uses are excluded from this plan.
+limits: "Free each month, per API: 30,000 transactions for map tiles, geocoding, autocomplete and car, bicycle or pedestrian routing; 5,000 for search, autosuggest and time-aware routing. 20 GB of Data IO. The price tables on the page give the amount for every other API. No daily limits."
+after: Use above a free amount is billed per transaction.
+card: yes
+official_countries: unknown
+source: https://www.here.com/get-started/pricing
+last_checked: 2026-12-26

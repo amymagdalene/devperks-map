@@ -1,0 +1,14 @@
+name: Firebase App Distribution
+provider: Google
+category: devops
+kind: free-plan
+status: open
+what: Distribution of pre-release Android and iOS builds to testers at no cost
+duration: No end date
+who: [everyone]
+conditions: Listed among the Firebase products that cost nothing on both the Spark and Blaze plans. Needs a Firebase project.
+limits: Up to 500 testers per Firebase project and 200 testers per group.
+card: unknown
+official_countries: unknown
+source: https://firebase.google.com/pricing
+last_checked: 2026-12-26

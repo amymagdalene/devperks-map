@@ -1,0 +1,15 @@
+name: Pendo Free
+provider: Pendo
+category: monitoring
+kind: free-plan
+status: open
+what: Product analytics, in-app guides, roadmaps and NPS surveys for up to 500 monthly active users
+duration: No end date
+who: [everyone]
+conditions: Free forever version. Roadmaps and NPS surveys carry Pendo branding. A 30-day trial of the full platform is separate.
+limits: 500 monthly active users, unlimited web and mobile app keys.
+after: Above 500 users you cannot create new guides, surveys or segments until you upgrade.
+card: no
+official_countries: unknown
+source: https://www.pendo.io/pricing/
+last_checked: 2026-12-26

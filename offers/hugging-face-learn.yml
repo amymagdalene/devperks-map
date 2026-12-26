@@ -1,0 +1,13 @@
+name: Hugging Face courses
+provider: Hugging Face
+category: learning
+kind: free-plan
+status: open
+what: "Hands-on AI courses: LLMs, agents, deep RL, computer vision, audio, diffusion, robotics"
+duration: No end date
+who: [everyone]
+conditions: Open to anyone.
+card: unknown
+official_countries: unknown
+source: https://huggingface.co/learn
+last_checked: 2026-12-26

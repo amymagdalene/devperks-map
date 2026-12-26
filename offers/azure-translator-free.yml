@@ -1,0 +1,15 @@
+name: Azure Translator F0 (free tier)
+provider: Microsoft
+category: apis
+kind: free-plan
+status: open
+what: Machine translation API with 2 million characters free every month
+duration: No end date
+who: [everyone]
+conditions: The F0 pricing tier of Azure Translator. Needs an Azure account. The allowance covers standard translation and custom translation training together.
+limits: 2 million characters a month; includes text translation, language detection, dictionary and transliteration.
+after: Higher volume needs the pay-as-you-go S1 tier.
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/translator/
+last_checked: 2026-12-26

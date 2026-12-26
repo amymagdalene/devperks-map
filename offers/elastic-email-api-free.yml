@@ -1,0 +1,14 @@
+name: Elastic Email API Free
+provider: Elastic Email
+category: email
+kind: free-plan
+status: open
+what: Email API plan at $0 a month for up to 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: Basic features of the Starter plan. You must verify your account before you can send, and sending is capped at 100 emails a day.
+card: unknown
+official_countries: unknown
+limits: Up to 3,000 emails a month, 100 emails a day, 1,000 contacts. Unused emails do not carry over.
+source: https://elasticemail.com/email-api-pricing
+last_checked: 2026-12-26

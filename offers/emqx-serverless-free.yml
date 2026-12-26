@@ -1,0 +1,15 @@
+name: EMQX Serverless free tier
+provider: EMQX
+category: backend
+kind: free-plan
+status: open
+what: Managed MQTT broker with 1 million session minutes a month at $0
+duration: No end date
+who: [everyone]
+conditions: The free amounts renew every month. Usage above them is billed separately.
+card: no
+official_countries: unknown
+limits: 1M session minutes, 1 GB traffic and 1M rule actions a month.
+after: Extra usage is billed pay as you go.
+source: https://www.emqx.com/en/pricing
+last_checked: 2026-12-26

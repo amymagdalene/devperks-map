@@ -1,0 +1,14 @@
+name: Tggl 30-day trial
+provider: Tggl
+category: backend
+kind: trial
+status: open
+what: 30 days of the Tggl feature flag platform
+duration: 30 days
+who: [everyone]
+conditions: After the trial the plans start at 18 euros a month with 5 seats and 100,000 requests a month.
+after: You are asked for card details if you want to keep using Tggl.
+card: no
+official_countries: unknown
+source: https://tggl.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: You.com API free credit
+provider: You.com
+category: apis
+kind: credit
+status: open
+what: $10 in search API credit at sign-up and $90 more after verifying the account; 100 keyless searches a day by MCP
+duration: 60 days
+who: [everyone]
+conditions: Sign-up credits expire after 60 days. The keyless tier works only through the MCP server and needs no account.
+limits: "$10 covers about 2,000 web searches. Keyless MCP tier: 100 queries a day."
+after: Calls return error 402 when credits run out, until you add a payment method.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://you.com/pricing/web-search-apis
+last_checked: 2026-12-26

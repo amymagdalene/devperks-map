@@ -1,0 +1,15 @@
+name: FormTango Free
+provider: FormTango
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 1,000 submissions a month and unlimited forms
+duration: No end date
+who: [everyone]
+conditions: For side projects. File uploads, webhooks and auto-replies need Pro.
+limits: 1,000 submissions a month, unlimited forms, email notifications, spam filtering, 30-day history.
+after: Extra submissions are held for 30 days and released if you upgrade. Pro is $9 a month.
+card: no
+official_countries: unknown
+source: https://formtango.com/pricing
+last_checked: 2026-12-26

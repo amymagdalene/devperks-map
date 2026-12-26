@@ -1,0 +1,15 @@
+name: "Pantheon sandbox sites"
+provider: "Pantheon"
+category: hosting
+kind: free-plan
+status: open
+what: "Two sandbox sites for building WordPress or Drupal websites, with a Git-based CI/CD pipeline"
+duration: "No end date"
+who: [everyone]
+conditions: "For development only: a paid site plan is needed before going live or connecting a domain. Visitors first see a warning page saying it is a sandbox site."
+limits: "2 sandbox sites per user account, no automatic backups."
+after: "A sandbox over 4 months old with no Git activity for 3 months is frozen: it returns an error until you click Unfreeze, and only committed files come back."
+card: unknown
+official_countries: unknown
+source: https://pantheon.io/plans/pricing
+last_checked: 2026-12-26

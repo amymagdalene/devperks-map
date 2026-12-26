@@ -1,0 +1,15 @@
+name: Mailchimp Free
+provider: Intuit Mailchimp
+category: email
+kind: free-plan
+status: open
+what: Email marketing for up to 250 contacts and 500 sends a month
+duration: No end date
+who: [everyone]
+conditions: Core features only. Test and transactional emails count toward the monthly sends.
+card: unknown
+official_countries: unknown
+limits: 250 contacts, 500 sends a month, 250 sends a day.
+after: Above 250 contacts, sending is put on hold until you upgrade or reduce your contacts.
+source: https://mailchimp.com/help/about-mailchimp-pricing-plans/
+last_checked: 2026-12-26

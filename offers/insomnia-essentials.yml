@@ -1,0 +1,15 @@
+name: Insomnia Essentials
+provider: Kong
+category: tools
+kind: free-plan
+status: open
+what: API client with unlimited local and cloud projects, Git Sync for up to 3 users and 1,000 mock requests a month
+duration: No end date
+who: [everyone]
+conditions: Git Sync projects are free for up to 3 users. More users need the Pro plan, from $12 per user a month.
+limits: 1,000 mock server requests a month, then $10 per 25,000. Git Sync projects are free for 3 users.
+how: The local-only Scratch Pad works without signing up.
+card: no
+official_countries: unknown
+source: https://insomnia.rest/pricing
+last_checked: 2026-12-26

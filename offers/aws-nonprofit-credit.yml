@@ -1,0 +1,15 @@
+name: AWS Nonprofit Credit Program
+provider: AWS
+category: cloud
+kind: credit
+status: open
+what: Up to $5,000 in AWS promotional credit
+duration: At least 1 year, or until used up
+who: [nonprofits]
+conditions: "In the US: nonprofits with a listed 501(c) status and public libraries. Elsewhere: through a TechSoup partner in your country. No schools, colleges or universities. One grant per fiscal year (1 July to 30 June)."
+limits: For pay-as-you-go services only. Not for Reserved Instances, AWS Marketplace, domain names or crypto mining.
+how: Request the credit through TechSoup or one of its partner NGOs, then redeem the code in your AWS account.
+card: unknown
+official_countries: all
+source: https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/
+last_checked: 2026-12-26

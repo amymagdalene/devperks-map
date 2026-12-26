@@ -1,0 +1,14 @@
+name: TeamCity Professional (On-Premises)
+provider: JetBrains
+category: devops
+kind: free-plan
+status: open
+what: Self-hosted CI/CD server, free with 3 build agents and 100 build configurations
+duration: No end date
+who: [everyone]
+conditions: You run it on your own servers. Extra build agents are sold separately.
+limits: 3 build agents, 100 build configurations, unlimited users.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/teamcity/buy/
+last_checked: 2026-12-26

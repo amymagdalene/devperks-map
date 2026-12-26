@@ -1,0 +1,13 @@
+name: Coveralls for open source
+provider: Coveralls
+category: testing
+kind: free-plan
+status: open
+what: Test coverage history and pull request checks at no charge for open-source repositories
+duration: No end date
+who: [everyone]
+conditions: Open-source repositories only. Private repositories start at $10 a month, with a 30-day trial that asks for payment details.
+card: unknown
+official_countries: unknown
+source: https://coveralls.io/pricing
+last_checked: 2026-12-26

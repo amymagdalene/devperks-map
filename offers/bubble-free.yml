@@ -1,0 +1,15 @@
+name: "Bubble Free"
+provider: "Bubble"
+category: tools
+kind: free-plan
+status: open
+what: "No-code app builder: development version of a web app, 50,000 workload units and 500 AI credits a month"
+duration: "No end date"
+who: [everyone]
+conditions: "For building and testing only: a paid plan is needed to deploy a live version or use a custom domain. Apps show Bubble branding."
+limits: "50,000 workload units and 500 AI credits a month (credits refresh on the first of the month, no rollover), 200 database things, 0.5 GB file storage, 6 hours of server logs, 1 app editor. No overages or extra workload tiers."
+after: "When AI credits run out you wait for the monthly refresh or upgrade to Starter."
+card: unknown
+official_countries: unknown
+source: https://bubble.io/pricing
+last_checked: 2026-12-26

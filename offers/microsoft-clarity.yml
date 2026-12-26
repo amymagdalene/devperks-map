@@ -1,0 +1,14 @@
+name: Microsoft Clarity
+provider: Microsoft
+category: monitoring
+kind: free-plan
+status: open
+what: Heatmaps and session recordings with no traffic limit and any number of sites
+duration: No end date
+who: [everyone]
+conditions: Free with no paid version. Recordings are kept for 30 days, and favorites plus a random sample for up to 9 months.
+limits: No limit on sites, traffic or project members. Up to 100,000 recorded sessions per project a day, 100,000 page views per heatmap, heatmaps for up to 9 months, 10 pending invites at a time.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/clarity/faq
+last_checked: "2026-12-26"

@@ -1,0 +1,16 @@
+name: "Aiven free Kafka tier"
+provider: "Aiven"
+category: backend
+kind: free-plan
+status: open
+what: "Managed Apache Kafka with 250 KiB/s in and out and up to 5 topics; the tier is retired on 16 January 2027"
+duration: "Until 16 January 2027"
+who: [everyone]
+conditions: "Being retired: on 16 January 2027 no new free Kafka services can be made, the remaining ones are powered off and their data is deleted. One free service per organization, made in the Aiven Console only, with no SLA."
+limits: "250 KiB/s in and 250 KiB/s out, up to 5 topics with 2 partitions each, fixed retention, Karapace Schema Registry included. No Kafka Connect, MirrorMaker 2, tiered storage or service integrations. Idle services power off."
+after: "To keep the service and its data, upgrade to the paid Developer tier (from $35 a month) or move the data out before 16 January 2027."
+card: no
+official_countries: unknown
+ends: 2027-01-16
+source: https://aiven.io/free-kafka
+last_checked: 2026-12-26

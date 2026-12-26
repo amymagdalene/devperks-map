@@ -1,0 +1,14 @@
+name: Pocket Alert Free
+provider: Pocket Alert
+category: email
+kind: free-plan
+status: open
+what: Push notifications to your own iOS and Android devices by API, 50 a day
+duration: No end date
+who: [everyone]
+conditions: No card needed and no end date. Paid plans start at $6 a month for more volume.
+card: no
+official_countries: unknown
+limits: 50 push notifications a day, 1 device, 1 application, 1 webhook.
+source: https://pocketalert.app/
+last_checked: 2026-12-26

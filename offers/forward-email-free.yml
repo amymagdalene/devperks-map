@@ -1,0 +1,14 @@
+name: Forward Email Free
+provider: Forward Email
+category: email
+kind: free-plan
+status: open
+what: Email forwarding for unlimited custom domains, set up with DNS records
+duration: No end date
+who: [everyone]
+conditions: Forwarding only. You cannot send from your domain or store mail on the free plan. Open-source service.
+card: unknown
+official_countries: unknown
+limits: Unlimited domains and unlimited inbound email. No outbound SMTP, no mailbox storage.
+source: https://forwardemail.net/en/private-business-email?pricing=true
+last_checked: 2026-12-26

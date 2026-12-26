@@ -1,0 +1,16 @@
+name: Azure for Students Starter
+provider: Microsoft
+category: cloud
+kind: program
+status: open
+what: Free tiers of App Service, Functions, Notification Hubs, MySQL in-app, Application Insights and Azure DevOps
+duration: No time limit
+who: [students]
+conditions: "Students only: age 13 or older in the United States, 16 or older elsewhere, verified with a school email address. There is no credit; the spending limit is $0. One subscription per student."
+limits: Only services that have a free tier can be used.
+how: Sign up on the Azure for Students Starter page and verify with your school email address.
+after: Resources can be removed after 90 days without activity, with notice first. More services need an upgrade to a paid subscription.
+card: no
+official_countries: azure-students-starter
+source: https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0144p/
+last_checked: 2026-12-26

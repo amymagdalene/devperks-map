@@ -1,0 +1,14 @@
+name: Bugsink hosted Free
+provider: Bugsink
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted error tracking that works with Sentry SDKs, 15,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Single user. Bugsink can also be self-hosted. Hosted in the EU.
+limits: "15K monthly events, 5K events retained, 1 user, chat and email alerts."
+card: unknown
+official_countries: unknown
+source: https://www.bugsink.com/
+last_checked: "2026-12-26"

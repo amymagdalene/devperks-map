@@ -1,0 +1,14 @@
+name: Publora Free
+provider: Publora
+category: apis
+kind: free-plan
+status: open
+what: Social media publishing API with 15 posts a month across 3 connected accounts
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 15 posts a month, 3 connected accounts, 3 posts queued at a time, up to 7 days ahead, videos up to 50 MB. X (Twitter) is not included.
+card: no
+official_countries: unknown
+source: https://publora.com/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: GitHub Pages
+provider: GitHub
+category: hosting
+kind: free-plan
+status: open
+what: Free static site hosting from a repository, up to 1 GB per site
+duration: No end date
+who: [everyone]
+conditions: Public repositories only on GitHub Free. Not allowed as free hosting for an online business, a site mainly for commercial transactions, or commercial software as a service.
+limits: Site up to 1 GB; soft limits of 100 GB bandwidth a month and 10 builds an hour (the build limit does not apply to custom GitHub Actions workflows); deployments time out after 10 minutes.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+last_checked: 2026-12-26

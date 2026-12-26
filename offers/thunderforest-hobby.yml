@@ -1,0 +1,15 @@
+name: Thunderforest Hobby Project plan
+provider: Thunderforest
+category: apis
+kind: free-plan
+status: open
+what: 150,000 map tile requests a month
+duration: No end date
+who: [everyone]
+conditions: Meant for testing ideas and hobby projects; the terms allow commercial use. The Thunderforest and OpenStreetMap credit must stay on the map. No bulk downloading.
+limits: 150,000 tile requests a month. A static map or vector tile request counts as 10 tile requests.
+after: If the quota runs out, Thunderforest emails you and suggests a paid plan. Traffic can be slowed for a while, but maps are not cut off suddenly.
+card: unknown
+official_countries: unknown
+source: https://www.thunderforest.com/pricing/
+last_checked: 2026-12-26

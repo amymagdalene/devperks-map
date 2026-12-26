@@ -1,0 +1,14 @@
+name: Zed Personal
+provider: Zed Industries
+category: ai
+kind: free-plan
+status: open
+what: The Zed code editor with unlimited AI use through your own API keys or external agents
+duration: No end date
+who: [everyone]
+conditions: You can use the editor without an account. Zed-hosted models are not included. A separate Pro trial gives $5 of hosted model use for 14 days with no card.
+limits: No hosted model tokens. The Pro trial ends after 14 days or when the $5 is spent, whichever comes first, and offers one hosted model.
+card: no
+official_countries: unknown
+source: https://zed.dev/pricing
+last_checked: 2026-12-26

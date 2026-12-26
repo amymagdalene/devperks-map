@@ -1,0 +1,15 @@
+name: Microlink Free
+provider: Microlink
+category: apis
+kind: free-plan
+status: open
+what: 5 requests a day to an API for link previews, page metadata, screenshots and PDFs
+duration: No end date
+who: [everyone]
+conditions: Sign up to get an API key. Proxy, headers and cache settings are included on the free plan.
+limits: 5 requests a day, 2 at a time, 30 seconds per request. Answers served from cache are not counted.
+after: Requests pause until the quota resets or you upgrade. There are no overage fees.
+card: no
+official_countries: unknown
+source: https://microlink.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Skyvia Free"
+provider: "Skyvia (Devart)"
+category: backend
+kind: free-plan
+status: open
+what: "Cloud data integration between apps and databases: 10,000 records a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Basic integration scenarios with simple mapping only."
+limits: "10,000 records a month, scheduling once a day, 2 scheduled integrations that expire after 30 days."
+card: unknown
+official_countries: unknown
+source: https://skyvia.com/pricing
+last_checked: 2026-12-26

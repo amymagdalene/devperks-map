@@ -1,0 +1,14 @@
+name: Zulip Cloud Free
+provider: Zulip
+category: teamwork
+kind: free-plan
+status: open
+what: Hosted topic-based team chat with all core features, integrations and 5 GB of file storage
+duration: No end date
+who: [everyone]
+conditions: Only the most recent 10,000 messages can be searched. Open-source projects, researchers and others can apply for the Standard plan at no charge.
+limits: 10,000 messages of search history. 5 GB of file storage in total.
+card: unknown
+official_countries: unknown
+source: https://zulip.com/plans/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Localazy Free
+provider: Localazy
+category: tools
+kind: free-plan
+status: open
+what: Localization platform free for up to 200 source keys, with unlimited seats and languages
+duration: No end date
+who: [everyone]
+conditions: For small projects. The limit counts source language strings across all your projects; translations into other languages do not count.
+limits: 200 source keys in total, unlimited seats and languages, core localization features.
+after: Paid plans start at 1,000 source keys.
+card: no
+official_countries: unknown
+source: https://localazy.com/pricing
+last_checked: 2026-12-26

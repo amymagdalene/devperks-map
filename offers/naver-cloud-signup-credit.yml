@@ -1,0 +1,15 @@
+name: Naver Cloud Platform sign-up credit
+provider: Naver Cloud
+category: cloud
+kind: credit
+status: open
+what: KRW 100,000 in discount credit for any Naver Cloud Platform service
+duration: 3 months from the day the credit is issued
+who: [everyone]
+conditions: For new customers who have not had another discount benefit. A payment method must be registered before the credit can be requested. The offer page is in Korean.
+limits: Not usable for products that have their own free period, marketplace products or NAVER WORKS.
+how: Sign up, register a payment method, log in and request the credit on the credit event page.
+card: yes
+official_countries: unknown
+source: https://www.ncloud.com/main/creditEvent
+last_checked: 2026-12-26

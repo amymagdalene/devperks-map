@@ -1,0 +1,15 @@
+name: Vercel Hobby
+provider: Vercel
+category: hosting
+kind: free-plan
+status: open
+what: Free hosting for frontend apps with 100 GB data transfer and 1 million function invocations a month
+duration: No end date
+who: [everyone]
+conditions: "Personal or non-commercial use only. By default, Vercel's terms let it use content from Hobby teams to train AI models, including other companies' models; you can opt out in the team settings."
+limits: "Per month: 100 GB fast data transfer, 10 GB origin transfer, 1 million CDN requests, 1 million function invocations, 4 CPU-hours active CPU, 360 GB-hours memory, 5,000 image transformations."
+after: Over a limit, Vercel can pause the team; in most cases the feature is blocked until 30 days have passed. A paused team does not resume by itself.
+card: unknown
+official_countries: unknown
+source: https://vercel.com/docs/plans/hobby
+last_checked: 2026-12-26

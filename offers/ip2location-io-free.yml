@@ -1,0 +1,15 @@
+name: IP2Location.io Free
+provider: IP2Location.io
+category: apis
+kind: free-plan
+status: open
+what: 50,000 IP geolocation queries a month with a free key, or 1,000 a day without a key
+duration: No end date
+who: [everyone]
+conditions: You must show a visible credit to IP2Location.io while on the free plan or the keyless API. The free plan returns fewer data fields than paid plans.
+limits: 50,000 queries a month with a key; 1,000 a day keyless.
+after: The service stops answering once the free queries run out.
+card: no
+official_countries: unknown
+source: https://www.ip2location.io/pricing
+last_checked: 2026-12-26

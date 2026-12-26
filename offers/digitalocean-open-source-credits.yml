@@ -1,0 +1,13 @@
+name: DigitalOcean Open Source Credits
+provider: DigitalOcean
+category: cloud
+kind: credit
+status: closed
+what: Infrastructure credits for open source projects
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: "The site no longer shows this offer: the old credits-for-projects page redirects to the home page, and the open source page lists no credit program. DigitalOcean gives no closing date there."
+card: unknown
+official_countries: unknown
+source: https://www.digitalocean.com/open-source
+last_checked: 2026-12-26

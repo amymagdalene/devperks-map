@@ -1,0 +1,14 @@
+name: Typst Free
+provider: Typst
+category: tools
+kind: free-plan
+status: open
+what: Online typesetting editor with sharing, collaboration and import from LaTeX, Word and Markdown
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Comments, private packages and Git sync are in the paid Pro plan.
+limits: 200 MB of storage and up to 100 files per project.
+card: unknown
+official_countries: unknown
+source: https://typst.app/pricing/
+last_checked: 2026-12-26

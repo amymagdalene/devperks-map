@@ -1,0 +1,15 @@
+name: "Gigalixir Free Tier"
+provider: "Gigalixir"
+category: hosting
+kind: free-plan
+status: open
+what: "One app replica with 0.5 GB memory plus a small PostgreSQL database for Elixir, Ruby and Node.js apps"
+duration: "No end date"
+who: [everyone]
+conditions: "A credit card is required at sign-up and gets a temporary hold; it is never charged on the free tier. Aimed at students and hobby projects."
+limits: "1 app replica (0.5 GB memory). Free database: 10,000 rows, 2 connections, no backups. Custom domains and SSL included."
+after: "After 30 days without a deploy the app is scaled to zero. A warning email comes after 23 days."
+card: yes
+official_countries: unknown
+source: https://gigalixir.com/pricing
+last_checked: 2026-12-26

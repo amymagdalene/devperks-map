@@ -1,0 +1,14 @@
+name: Pusher Channels Sandbox
+provider: Pusher
+category: backend
+kind: free-plan
+status: open
+what: Realtime WebSocket messaging with 200,000 messages a day and 100 concurrent connections
+duration: No end date
+who: [everyone]
+conditions: Free Sandbox plan with standard support.
+card: unknown
+official_countries: unknown
+limits: 200,000 messages a day, 100 concurrent connections.
+source: https://pusher.com/channels/pricing/
+last_checked: 2026-12-26

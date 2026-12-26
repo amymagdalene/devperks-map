@@ -1,0 +1,15 @@
+name: Economize Free
+provider: Economize
+category: cloud
+kind: free-plan
+status: open
+what: Cloud cost reports for 1 AWS, Azure or Google Cloud account with up to $100k of spend a month
+duration: No end date
+who: [everyone]
+conditions: Free plan on the pricing page. Larger monthly spend needs a paid plan.
+limits: "1 cloud account, 1 organization, up to $100k a month in cloud spend, limited AI agent."
+after: If last month's cloud spend was over the limit, access to cost data may be restricted until you upgrade.
+card: unknown
+official_countries: unknown
+source: https://www.economize.cloud/pricing
+last_checked: "2026-12-26"

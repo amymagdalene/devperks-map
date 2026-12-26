@@ -1,0 +1,15 @@
+name: Matomo On-Premise Community
+provider: Matomo
+category: monitoring
+kind: free-plan
+status: open
+what: Self-hosted web analytics with unlimited users and hits
+duration: No end date
+who: [everyone]
+conditions: You download it and run it on your own server. Forum support only. Matomo Cloud is paid after a trial.
+limits: Community plugins and all base features.
+how: Download Matomo from matomo.org and install it on your own server.
+card: no
+official_countries: unknown
+source: https://matomo.org/pricing/
+last_checked: 2026-12-26

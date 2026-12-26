@@ -1,0 +1,14 @@
+name: Invoice Ninja Free
+provider: Invoice Ninja
+category: tools
+kind: free-plan
+status: open
+what: Invoicing app with unlimited invoices for up to 5 clients
+duration: No end date
+who: [everyone]
+conditions: Free hosted plan for up to 5 clients. Invoices show a Created by Invoice Ninja mark; Ninja Pro at $14 a month removes it and the client limit.
+limits: 5 clients, unlimited invoices, 4 invoice templates, online payments, recurring invoices, time tracking, client portal.
+card: no
+official_countries: unknown
+source: https://invoiceninja.com/pricing-plans/
+last_checked: 2026-12-26

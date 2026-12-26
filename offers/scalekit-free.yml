@@ -1,0 +1,15 @@
+name: Scalekit Free
+provider: Scalekit
+category: security
+kind: free-plan
+status: open
+what: "Authentication and tool connections for AI agents: 10,000 tool calls and 10,000 trigger events a month"
+duration: No end date
+who: [everyone]
+conditions: Unlimited connected accounts and your own OAuth credentials are allowed. EU data hosting is a $99 a month add-on.
+limits: 10,000 tool calls and 10,000 trigger events a month, 500 requests a minute. Community and email support.
+after: Passing 10,000 tool calls or trigger events in a month moves the workspace to the Growth plan at $99 a month automatically.
+card: no
+official_countries: unknown
+source: https://www.scalekit.com/pricing
+last_checked: 2026-12-26

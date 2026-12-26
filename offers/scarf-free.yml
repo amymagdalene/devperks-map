@@ -1,0 +1,14 @@
+name: Scarf Free plan
+provider: Scarf
+category: monitoring
+kind: free-plan
+status: open
+what: Download and usage analytics for open-source packages, with unlimited seats, packages and pixels
+duration: No end date
+who: [everyone]
+conditions: Tracking is free; enrichment, exports and workflows use credits bought as you go. Data window of 3 months.
+limits: "3 months of data. Included each month: 3 company unlocks and 25 runs."
+card: unknown
+official_countries: unknown
+source: https://about.scarf.sh/pricing/
+last_checked: 2026-12-26

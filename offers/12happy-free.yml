@@ -1,0 +1,14 @@
+name: "12happy Free"
+provider: "12happy"
+category: monitoring
+kind: free-plan
+status: open
+what: "50 uptime monitors checked every 5 minutes, with 1 status page and mobile app alerts"
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. The status page uses a 12happy address and branding.
+limits: "50 monitors, 5-minute checks (HTTP, keyword, ping, TCP), 1 status page, 3 months of history, 1 user, 1 API key. Alerts by email, Slack, Teams, Discord and Telegram."
+card: no
+official_countries: unknown
+source: https://www.12hpy.com/pricing
+last_checked: "2026-12-26"

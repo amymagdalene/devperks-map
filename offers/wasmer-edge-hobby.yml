@@ -1,0 +1,15 @@
+name: "Wasmer Edge Hobby"
+provider: "Wasmer"
+category: hosting
+kind: free-plan
+status: open
+what: "App hosting on WebAssembly: 1 million requests, 150 GB bandwidth and 6 hours of active CPU a month"
+duration: "No end date"
+who: [everyone]
+conditions: "For personal, noncommercial projects; running ads counts as commercial use. No database backups or outgoing email."
+limits: "Per month: 1 million requests, 150 GB bandwidth, 6 hours active CPU, 400 GB-hours of memory, 500 deployments. Up to 100 apps, 50 custom domains, 1 GB volumes, 100 MB database storage, 1 team seat."
+after: "Over a limit the app is paused. It resumes when the monthly allowance resets or storage is back under the limit."
+card: no
+official_countries: unknown
+source: https://wasmer.io/pricing
+last_checked: 2026-12-26

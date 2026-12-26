@@ -1,0 +1,14 @@
+name: Pingram free tier
+provider: Pingram
+category: email
+kind: free-plan
+status: open
+what: Notification API with 3,000 emails, 100 SMS and 100 call minutes a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. The free amounts refill every month. SMS and voice cover the United States and Canada only; the figures are US equivalents.
+card: no
+official_countries: unknown
+limits: 3,000 emails, 100 SMS and 100 call minutes a month, 1 local phone number. The pricing table words the three as alternatives, the FAQ as included together.
+source: https://www.pingram.io/pricing
+last_checked: 2026-12-26

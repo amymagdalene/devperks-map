@@ -1,0 +1,13 @@
+name: xAI API free monthly credits
+provider: SpaceXSI (xAI)
+category: ai-api
+kind: credit
+status: closed
+what: "$25 of free Grok API credit a month during the public beta"
+duration: Ended at the end of 2024
+who: [everyone]
+conditions: The monthly credit ran only during the API public beta in late 2024. The API is now prepaid or invoiced; promo codes can still be redeemed on the billing page.
+card: unknown
+official_countries: unknown
+source: https://spacexsi.com/news/api
+last_checked: 2026-12-26

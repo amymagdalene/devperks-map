@@ -1,0 +1,15 @@
+name: MailerLite Free
+provider: MailerLite
+category: email
+kind: free-plan
+status: open
+what: Email marketing for up to 250 subscribers and 2,500 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. New accounts get 14 days of paid features, then move to Free automatically. The MailerLite logo stays on emails.
+card: no
+official_countries: unknown
+limits: 250 active subscribers, 2,500 emails a month, 2 user seats; campaigns, automations, a website, a landing page and signup forms.
+after: Over 250 subscribers or 2,500 sends, sending is paused until you are back under the limit or upgrade. Nothing is deleted.
+source: https://www.mailerlite.com/pricing
+last_checked: 2026-12-26

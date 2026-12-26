@@ -1,0 +1,13 @@
+name: Krita
+provider: Krita
+category: design
+kind: free-plan
+status: open
+what: Free, open-source digital painting program
+duration: No end date
+who: [everyone]
+conditions: GPL version 3; what you draw is yours, also for commercial work. The versions in the Microsoft Store and on Steam cost money.
+card: no
+official_countries: unknown
+source: https://krita.org/en/about/license/
+last_checked: 2026-12-26

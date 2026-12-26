@@ -1,0 +1,15 @@
+name: NVIDIA NIM API for developers
+provider: NVIDIA
+category: ai-api
+kind: program
+status: open
+what: Free NIM model API endpoints at build.nvidia.com, plus self-hosted NIM microservices on up to 16 GPUs
+duration: For as long as you are a program member
+who: [everyone]
+conditions: Members of the free NVIDIA Developer Program. For prototyping, research, development and testing only; production use needs an NVIDIA AI Enterprise license.
+how: Join the NVIDIA Developer Program and get an API key from the API catalog at build.nvidia.com.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://docs.api.nvidia.com/nim/docs/product
+last_checked: 2026-12-26

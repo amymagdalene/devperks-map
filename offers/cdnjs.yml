@@ -1,0 +1,13 @@
+name: cdnjs
+provider: cdnjs
+category: hosting
+kind: free-plan
+status: open
+what: Free open-source CDN for popular JavaScript, CSS and font libraries
+duration: No end date
+who: [everyone]
+conditions: Serves the libraries listed on cdnjs; the service is funded by sponsors, with Cloudflare providing the CDN.
+card: no
+official_countries: unknown
+source: https://cdnjs.com/about
+last_checked: 2026-12-26

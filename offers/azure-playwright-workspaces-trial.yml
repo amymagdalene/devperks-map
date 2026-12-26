@@ -1,0 +1,14 @@
+name: Azure App Testing Playwright free trial
+provider: Microsoft
+category: testing
+kind: trial
+status: open
+what: First 100 test minutes of Playwright tests on cloud browsers free during a 30-day trial
+duration: 30 days
+who: [everyone]
+conditions: Part of Azure App Testing, so an Azure subscription is needed. Test minutes are counted by the second across cloud browsers.
+after: After the trial or the 100 minutes, cloud browser time is billed per test minute.
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/app-testing/
+last_checked: 2026-12-26

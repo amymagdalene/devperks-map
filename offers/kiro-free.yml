@@ -1,0 +1,17 @@
+name: Kiro Free
+provider: AWS
+category: ai
+kind: free-plan
+status: open
+what: 50 credits a month in the Kiro coding tool, in the IDE and CLI
+duration: No end date
+who: [everyone]
+conditions: Open-weight models plus Claude Sonnet 4.5 and Haiku 4.5 only. No AWS account needed. AWS may use Free tier content to improve the service, including for training, unless you opt out.
+limits: 50 credits a month, no rollover. A simple prompt can cost less than 1 credit and a larger task more. Kiro on the web and mobile needs a paid plan. Not offered in Kiro Enterprise or AWS GovCloud.
+how: Download Kiro and sign in with GitHub, Google or an AWS Builder ID.
+after: Credits reset each month. A first upgrade to Pro is free for the rest of that month and adds 500 trial credits, but needs a card.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://kiro.dev/pricing/
+last_checked: 2026-12-26

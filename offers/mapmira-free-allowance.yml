@@ -1,0 +1,15 @@
+name: Mapmira free monthly allowance
+provider: Mapmira
+category: apis
+kind: free-plan
+status: open
+what: "Each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units and 10,000 matching units"
+duration: No end date
+who: [everyone]
+conditions: Commercial use is included. Allowances are per organization per UTC calendar month. Only successful responses count.
+limits: "Per month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, 10,000 matching units. Each endpoint has a weight in units."
+after: Without billing, requests are refused until the 1st of the next month. With billing on, extra use is charged per 1,000 units.
+card: no
+official_countries: unknown
+source: https://mapmira.com/pricing
+last_checked: 2026-12-26

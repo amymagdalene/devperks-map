@@ -1,0 +1,14 @@
+name: positionstack Free plan
+provider: APILayer
+category: apis
+kind: free-plan
+status: open
+what: 100 geocoding requests a month
+duration: No end date
+who: [everyone]
+conditions: Personal, non-commercial use only. No support.
+limits: 100 requests a month.
+card: unknown
+official_countries: unknown
+source: https://positionstack.com/pricing
+last_checked: 2026-12-26

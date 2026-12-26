@@ -1,0 +1,15 @@
+name: Squidex Cloud Free
+provider: Squidex
+category: backend
+kind: free-plan
+status: open
+what: Hosted headless CMS with 20,000 API calls and 2 GB traffic a month, 500 MB storage and 2 contributors
+duration: No end date
+who: [everyone]
+conditions: You must show a Squidex label on every page of your website or in your mobile app. Squidex is also open source (MIT) and can be self-hosted.
+limits: 20,000 API calls and 2 GB traffic a month, 500 MB storage, 2 contributors.
+after: The pricing FAQ lists extra traffic at 0.13 euros per GB and extra calls at 0.20 euros per 1,000. Paid plans start at 19 euros a month and need a card.
+card: no
+official_countries: unknown
+source: https://squidex.io/pricing
+last_checked: 2026-12-26

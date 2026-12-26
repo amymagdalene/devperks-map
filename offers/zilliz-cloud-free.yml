@@ -1,0 +1,15 @@
+name: Zilliz Cloud Free
+provider: Zilliz
+category: database
+kind: free-plan
+status: open
+what: "Managed Milvus vector database: 5 GB of storage, 2.5 million vCUs a month, up to 5 collections"
+duration: No end date
+who: [everyone]
+conditions: One free cluster per organization. No payment details needed to sign up. Community support only.
+card: no
+official_countries: unknown
+limits: 5 GB storage, 2.5 million vCUs a month, up to 5 collections.
+after: A free cluster is suspended after 7 days in a row without activity. You can resume it at any time.
+source: https://zilliz.com/pricing
+last_checked: 2026-12-26

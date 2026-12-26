@@ -1,0 +1,15 @@
+name: ntfy.sh public server
+provider: ntfy
+category: email
+kind: free-plan
+status: open
+what: Push notifications to phone or desktop by HTTP request, usable without an account
+duration: No end date
+who: [everyone]
+conditions: Open source and can be self-hosted. Email notifications need a verified email on your account. Publishing from web pages on other sites is blocked.
+card: no
+official_countries: unknown
+limits: 250 messages a day on ntfy.sh, 5 emails a day for free users. Bursts of 60 requests, then one request every 5 seconds.
+how: Send an HTTP POST to a topic name on ntfy.sh and subscribe to the same topic in the app.
+source: https://docs.ntfy.sh/publish/
+last_checked: 2026-12-26

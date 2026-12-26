@@ -1,0 +1,16 @@
+name: Datadog for Startups
+provider: Datadog
+category: monitoring
+kind: credit
+status: open
+what: Up to $100,000 in Datadog credits for the whole platform
+duration: Up to 1 year
+who: [startups]
+conditions: Series A or earlier, never a Datadog customer, and referred by an official partner such as an investor, an accelerator or another vendor's startup program. Direct applications are not accepted.
+limits: Confirm activation within 30 days of acceptance. An account inactive for three months gets a warning and is removed 30 days later. Credits cannot move to another account or region.
+how: Apply online and pick your referral partner from the list in the form.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, RU]
+source: https://www.datadoghq.com/partner/datadog-for-startups/
+last_checked: 2026-12-26

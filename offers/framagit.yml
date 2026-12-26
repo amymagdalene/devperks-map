@@ -1,0 +1,15 @@
+name: Framagit
+provider: Framasoft
+category: devops
+kind: free-plan
+status: open
+what: Free GitLab-based code hosting run by the French non-profit Framasoft
+duration: No end date
+who: [everyone]
+conditions: Offered free of charge to everyone and funded by donations. An account that is never logged into is deleted 10 days after it is created.
+limits: 12 MiB per attachment, 250 MiB per CI job artifact or Pages site. Old pipelines are cleaned up after a year unless the project sets its own rule.
+after: An account with no activity for a year may be suspended or deleted.
+card: unknown
+official_countries: unknown
+source: https://framagit.org/public/projects
+last_checked: 2026-12-26

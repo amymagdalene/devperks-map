@@ -1,0 +1,14 @@
+name: Mouseflow Free
+provider: Mouseflow
+category: monitoring
+kind: free-plan
+status: open
+what: Session replay and heatmaps for 500 sessions a month on 1 website
+duration: No end date
+who: [everyone]
+conditions: Free forever plan. Recording stops when the monthly sessions run out and starts again at the refill.
+limits: 500 sessions a month, at most 1,000 stored, 1 website, 1 month of data history, unlimited users.
+card: unknown
+official_countries: unknown
+source: https://mouseflow.com/pricing/
+last_checked: 2026-12-26

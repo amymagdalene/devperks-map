@@ -1,0 +1,13 @@
+name: Kaggle Learn
+provider: Kaggle
+category: learning
+kind: free-plan
+status: open
+what: Short hands-on courses in Python, pandas, machine learning and SQL at no cost, with certificates
+duration: No end date
+who: [everyone]
+conditions: Open to anyone with a Kaggle account. Several courses are marked Legacy, which means they are no longer maintained and may have outdated dependencies.
+card: unknown
+official_countries: unknown
+source: https://www.kaggle.com/learn
+last_checked: 2026-12-26

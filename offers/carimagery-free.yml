@@ -1,0 +1,15 @@
+name: Carimagery Free
+provider: Carimagery
+category: apis
+kind: free-plan
+status: open
+what: 100 vehicle images a month from an API that returns car pictures by make, model, year and colour
+duration: No end date
+who: [everyone]
+conditions: Sign up and confirm your email address; before that the key works for 10 images. Asking for the same image again in the same month is not counted.
+limits: 100 unique images a month.
+after: More images cost EUR 0.02 each, paid from prepaid credit; there is no subscription.
+card: no
+official_countries: unknown
+source: https://carimageryapi.com/
+last_checked: 2026-12-26

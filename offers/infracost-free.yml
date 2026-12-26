@@ -1,0 +1,14 @@
+name: Infracost CI/CD Free
+provider: Infracost
+category: devops
+kind: free-plan
+status: open
+what: "Cloud cost estimates in pull requests for Terraform, CloudFormation and CDK: 1,000 runs a month"
+duration: No end date
+who: [everyone]
+conditions: Works with GitHub, GitLab and Azure DevOps. The paid Cloud plan starts at $1,000 a month.
+limits: 1,000 runs a month. Slack community support.
+card: unknown
+official_countries: unknown
+source: https://www.infracost.io/pricing
+last_checked: 2026-12-26

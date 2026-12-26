@@ -1,0 +1,15 @@
+name: LocationIQ Free plan
+provider: LocationIQ
+category: apis
+kind: free-plan
+status: open
+what: 5,000 requests a day for geocoding, maps and routing APIs
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed only if you add a visible link back to LocationIQ on your site or app.
+limits: 5,000 requests a day, 2 a second and 60 a minute. 2 access tokens. Responses may be cached for up to 48 hours on a free account.
+after: Over the daily limit the API returns a 429 error.
+card: unknown
+official_countries: unknown
+source: https://locationiq.com/pricing
+last_checked: 2026-12-26

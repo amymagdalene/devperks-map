@@ -1,0 +1,13 @@
+name: ScrapingBee Free Credits
+provider: ScrapingBee
+category: apis
+kind: credit
+status: open
+what: 1,000 API credits to try a web scraping API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Anyone who signs up. A request with JavaScript rendering costs 5 credits; premium proxies cost 10 or 25.
+card: no
+official_countries: unknown
+source: https://www.scrapingbee.com/pricing/
+last_checked: 2026-12-26

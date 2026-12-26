@@ -1,0 +1,15 @@
+name: Dify Cloud Sandbox
+provider: Dify
+category: ai
+kind: free-plan
+status: open
+what: "Hosted LLM app and workflow builder: 500 app runs a month, 5 apps, 50 knowledge documents, 200 one-time model credits"
+duration: No end date
+who: [everyone]
+conditions: One team member. The 200 model credits and 1,000 trigger events are one-time. You can use your own model API key after they run out. Not for residents of countries under US sanctions.
+limits: 500 app runs a month per workspace, 5 apps, 1 member, 50 knowledge documents, 50 MB vector storage, app logs kept 30 days, 1,000 trigger events in total.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://dify.ai/pricing
+last_checked: 2026-12-26

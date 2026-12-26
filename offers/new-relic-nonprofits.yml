@@ -1,0 +1,15 @@
+name: New Relic Observability for Good
+provider: New Relic
+category: monitoring
+kind: program
+status: open
+what: Three full platform users and 1,000 GB of data ingest a month for free
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Legal status equal to US 501(c)(3), verified by Goodstack. Not for schools, universities, hospitals, trade or political groups, or groups in US-sanctioned countries. New Relic docs ask for a payment method on file.
+limits: 3 full platform users, 1,000 GB of data and 10,000 synthetic checks a month. Extra Standard users cost $99 each.
+how: Create a free New Relic account, verify the organization through Goodstack, then sign an order form. Benefits are added in about three to five business days.
+card: yes
+official_countries: unknown
+source: https://newrelic.com/social-impact/signup
+last_checked: 2026-12-26

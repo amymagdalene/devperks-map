@@ -1,0 +1,14 @@
+name: Zoho Meeting Free
+provider: Zoho
+category: teamwork
+kind: free-plan
+status: open
+what: Video meetings of up to 60 minutes with up to 100 participants, screen sharing and chat
+duration: No end date
+who: [everyone]
+conditions: Cloud recording, co-hosts and meetings longer than 60 minutes need a paid plan. The separate paid-plan trial lasts 14 days, then the account moves to the free plan.
+limits: 60 minutes per meeting. 100 participants per meeting.
+card: unknown
+official_countries: unknown
+source: https://www.zoho.com/meeting/pricing.html
+last_checked: 2026-12-26

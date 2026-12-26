@@ -1,0 +1,16 @@
+name: Perplexity Standard (free)
+provider: Perplexity
+category: ai
+kind: free-plan
+status: open
+what: Basic searches with almost no cap, 3 Pro Searches a day and 1 Research query a month
+duration: No end date
+who: [everyone]
+conditions: No advanced models or image generation. Searches may be used for training unless you turn off AI data retention. Education Pro for students and teachers is a discount at $10 a month, not free.
+limits: 3 Pro Searches a day, 1 Research query a month, limited file uploads. No browser agent queries.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+excluded_countries: [CU, IR, KP]
+source: https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: IntelliJ IDEA without a subscription
+provider: JetBrains
+category: tools
+kind: free-plan
+status: open
+what: The core Java and Kotlin IDE features, including everything the former Community Edition had
+duration: No end date
+who: [everyone]
+conditions: One unified installer. Spring support, wider JVM framework support, database tools and other advanced features need an Ultimate subscription.
+how: Install IntelliJ IDEA. A 30-day Ultimate trial starts with it; when it ends, keep using the IDE without subscribing.
+after: When the Ultimate trial ends, the advanced features switch off and the core features stay free.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/idea/download/
+last_checked: 2026-12-26

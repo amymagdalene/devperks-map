@@ -1,0 +1,15 @@
+name: GitLab for Education
+provider: GitLab
+category: devops
+kind: program
+status: open
+what: GitLab Ultimate with unlimited seats and 50,000 compute minutes a month
+duration: 1 year, renewed each year
+who: [teachers, researchers]
+conditions: A school applies through full-time faculty or staff; licenses are not given to students directly. Accredited, not-for-profit schools that grant degrees, diplomas or certificates. Teaching and non-commercial research only.
+limits: Schools enrolling students under 13 cannot use GitLab.com but can get self-managed licenses.
+card: unknown
+official_countries: all
+excluded_countries: [BY, CN, CU, IR, KP, RU, SY]
+source: https://about.gitlab.com/solutions/education/join/
+last_checked: 2026-12-26

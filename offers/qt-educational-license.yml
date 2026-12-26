@@ -1,0 +1,15 @@
+name: Qt Educational License
+provider: Qt Group
+category: tools
+kind: program
+status: open
+what: Qt Device Creation Professional for developers or Qt Design Studio Enterprise for designers
+duration: 12 months, renewable on request
+who: [students, teachers]
+conditions: "Students and teachers with an email address from a higher education institution. Learning only: no commercial use, and apps you build may be shared only for learning. No technical support."
+how: Fill in the form and confirm the link sent to your school email. If the address is not recognized, a second form asks Qt to add your institution.
+after: Renew through the same form. A project that turns commercial needs a paid Qt license or the open-source Community Edition.
+card: unknown
+official_countries: unknown
+source: https://www.qt.io/development/qt-educational-license
+last_checked: 2026-12-26

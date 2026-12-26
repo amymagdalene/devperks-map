@@ -1,0 +1,14 @@
+name: "Tinybird Free"
+provider: "Tinybird"
+category: database
+kind: free-plan
+status: open
+what: "Hosted real-time analytics backend: 0.25 vCPU, 1,000 requests a day and 10 GB storage"
+duration: "No end date"
+who: [everyone]
+conditions: "Runs on shared infrastructure with community support."
+limits: "0.25 vCPUs, 1 thread per request, 1,000 requests a day, 10 GB storage. Files up to 10 GB uncompressed, or 1 GB as Parquet."
+card: no
+official_countries: unknown
+source: https://www.tinybird.co/pricing
+last_checked: 2026-12-26

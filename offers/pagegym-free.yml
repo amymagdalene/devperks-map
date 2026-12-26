@@ -1,0 +1,14 @@
+name: PageGym
+provider: PageGym
+category: testing
+kind: free-plan
+status: open
+what: "Page speed and loading behaviour analysis: 20 tests a day and 20 experiments a week with a free account"
+duration: No end date
+who: [everyone]
+conditions: The service is free; limits exist because each test uses dedicated resources. Higher quotas can be requested by email.
+limits: 20 tests a day, 20 experiments a week, 30 days data retention, 15 GB ingested data.
+card: unknown
+official_countries: unknown
+source: https://pagegym.com/limits
+last_checked: 2026-12-26

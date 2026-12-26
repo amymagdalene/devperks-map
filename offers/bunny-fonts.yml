@@ -1,0 +1,14 @@
+name: Bunny Fonts
+provider: bunny.net
+category: design
+kind: free-plan
+status: open
+what: Free web font hosting with a Google Fonts compatible API, no tracking and no account
+duration: No end date
+who: [everyone]
+conditions: No account needed. Run by an EU company with a no-logging policy; meant as a drop-in replacement for Google Fonts.
+how: Replace the Google Fonts address in your CSS link with the Bunny Fonts one.
+card: no
+official_countries: unknown
+source: https://bunny.net/fonts/
+last_checked: 2026-12-26

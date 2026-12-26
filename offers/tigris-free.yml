@@ -1,0 +1,15 @@
+name: Tigris free tier
+provider: Tigris Data
+category: backend
+kind: free-plan
+status: open
+what: 5 GB of S3-compatible object storage a month, with free egress
+duration: No end date
+who: [everyone]
+conditions: Applies to every account each month, before anything is metered. Covers the Standard storage tier.
+limits: "Per month: 5 GB Standard storage, 10,000 PUT, COPY, POST and LIST requests, 100,000 GET and other requests."
+after: Usage above the allowance is billed at the listed rates.
+card: no
+official_countries: unknown
+source: https://www.tigrisdata.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Cloudflare Quick Tunnels
+provider: Cloudflare
+category: devops
+kind: free-plan
+status: open
+what: Temporary public trycloudflare.com address for a local service, with no account or domain needed
+duration: No end date
+who: [everyone]
+conditions: For testing and development only, with no uptime guarantee. Named tunnels on your own domain are available on all Cloudflare plans.
+limits: Up to 200 requests in flight per tunnel; more get a 429 error. No Server-Sent Events. The hostname changes each time a tunnel is created.
+how: Install cloudflared and start a tunnel pointing at the local port.
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/
+last_checked: 2026-12-26

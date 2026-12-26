@@ -1,0 +1,14 @@
+name: file.io free transfers
+provider: file.io
+category: tools
+kind: free-plan
+status: open
+what: File sharing links for files up to 4 GB without an account, or 20 GB with a free account
+duration: No end date
+who: [everyone]
+conditions: Run by LimeWire. The old file.io API has been retired. A transfer over 4 GB from a free account can be downloaded only once.
+limits: "No account: 4 GB per transfer, 3 days, 10 downloads a file a day. Free account: 20 GB per transfer, 7 days, 40 GB storage. 20 files a day."
+card: no
+official_countries: unknown
+source: https://www.file.io/
+last_checked: 2026-12-26

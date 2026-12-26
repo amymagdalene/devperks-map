@@ -1,0 +1,16 @@
+name: CodeRabbit for open source
+provider: CodeRabbit
+category: ai
+kind: free-plan
+status: open
+what: AI pull request reviews on unlimited public repositories, with the former Team plan features
+duration: No end date
+who: [maintainers]
+conditions: Public repositories only. Repositories with fewer than 10 stars may need each review started by hand. Private code gets a smaller Free plan and a 14-day trial.
+limits: 1 to 10 pull request reviews per developer per hour and 100 to 300 files per review. Private repositories on the Free plan get summaries, plus reviews in the VS Code extension and CLI.
+how: Sign up with GitHub or GitLab and install CodeRabbit on a public repository.
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://docs.coderabbit.ai/management/plans
+last_checked: 2026-12-26

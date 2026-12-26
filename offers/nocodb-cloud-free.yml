@@ -1,0 +1,14 @@
+name: NocoDB Cloud Free
+provider: NocoDB
+category: tools
+kind: free-plan
+status: open
+what: Hosted spreadsheet-style database with 1,000 records, 1 GB storage and 3 editor seats
+duration: No end date
+who: [everyone]
+conditions: The self-hosted Community edition is separate and free at any size.
+limits: 3 editors, 10 commenters, 1,000 records, 1 GB storage, 100 automation runs, 1,000 API calls a month, 1 extension.
+card: no
+official_countries: unknown
+source: https://nocodb.com/pricing
+last_checked: 2026-12-26

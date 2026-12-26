@@ -1,0 +1,14 @@
+name: Screenshot Scout Free
+provider: Screenshot Scout
+category: apis
+kind: free-plan
+status: open
+what: 100 website screenshots a month through a screenshot API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Described as a plan for testing and hobby use.
+limits: 100 screenshots a month, 20 requests a minute.
+card: no
+official_countries: unknown
+source: https://screenshotscout.com/
+last_checked: 2026-12-26

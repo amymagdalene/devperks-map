@@ -1,0 +1,16 @@
+name: Unity Educator plan
+provider: Unity
+category: tools
+kind: program
+status: open
+what: Unity Pro editor for one educator, an Odin Inspector and Validator license and a Synty asset bundle
+duration: 1 year
+who: [teachers]
+conditions: Teachers at accredited degree-granting institutions after secondary school anywhere, and K-12 teachers in the 30 countries Unity lists. For your own devices, not for classroom or lab computers.
+limits: "Version control with 3 seats and 5 GB. K-12 teachers only in: US, CA, AR, AU, AT, BR, CN, DK, FI, FR, DE, HK, IN, ID, IE, IT, JP, MX, NL, NZ, NO, PH, RU, SG, KR, ES, SE, CH, TR, GB. Schools elsewhere can ask for the Education Grant License."
+how: Sign up from the Unity Educator page with a Unity ID and pass the SheerID check; the license key comes by email.
+card: unknown
+official_countries: all
+excluded_countries: [CU, IR, KP, SY]
+source: https://unity.com/products/unity-educator
+last_checked: 2026-12-26

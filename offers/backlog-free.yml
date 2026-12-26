@@ -1,0 +1,14 @@
+name: Backlog Free
+provider: Nulab
+category: teamwork
+kind: free-plan
+status: open
+what: Project and issue tracking with Git and Subversion hosting and a board, for 10 users and 1 project
+duration: No end date
+who: [everyone]
+conditions: One project only. More projects and storage need a paid plan, and a paid plan cannot be moved back to the free one.
+limits: 10 users. 1 project. 100 MB of storage. 1 attachment per issue.
+card: unknown
+official_countries: unknown
+source: https://nulab.com/pricing/backlog/
+last_checked: 2026-12-26

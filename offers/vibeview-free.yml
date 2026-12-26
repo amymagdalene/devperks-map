@@ -1,0 +1,15 @@
+name: VibeView Free
+provider: VibeView
+category: testing
+kind: free-plan
+status: open
+what: "Cloud iOS, Android and TV simulators in the browser: 30 streaming minutes a month and a $1 usage credit"
+duration: No end date
+who: [everyone]
+conditions: Sessions last up to 5 minutes. The next plan is $19 a month with 1,000 minutes.
+limits: 30 streaming minutes and 30 build minutes a month, $1 usage credit, 2 devices at once, 5-minute sessions, 1 team member.
+after: Extra streaming draws on the usage credit at $0.06 a minute. When the credit is used up, sessions end after a 60-second warning.
+card: no
+official_countries: unknown
+source: https://vibeview.io/pricing
+last_checked: 2026-12-26

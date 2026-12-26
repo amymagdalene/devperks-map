@@ -1,0 +1,15 @@
+name: NumlookupAPI Free
+provider: NumlookupAPI
+category: apis
+kind: free-plan
+status: open
+what: 250 phone number lookups a month
+duration: No end date
+who: [everyone]
+conditions: For testing and personal projects. Commercial use needs a paid plan.
+limits: 250 lookups a month, 10 requests a minute, 1 API key.
+after: Requests stop until the next month.
+card: no
+official_countries: unknown
+source: https://numlookupapi.com/pricing/
+last_checked: 2026-12-26

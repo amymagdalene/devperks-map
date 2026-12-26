@@ -1,0 +1,15 @@
+name: Pharos Free
+provider: Pharos
+category: email
+kind: free-plan
+status: open
+what: Transactional email API and SMTP relay with 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed and no end date. Every feature is included.
+card: no
+official_countries: unknown
+limits: 3,000 emails a month, 100 emails a day.
+after: Sending pauses at the limit.
+source: https://pharos.email/pricing
+last_checked: 2026-12-26

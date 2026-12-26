@@ -1,0 +1,13 @@
+name: Image-Charts Free plan
+provider: Image-Charts
+category: apis
+kind: free-plan
+status: open
+what: Chart images generated from a URL, free with a small watermark
+duration: No end date
+who: [everyone]
+conditions: A small image-charts.com text watermark appears in the top right corner. Removing it needs a paid plan.
+card: unknown
+official_countries: unknown
+source: https://www.image-charts.com/pricing
+last_checked: 2026-12-26

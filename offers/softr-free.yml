@@ -1,0 +1,14 @@
+name: "Softr Free"
+provider: "Softr"
+category: tools
+kind: free-plan
+status: open
+what: "No-code builder for portals and internal tools: unlimited apps, 5,000 database records and 5 app users"
+duration: "No end date"
+who: [everyone]
+conditions: "Apps can be published on a softr.app address with a Made with Softr badge. Your own domain and badge removal need the Basic plan."
+limits: "Up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions a month, 5 AI credits a month."
+card: no
+official_countries: unknown
+source: https://www.softr.io/pricing
+last_checked: 2026-12-26

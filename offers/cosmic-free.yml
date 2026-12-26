@@ -1,0 +1,15 @@
+name: Cosmic Free
+provider: Cosmic
+category: backend
+kind: free-plan
+status: open
+what: "Hosted headless CMS: 1 bucket, 1,000 objects, 2 team members and 10,000 uncached API requests a month"
+duration: No end date
+who: [everyone]
+conditions: One bucket with up to 1,000 objects and 50 object types. Objects stop at the limit. Extra team members cost $29 each a month.
+limits: 1 bucket, 1,000 objects, 50 object types, 2 team members, 10k uncached API requests a month, 1 GB API bandwidth a month, 1 GB media storage, 300k input and 300k output AI tokens, 3 webhooks per bucket.
+after: Objects and object types stop at the allowance. Paid plans start at $99 a month.
+card: no
+official_countries: unknown
+source: https://www.cosmicjs.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Amazon SQS free tier
+provider: AWS
+category: backend
+kind: free-plan
+status: open
+what: 1 million message queue requests free every month
+duration: No end date
+who: [everyone]
+conditions: Applies to all customers every month, counted across all regions except GovCloud. An AWS account is needed.
+card: unknown
+official_countries: unknown
+limits: 1 million SQS requests a month. Unused free usage does not roll over.
+after: Requests above the free amount are billed at the standard rates.
+source: https://aws.amazon.com/sqs/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: SourceHut contributor account
+provider: SourceHut
+category: devops
+kind: free-plan
+status: open
+what: Free account for contributing to projects hosted on SourceHut; the build and chat services need payment
+duration: No end date
+who: [everyone]
+conditions: People who host their own projects are expected to pay, from $4 a month, though this is optional for most services during the public alpha. Financial aid is available on request.
+card: unknown
+official_countries: unknown
+source: https://sourcehut.org/pricing/
+last_checked: 2026-12-26

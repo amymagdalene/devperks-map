@@ -1,0 +1,14 @@
+name: Heroku free dynos
+provider: Heroku
+category: hosting
+kind: free-plan
+status: closed
+what: Free dynos, free Heroku Postgres and free Heroku Key-Value Store (Redis) plans
+duration: Ended on 28 November 2022
+who: [everyone]
+conditions: Closed. Heroku removed its free plans from 28 November 2022. Free dynos became paid Eco dynos, and the smallest data plans became paid Mini plans.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, RU, SY]
+source: https://help.heroku.com/RSBRUH58/removal-of-heroku-free-product-plans-faq
+last_checked: 2026-12-26

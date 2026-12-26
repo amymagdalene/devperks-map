@@ -1,0 +1,15 @@
+name: "Layerbase Free"
+provider: "Layerbase"
+category: database
+kind: free-plan
+status: open
+what: "Two managed databases with 5 GB storage, chosen from 9 engines, that sleep when idle"
+duration: "No end date"
+who: [everyone]
+conditions: "From a small independent company founded in 2025. One free account per person or organization. MySQL is not among the free engines; MariaDB is."
+limits: "2 databases, 5 GB storage, 20 connections, 10 GB of bandwidth per 24 hours. Databases sleep after 15 idle minutes and wake on connect. No scheduled backups."
+after: "A free database left idle for a long time is archived; later its live resources are removed and only the last backup is kept."
+card: no
+official_countries: unknown
+source: https://layerbase.com/pricing
+last_checked: 2026-12-26

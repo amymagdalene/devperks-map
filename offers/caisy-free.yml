@@ -1,0 +1,14 @@
+name: caisy Free
+provider: caisy
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 3 users, 5,000 entries, 1 million API calls and 100 GB of traffic
+duration: No end date
+who: [everyone]
+conditions: An organization on the free plan can have 3 members over 3 projects in total.
+limits: 3 members over 3 projects, 2 locales, 5,000 entries, 30 blueprints, 1 million API calls, 100 GB traffic, no overages. Uncached content API requests are limited to 5 a second.
+card: no
+official_countries: unknown
+source: https://caisy.io/pricing
+last_checked: 2026-12-26

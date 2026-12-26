@@ -1,0 +1,17 @@
+name: Fanar API
+provider: Qatar Computing Research Institute
+category: ai-api
+kind: program
+status: open
+what: Free API access to Qatar's Fanar Arabic models for chat, speech, translation and images, by request
+duration: No end date
+who: [everyone]
+conditions: You fill in an access request form and wait for a key. The Fanar site says the platform is free to use; it does not say who is accepted.
+limits: Default limits are set per model, for example 50 requests a minute for the main Fanar chat model and 20 deep research requests a day. Higher limits can be requested.
+how: Send the request form at api.fanar.qa/request.
+after: Calls over the limit return an error until the window resets.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://fanar.qa/en
+last_checked: 2026-12-26

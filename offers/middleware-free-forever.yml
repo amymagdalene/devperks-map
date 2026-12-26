@@ -1,0 +1,14 @@
+name: Middleware Free Forever
+provider: Middleware
+category: monitoring
+kind: free-plan
+status: open
+what: Observability for logs, metrics and traces with up to 100 GB of data a month
+duration: No end date
+who: [everyone]
+conditions: All features with monthly limits and community support. Data is kept for 14 days.
+limits: Up to 100 GB of data, 1k RUM sessions, 20k synthetic checks, 10 browser test runs, 2 million OpsAI tokens, unlimited users, 14-day retention.
+card: unknown
+official_countries: unknown
+source: https://middleware.io/pricing/
+last_checked: "2026-12-26"

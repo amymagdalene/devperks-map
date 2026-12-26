@@ -1,0 +1,14 @@
+name: SendStreak free sending
+provider: SendStreak
+category: email
+kind: free-plan
+status: open
+what: Email templates and automations on top of your own SMTP server, 100 emails a day
+duration: No end date
+who: [everyone]
+conditions: You connect your own sending backend, such as Amazon SES or an SMTP server, which bills you separately. The free 100 emails a day remain after you upgrade.
+card: unknown
+official_countries: unknown
+limits: 100 emails a day.
+source: https://www.sendstreak.com/pricing
+last_checked: 2026-12-26

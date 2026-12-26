@@ -1,0 +1,15 @@
+name: BootForm Free
+provider: BootForm
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 250 submissions a month and unlimited forms
+duration: No end date
+who: [everyone]
+conditions: The limit is per account, across all forms. Up to 1,000 forms under fair use. Emails show BootForm branding.
+limits: 250 submissions a month, API rate limit of 60 requests a minute.
+after: New submissions are rejected until the quota resets. Starter is $10 a month.
+card: no
+official_countries: unknown
+source: https://bootform.com/pricing
+last_checked: 2026-12-26

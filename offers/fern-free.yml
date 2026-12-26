@@ -1,0 +1,14 @@
+name: Fern Docs Free
+provider: Fern
+category: tools
+kind: free-plan
+status: open
+what: Hosted API docs and references with 10 team members, 1,000 pages and a custom domain
+duration: No end date
+who: [everyone]
+conditions: Covers guides, API references and changelogs.
+limits: 10 team members, 1,000 pages, 250 AI credits a month, 2,000 page generations a month.
+card: unknown
+official_countries: unknown
+source: https://buildwithfern.com/pricing
+last_checked: 2026-12-26

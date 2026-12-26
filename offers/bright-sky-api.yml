@@ -1,0 +1,13 @@
+name: Bright Sky weather API
+provider: Bright Sky
+category: apis
+kind: free-plan
+status: open
+what: "Free JSON API for the German weather service's open data with no API key"
+duration: No end date
+who: [everyone]
+conditions: "Free to use for all purposes. The data comes from the DWD, Germany's weather service."
+card: no
+official_countries: unknown
+source: https://brightsky.dev/
+last_checked: 2026-12-26

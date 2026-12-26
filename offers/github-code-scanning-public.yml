@@ -1,0 +1,15 @@
+name: GitHub code and secret scanning (public repos)
+provider: GitHub
+category: security
+kind: free-plan
+status: open
+what: CodeQL code scanning and secret scanning at no charge on public repositories
+duration: No end date
+who: [everyone]
+conditions: Public repositories on GitHub.com only. Private repositories need a paid GitHub Code Security or Secret Protection licence.
+limits: Code scanning runs as GitHub Actions workflows, which are free on public repositories.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security
+last_checked: 2026-12-26

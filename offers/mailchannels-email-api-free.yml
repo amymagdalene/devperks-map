@@ -1,0 +1,15 @@
+name: MailChannels Email API Free
+provider: MailChannels
+category: email
+kind: free-plan
+status: open
+what: HTTP email API for transactional email, up to 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: Free developer plan capped at 100 emails a day, with no overage allowed. Open and click tracking are not included.
+card: unknown
+official_countries: unknown
+limits: Up to 3,000 emails a month, 100 emails a day. Unused emails do not roll over.
+after: Delivery pauses at the daily limit and further API calls fail until 00:00 UTC. The next tier is the paid 10,000 emails a month plan.
+source: https://www.mailchannels.com/pricing/
+last_checked: 2026-12-26

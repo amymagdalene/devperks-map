@@ -1,0 +1,14 @@
+name: Data Fetcher Free
+provider: Data Fetcher
+category: tools
+kind: free-plan
+status: open
+what: 100 runs and 10,000 response records a month for pulling API data into Airtable
+duration: No end date
+who: [everyone]
+conditions: Anyone who installs it. There is no separate free trial of paid plans.
+limits: 100 runs and 10,000 response records a month, 5 saved requests, 1 user.
+card: no
+official_countries: unknown
+source: https://datafetcher.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: MATLAB Online (basic)
+provider: MathWorks
+category: tools
+kind: free-plan
+status: open
+what: 20 hours a month of MATLAB Online with 10 common products, including Simulink
+duration: No end date
+who: [everyone]
+conditions: Anyone with a MathWorks account. Unlimited hours need a paid license, such as a campus-wide license linked to your school email.
+limits: 20 hours each calendar month, 5 GB of MATLAB Drive storage, 15 minutes of continuous compute and a 15-minute idle timeout.
+after: At 20 hours you can finish the open session, then wait for the 1st of the next month. Your files stay available.
+card: unknown
+official_countries: unknown
+source: https://www.mathworks.com/products/matlab-online/matlab-online-versions.html
+last_checked: 2026-12-26

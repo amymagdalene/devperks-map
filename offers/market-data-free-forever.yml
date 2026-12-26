@@ -1,0 +1,14 @@
+name: Market Data Free Forever
+provider: Market Data
+category: apis
+kind: free-plan
+status: open
+what: 100 API credits a day for stock and options data delayed by 24 hours
+duration: No end date
+who: [everyone]
+conditions: Described as for students and small side projects. New accounts start with a 30 day trial without a card, then move to this plan. Commercial use and public display need a commercial plan.
+limits: 100 API credits a day, 100 Sheets formulas a day, 1 year of historical data, standard endpoints only.
+card: no
+official_countries: unknown
+source: https://www.marketdata.app/pricing/
+last_checked: 2026-12-26

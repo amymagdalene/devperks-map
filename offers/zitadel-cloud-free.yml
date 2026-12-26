@@ -1,0 +1,14 @@
+name: ZITADEL Cloud Free
+provider: ZITADEL
+category: security
+kind: free-plan
+status: open
+what: Hosted identity platform with 100 daily active users, unlimited stored users and organizations, and 3 identity providers
+duration: No end date
+who: [everyone]
+conditions: All security features are included. A custom domain, uptime guarantee and more daily active users need the Pro plan at $100 a month.
+limits: 100 daily active users, 3 identity providers. Data region can be EU, US, Switzerland or Australia.
+card: unknown
+official_countries: unknown
+source: https://zitadel.com/pricing
+last_checked: 2026-12-26

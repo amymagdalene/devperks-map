@@ -1,0 +1,14 @@
+name: "Integrately Free"
+provider: "Integrately"
+category: tools
+kind: free-plan
+status: open
+what: "App-to-app automation with 100 tasks a month and a 15-minute update time"
+duration: "No end date"
+who: [everyone]
+conditions: "Single-step automations only. Triggers and failed actions do not count as tasks."
+limits: "100 tasks a month, 15-minute update time, single step."
+card: unknown
+official_countries: unknown
+source: https://integrately.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: HyperDX Free
+provider: HyperDX
+category: monitoring
+kind: free-plan
+status: open
+what: Observability for logs and traces with up to 3 GB stored a month
+duration: No end date
+who: [everyone]
+conditions: One user. Includes a 14-day Starter trial at sign-up. HyperDX now belongs to ClickHouse.
+limits: 3 GB a month, 3-day retention, 1 user.
+card: no
+official_countries: unknown
+source: https://www.hyperdx.io/pricing
+last_checked: 2026-12-26

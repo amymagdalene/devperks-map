@@ -1,0 +1,13 @@
+name: CodeFactor Community
+provider: CodeFactor
+category: testing
+kind: free-plan
+status: open
+what: Automated code review for unlimited public repositories and unlimited users
+duration: No end date
+who: [everyone]
+conditions: No private repositories on the $0 plan; pricing depends on the number of private repositories.
+card: unknown
+official_countries: unknown
+source: https://www.codefactor.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Novu Free
+provider: Novu
+category: email
+kind: free-plan
+status: open
+what: Notification infrastructure with 10,000 workflow runs a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Up to 3 team members.
+card: no
+official_countries: unknown
+limits: 10,000 workflow runs a month, 3 team members, 5 workflows, 24 hours of activity feed retention.
+source: https://novu.co/pricing/
+last_checked: 2026-12-26

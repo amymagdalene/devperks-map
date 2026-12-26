@@ -1,0 +1,13 @@
+name: HPE Networking Open Learning
+provider: HPE
+category: learning
+kind: free-plan
+status: open
+what: Free self-paced HPE and Juniper networking courses, with a discounted exam voucher after an assessment
+duration: No end date
+who: [everyone]
+conditions: "Open to anyone at associate level. Specialist courses need an active associate certificate, and migration courses an Aruba or Cisco one. The live exam is paid: 70% on the voucher test cuts it by 75% to $50, to be used within 30 days."
+card: unknown
+official_countries: unknown
+source: https://networking-training.hpe.com/content/user_activity_info.aspx?id=11478
+last_checked: 2026-12-26

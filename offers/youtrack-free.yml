@@ -1,0 +1,15 @@
+name: YouTrack free for 10 users
+provider: JetBrains
+category: teamwork
+kind: free-plan
+status: open
+what: Issue tracker and project management for teams of up to 10 users and 3 helpdesk agents, hosted or on your server
+duration: No end date
+who: [everyone]
+conditions: Every new YouTrack Cloud instance starts on this licence, with no time limit. Helpdesk reporters are unlimited.
+limits: 10 users. 3 helpdesk agents.
+after: More than 10 users or 3 agents needs a paid subscription. If a larger paid instance moves back to free, the extra users are banned.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/help/youtrack/cloud/switching-subscription-plans.html
+last_checked: 2026-12-26

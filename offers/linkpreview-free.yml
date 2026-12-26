@@ -1,0 +1,14 @@
+name: LinkPreview Free Plan
+provider: LinkPreview
+category: apis
+kind: free-plan
+status: open
+what: Link preview API (title, description, image of a URL) at up to 60 requests an hour
+duration: No end date
+who: [everyone]
+conditions: Personal use only; commercial use needs a higher paid plan.
+limits: 60 requests an hour.
+card: unknown
+official_countries: unknown
+source: https://www.linkpreview.net/
+last_checked: 2026-12-26

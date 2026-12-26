@@ -1,0 +1,15 @@
+name: Uptrace Cloud free tier
+provider: Uptrace
+category: monitoring
+kind: free-plan
+status: open
+what: OpenTelemetry tracing, logs and metrics with 50 GB and 5,000 timeseries a month
+duration: No end date
+who: [everyone]
+conditions: Usage above the free amount is billed from $0.075 per GB. The Community Edition can be self-hosted without limits.
+limits: 50 GB of spans and logs and 5,000 timeseries a month, kept 4 weeks. Unlimited users, services and hosts.
+after: More usage is billed, up to the monthly budget you set. At the budget, ingestion and alerts pause.
+card: no
+official_countries: unknown
+source: https://uptrace.dev/pricing
+last_checked: 2026-12-26

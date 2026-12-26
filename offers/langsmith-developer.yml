@@ -1,0 +1,16 @@
+name: LangSmith Developer plan
+provider: LangChain
+category: ai-api
+kind: free-plan
+status: open
+what: 1 free seat with 5,000 base traces a month for tracing and evaluating LLM apps
+duration: No end date
+who: [everyone]
+conditions: For personal projects. LangChain says it does not train models on your data.
+limits: 1 seat. 5,000 base traces a month. 8 LSU of sandbox use a month, limited to 10 sandboxes. Community support.
+after: Tracing stops at 5,000 traces a month until you add a card; after that, extra traces are billed per use.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.langchain.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Firebase Spark plan
+provider: Google
+category: backend
+kind: free-plan
+status: open
+what: Firestore, Auth, Hosting and Realtime Database at no cost within daily and monthly quotas
+duration: No end date
+who: [everyone]
+conditions: No payment method needed. Cloud Functions and paid Google Cloud products need the pay-as-you-go Blaze plan.
+card: no
+official_countries: unknown
+limits: "Firestore: 1 GiB stored, 50,000 reads and 20,000 writes a day. Auth: 50,000 monthly users. Hosting: 10 GB stored, 360 MB a day transfer. Realtime Database: 1 GB stored, 100 simultaneous connections."
+after: A product that goes over its quota is shut off for the rest of the month, until the next cycle or an upgrade to Blaze.
+source: https://firebase.google.com/pricing
+last_checked: 2026-12-26

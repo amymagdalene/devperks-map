@@ -1,0 +1,15 @@
+name: Amazon SNS free tier
+provider: AWS
+category: email
+kind: free-plan
+status: open
+what: 1 million publish requests and 1 million mobile push notifications free every month
+duration: No end date
+who: [everyone]
+conditions: Free usage is counted each month across all regions and does not build up. An AWS account is needed. SMS is not part of these amounts.
+card: unknown
+official_countries: unknown
+limits: "Per month: 1 million requests, 1 million mobile push notifications, 100,000 HTTP/S notifications, 1,000 email notifications."
+after: Usage above the free amounts is billed at the standard rates.
+source: https://aws.amazon.com/sns/pricing/
+last_checked: 2026-12-26

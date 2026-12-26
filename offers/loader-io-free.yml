@@ -1,0 +1,14 @@
+name: Loader.io Free
+provider: Loader.io (SendGrid Labs)
+category: testing
+kind: free-plan
+status: open
+what: "Load testing for one target host: up to 10,000 clients per test, 1-minute tests, 2 URLs per test"
+duration: No end date
+who: [everyone]
+conditions: Free users see only aggregated statistics for all URLs. Pro at $99.95 a month lifts the limits.
+limits: 10,000 clients per test, 1 target host, 1-minute tests, 2 URLs per test.
+card: unknown
+official_countries: unknown
+source: https://loader.io/pricing
+last_checked: 2026-12-26

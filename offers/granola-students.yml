@@ -1,0 +1,15 @@
+name: Granola for Students
+provider: Granola
+category: ai
+kind: program
+status: open
+what: 12 months of the Granola Business plan for AI meeting and lecture notes
+duration: 12 months
+who: [students]
+conditions: Students currently enrolled at accredited universities in the US, UK and Canada. You upload a student ID to prove enrolment. Granola calls it a limited offer but gives no end date.
+how: Apply on the students page and upload your student ID.
+trains_on_data: yes
+card: unknown
+official_countries: [US, GB, CA]
+source: https://www.granola.ai/students
+last_checked: 2026-12-26

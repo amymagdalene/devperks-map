@@ -1,0 +1,14 @@
+name: StatusCake Free
+provider: StatusCake
+category: monitoring
+kind: free-plan
+status: open
+what: 10 uptime monitors checked every 5 minutes, plus 1 page speed, 1 domain and 1 SSL monitor
+duration: No end date
+who: [everyone]
+conditions: Paid plans have a separate 7-day trial.
+limits: Uptime tests every 5 minutes. Page speed and SSL tests every 24 hours. Domain tests every 7 days.
+card: unknown
+official_countries: unknown
+source: https://www.statuscake.com/pricing/
+last_checked: 2026-12-26

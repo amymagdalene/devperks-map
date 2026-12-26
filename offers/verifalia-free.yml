@@ -1,0 +1,14 @@
+name: Verifalia Free
+provider: Verifalia
+category: apis
+kind: free-plan
+status: open
+what: 25 email address verifications a day
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Meant for testing.
+limits: 25 free credits a day; unused ones expire at the end of the day.
+card: unknown
+official_countries: unknown
+source: https://verifalia.com/pricing
+last_checked: 2026-12-26

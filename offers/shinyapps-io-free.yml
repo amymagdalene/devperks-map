@@ -1,0 +1,14 @@
+name: shinyapps.io free account
+provider: Posit
+category: hosting
+kind: free-plan
+status: open
+what: Hosting for up to 5 Shiny applications with 25 active hours a month
+duration: No end date
+who: [everyone]
+conditions: Posit now recommends its newer Connect Cloud platform for new projects. Community support only.
+limits: 5 applications, 25 active hours a month.
+card: unknown
+official_countries: unknown
+source: https://www.shinyapps.io/
+last_checked: 2026-12-26

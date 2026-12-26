@@ -1,0 +1,14 @@
+name: anon.li Free
+provider: anon.li
+category: email
+kind: free-plan
+status: open
+what: Email alias service with 10 aliases and PGP encryption
+duration: No end date
+who: [everyone]
+conditions: "No trial period: the free plan is meant to be usable with no end date. More aliases and recipients are paid."
+card: unknown
+official_countries: unknown
+limits: 10 email aliases, 1 custom alias, 1 email recipient.
+source: https://anon.li/pricing
+last_checked: 2026-12-26

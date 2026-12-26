@@ -1,0 +1,16 @@
+name: CircleCI for Startups
+provider: CircleCI
+category: devops
+kind: credit
+status: open
+what: Up to $20,000 in compute credits and free Starter Support for up to 24 months
+duration: Up to 24 months, depending on startup stage
+who: [startups]
+conditions: New to CircleCI or on the Free plan, pre-seed through Series A, founded within the last 5 years, and part of a recognized accelerator or VC or with proof of at least $500K raised.
+limits: The credit amount and the length depend on your stage and location. Starter Support is normally $249 a month.
+how: Use Apply today on the startup program page.
+after: When credits run out or the period ends, you move to a paid plan at standard prices; configuration and build history carry over.
+card: unknown
+official_countries: unknown
+source: https://circleci.com/startup-program/
+last_checked: 2026-12-26

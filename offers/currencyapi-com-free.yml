@@ -1,0 +1,15 @@
+name: currencyapi Free
+provider: currencyapi.com
+category: apis
+kind: free-plan
+status: open
+what: Currency rate API with 300 requests a month, including historical rates
+duration: No end date
+who: [everyone]
+conditions: For testing and private use only; commercial use needs a paid plan.
+limits: 300 requests a month, 10 requests a minute, 1 API key, daily rate updates.
+after: Paid plans start at $12.99 a month for 15,000 requests and commercial use.
+card: no
+official_countries: unknown
+source: https://currencyapi.com/pricing/
+last_checked: 2026-12-26

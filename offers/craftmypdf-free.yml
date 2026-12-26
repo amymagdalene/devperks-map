@@ -1,0 +1,14 @@
+name: CraftMyPDF Free
+provider: CraftMyPDF
+category: apis
+kind: free-plan
+status: open
+what: 50 PDFs or images a month generated from up to 3 templates
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. The plan is meant for trying the editor, the API and the integrations.
+limits: 50 PDFs or images a month, 3 templates. The quota resets at the start of each month.
+card: no
+official_countries: unknown
+source: https://craftmypdf.com/pricing/
+last_checked: 2026-12-26

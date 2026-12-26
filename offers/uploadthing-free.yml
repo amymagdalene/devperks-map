@@ -1,0 +1,14 @@
+name: UploadThing Free
+provider: UploadThing
+category: backend
+kind: free-plan
+status: open
+what: File uploads for web apps with 2 GB of storage
+duration: No end date
+who: [everyone]
+conditions: The 2 GB is shared between all your apps.
+card: unknown
+official_countries: unknown
+limits: 2 GB storage shared between all apps.
+source: https://uploadthing.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: WorkOS AuthKit free tier
+provider: WorkOS
+category: security
+kind: free-plan
+status: open
+what: User management and login, free for the first 1 million monthly active users
+duration: No end date
+who: [everyone]
+conditions: No card to start; you must add one before moving to production. Enterprise SSO and directory sync are paid per connection.
+card: no
+official_countries: unknown
+limits: 1 million monthly active users. Single sign-on and directory sync connections cost extra.
+after: Above 1 million monthly active users, each further million is billed.
+source: https://workos.com/pricing
+last_checked: 2026-12-26

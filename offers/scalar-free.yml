@@ -1,0 +1,14 @@
+name: Scalar Free
+provider: Scalar
+category: tools
+kind: free-plan
+status: open
+what: Hosted API reference docs for up to 3 APIs and 1 generated SDK, with 1 editor seat
+duration: No end date
+who: [everyone]
+conditions: New teams start with a 7-day trial at Pro limits. After it, publishing a full Docs site needs a paid plan.
+limits: 3 APIs, 1 editor seat, 1 SDK of up to 25 endpoints, 50 Agent Scalar credits.
+card: no
+official_countries: unknown
+source: https://scalar.com/pricing
+last_checked: 2026-12-26

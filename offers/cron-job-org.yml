@@ -1,0 +1,14 @@
+name: cron-job.org
+provider: cron-job.org
+category: tools
+kind: free-plan
+status: open
+what: Hosted cron jobs that call your URLs on a schedule, as often as once a minute
+duration: No end date
+who: [everyone]
+conditions: The service is paid for by voluntary donations.
+limits: Jobs can run as often as once a minute. Execution history with response data is kept.
+card: unknown
+official_countries: unknown
+source: https://cron-job.org/en/
+last_checked: 2026-12-26

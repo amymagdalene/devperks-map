@@ -1,0 +1,13 @@
+name: Uptrends trial
+provider: Uptrends
+category: monitoring
+kind: trial
+status: open
+what: Website, API and transaction monitoring with full Enterprise access for 30 days
+duration: "30 days"
+who: [everyone]
+conditions: Paid plans apply after the trial. You can switch to any plan during the trial.
+card: no
+official_countries: unknown
+source: https://www.uptrends.com/pricing
+last_checked: "2026-12-26"

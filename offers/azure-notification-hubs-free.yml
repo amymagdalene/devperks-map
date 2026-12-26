@@ -1,0 +1,14 @@
+name: Azure Notification Hubs Free tier
+provider: Microsoft
+category: email
+kind: free-plan
+status: open
+what: Push notification service with 1 million pushes included at no base charge
+duration: No end date
+who: [everyone]
+conditions: Needs an Azure subscription. Quotas apply per namespace, and included pushes are counted per subscription.
+card: unknown
+official_countries: unknown
+limits: 1 million pushes included, 500 active devices per namespace, 100 hubs per namespace.
+source: https://azure.microsoft.com/en-us/pricing/details/notification-hubs/
+last_checked: 2026-12-26

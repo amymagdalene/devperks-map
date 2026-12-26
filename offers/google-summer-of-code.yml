@@ -1,0 +1,16 @@
+name: Google Summer of Code
+provider: Google
+category: learning
+kind: program
+status: open
+what: "Paid open source placement: a $750 to $6,600 stipend for a mentored coding project, done remotely"
+duration: 8 to 22 weeks per project
+who: [everyone]
+conditions: Age 18 or older, a student or open source beginner, allowed to work where you live, accepted at most once before, and not living in a US-embargoed country, Russia, Belarus or the DNR/LNR regions. Not a job with Google.
+limits: Small projects pay $750 to $1,650, medium $1,500 to $3,300, large $3,000 to $6,600, set by your country's purchasing power. Paid 45% midway and 55% at the end, after passing evaluations. Payment goes through Payoneer.
+how: Talk to a mentoring organization first, then submit up to two proposals on the program site. For 2027, organizations are listed on 18 February and applications run from 15 to 30 March.
+card: unknown
+official_countries: unknown
+excluded_countries: [RU, BY]
+source: https://developers.google.com/open-source/gsoc/faq
+last_checked: 2026-12-26

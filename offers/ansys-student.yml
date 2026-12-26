@@ -1,0 +1,13 @@
+name: Ansys Student software
+provider: Ansys
+category: tools
+kind: program
+status: open
+what: Ansys Student simulation bundle (Mechanical, CFD, Discovery and more) plus LS-DYNA and Electronics Desktop student versions
+duration: Not stated on the offer page; the products are renewable
+who: [students, teachers]
+conditions: Students at any level, worldwide. Downloads need your student or teacher status to be confirmed through an educational institution. Runs on 64-bit Windows only.
+card: unknown
+official_countries: all
+source: https://ansys.synopsys.com/academic/students
+last_checked: 2026-12-26

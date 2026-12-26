@@ -1,0 +1,16 @@
+name: ExchangeRate-API Free
+provider: ExchangeRate-API
+category: apis
+kind: free-plan
+status: open
+what: Currency conversion API with 1,500 requests a month, updated once a day
+duration: No end date
+who: [everyone]
+conditions: Needs an API key. A separate open endpoint works without a key but requires a link back and is rate limited.
+limits: 1,500 requests a month, rates updated once a day.
+how: Sign up for the free plan; the key works after you confirm your email.
+after: Pro is $10 a month for 30,000 requests and hourly updates.
+card: no
+official_countries: unknown
+source: https://www.exchangerate-api.com/docs/free
+last_checked: 2026-12-26

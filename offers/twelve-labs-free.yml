@@ -1,0 +1,16 @@
+name: Twelve Labs Free
+provider: Twelve Labs
+category: ai-api
+kind: free-plan
+status: open
+what: Video understanding and search APIs with 3 GB of asset storage and indexes of up to 10 hours or 100 videos
+duration: No end date
+who: [everyone]
+conditions: Shared environment. The next plan is $29 a month. Videos may be used for training unless you opt out in the account settings.
+limits: 3 GB cumulative storage; each Marengo index up to 10 hours and 100 videos; a Basic workload allowance that renews monthly.
+after: Requests stop when the monthly allowance is used and uploads stop at 3 GB. There is no overage.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.twelvelabs.io/pricing
+last_checked: 2026-12-26

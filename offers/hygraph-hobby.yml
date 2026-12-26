@@ -1,0 +1,15 @@
+name: Hygraph Hobby
+provider: Hygraph
+category: backend
+kind: free-plan
+status: open
+what: GraphQL headless CMS with 3 seats, 1,000 content entries and 500,000 API calls
+duration: No end date
+who: [everyone]
+conditions: For personal projects. No card needed.
+card: no
+official_countries: unknown
+limits: 3 seats, 2 locales, 1,000 entries, 500,000 API calls and 100 GB of asset traffic per billing period, 50 MB per asset upload.
+after: API usage is blocked past the limit until the next billing period.
+source: https://hygraph.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: DbVisualizer Free
+provider: DbVis Software
+category: tools
+kind: free-plan
+status: open
+what: Database client for Windows, macOS and Linux with connection management, SSH, SQL history and reference graphs
+duration: No end date
+who: [everyone]
+conditions: The table data viewer and editor, import and export, the query builder, explain plan, charts and the command line interface need the Pro edition.
+limits: Self-service support only.
+card: no
+official_countries: unknown
+source: https://www.dbvis.com/pricing/
+last_checked: 2026-12-26

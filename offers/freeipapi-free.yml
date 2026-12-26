@@ -1,0 +1,14 @@
+name: FreeIPAPI
+provider: FreeIPAPI
+category: apis
+kind: free-plan
+status: open
+what: IP geolocation API in JSON or XML at up to 60 requests a minute, with no account
+duration: No end date
+who: [everyone]
+conditions: Commercial and non-commercial use are both allowed. A paid subscription raises the rate limit.
+limits: 60 requests a minute.
+card: no
+official_countries: unknown
+source: https://freeipapi.com/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: WebScraping.AI Free
+provider: WebScraping.AI
+category: apis
+kind: free-plan
+status: open
+what: 2,000 web scraping API credits a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 2,000 credits a month, 2 connections at a time. A request costs 1 to 50 credits depending on the proxy and rendering used; failed requests cost nothing.
+card: no
+official_countries: unknown
+source: https://webscraping.ai/pricing
+last_checked: 2026-12-26

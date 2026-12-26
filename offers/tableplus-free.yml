@@ -1,0 +1,14 @@
+name: TablePlus free version
+provider: TablePlus
+category: tools
+kind: free-plan
+status: open
+what: Database GUI client for macOS, Windows and Linux, with 2 tabs and 2 windows open at a time
+duration: No end date
+who: [everyone]
+conditions: The limits may change without notice. A paid licence removes them.
+limits: 2 tabs, 2 windows and 2 advanced filters at a time. Filters are not available in the free Windows version.
+card: no
+official_countries: unknown
+source: https://tableplus.com/pricing
+last_checked: 2026-12-26

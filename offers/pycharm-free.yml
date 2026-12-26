@@ -1,0 +1,15 @@
+name: PyCharm without a subscription
+provider: JetBrains
+category: tools
+kind: free-plan
+status: open
+what: The core Python IDE features of the unified PyCharm, now with Jupyter support, which replaced the Community Edition
+duration: No end date
+who: [everyone]
+conditions: The advanced features need a Pro subscription.
+how: Install PyCharm. A 30-day Pro trial starts automatically; afterwards keep using the core features without paying.
+after: When the Pro trial ends, the Pro features stop and the core features stay free.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/pycharm/download/
+last_checked: 2026-12-26

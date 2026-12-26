@@ -1,0 +1,17 @@
+name: Cartesia Startups Grant
+provider: Cartesia
+category: ai-api
+kind: program
+status: open
+what: "12 months of Scale-tier voice AI: 8M text-to-speech and speech-to-text credits and $299 of voice agent credit a month"
+duration: 12 months
+who: [startups]
+conditions: Startups at any stage can apply. Students and one-off projects are considered case by case. Content may be used for training unless you ask Cartesia not to.
+limits: 8M shared model credits a month (96M a year); unused credits roll over up to twice the monthly allowance.
+how: Apply on the startups page; replies come within about a week, with a coupon code for the account.
+after: After 12 months the account moves to $299 a month to stay on Scale, unless you cancel or change plan. Use beyond the credits needs pay-as-you-go switched on.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.cartesia.ai/startups
+last_checked: 2026-12-26

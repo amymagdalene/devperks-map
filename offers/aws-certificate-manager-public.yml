@@ -1,0 +1,13 @@
+name: AWS Certificate Manager public certificates
+provider: AWS
+category: security
+kind: free-plan
+status: open
+what: Public TLS certificates issued, deployed and renewed at no additional charge
+duration: No end date
+who: [everyone]
+conditions: Free for public certificates. ACME and export API calls above a monthly allowance, Amazon N2 certificates and exported private certificates are charged.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/certificate-manager/pricing/
+last_checked: 2026-12-26

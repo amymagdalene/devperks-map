@@ -1,0 +1,15 @@
+name: Iframely Starter
+provider: Iframely
+category: apis
+kind: free-plan
+status: open
+what: 2,000 hits a month on an API for link previews and embeds
+duration: No end date
+who: [everyone]
+conditions: Pay-as-you-go plan with no monthly fee. Commercial use is allowed for one brand. A card is needed only to go past the free hits.
+limits: 2,000 hits a month.
+after: With a card on file, hits over 2,000 cost $0.40 per 100.
+card: no
+official_countries: unknown
+source: https://iframely.com/pricing
+last_checked: 2026-12-26

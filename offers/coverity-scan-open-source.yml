@@ -1,0 +1,15 @@
+name: Coverity Scan for open source
+provider: Black Duck
+category: testing
+kind: program
+status: open
+what: Static analysis of open source projects with defect results at no charge
+duration: No end date
+who: [maintainers]
+conditions: The project must meet the Open Source Initiative definition and be registered with Coverity Scan. Build frequency depends on code size.
+limits: "Under 100K lines: 28 builds a week, 4 a day. 100K to 500K: 21 a week, 3 a day. 500K to 1M: 14 a week, 2 a day. Over 1M: 7 a week, 1 a day."
+after: Build requests above the weekly maximum are rejected and can be sent again the next week.
+card: unknown
+official_countries: unknown
+source: https://scan.coverity.com/faq
+last_checked: 2026-12-26

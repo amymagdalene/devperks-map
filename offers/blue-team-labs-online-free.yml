@@ -1,0 +1,13 @@
+name: Blue Team Labs Online free tier
+provider: Security Blue Team
+category: learning
+kind: free-plan
+status: open
+what: "Defensive security practice: all downloadable security challenges such as memory dumps, phishing emails, packet captures and logs"
+duration: No end date
+who: [everyone]
+conditions: Free players get the challenges only. The browser-based lab investigations need the paid PRO tier.
+card: unknown
+official_countries: unknown
+source: https://blueteamlabs.online/
+last_checked: 2026-12-26

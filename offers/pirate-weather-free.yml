@@ -1,0 +1,14 @@
+name: Pirate Weather free plan
+provider: Pirate Weather
+category: apis
+kind: free-plan
+status: open
+what: 10,000 weather forecast API calls a month
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed on the free plan with no separate licence.
+limits: 10,000 calls a month.
+card: unknown
+official_countries: unknown
+source: https://pirateweather.net/
+last_checked: 2026-12-26

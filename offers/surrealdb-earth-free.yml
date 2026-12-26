@@ -1,0 +1,15 @@
+name: SurrealDB Earth Free
+provider: SurrealDB
+category: database
+kind: free-plan
+status: open
+what: "Serverless SurrealDB: 3 million requests, 10 GB of storage and 100 database hours a month"
+duration: No end date
+who: [everyone]
+conditions: Free tier of the serverless Earth product. No card needed.
+card: no
+official_countries: unknown
+limits: 3 million requests, 10 GB storage and 100 database active hours a month.
+after: The database pauses at a limit and your data is kept.
+source: https://surrealdb.com/pricing
+last_checked: 2026-12-26

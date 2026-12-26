@@ -1,0 +1,15 @@
+name: Browserless Free
+provider: Browserless
+category: apis
+kind: free-plan
+status: open
+what: Hosted headless browsers with 1,000 units a month, about 8 hours of browser time
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 1,000 units a month (8 hours of browser time), 2 browsers at the same time, 2 minutes per session.
+after: Requests pause until the next month.
+card: no
+official_countries: unknown
+source: https://www.browserless.io/pricing
+last_checked: 2026-12-26

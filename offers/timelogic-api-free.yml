@@ -1,0 +1,14 @@
+name: TimeLogic API Free plan
+provider: TimeLogic
+category: apis
+kind: free-plan
+status: open
+what: 10,000 world time and timezone API requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed, only a verified email. Meant for prototypes, side projects and evaluation.
+limits: 10,000 requests a month.
+card: no
+official_countries: unknown
+source: https://timelogicapi.com/
+last_checked: 2026-12-26

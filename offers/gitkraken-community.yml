@@ -1,0 +1,14 @@
+name: GitKraken Community
+provider: GitKraken
+category: devops
+kind: free-plan
+status: open
+what: GitKraken Desktop, CLI and GitLens for local repositories and public remotes
+duration: No end date
+who: [everyone]
+conditions: Private remote repositories need a paid plan. Aimed at open-source work.
+limits: Local repos and public remotes only. Cloud integrations with GitHub, GitLab and Bitbucket are not limited in number.
+card: unknown
+official_countries: unknown
+source: https://www.gitkraken.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Bardeen Free
+provider: Bardeen
+category: tools
+kind: free-plan
+status: open
+what: 100 Bardeen automation credits each billing period
+duration: No end date
+who: [everyone]
+conditions: Each row an action creates costs 1 credit and an enrichment row costs 3. Importing data, utilities and CSV download cost nothing.
+limits: 100 credits a period. Unused credits expire at the end of the period.
+card: unknown
+official_countries: unknown
+source: https://www.bardeen.ai/pricing
+last_checked: 2026-12-26

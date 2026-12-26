@@ -1,0 +1,14 @@
+name: Trunk Free
+provider: Trunk
+category: devops
+kind: free-plan
+status: open
+what: Merge queue and flaky test detection for teams of up to 5 committers, with 1M test spans per committer a month
+duration: No end date
+who: [everyone]
+conditions: "Limits are soft: nothing stops working, a banner asks you to upgrade. Dynamic CI runs in learning mode only."
+limits: 5 committers, 1M test spans per committer a month (up to 5M), measured over a rolling 30 days.
+card: no
+official_countries: unknown
+source: https://trunk.io/pricing
+last_checked: 2026-12-26

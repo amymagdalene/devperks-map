@@ -1,0 +1,15 @@
+name: Sirv Free plan
+provider: Sirv
+category: backend
+kind: free-plan
+status: open
+what: Image CDN with 0.5 GB of storage, on-the-fly resizing, 360 spins and zoom
+duration: No end date
+who: [everyone]
+conditions: Spins and zooms carry Sirv branding. Sirv may close an account, and delete its data, after 6 months of inactivity.
+limits: 0.5 GB storage, 2 GB bandwidth a month, 5,000 new image processing requests a month, 3 users.
+after: "Storage limits are soft: you get double the allowance for 30 days to sort it out."
+card: no
+official_countries: unknown
+source: https://sirv.com/pricing/
+last_checked: 2026-12-26

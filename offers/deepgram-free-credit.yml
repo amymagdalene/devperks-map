@@ -1,0 +1,16 @@
+name: Deepgram free credit
+provider: Deepgram
+category: ai-api
+kind: credit
+status: open
+what: "$200 in credit for speech to text, text to speech and voice agent APIs"
+duration: No expiry
+who: [everyone]
+conditions: Given on the Pay as you go plan with no minimum. Audio may be used in the Model Improvement Program unless each request sets mip_opt_out=true.
+limits: About 43,000 minutes of Nova-3 transcription. Up to 150 concurrent streaming speech-to-text connections on Pay as you go; extra requests are queued or rejected.
+after: After the credit you pay per use.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://deepgram.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: OCR.space Free OCR API
+provider: OCR.space
+category: ai-api
+kind: free-plan
+status: open
+what: 25,000 OCR requests a month on images and PDFs, files up to 1 MB
+duration: No end date
+who: [everyone]
+conditions: Register for a free API key. Searchable PDFs made on the free plan carry a watermark.
+limits: 25,000 requests a month with engines 1 and 2 plus 1,000 with engine 3. 500 requests a day per IP address, 1 MB per file, 3 pages per PDF.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://ocr.space/ocrapi
+last_checked: 2026-12-26

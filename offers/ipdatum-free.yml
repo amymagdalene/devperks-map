@@ -1,0 +1,14 @@
+name: IPDatum Free Developer Tier
+provider: IPDatum
+category: apis
+kind: free-plan
+status: open
+what: "IP geolocation and VPN/proxy detection API: 2,000 requests a day with a free key, 250 without"
+duration: No end date
+who: [everyone]
+conditions: Works without signing up; a free key raises the daily limit.
+limits: 250 requests a day without a key, 2,000 a day with a free key.
+card: no
+official_countries: unknown
+source: https://www.ipdatum.com/
+last_checked: 2026-12-26

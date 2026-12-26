@@ -1,0 +1,17 @@
+name: "Dify for Education"
+provider: "Dify"
+category: ai
+kind: program
+status: open
+what: "One year of the Dify Professional plan ($590 a year) at no charge for one workspace, for students and school staff"
+duration: "1 year; verify again each year for another"
+who: [students, teachers]
+conditions: "Age 18 or older, currently enrolled or employed at an educational institution, with a Dify account on a school-issued email. Personal and alumni-only addresses do not qualify. Only the Yearly Professional plan is covered."
+limits: "Professional quotas: no monthly app run limit, 3 team members, 50 apps, 500 knowledge documents, 5 GB vector storage, 20,000 trigger events a month. AI credits and support stay at the Sandbox level: 200 credits in total, no monthly reset."
+how: "In Settings > Billing choose Get Education Verified, then press Use education discount and check out on the Yearly Professional plan."
+after: "The subscription does not renew by itself and nothing is charged. The workspace returns to the free Sandbox plan unless you verify again."
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management
+last_checked: 2026-12-26

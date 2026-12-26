@@ -1,0 +1,13 @@
+name: Shuttle Community tier
+provider: Shuttle
+category: hosting
+kind: free-plan
+status: closed
+what: Free hosting for Rust backends
+duration: Ended in early 2026
+who: [everyone]
+conditions: "Closed. Shuttle is ceasing operations: Community tier users had until the beginning of 2026 to move their data, and Pro projects were set to stop on 16 January 2026."
+card: unknown
+official_countries: unknown
+source: https://docs.shuttle.dev/docs/shuttle-shutdown
+last_checked: 2026-12-26

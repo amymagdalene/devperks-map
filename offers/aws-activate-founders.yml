@@ -1,0 +1,16 @@
+name: AWS Activate Founders
+provider: AWS
+category: cloud
+kind: credit
+status: open
+what: $1,000 in credit to start, up to $5,000 for selected companies
+duration: Usually 1 to 2 years, depending on the package
+who: [startups]
+conditions: Self-funded startups, before Series B, founded in the last 10 years. The AWS account must be on the Paid plan, which needs a payment method. Not for government bodies.
+limits: The first award is $1,000; only selected companies get up to $5,000. Credits cover eligible services only and cannot pay past bills or upfront fees for Reserved Instances and Savings Plans.
+how: Upgrade the AWS account to the Paid plan, then apply for Activate Founders on the AWS Startups site. A decision usually takes 7 to 10 business days.
+after: When the credit is spent or expires, AWS use is charged at standard rates.
+card: yes
+official_countries: unknown
+source: https://aws.amazon.com/startups/credits
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Codename One Free"
+provider: "Codename One"
+category: devops
+kind: free-plan
+status: open
+what: "Cloud builds of native mobile apps from Java or Kotlin: 100 build credits a month"
+duration: "No end date"
+who: [everyone]
+conditions: "The framework is open source and free for commercial use; the limits apply only to the cloud build service."
+limits: "100 cloud build credits a month; a build costs 1 credit and an iOS build 8. 4 MB user JAR size limit."
+card: unknown
+official_countries: unknown
+source: https://www.codenameone.com/pricing/
+last_checked: 2026-12-26

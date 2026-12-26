@@ -1,0 +1,13 @@
+name: SendGrid Free plan
+provider: Twilio
+category: email
+kind: free-plan
+status: closed
+what: The ongoing free email plan, replaced by a 60-day trial for new accounts
+duration: Ended for new accounts on 25 March 2025
+who: [everyone]
+conditions: New accounts since 25 March 2025 get a 60-day trial instead. Existing free plans were retired from 27 May 2025, with 60 more days before sending stopped.
+card: unknown
+official_countries: unknown
+source: https://support.sendgrid.com/hc/en-us/articles/35270136965403-Overview-of-60-Day-Free-Trial-Plans-for-New-SendGrid-Accounts
+last_checked: 2026-12-26

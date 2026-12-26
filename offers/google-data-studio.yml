@@ -1,0 +1,13 @@
+name: Google Data Studio (was Looker Studio)
+provider: Google
+category: tools
+kind: free-plan
+status: open
+what: Dashboards and reports over more than 1,400 data sources, at no charge for creators and viewers
+duration: No end date
+who: [everyone]
+conditions: You must be 18 or older. Support, team content management and customer-managed encryption keys are only in Data Studio Pro, at $9 a user a project a month.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/data-studio
+last_checked: 2026-12-26

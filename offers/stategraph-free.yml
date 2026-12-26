@@ -1,0 +1,14 @@
+name: Stategraph Free plan
+provider: Stategraph
+category: devops
+kind: free-plan
+status: open
+what: Terraform automation for 3 users with 50 plans or applies a month
+duration: No end date
+who: [everyone]
+conditions: New accounts first get 30 days of Pro without limits. The next paid tier is $1,000 a month billed yearly. A free open-source edition can be self-hosted.
+limits: 3 users, 50 plans or applies a month, 1 concurrent worker, 30-day audit retention.
+card: no
+official_countries: unknown
+source: https://stategraph.com/pricing
+last_checked: 2026-12-26

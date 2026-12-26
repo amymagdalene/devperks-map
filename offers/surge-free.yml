@@ -1,0 +1,15 @@
+name: Surge Free
+provider: Surge
+category: hosting
+kind: free-plan
+status: open
+what: Static site publishing from the command line with unlimited projects and free custom domains with certificates
+duration: No end date
+who: [everyone]
+conditions: New accounts publish at half the rate until the email address is verified.
+limits: "Project size 450 MB and 10,100 files. Publishes: 30 per 15 minutes and 200 a day per domain; 60 per 15 minutes and 500 a day per account. Last 100 revisions kept for rollback."
+after: A publish over the rate limit is refused with a wait time; live projects keep serving.
+card: unknown
+official_countries: unknown
+source: https://surge.sh/pricing
+last_checked: 2026-12-26

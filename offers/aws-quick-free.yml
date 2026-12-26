@@ -1,0 +1,17 @@
+name: AWS Quick Free
+provider: AWS
+category: ai
+kind: free-plan
+status: open
+what: The Quick work assistant for chat, research, documents and automations
+duration: No end date
+who: [everyone]
+conditions: Sign up with email or a Google, Apple, Amazon or GitHub account. No AWS account needed. For one person only.
+limits: 1 user and 1 GB of index storage. AI use is metered in agent hours, and the pricing page does not give the Free plan's number.
+how: Sign up on the AWS Quick page. New accounts start with a 30-day trial of the Plus plan.
+after: After the Plus trial you can stay on Free. For more agent hours you upgrade or turn on paid overage.
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://aws.amazon.com/quick/pricing/
+last_checked: 2026-12-26

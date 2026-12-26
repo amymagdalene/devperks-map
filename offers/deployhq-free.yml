@@ -1,0 +1,14 @@
+name: DeployHQ Free plan
+provider: DeployHQ
+category: devops
+kind: free-plan
+status: open
+what: "Deployment automation for 1 project: 3 deployments a day, 5 servers and 30 build minutes a month"
+duration: No end date
+who: [everyone]
+conditions: Meant for personal projects, with 1 user. Paid plans start at $10 a month and have a 10-day trial.
+limits: 1 project, 5 servers, 3 deployments a day, 1 concurrent deployment, 30 build minutes a month, 1 user.
+card: no
+official_countries: unknown
+source: https://www.deployhq.com/pricing
+last_checked: 2026-12-26

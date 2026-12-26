@@ -1,0 +1,14 @@
+name: Beliq free tier
+provider: Beliq
+category: apis
+kind: free-plan
+status: open
+what: 20 e-invoice documents a month through the API
+duration: No end date
+who: [everyone]
+conditions: No card needed. Accounts are for businesses and self-employed people only, not private individuals. Has every feature of the paid plans.
+limits: "20 documents a month, 10 requests a minute."
+card: no
+official_countries: unknown
+source: https://beliq.eu/
+last_checked: 2026-12-26

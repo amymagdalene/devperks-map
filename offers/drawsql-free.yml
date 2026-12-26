@@ -1,0 +1,14 @@
+name: DrawSQL Free
+provider: DrawSQL
+category: tools
+kind: free-plan
+status: open
+what: Database diagram editor with unlimited public diagrams of up to 15 tables each
+duration: No end date
+who: [everyone]
+conditions: Diagrams on the free plan are public. Private diagrams and real-time collaboration are paid. Established open-source projects can ask for free access by email.
+limits: 15 tables per diagram, 1 user, SQL import. Export (SQL, JSON, PNG) and version history are paid.
+card: unknown
+official_countries: unknown
+source: https://drawsql.app/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Google Maps Platform free monthly usage
+provider: Google
+category: apis
+kind: free-plan
+status: open
+what: "Free calls every month for each Maps API product: 10,000 for Essentials, 5,000 for Pro and 1,000 for Enterprise"
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Cloud billing account. The free amount is counted separately for each product (SKU) and resets on the first day of each month.
+limits: "Per SKU per month: 10,000 free calls (Essentials), 5,000 (Pro), 1,000 (Enterprise). Map Tiles API Essentials SKUs get 100,000 free requests a month."
+after: With a payment method on the billing account, extra calls are charged at the pay-as-you-go price for that SKU. Without a valid one, the API stops working.
+card: unknown
+official_countries: unknown
+source: https://developers.google.com/maps/billing-and-pricing/overview
+last_checked: 2026-12-26

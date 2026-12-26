@@ -1,0 +1,15 @@
+name: openrouteservice Standard plan
+provider: HeiGIT
+category: apis
+kind: free-plan
+status: open
+what: "Free routing API key: 2,000 directions, 500 isochrone, 500 matrix and 3,000 geocoding requests a day"
+duration: No end date
+who: [everyone]
+conditions: Free for everyone, one account per person. Credit openrouteservice and OpenStreetMap; results are licensed CC BY-SA 4.0. Some endpoints have extra restrictions, such as maximum route distance.
+limits: "Daily / per minute: Directions 2,000/40, Export 100/5, Isochrones 500/20, Matrix 500/40, Snap 2,000/100, Elevation 2,000/40, Geocoding 3,000/100, Optimization 500/40, POIs 500/60."
+after: Over the limit the API returns an error. Going over it again and again can get the account blocked.
+card: unknown
+official_countries: unknown
+source: https://account.heigit.org/info/plans
+last_checked: 2026-12-26

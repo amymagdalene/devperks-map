@@ -1,0 +1,14 @@
+name: HackMD Free
+provider: HackMD
+category: teamwork
+kind: free-plan
+status: open
+what: Collaborative Markdown notes with unlimited notes, GitHub sync and up to 3 teammates
+duration: No end date
+who: [everyone]
+conditions: Team workspaces are limited to 3 teammates on the free plan.
+limits: 3 teammates. 3 invitees. 3 custom templates. Last 10 versions per note. 20 GitHub pushes and 400 API calls a month. 1 MB per uploaded image. Deleted notes are kept for 3 days.
+card: unknown
+official_countries: unknown
+source: https://hackmd.io/pricing
+last_checked: 2026-12-26

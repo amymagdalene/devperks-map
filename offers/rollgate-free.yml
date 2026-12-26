@@ -1,0 +1,14 @@
+name: Rollgate Free plan
+provider: Rollgate
+category: backend
+kind: free-plan
+status: open
+what: Feature flags with 500,000 requests a month, unlimited flags and 3 seats
+duration: No end date
+who: [everyone]
+conditions: Aimed at side projects. Run by one developer in Italy. Paid plans start at 39 euros a month billed yearly.
+limits: 500K requests a month, 3 environments, 3 projects, 3 seats.
+card: no
+official_countries: unknown
+source: https://rollgate.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: HeidiSQL
+provider: HeidiSQL
+category: tools
+kind: free-plan
+status: open
+what: Open-source database client for Windows, Linux and macOS
+duration: No end date
+who: [everyone]
+conditions: Free and open-source software.
+card: no
+official_countries: unknown
+source: https://www.heidisql.com/
+last_checked: 2026-12-26

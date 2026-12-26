@@ -1,0 +1,14 @@
+name: finlight Launchpad
+provider: finlight
+category: apis
+kind: free-plan
+status: open
+what: 5,000 API credits a month for a financial news API, with articles delayed by 12 hours
+duration: No end date
+who: [everyone]
+conditions: For individuals and small teams. Webhooks, WebSocket streams, events and sentiment analysis are not included.
+limits: 5,000 API credits a month, 12 hour delay.
+card: no
+official_countries: unknown
+source: https://finlight.me/pricing
+last_checked: 2026-12-26

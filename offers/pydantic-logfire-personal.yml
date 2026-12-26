@@ -1,0 +1,15 @@
+name: Pydantic Logfire Personal
+provider: Pydantic
+category: monitoring
+kind: free-plan
+status: open
+what: Observability for apps and AI agents with 10 million telemetry records a month
+duration: No end date
+who: [everyone]
+conditions: For solo developers. A card is only needed for built-in AI model providers.
+limits: 10M logs, spans and metrics a month, 3 projects, 30-day retention, 1 seat plus 2 read-only guests.
+after: Ingestion pauses at the limit, so nothing is billed. More records need the Team plan.
+card: no
+official_countries: unknown
+source: https://pydantic.dev/pricing
+last_checked: 2026-12-26

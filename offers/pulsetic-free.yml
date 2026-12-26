@@ -1,0 +1,14 @@
+name: Pulsetic Free
+provider: Pulsetic
+category: monitoring
+kind: free-plan
+status: open
+what: 10 uptime monitors checked every 5 minutes and 3 status pages
+duration: No end date
+who: [everyone]
+conditions: No teammates on this plan.
+limits: 10 monitors, heartbeats or domains in total. Alerts by email, plus 1 webhook per monitor. SSL, port, TCP and ICMP checks included. Uptime history kept 3 months, error logs 30 days.
+card: unknown
+official_countries: unknown
+source: https://pulsetic.com/pricing/
+last_checked: 2026-12-26

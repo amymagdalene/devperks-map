@@ -1,0 +1,16 @@
+name: Duck.ai
+provider: DuckDuckGo
+category: ai
+kind: free-plan
+status: open
+what: Private chat with models from several providers, with no account needed
+duration: No end date
+who: [everyone]
+conditions: There is a daily usage limit, and its size is not published. Chats are not stored and are not used to train models by DuckDuckGo or the model providers.
+limits: A daily limit that resets at midnight UTC. The limit can trigger early on a VPN or mobile network. Paid subscribers get higher limits.
+card: no
+trains_on_data: no
+official_countries: unknown
+excluded_countries: [AF, BY, CN, CU, IR, XK, MM, KP, RU, SY, VE, YE]
+source: https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits
+last_checked: 2026-12-26

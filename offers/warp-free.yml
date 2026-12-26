@@ -1,0 +1,15 @@
+name: Warp Free
+provider: Warp
+category: ai
+kind: free-plan
+status: open
+what: The Warp terminal and Warp Agent CLI, run on your own model API keys or SuperGrok subscription
+duration: No end date
+who: [everyone]
+conditions: Your own keys work for individuals and organizations of up to 10 employees. Model providers under contract may not train on your data, but Warp's privacy policy lets Warp use data to improve its own models.
+limits: Up to 30 cloud-stored conversations. Limited cloud agents and Warp Drive sharing. Agent CLI on macOS and Linux. Extra Warp-hosted agent use is pay as you go.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://www.warp.dev/pricing
+last_checked: 2026-12-26

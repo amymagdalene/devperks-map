@@ -1,0 +1,16 @@
+name: GitHub Copilot Free
+provider: GitHub
+category: ai
+kind: free-plan
+status: open
+what: 2,000 code completions a month plus a monthly allowance of AI credits for chat and agents
+duration: No end date
+who: [everyone]
+conditions: Individual accounts only, not for people who get Copilot from an organization. GitHub may train on Free plan inputs and outputs unless you turn that off in settings.
+limits: 2,000 inline completions a month. Limited agent use. Chat and agents draw on an AI credit allowance whose size the plans page does not give. Models are picked automatically.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://docs.github.com/en/copilot/get-started/plans
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Cribl Free
+provider: Cribl
+category: monitoring
+kind: free-plan
+status: open
+what: Telemetry pipeline for logs and metrics processing up to 1 TB a day
+duration: No end date
+who: [everyone]
+conditions: Free tier for trying Cribl or for low data volumes, with community support.
+limits: Up to 1 TB a day, 1 worker group, 10 worker processes, 100 edge nodes, 50 GB of lake storage. Unlimited pipelines and routes.
+card: unknown
+official_countries: unknown
+source: https://cribl.io/pricing/plan/
+last_checked: 2026-12-26

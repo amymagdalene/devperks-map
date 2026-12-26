@@ -1,0 +1,15 @@
+name: "Pagehaus Free"
+provider: "Pagehaus"
+category: hosting
+kind: free-plan
+status: open
+what: "Hosting for one plain HTML site uploaded over SFTP or the browser: 250 MB storage, 20 GB traffic a month"
+duration: "No end date"
+who: [everyone]
+conditions: "New service, launched in October 2026. The site lives on a pagehaus.site subdomain; your own domain needs a paid plan. Search engines are asked not to list a new free site in its first week. No programs or installers."
+limits: "1 site, 250 MB storage, files up to 25 MB, 20 GB traffic a month, 2,000 files and folders, 50 form messages a month, 7 days of version history."
+after: "Nothing is charged. New uploads are refused when storage is full; the site is paused until the next month only at three times the traffic limit."
+card: no
+official_countries: unknown
+source: https://pagehaus.app/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Google AI Pro for US students
+provider: Google
+category: ai
+kind: trial
+status: open
+what: Google AI Pro with 5 TB of storage and four times the free Gemini limits
+duration: 1 year
+who: [students]
+conditions: Age 18 or older at a US college. Google's August 2026 post offers this until 31 December, but its Google One help page lists only discounted AI Pro for US students and calls the AI Pro trial past. Check before you rely on it.
+how: Open one.google.com/ai-student with a personal Google Account, see which offer it shows, verify through SheerID and add a payment method.
+after: It renews at $19.99 a month unless you cancel first.
+card: yes
+official_countries: [US]
+ends: 2026-12-31
+source: https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/
+last_checked: 2026-12-26

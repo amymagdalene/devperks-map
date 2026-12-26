@@ -1,0 +1,14 @@
+name: ChatGPT Go free for 12 months (India)
+provider: OpenAI
+category: ai
+kind: trial
+status: closed
+what: 12 months of the ChatGPT Go plan at no cost for people in India
+duration: 12 months
+who: [everyone]
+conditions: "Ended: OpenAI's release notes say the promotion closed on 21 January 2026. It ran from 3 November 2025 for new, free-plan and existing Go users in India, once per account, and needed a credit card or UPI."
+card: yes
+official_countries: [IN]
+ends: 2026-01-21
+source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+last_checked: 2026-12-26

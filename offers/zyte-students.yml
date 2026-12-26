@@ -1,0 +1,15 @@
+name: Zyte Scrapy Cloud for students
+provider: Zyte
+category: cloud
+kind: program
+status: open
+what: 1 Scrapy Cloud unit for running web crawlers, kept for good
+duration: No end date
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+limits: Unlimited team members, projects, requests and crawl time. Data is kept for 120 days.
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: unknown
+source: https://education.github.com/pack
+last_checked: 2026-12-26

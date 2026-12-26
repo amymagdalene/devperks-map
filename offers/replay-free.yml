@@ -1,0 +1,15 @@
+name: Replay QA Free
+provider: Replay
+category: testing
+kind: free-plan
+status: open
+what: "Automated QA for web apps: it explores the app, finds bugs and traces causes, with 25 credits a month"
+duration: No end date
+who: [everyone]
+conditions: A credit covers work such as one journey found or one bug analysed. An average web app takes about 20 credits a run.
+limits: 25 credits a month.
+after: "Upgrade for more credits, or post a project publicly on social media: that project becomes free and its spent credits come back."
+card: no
+official_countries: unknown
+source: https://www.replay.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Navicat Premium Lite
+provider: Navicat (PremiumSoft)
+category: tools
+kind: free-plan
+status: open
+what: Free database client for MySQL, PostgreSQL, SQL Server, Oracle, SQLite, MariaDB, MongoDB, Redis and Snowflake
+duration: No end date
+who: [everyone]
+conditions: A reduced edition of Navicat Premium, aimed at small businesses and startups. The feature matrix lists what is left out.
+limits: At most 5 users per organisation.
+card: no
+official_countries: unknown
+source: https://www.navicat.com/en/download/navicat-premium-lite.html
+last_checked: 2026-12-26

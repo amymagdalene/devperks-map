@@ -1,0 +1,14 @@
+name: api.video sandbox
+provider: api.video
+category: backend
+kind: free-plan
+status: open
+what: Free sandbox for video hosting and live-stream APIs with unlimited test videos
+duration: No end date
+who: [everyone]
+conditions: Sandbox videos are limited to 30 seconds, carry an api.video watermark and are deleted after 24 hours. Production use is pay as you go; encoding itself is free.
+limits: 30 seconds per video, watermarked, deleted after 24 hours.
+card: no
+official_countries: unknown
+source: https://api.video/pricing/
+last_checked: 2026-12-26

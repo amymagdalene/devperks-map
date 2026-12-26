@@ -1,0 +1,15 @@
+name: "Skylight for Open Source"
+provider: "Skylight"
+category: monitoring
+kind: program
+status: open
+what: "Free Skylight performance profiling for open source Ruby and Rails apps, with a public dashboard"
+duration: "Not stated on the offer page"
+who: [maintainers]
+conditions: "The app's source must be public on GitHub, the running app must be open to anyone and mostly free to use, and the README must link to its public Skylight dashboard. Private or paywalled deployments do not qualify."
+limits: "Performance data is shown on a public dashboard that contributors can open. Skylight says the programme is still an experiment and it may change the rules or revoke access."
+how: "Apply from the Skylight for Open Source page, create a Skylight account, set up the app, then ask Skylight to switch on open source mode."
+card: unknown
+official_countries: unknown
+source: https://www.skylight.io/oss
+last_checked: 2026-12-26

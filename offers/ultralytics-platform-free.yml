@@ -1,0 +1,15 @@
+name: Ultralytics Platform Free
+provider: Ultralytics
+category: ai
+kind: free-plan
+status: open
+what: "Vision model training platform: 100 GB storage, 100 models, 3 deployments and $5 in one-time credits ($25 with a work email)"
+duration: No end date
+who: [everyone]
+conditions: The $25 needs a verified company email; Gmail and similar addresses get $5. Models stay under the AGPL 3.0 licence. Datasets you make public may be used by anyone for training.
+limits: 100 GB storage, 10 GB per upload, 100 models, 3 concurrent cloud training jobs, 3 cloud deployments, unlimited projects and datasets.
+after: Sign-up credit does not expire. After it, cloud GPU training is paid from credits you buy.
+card: no
+official_countries: unknown
+source: https://www.ultralytics.com/pricing
+last_checked: 2026-12-26

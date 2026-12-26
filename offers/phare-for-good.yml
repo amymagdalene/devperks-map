@@ -1,0 +1,15 @@
+name: "Phare for Good"
+provider: "Phare"
+category: monitoring
+kind: program
+status: open
+what: "Free Phare uptime monitoring, status pages and incident management for open source projects and nonprofits"
+duration: "Not stated on the offer page"
+who: [maintainers, nonprofits]
+conditions: "For open source projects, registered nonprofits and social-impact projects such as climate, civic tech, independent media or community support. Quotas are set to fit the project. SMS alerts are generally left out."
+limits: "30-second website and API checks; alerts by Slack, Discord, Telegram, email and webhooks; public and private status pages on custom domains; incident management; SSL certificate tracking."
+how: "Email support@phare.io with a short description and links (website, GitHub repo or charity registration). Usually reviewed within 24 hours; an existing account is upgraded directly."
+card: unknown
+official_countries: unknown
+source: https://phare.io/for-good
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Brainboard Free"
+provider: "Brainboard"
+category: devops
+kind: free-plan
+status: open
+what: "Draw cloud architecture diagrams and generate Terraform code for AWS, Azure, GCP and OCI"
+duration: "No end date"
+who: [everyone]
+conditions: "Design and code generation only; the paid plans add deployments and team features."
+limits: "Unlimited cloud architectures and Terraform code generation, public templates, public and private Terraform modules."
+card: no
+official_countries: unknown
+source: https://www.brainboard.co/pricing
+last_checked: 2026-12-26

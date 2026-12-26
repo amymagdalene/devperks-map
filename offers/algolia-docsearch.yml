@@ -1,0 +1,14 @@
+name: Algolia DocSearch
+provider: Algolia
+category: tools
+kind: program
+status: open
+what: Free hosted search with a crawler for a public documentation site or technical blog
+duration: Not stated on the offer page
+who: [everyone, maintainers]
+conditions: Public developer documentation or a technical blog that is ready for production. Sites with non-technical content are turned down. You must verify the domain within 7 days of approval.
+how: Apply from the Algolia dashboard and submit your domain. The check is automatic; a manual review takes one to two business days.
+card: unknown
+official_countries: unknown
+source: https://docsearch.algolia.com/docs/who-can-apply/
+last_checked: 2026-12-26

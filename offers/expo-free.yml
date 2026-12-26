@@ -1,0 +1,15 @@
+name: Expo Free plan
+provider: Expo
+category: hosting
+kind: free-plan
+status: open
+what: 15 Android and 15 iOS cloud builds a month, app updates for 1,000 monthly active users, and store submissions
+duration: No end date
+who: [everyone]
+conditions: Builds use a low-priority queue, with waits of 90 minutes or more at peak times.
+limits: "Per month: 15 Android and 15 iOS builds (45-minute timeout), updates for 1,000 active users, 100 GiB bandwidth, 60 workflow minutes. 20 GiB update storage, 25 projects. Hosting: 100,000 requests a month, 1 GB storage, no custom domain."
+after: Updates are limited to the included monthly active users; the free plan has no paid overage.
+card: unknown
+official_countries: unknown
+source: https://expo.dev/pricing
+last_checked: 2026-12-26

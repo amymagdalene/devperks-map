@@ -1,0 +1,17 @@
+name: Unity Student plan
+provider: Unity
+category: tools
+kind: program
+status: open
+what: Unity Pro editor, an Odin Inspector and Validator license and a Synty asset bundle
+duration: 1 year, renewable while enrolled
+who: [students]
+conditions: Age 16 or older and enrolled at an accredited school, in classes that count toward a diploma, degree or professional license. Checked by SheerID. One Unity ID per student.
+limits: Includes 3 Version Control seats with 5 GB of storage.
+how: Fill in the SheerID form from the Unity Student page; it may ask for documents.
+after: Renew after it expires or up to 60 days before.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://unity.com/products/unity-student
+last_checked: 2026-12-26

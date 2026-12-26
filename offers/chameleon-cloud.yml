@@ -1,0 +1,15 @@
+name: Chameleon Cloud Testbed
+provider: Chameleon (US NSF)
+category: cloud
+kind: program
+status: open
+what: 20,000 service units on a bare-metal and GPU research cloud for each approved project
+duration: 6 months, renewable
+who: [researchers, teachers]
+conditions: For open computer science research and education in the US and its international collaborators. No commercial use. Students cannot lead a project. Leads outside the US need a strong open publication record and a US link.
+limits: 1 SU is one hour on a base bare-metal server; storage, GPU and FPGA nodes cost 2 an hour, A100/H100 nodes 4 per GPU, GH200 nodes 8. GPU and bare-metal leases last up to 7 days, other VMs up to 6 months.
+how: A principal investigator applies for a project in the Chameleon user portal and adds members. More SUs or time can be requested there.
+card: unknown
+official_countries: unknown
+source: https://www.chameleoncloud.org/learn/frequently-asked-questions/
+last_checked: 2026-12-26

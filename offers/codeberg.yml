@@ -1,0 +1,15 @@
+name: Codeberg
+provider: Codeberg e.V.
+category: devops
+kind: free-plan
+status: open
+what: Git hosting, issues, package registry and CI for free and open-source projects, run by a non-profit
+duration: No end date
+who: [everyone]
+conditions: Public repositories are expected to carry a free or open-source licence. Private repositories are tolerated only for people who contribute to such projects, up to about 100 MB. Nothing can be bought.
+limits: No fixed quota, but ask first before using more than 750 MiB of Git storage, 1.5 GiB of packages, LFS and attachments, or large CI resources.
+how: Create an account. For Woodpecker CI, file a request in the Codeberg-e.V./requests repository.
+card: no
+official_countries: unknown
+source: https://docs.codeberg.org/getting-started/faq/
+last_checked: 2026-12-26

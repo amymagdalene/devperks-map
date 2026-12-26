@@ -1,0 +1,14 @@
+name: Webhooker Free plan
+provider: Webhooker
+category: backend
+kind: free-plan
+status: open
+what: Webhook gateway with 10,000 events a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Meant for side projects and evaluation. Hosted in the EU.
+limits: "10,000 events a month, 3 sources, 9 destinations, 14 days of event history, 120 events a minute."
+card: no
+official_countries: unknown
+source: https://webhooker.eu/
+last_checked: 2026-12-26

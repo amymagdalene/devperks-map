@@ -1,0 +1,15 @@
+name: Vapi free credits
+provider: Vapi
+category: ai-api
+kind: credit
+status: open
+what: $5 in credits to start building voice AI agents on the pay-as-you-go plan
+duration: Not stated on the offer page
+who: [everyone]
+conditions: One-time starting credit; after it you pay per minute of call time. Recordings, transcripts and logs may be kept to help train AI models.
+limits: 2 organizations, 1 Vapi phone number, 4 concurrent calls, 14 days of raw data retention.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://vapi.ai/pricing
+last_checked: 2026-12-26

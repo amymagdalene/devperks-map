@@ -1,0 +1,15 @@
+name: Firebase Hosting (Spark plan)
+provider: Google
+category: hosting
+kind: free-plan
+status: open
+what: 10 GB of hosting storage and 360 MB of data transfer a day, with custom domain and SSL
+duration: No end date
+who: [everyone]
+conditions: No payment method needed on the Spark plan. Cloud Functions and App Hosting are not part of this plan.
+limits: 10 GB storage; 360 MB a day of data transfer (about 10 GB a month); 2 GB maximum per file.
+after: At the storage limit you cannot deploy new content until you delete old releases. Over the data transfer limit, after a short grace period the sites are disabled until the next month, or until you upgrade to Blaze.
+card: no
+official_countries: unknown
+source: https://firebase.google.com/pricing
+last_checked: 2026-12-26

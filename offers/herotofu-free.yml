@@ -1,0 +1,15 @@
+name: HeroTofu Free
+provider: HeroTofu
+category: backend
+kind: free-plan
+status: open
+what: Form backend with unlimited form endpoints and 25 submissions a month
+duration: No end date
+who: [everyone]
+conditions: Every sign-up gets 14 days of the Business plan, then moves to the free plan automatically. Meant for personal projects and testing.
+limits: 25 submissions a month, unlimited endpoints, 30-day submission archive, spam protection, email notifications.
+after: Pro is $14.99 a month, or $8.33 a month billed yearly.
+card: no
+official_countries: unknown
+source: https://herotofu.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Google Colab (free of charge)
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: Hosted Jupyter notebooks with free access to computing resources, including GPUs and TPUs
+duration: No end date
+who: [everyone]
+conditions: Resources are not guaranteed, and free GPU access is heavily restricted. Google does not publish the limits because they change with demand.
+limits: A notebook runs at most 12 hours, depending on availability and your usage. Standard memory only. No SSH or remote desktop, no web UIs for content generation, no crypto mining on free runtimes.
+card: unknown
+official_countries: unknown
+source: https://research.google.com/colaboratory/faq.html
+last_checked: 2026-12-26

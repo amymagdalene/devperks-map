@@ -1,0 +1,14 @@
+name: Pulumi Cloud Free
+provider: Pulumi
+category: devops
+kind: free-plan
+status: open
+what: Infrastructure-as-code state and deployments for 1 user, with unlimited projects, stacks and environments
+duration: No end date
+who: [everyone]
+conditions: One user. New accounts can first try every feature for 14 days and then stay on Free.
+limits: "Up to 500 workflow minutes. Secrets management: up to 25 secrets and 10,000 API calls a month. No limit on managed resources. Unlimited update history. No Pulumi Agents."
+card: no
+official_countries: unknown
+source: https://www.pulumi.com/pricing/
+last_checked: 2026-12-26

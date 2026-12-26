@@ -1,0 +1,14 @@
+name: DebugMail Free
+provider: DebugMail
+category: testing
+kind: free-plan
+status: open
+what: Test mail server that traps outgoing email, free for personal use
+duration: No end date
+who: [everyone]
+conditions: Free plan is for personal use. Open-source projects can ask for the Silver plan at no charge.
+card: unknown
+official_countries: unknown
+limits: 1 project, 2 team members, unlimited test emails a day, 10 MB of mailbox storage per team, 1 forwarded email a day.
+source: https://debugmail.io/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Sheet Monkey Free
+provider: Sheet Monkey
+category: backend
+kind: free-plan
+status: open
+what: "Sends HTML form submissions to Google Sheets: 1 form and 100 submissions a month"
+duration: No end date
+who: [everyone]
+conditions: One form and one team member.
+limits: 1 form, 100 submissions a month, file uploads, email notifications, autoresponders, spam and bot protection.
+after: Pro, with unlimited forms and submissions, is $7 a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://sheetmonkey.io/pricing
+last_checked: 2026-12-26

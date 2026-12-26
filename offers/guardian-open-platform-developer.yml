@@ -1,0 +1,14 @@
+name: Guardian Open Platform developer key
+provider: The Guardian
+category: apis
+kind: free-plan
+status: open
+what: Free API key for Guardian articles with up to 500 calls a day
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, such as student work, hackathons and non-profit apps. Commercial use needs a commercial key.
+limits: Up to 500 calls a day.
+card: unknown
+official_countries: unknown
+source: https://open-platform.theguardian.com/access/
+last_checked: 2026-12-26

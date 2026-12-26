@@ -1,0 +1,14 @@
+name: BugBug Free
+provider: BugBug
+category: testing
+kind: free-plan
+status: open
+what: "No-code browser test recorder for local runs: 15 tests, 4 test suites, 1 project, 1 user"
+duration: No end date
+who: [everyone]
+conditions: Tests run only on your own computer; cloud runs and schedules are in paid plans. Aimed at freelancers and hobby projects.
+limits: 1 user, 1 project, 4 test suites, 15 tests, local runs only.
+card: unknown
+official_countries: unknown
+source: https://bugbug.io/pricing/
+last_checked: 2026-12-26

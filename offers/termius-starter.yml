@@ -1,0 +1,13 @@
+name: Termius Starter
+provider: Termius
+category: tools
+kind: free-plan
+status: open
+what: SSH and SFTP client with a local vault, port forwarding and autocomplete, allowed for commercial use
+duration: No end date
+who: [everyone]
+conditions: Uses a local vault. The personal cloud vault, sync across devices and team vaults are on the paid plans.
+card: no
+official_countries: unknown
+source: https://termius.com/pricing
+last_checked: 2026-12-26

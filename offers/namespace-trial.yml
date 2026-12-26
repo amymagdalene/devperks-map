@@ -1,0 +1,14 @@
+name: Namespace 30-day trial
+provider: Namespace Labs
+category: devops
+kind: trial
+status: open
+what: 30 days of free use of fast GitHub Actions runners, compute and dev boxes
+duration: 30 days
+who: [everyone]
+conditions: The page does not state a usage cap for the trial. Open-source projects can apply to a separate program on the same page.
+after: You are charged if you keep using a paid service after the trial, so stop before it ends.
+card: no
+official_countries: unknown
+source: https://namespace.so/pricing
+last_checked: 2026-12-26

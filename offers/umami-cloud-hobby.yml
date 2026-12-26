@@ -1,0 +1,15 @@
+name: Umami Cloud Hobby
+provider: Umami
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted web analytics for 1 website and 100,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Hobby plan of the hosted service. Umami can also be self-hosted at no charge.
+limits: "100K events a month, 1 website, 6 months of data retention. Pageviews, custom events and stored event properties all count as events."
+after: Data collection pauses until the next month or an upgrade.
+card: unknown
+official_countries: unknown
+source: https://umami.is/pricing
+last_checked: "2026-12-26"

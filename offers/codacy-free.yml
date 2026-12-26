@@ -1,0 +1,15 @@
+name: Codacy Developer and Open Source
+provider: Codacy
+category: testing
+kind: free-plan
+status: open
+what: Local code quality and security scans in the IDE and CLI, plus cloud scanning of public repositories
+duration: No end date
+who: [everyone]
+conditions: Private repositories on the cloud platform need a paid plan once the 14-day trial ends. Public repositories stay free on the Open Source plan.
+limits: "Developer plan: IDE plugins for VS Code, JetBrains and Cursor, CLI, local SAST, dependency and secret scans."
+how: Sign up with your Git provider.
+card: no
+official_countries: unknown
+source: https://www.codacy.com/pricing
+last_checked: 2026-12-26

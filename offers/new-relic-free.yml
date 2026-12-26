@@ -1,0 +1,15 @@
+name: New Relic Free
+provider: New Relic
+category: monitoring
+kind: free-plan
+status: open
+what: Observability platform with 100 GB of data ingest a month, one full platform user and unlimited basic users
+duration: No end date
+who: [everyone]
+conditions: One full platform user. Basic users can use dashboards, queries and alerts but not every feature.
+limits: 100 GB of ingest a month. Data is kept for at least 8 days by default.
+after: Over 100 GB, ingest stops and access to the platform is lost until you upgrade or the next month starts. A warning is sent at 85%.
+card: no
+official_countries: unknown
+source: https://newrelic.com/pricing
+last_checked: 2026-12-26

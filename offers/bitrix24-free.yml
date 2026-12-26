@@ -1,0 +1,14 @@
+name: Bitrix24 Free
+provider: Bitrix24
+category: teamwork
+kind: free-plan
+status: open
+what: Workspace for 1 to 2 users with basic CRM, Kanban and Gantt tasks, shared calendars, chat and video calls
+duration: No end date
+who: [everyone]
+conditions: For 1 to 2 users, with no time limit. Telephony and apps from the Bitrix24 Market need a paid plan.
+limits: 2 users. 5 GB of storage.
+card: unknown
+official_countries: unknown
+source: https://www.bitrix24.com/prices/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Docker Personal
+provider: Docker
+category: devops
+kind: free-plan
+status: open
+what: Docker Desktop, Docker Engine and Docker Hub with 1 private repository and 100 image pulls an hour
+duration: No end date
+who: [everyone]
+conditions: One user. Docker Desktop is free for personal use, education, non-commercial open source and businesses with under 250 employees and under $10 million in yearly revenue.
+limits: 1 user. 1 private Docker Hub repository, unlimited public ones. The pricing page says 100 pulls an hour; Docker's docs still say 200 per 6 hours. Docker Scout and Docker Debug included.
+after: At the pull limit, pulls pause until the hour resets.
+card: no
+official_countries: unknown
+source: https://www.docker.com/pricing/
+last_checked: 2026-12-26

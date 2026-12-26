@@ -1,0 +1,13 @@
+name: Plausible Analytics trial
+provider: Plausible
+category: monitoring
+kind: trial
+status: open
+what: Full hosted web analytics for 30 days
+duration: "30 days"
+who: [everyone]
+conditions: The hosted service is paid after the trial. Plausible is open source.
+card: no
+official_countries: unknown
+source: https://plausible.io/
+last_checked: "2026-12-26"

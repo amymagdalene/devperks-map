@@ -1,0 +1,14 @@
+name: WakaTime Free
+provider: WakaTime
+category: tools
+kind: free-plan
+status: open
+what: Automatic coding-time tracking from editor plugins, with unlimited projects and 1 week of dashboard history
+duration: No end date
+who: [everyone]
+conditions: Older history is kept out of the dashboard until you upgrade.
+limits: 1 week of dashboard history, unlimited projects, 1 programming goal, weekly reports, shareable project charts, public leaderboard.
+card: unknown
+official_countries: unknown
+source: https://wakatime.com/pricing
+last_checked: 2026-12-26

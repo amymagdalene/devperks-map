@@ -1,0 +1,13 @@
+name: IP2Location LITE Databases
+provider: IP2Location
+category: apis
+kind: free-plan
+status: open
+what: Free IP geolocation databases to download and use offline
+duration: No end date
+who: [everyone]
+conditions: Needs a free account. Personal and commercial use are allowed with attribution. LITE data is less accurate than the paid databases.
+card: no
+official_countries: unknown
+source: https://lite.ip2location.com/
+last_checked: 2026-12-26

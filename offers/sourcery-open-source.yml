@@ -1,0 +1,16 @@
+name: Sourcery Open Source
+provider: Sourcery
+category: ai
+kind: free-plan
+status: open
+what: AI code review of 10,000 changed lines a month on public repositories
+duration: No end date
+who: [maintainers]
+conditions: Public repositories on GitHub or GitLab only. Private repositories get a 14-day Team trial instead.
+limits: 10,000 reviewed lines a month, reset each calendar month. Reviews pause when the allowance runs out.
+how: Install Sourcery on a public repository on GitHub or GitLab.
+card: no
+trains_on_data: no
+official_countries: unknown
+source: https://www.sourcery.ai/pricing
+last_checked: 2026-12-26

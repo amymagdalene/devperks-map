@@ -1,0 +1,17 @@
+name: Kiro for students
+provider: AWS
+category: ai
+kind: program
+status: open
+what: 1,000 credits a month in the Kiro coding tool
+duration: 1 year
+who: [students]
+conditions: Age 18 or older at a university on Kiro's list, checked through SheerID. Your content may be used for training unless you opt out in settings.
+limits: 1,000 credits a month, no rollover and no add-on credits.
+how: Sign in with Google, GitHub or an AWS Builder ID, open the Students section in Settings, pick your university and verify.
+after: The account drops to the free plan after a year. Moving to a paid plan ends the student plan for good.
+card: no
+trains_on_data: yes
+official_countries: unknown
+source: https://kiro.dev/students/
+last_checked: 2026-12-26

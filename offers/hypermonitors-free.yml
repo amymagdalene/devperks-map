@@ -1,0 +1,15 @@
+name: Hypermonitors Free
+provider: Hypermonitors
+category: monitoring
+kind: free-plan
+status: open
+what: "5 uptime monitors checked every 5 minutes, with 1 status page"
+duration: No end date
+who: [everyone]
+conditions: For side projects and personal sites. An outage is confirmed from a second region before an alert goes out. No SMS alerts.
+limits: "5 monitors, 5-minute checks from 1 region, 5 alert channels, 1 status page, 1 month of history, 1 user."
+after: At 5 monitors you cannot add another until you remove one or upgrade.
+card: no
+official_countries: unknown
+source: https://www.hypermonitors.com/
+last_checked: "2026-12-26"

@@ -1,0 +1,14 @@
+name: CoinGecko API Demo plan
+provider: CoinGecko
+category: apis
+kind: free-plan
+status: open
+what: Crypto market data API with 10,000 call credits a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Credit to CoinGecko is required.
+limits: 10,000 call credits a month, 100 calls a minute.
+card: no
+official_countries: unknown
+source: https://www.coingecko.com/en/api/pricing
+last_checked: 2026-12-26

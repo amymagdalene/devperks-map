@@ -1,0 +1,16 @@
+name: Azure DevOps Services free tier
+provider: Microsoft
+category: devops
+kind: free-plan
+status: open
+what: Repos, Boards and Pipelines for 5 users, with 1,800 hosted CI/CD minutes a month and 2 GiB of Artifacts
+duration: No end date
+who: [everyone]
+conditions: The first 5 Basic users in an organization are free; Stakeholder users are free and unlimited. The hosted CI/CD minutes start only after you link the organization to an Azure subscription, and count for private projects.
+limits: 1 Microsoft-hosted parallel job with 1,800 minutes a month, up to 60 minutes per run. 1 self-hosted parallel job with unlimited minutes. 2 GiB of Artifacts storage per organization.
+how: Create an organization, then set up billing for it with an Azure subscription to switch on the hosted minutes.
+after: Extra Basic users cost $6 a month each. Extra parallel jobs cost $40 (Microsoft-hosted) or $15 (self-hosted) a month.
+card: no
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/
+last_checked: 2026-12-26

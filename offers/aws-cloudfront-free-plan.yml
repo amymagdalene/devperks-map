@@ -1,0 +1,15 @@
+name: "Amazon CloudFront Free plan"
+provider: "AWS"
+category: cloud
+kind: free-plan
+status: open
+what: "CDN flat-rate plan at $0 a month per distribution: 1 million requests and 100 GB data transfer, no overage charges"
+duration: "No end date"
+who: [everyone]
+conditions: "Up to 3 Free plans per AWS account. Not available to accounts that are on the AWS Free Tier. This is separate from the pay-as-you-go free tier of 1 TB and 10 million requests a month."
+limits: "Per month and distribution: 1 million requests, 100 GB data transfer. Includes DNS, DDoS protection, 5 WAF rules and 5 GB of S3 storage credit. Blocked attacks do not count."
+after: "There are no overage charges. If you stay far above the allowance, delivery may be slowed."
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/cloudfront/pricing/
+last_checked: 2026-12-26

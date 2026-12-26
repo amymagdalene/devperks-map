@@ -1,0 +1,14 @@
+name: CometChat Build
+provider: CometChat
+category: email
+kind: free-plan
+status: open
+what: Chat and messaging SDK, free for testing and integration with up to 100 users
+duration: No end date
+who: [everyone]
+conditions: No card needed. The plan is for development; production use is on the paid tiers.
+card: no
+official_countries: unknown
+limits: Up to 100 users, all features.
+source: https://www.cometchat.com/pricing
+last_checked: 2026-12-26

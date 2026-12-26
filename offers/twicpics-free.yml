@@ -1,0 +1,15 @@
+name: TwicPics Free plan
+provider: TwicPics
+category: backend
+kind: free-plan
+status: open
+what: Image and video optimization CDN with 3 GB of bandwidth a month, unlimited images
+duration: No end date
+who: [everyone]
+conditions: "Meant for hobby and small sites: 1 workspace, 1 domain and 1 user. Paid plans add bandwidth from 40 GB."
+limits: 3 GB CDN bandwidth a month, 1 workspace, 1 domain, 1 user.
+after: Delivery does not stop at once; the company contacts you about a paid plan and gives you time to adjust.
+card: no
+official_countries: unknown
+source: https://www.twicpics.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Raff free managed database"
+provider: "Raff Technologies"
+category: database
+kind: free-plan
+status: open
+what: "One free managed PostgreSQL, MySQL or Valkey database with 2 GB storage per account"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for testing and personal projects."
+limits: "1 database per account: 0.5 vCPU, 512 MB memory, 2 GB SSD, 15 direct and 200 pooled connections."
+card: unknown
+official_countries: unknown
+source: https://rafftechnologies.com/pricing
+last_checked: 2026-12-26

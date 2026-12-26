@@ -1,0 +1,14 @@
+name: Tencent EdgeOne Free plan
+provider: Tencent Cloud
+category: hosting
+kind: free-plan
+status: open
+what: A free CDN and security plan with unmetered traffic, free SSL certificates and platform DDoS protection
+duration: No end date
+who: [everyone]
+conditions: The pricing page lists the plan at $0 a month with no credit card. Site and rule counts are given only for the paid plans.
+limits: Unmetered security traffic, security requests and edge function requests; basic access control, WAF ruleset and basic CC attack protection; IPv6.
+card: no
+official_countries: unknown
+source: https://edgeone.ai/pricing
+last_checked: 2026-12-26

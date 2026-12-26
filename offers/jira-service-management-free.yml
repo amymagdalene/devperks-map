@@ -1,0 +1,15 @@
+name: Jira Service Management Free
+provider: Atlassian
+category: teamwork
+kind: free-plan
+status: open
+what: Service desk and request management for up to 3 agents with 2 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Limited to 3 agents; customers who send requests are free and unlimited. Sold as part of Atlassian's Service Collection.
+limits: 3 agents. 2 GB of storage. Community support.
+after: Going over 3 agents or 2 GB moves the site to a 14-day trial of the Standard plan, with no payment details asked for.
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/software/jira/service-management/pricing
+last_checked: 2026-12-26

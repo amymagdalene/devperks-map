@@ -1,0 +1,14 @@
+name: Cloud-IAM Freemium
+provider: Cloud-IAM
+category: security
+kind: free-plan
+status: open
+what: Managed Keycloak with 100 users and 1 realm on shared infrastructure
+duration: No end date
+who: [everyone]
+conditions: Runs on shared infrastructure with community support on Discord. No backups, uptime guarantee or planned updates on this plan. OIDC, OAuth 2.0 and SAML are included.
+limits: 100 users, 1 realm.
+card: unknown
+official_countries: unknown
+source: https://www.cloud-iam.com/pricing
+last_checked: 2026-12-26

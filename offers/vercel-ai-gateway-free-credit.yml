@@ -1,0 +1,17 @@
+name: Vercel AI Gateway free tier
+provider: Vercel
+category: ai-api
+kind: credit
+status: open
+what: $5 of AI Gateway credit every month for calling models from many providers through one API
+duration: No end date
+who: [everyone]
+conditions: A payment method must be on file. Works only with models marked as free-tier eligible. The monthly credit stops once the team buys credits and moves to the paid tier.
+limits: $5 a month at provider list prices; lower rate limits per model than the paid tier.
+how: Add a valid payment method to your Vercel team; the credit starts with the first AI Gateway request.
+after: Requests over a rate limit get error 429. For more you buy AI Gateway credits.
+trains_on_data: no
+card: yes
+official_countries: unknown
+source: https://vercel.com/docs/ai-gateway/pricing
+last_checked: 2026-12-26

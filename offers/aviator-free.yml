@@ -1,0 +1,15 @@
+name: Aviator Free plan
+provider: Aviator
+category: devops
+kind: credit
+status: open
+what: 100 free verification runs for pull requests, plus unlimited reviews from your agent session
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The 100 runs are a starting amount, not monthly. After them each run costs $1 on pay as you go.
+limits: 100 verification runs, team rules on up to 3 repositories, 7 days of decision history.
+after: More verification runs need the pay-as-you-go plan, at $1 each.
+card: unknown
+official_countries: unknown
+source: https://www.aviator.co/pricing
+last_checked: 2026-12-26

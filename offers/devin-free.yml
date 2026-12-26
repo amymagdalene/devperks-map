@@ -1,0 +1,15 @@
+name: Devin Free
+provider: Cognition
+category: ai
+kind: free-plan
+status: open
+what: Unlimited Tab completions and inline edits, plus a light quota for coding agents
+duration: No end date
+who: [everyone]
+conditions: Limited choice of models, and the size of the agent quota is not published. Cognition may train on your data by default, and only paid plans can opt out. This plan replaced Windsurf's pricing page.
+limits: Light agent quota, limited model availability. Cloud agents and full model access start at Pro, $20 a month.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://devin.ai/pricing
+last_checked: 2026-12-26

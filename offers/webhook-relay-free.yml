@@ -1,0 +1,15 @@
+name: Webhook Relay Free Starter
+provider: Webhook Relay
+category: devops
+kind: free-plan
+status: open
+what: 150 forwarded webhooks a month to public or localhost destinations, up to 2 destinations
+duration: No end date
+who: [everyone]
+conditions: For individual developers. Signing up with a work email also gives 14 days of the Business plan.
+limits: "150 webhooks a month, 1 input, 2 destinations. Outbound webhooks: 50 customers, 50,000 messages a month."
+after: Over the limit your buckets stop receiving webhooks for a time, unless you upgrade.
+card: no
+official_countries: unknown
+source: https://webhookrelay.com/pricing/
+last_checked: 2026-12-26

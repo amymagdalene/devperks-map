@@ -1,0 +1,15 @@
+name: IBM Cloud free account
+provider: IBM
+category: cloud
+kind: free-plan
+status: open
+what: 40+ products with an always-free Lite plan, plus USD 200 in credit for 30 days if you upgrade to Pay-as-you-go
+duration: No end date for Lite plans; 30 days for the credit
+who: [everyone]
+conditions: Needs a credit card; a hold of about USD 1 verifies it. Personal accounts are not supported in 27 countries, such as Nigeria, Kenya, Egypt, Vietnam and Turkey. The USD 200 credit needs a first Pay-as-you-go account.
+limits: One instance of each service with a Lite plan. Apps sleep after 10 days with no development activity. Lite service instances are deleted after 30 days with no development activity.
+after: A Lite plan that reaches its quota is suspended until the first of the next month and is never charged. On Pay-as-you-go, use above the free amounts is billed monthly.
+card: yes
+official_countries: unknown
+source: https://www.ibm.com/products/cloud/free
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Ory Network Developer plan
+provider: Ory
+category: security
+kind: free-plan
+status: open
+what: Free plan on the hosted Ory identity platform for tests and proofs of concept, with 2 development environments
+duration: No end date
+who: [everyone]
+conditions: One team member and development environments only. Production use starts with the paid Production plan, billed per average daily active user.
+limits: 1 member, 2 development environments, unlimited social sign-in connections, local access through Ory Tunnel.
+card: unknown
+official_countries: unknown
+source: https://www.ory.com/pricing
+last_checked: 2026-12-26

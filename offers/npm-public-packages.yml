@@ -1,0 +1,13 @@
+name: npm public packages
+provider: npm (GitHub)
+category: devops
+kind: free-plan
+status: open
+what: Free publishing and hosting of public packages on the npm registry
+duration: No end date
+who: [everyone]
+conditions: Sharing packages publicly costs nothing, for user accounts and organizations. Private packages need a paid account.
+card: unknown
+official_countries: unknown
+source: https://docs.npmjs.com/about-npm/
+last_checked: 2026-12-26

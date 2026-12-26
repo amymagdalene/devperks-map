@@ -1,0 +1,14 @@
+name: Standard Notes free plan
+provider: Standard Notes
+category: teamwork
+kind: free-plan
+status: open
+what: End-to-end encrypted plain-text notes with sync on unlimited devices, offline access, tags and full data export
+duration: No end date
+who: [everyone]
+conditions: Plain text only. Rich text, folders, note history and encrypted file storage are in the paid plans.
+limits: Plain-text notes only. Note history covers the current session only. No file storage.
+card: unknown
+official_countries: unknown
+source: https://standardnotes.com/plans
+last_checked: 2026-12-26

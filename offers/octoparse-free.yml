@@ -1,0 +1,14 @@
+name: Octoparse Free
+provider: Octoparse
+category: tools
+kind: free-plan
+status: open
+what: "No-code web scraper: tasks run on your own computer, plus 2,000 cloud rows a month"
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Tasks built in the desktop app run locally and do not use the monthly rows.
+limits: 2,000 rows a month for templates, AI tasks, MCP and API calls, 100 rows per run; 10 saved tasks; export up to 50,000 rows a month from custom tasks.
+card: no
+official_countries: unknown
+source: https://www.octoparse.com/pricing
+last_checked: 2026-12-26

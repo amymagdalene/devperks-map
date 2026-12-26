@@ -1,0 +1,13 @@
+name: AWS Skill Builder free resources
+provider: AWS
+category: learning
+kind: free-plan
+status: open
+what: More than 1,000 free AWS learning resources on the online learning center
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. The full set of labs, practice exams and exam prep needs a paid Individual or Team subscription.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/training/digital/
+last_checked: 2026-12-26

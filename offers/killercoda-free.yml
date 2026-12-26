@@ -1,0 +1,14 @@
+name: Killercoda Free
+provider: Killercoda
+category: learning
+kind: free-plan
+status: open
+what: Interactive browser scenarios and playgrounds, with unlimited use of the free scenarios
+duration: No end date
+who: [everyone]
+conditions: A free account must add a credit card once for verification; nothing is charged. Courses are not included.
+limits: One scenario environment lasts up to 1 hour, then reload for a new one; there is no cap on how often. You can create public scenarios and share them.
+card: yes
+official_countries: unknown
+source: https://killercoda.com/pricing
+last_checked: 2026-12-26

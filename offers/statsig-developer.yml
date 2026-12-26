@@ -1,0 +1,15 @@
+name: Statsig Developer
+provider: Statsig
+category: backend
+kind: free-plan
+status: open
+what: Feature flags, experiments and analytics with 2 million events a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Unlimited seats and flag checks.
+card: no
+official_countries: unknown
+limits: 2 million events a month, 50,000 session replays a month.
+after: Past the event limit you are asked to upgrade. If you stay, flags keep working but experiment metric results stop.
+source: https://www.statsig.com/pricing
+last_checked: 2026-12-26

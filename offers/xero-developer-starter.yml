@@ -1,0 +1,14 @@
+name: Xero Developer Starter plan
+provider: Xero
+category: apis
+kind: free-plan
+status: open
+what: Free use of the Xero accounting API for an app with up to 5 connected organisations
+duration: No end date
+who: [everyone]
+conditions: The plan is per app. A card on file is needed only to move up to the Core plan (AUD 35 a month).
+limits: 5 connections at most; 1,000 API calls a day per organisation; unlimited ingress. Includes webhooks, API Explorer and the MCP server. No Xero App Store listing on this plan.
+card: no
+official_countries: unknown
+source: https://developer.xero.com/pricing
+last_checked: 2026-12-26

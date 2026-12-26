@@ -1,0 +1,15 @@
+name: Jira Free
+provider: Atlassian
+category: teamwork
+kind: free-plan
+status: open
+what: Jira Cloud for up to 10 users with unlimited projects, tasks and forms and 2 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Up to 10 users per site. Every user is an admin, and support is community only.
+limits: 10 users. 2 GB file storage. 150 automation steps a month for the whole site. 100 emails a day.
+after: When the daily email limit is reached, email pauses until the next day.
+card: no
+official_countries: unknown
+source: https://www.atlassian.com/software/jira/pricing
+last_checked: 2026-12-26

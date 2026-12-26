@@ -1,0 +1,14 @@
+name: "LuaDNS Free"
+provider: "LuaDNS"
+category: domains
+kind: free-plan
+status: open
+what: "Anycast DNS hosting for 3 domains and 30 records, with unlimited queries and an API"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs a free account. Zones can also be managed from a Git repository. Paid packages raise the number of domains and records."
+limits: "3 domains, 30 records, 5-minute minimum TTL, unlimited queries. Includes DNSSEC, dynamic DNS, web redirects and email forwarding."
+card: unknown
+official_countries: unknown
+source: https://www.luadns.com/pricing.html
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Claude Startups Program
+provider: Anthropic
+category: ai-api
+kind: program
+status: closed
+what: Partner discounts and credits worth up to $45,000, Applied AI group sessions and events
+duration: Not stated on the offer page
+who: [startups]
+conditions: "Not taking applications: the page says the current cohort is full and points to a newsletter for the next one. Current members keep their benefits. No reopening date is given."
+limits: Program credits apply only to the Claude API in Claude Console, not on AWS, Google Cloud or Azure. Startups backed by a partner VC may get up to $100K in API credits through that VC.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://claude.com/programs/startups
+last_checked: 2026-12-26

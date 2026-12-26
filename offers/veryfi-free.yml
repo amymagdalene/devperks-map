@@ -1,0 +1,15 @@
+name: Veryfi Free
+provider: Veryfi
+category: ai-api
+kind: free-plan
+status: open
+what: OCR and data extraction API for receipts, invoices and other documents, up to 100 documents a month
+duration: No end date
+who: [everyone]
+conditions: For developers testing on real documents before going live. New accounts start with a 14-day trial, then move to the free 100 documents a month.
+limits: 100 documents a month.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://www.veryfi.com/pricing/
+last_checked: 2026-12-26

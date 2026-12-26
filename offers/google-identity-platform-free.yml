@@ -1,0 +1,14 @@
+name: Google Cloud Identity Platform free tier
+provider: Google
+category: security
+kind: free-plan
+status: open
+what: Customer sign-in service with the first 50,000 monthly active users free, plus 50 SAML or OIDC federated users
+duration: No end date
+who: [everyone]
+conditions: Inactive accounts are stored at no cost. Phone and multi-factor sign-in are charged per message sent.
+after: From 50,000 monthly active users the price starts at $0.0055 per user; SAML/OIDC users above 50 cost $0.015 each.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/identity-platform/pricing
+last_checked: 2026-12-26

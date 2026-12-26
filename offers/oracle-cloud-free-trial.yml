@@ -1,0 +1,16 @@
+name: Oracle Cloud Free Trial
+provider: Oracle
+category: cloud
+kind: credit
+status: open
+what: US$300 in credit for all eligible Oracle Cloud Infrastructure services
+duration: 30 days
+who: [everyone]
+conditions: New accounts in select countries. Not available to individual customers in Brazil. A credit or debit card is needed to verify identity; prepaid and virtual cards are refused.
+how: Sign up for Oracle Cloud Free Tier; the credit is added to the new account.
+after: At 30 days or when the credit is spent, paid resources are kept for a few days and then deleted for good unless you upgrade. Always Free resources stay. The card is not charged unless you upgrade.
+card: yes
+official_countries: unknown
+excluded_countries: [BR]
+source: https://www.oracle.com/cloud/free/faq/
+last_checked: 2026-12-26

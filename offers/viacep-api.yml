@@ -1,0 +1,15 @@
+name: ViaCEP postcode API
+provider: ViaCEP
+category: apis
+kind: free-plan
+status: open
+what: Free lookup of Brazilian postcodes (CEP) and addresses as JSON, JSONP or XML, with no key
+duration: No end date
+who: [everyone]
+conditions: Covers Brazil only, about 1.6 million postcodes. Mass use to check a local database can get your access blocked without notice or end date.
+limits: An address search returns at most 50 postcodes. No request rate is stated.
+how: Call viacep.com.br/ws/01001000/json/ with your own 8-digit postcode.
+card: no
+official_countries: unknown
+source: https://viacep.com.br/
+last_checked: 2026-12-26

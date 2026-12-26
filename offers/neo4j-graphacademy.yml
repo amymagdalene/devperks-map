@@ -1,0 +1,13 @@
+name: Neo4j GraphAcademy
+provider: Neo4j
+category: learning
+kind: free-plan
+status: open
+what: Self-paced Neo4j and graph database courses and free online certification exams
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. The Neo4j Certified Professional exam has 80 questions and the Generative AI exam 50; both are free with instant results.
+card: unknown
+official_countries: unknown
+source: https://graphacademy.neo4j.com/
+last_checked: 2026-12-26

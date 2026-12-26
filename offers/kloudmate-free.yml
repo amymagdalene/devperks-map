@@ -1,0 +1,14 @@
+name: KloudMate Free
+provider: KloudMate
+category: monitoring
+kind: free-plan
+status: open
+what: Full-stack observability with up to 10 GB of logs and 15 million metric samples a month
+duration: No end date
+who: [everyone]
+conditions: For small teams and early workloads, with community support.
+limits: Logs up to 10 GB, metrics up to 15M samples, 6,600 RUM sessions and 1,800 session replays a month. 7-day retention, 20 AI credits a month.
+card: no
+official_countries: unknown
+source: https://kloudmate.com/pricing
+last_checked: "2026-12-26"

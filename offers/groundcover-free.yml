@@ -1,0 +1,14 @@
+name: groundcover Free
+provider: groundcover
+category: monitoring
+kind: free-plan
+status: open
+what: Observability platform running in your own cloud, with 12 hours of data retention
+duration: No end date
+who: [everyone]
+conditions: Bring-your-own-cloud deployment only. Support through the Slack community.
+limits: "12-hour data retention."
+card: no
+official_countries: unknown
+source: https://www.groundcover.com/pricing
+last_checked: "2026-12-26"

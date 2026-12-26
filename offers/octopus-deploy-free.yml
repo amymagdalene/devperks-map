@@ -1,0 +1,15 @@
+name: Octopus Deploy Free tier
+provider: Octopus Deploy
+category: devops
+kind: free-plan
+status: open
+what: Deployment automation with every feature, for up to 10 projects and 10 machines
+duration: No end date
+who: [everyone]
+conditions: Works on Octopus Cloud or on your own server. A free Cloud instance must run at least one deployment or runbook every 60 days to stay active.
+limits: 10 projects, 10 machines, 5 concurrent tasks. Kubernetes and other cloud targets do not count as machines. Users are not charged.
+after: An unused Cloud instance is deactivated after 60 days. You can reactivate it for 90 days; after that its data may be deleted.
+card: unknown
+official_countries: unknown
+source: https://octopus.com/pricing/overview
+last_checked: 2026-12-26

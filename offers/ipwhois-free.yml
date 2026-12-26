@@ -1,0 +1,14 @@
+name: ipwhois.io Free
+provider: ipwhois.io
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation requests a day without signing up or using a key
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. Uptime is not guaranteed on the free endpoint.
+limits: 1,000 requests a day.
+card: no
+official_countries: unknown
+source: https://ipwhois.io/pricing
+last_checked: 2026-12-26

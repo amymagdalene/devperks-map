@@ -1,0 +1,16 @@
+name: EuroHPC AI Factories access
+provider: EuroHPC Joint Undertaking
+category: cloud
+kind: program
+status: open
+what: "Free GPU supercomputer time for European AI startups and SMEs: Playground, or Fast Lane up to 50,000 GPU hours"
+duration: 1 to 3 months; Large Scale 3, 6 or 12 months
+who: [startups, researchers]
+conditions: Companies, SMEs and startups in an EU state or an associated country, with a valid VAT number and a civilian project written in English. A separate free track covers publicly funded research and EU-funded projects.
+limits: "Playground: small allocations. Fast Lane: up to 50,000 GPU hours. Large Scale: more than 50,000, but no system takes new Large Scale requests now. Several systems are also full for the other two modes. Each request covers one system."
+how: Apply on access.eurohpc-ju.europa.eu. Playground and Fast Lane are first come, first served; Large Scale has two cut-off dates a month.
+after: A final report is due within 3 months of the end, and results must be published apart from confidential parts.
+card: unknown
+official_countries: eurohpc-ai-factories
+source: https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes_en
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Google for Nonprofits
+provider: Google
+category: teamwork
+kind: program
+status: open
+what: Google Workspace for Nonprofits at no charge, plus Google Maps Platform credits and other Google tools
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Registered charitable organization in a listed country, verified by Google's partner Goodstack. Government bodies, hospitals, schools and universities are not eligible; charitable arms of hospitals and schools are.
+limits: Higher Workspace editions (Business Standard, Business Plus, Enterprise) are discounted, not free.
+card: unknown
+official_countries: google-nonprofits
+source: https://www.google.com/nonprofits/
+last_checked: 2026-12-26

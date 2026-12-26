@@ -1,0 +1,13 @@
+name: Azure Data Studio
+provider: Microsoft
+category: tools
+kind: free-plan
+status: closed
+what: SQL editor from Microsoft, retired on 28 February 2026
+duration: Ended 28 February 2026
+who: [everyone]
+conditions: "Retired and unsupported: no more updates or security fixes. Microsoft points users to Visual Studio Code with its SQL extension instead."
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/sql/tools/whats-happening-azure-data-studio
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Descope Free Forever
+provider: Descope
+category: security
+kind: free-plan
+status: open
+what: Authentication and user management for 7,500 monthly active users
+duration: No end date
+who: [everyone]
+conditions: "No card needed. There are no overages: you must upgrade to go past a limit."
+card: no
+official_countries: unknown
+limits: 7,500 monthly active users, 10 monthly active tenants, 3 SSO connections, 5 test users.
+after: Past a limit you get a warning email and a grace period to upgrade. After that your app may lose access to Descope.
+source: https://www.descope.com/pricing
+last_checked: 2026-12-26

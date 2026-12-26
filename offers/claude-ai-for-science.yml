@@ -1,0 +1,15 @@
+name: Anthropic AI for Science Program
+provider: Anthropic
+category: ai-api
+kind: program
+status: open
+what: Up to $20,000 in Claude API credit for scientific research projects
+duration: 6 months
+who: [researchers]
+conditions: For researchers attached to a university, research institution or nonprofit, mainly in biology and life sciences. Judged on scientific merit, impact, feasibility and the team's record.
+limits: Credit is for the API only, not the Claude apps.
+how: Fill in the application form linked from the program page. Applications are reviewed on the first Monday of each month.
+card: unknown
+official_countries: claude-api
+source: https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program
+last_checked: 2026-12-26

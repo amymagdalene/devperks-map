@@ -1,0 +1,14 @@
+name: Hive Free
+provider: Hive
+category: teamwork
+kind: free-plan
+status: open
+what: Project management with unlimited tasks and notes, chat and email for up to 10 workspace members
+duration: No end date
+who: [everyone]
+conditions: For light project management. Gantt view, in-app calendar, cloud storage links and AI credits start on the Starter plan.
+limits: 10 workspace members. 200 MB of storage.
+card: no
+official_countries: unknown
+source: https://hive.com/pricing
+last_checked: 2026-12-26

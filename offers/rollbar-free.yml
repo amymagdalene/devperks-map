@@ -1,0 +1,15 @@
+name: Rollbar Free
+provider: Rollbar
+category: monitoring
+kind: free-plan
+status: open
+what: Error tracking with 5,000 occurrences and 1,000 sessions a month
+duration: No end date
+who: [everyone]
+conditions: A fixed monthly quota that cannot be exceeded on this plan.
+limits: 5,000 occurrences and 1,000 sessions a month. Data kept for up to 30 days.
+after: Processing of new events stops at the monthly limit and resumes when the account renews. No extra charges.
+card: unknown
+official_countries: unknown
+source: https://rollbar.com/pricing/
+last_checked: 2026-12-26

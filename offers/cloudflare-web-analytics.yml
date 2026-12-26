@@ -1,0 +1,14 @@
+name: Cloudflare Web Analytics
+provider: Cloudflare
+category: monitoring
+kind: free-plan
+status: open
+what: Privacy-first website analytics at no charge, for sites on Cloudflare or elsewhere
+duration: No end date
+who: [everyone]
+conditions: Needs a Cloudflare account. Sites that are not proxied through Cloudflare add a JavaScript snippet.
+limits: "10 sites when they are not proxied through Cloudflare, no limit for proxied sites."
+card: unknown
+official_countries: unknown
+source: https://www.cloudflare.com/web-analytics/
+last_checked: "2026-12-26"

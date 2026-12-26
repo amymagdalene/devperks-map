@@ -1,0 +1,14 @@
+name: Gleek Free
+provider: Gleek
+category: design
+kind: free-plan
+status: open
+what: Diagram maker with 5 diagram files of up to 40 objects each
+duration: No end date
+who: [everyone]
+conditions: Diagrams are stored only in the browser. The AI chat feature is not included.
+limits: 5 diagram files, 40 objects per file, PNG export only.
+card: unknown
+official_countries: unknown
+source: https://www.gleek.io/pricing
+last_checked: 2026-12-26

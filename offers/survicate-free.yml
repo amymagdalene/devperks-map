@@ -1,0 +1,15 @@
+name: Survicate Free
+provider: Survicate
+category: backend
+kind: free-plan
+status: open
+what: Survey tool with 25 responses a month, 1 active survey and 3 team members
+duration: No end date
+who: [everyone]
+conditions: Sign-up starts a 10-day trial of the Pro features; the account then switches to the Free plan unless you pick a paid one.
+limits: 25 responses a month, 1 active survey at a time, 3 team members, 30-day data retention, 300 responses per survey and 1,000 per organization.
+after: Starter lets you pay for extra responses. If you leave a paid plan, the account goes back to the Free limits.
+card: unknown
+official_countries: unknown
+source: https://survicate.com/pricing/
+last_checked: 2026-12-26

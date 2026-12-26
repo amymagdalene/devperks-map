@@ -1,0 +1,15 @@
+name: Rizamo Free
+provider: Rizamo
+category: apis
+kind: free-plan
+status: open
+what: Social media publishing API for 2 connected social accounts, with no cap on posts
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. The API and MCP server are included.
+limits: 2 social accounts; a third account and up are paid per account.
+after: Free teams unused for 12 months may be deleted after a warning email.
+card: no
+official_countries: unknown
+source: https://rizamo.com/
+last_checked: 2026-12-26

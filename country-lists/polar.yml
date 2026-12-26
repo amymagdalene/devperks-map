@@ -1,0 +1,4 @@
+name: Polar payout countries
+source: https://polar.sh/docs/merchant-of-record/supported-countries
+last_checked: 2026-12-26
+countries: [AE, AG, AL, AM, AO, AR, AT, AU, AZ, BA, BD, BE, BG, BH, BJ, BN, BO, BS, BT, BW, CA, CH, CI, CL, CO, CR, CY, CZ, DE, DK, DO, DZ, EC, EE, EG, ES, ET, FI, FR, GA, GB, GH, GM, GR, GT, GY, HK, HR, HU, ID, IE, IL, IN, IS, IT, JM, JO, JP, KE, KH, KR, KW, KZ, LA, LC, LI, LK, LT, LU, LV, MC, MD, MG, MK, MN, MO, MT, MU, MX, MY, MZ, NA, NE, NG, NL, NO, NZ, OM, PA, PE, PH, PK, PL, PT, PY, QA, RO, RS, RW, SA, SE, SG, SI, SK, SM, SN, SV, TH, TN, TR, TT, TW, TZ, US, UY, UZ, VN, ZA]

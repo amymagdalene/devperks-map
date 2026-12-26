@@ -1,0 +1,14 @@
+name: Firezone Starter
+provider: Firezone
+category: security
+kind: free-plan
+status: open
+what: Zero trust remote access (WireGuard-based) free for up to 6 users
+duration: No end date
+who: [everyone]
+conditions: Community support. Teams above 6 users move to Team at $5 per seat a month.
+limits: 6 users and 10 service accounts.
+card: no
+official_countries: unknown
+source: https://www.firezone.dev/pricing
+last_checked: 2026-12-26

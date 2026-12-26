@@ -1,0 +1,14 @@
+name: "Azure App Service Free (F1) plan"
+provider: "Microsoft"
+category: hosting
+kind: free-plan
+status: open
+what: "Web app hosting on shared infrastructure with 60 CPU minutes a day, 1 GB RAM and 1 GB storage"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for trials and learning; production use is not supported and there is no SLA. HTTPS works on the azurewebsites.net address but not on a custom domain."
+limits: "60 CPU minutes a day, 1 GB RAM, 1 GB storage, shared cores, metered per app."
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/app-service/windows/
+last_checked: 2026-12-26

@@ -1,0 +1,17 @@
+name: Loops for Open Source
+provider: Loops
+category: email
+kind: program
+status: open
+what: Unlimited marketing, product and transactional email for up to 50,000 subscribed contacts, a plan that costs $249 a month
+duration: No end date
+who: [maintainers]
+conditions: A maintainer who can speak for the project applies. The repository must be public, active and under an OSI-approved license, and the email must be the project's own. Not for existing paid Loops accounts.
+limits: Up to 50,000 subscribed contacts. The normal free plan stops at 1,000.
+how: Apply on the open source page with the GitHub repository. No account is needed first; an approved project is moved to the Growth plan.
+after: Above 50,000 subscribed contacts the project pays standard Loops prices.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, RU, SY]
+source: https://loops.so/open-source
+last_checked: 2026-12-26

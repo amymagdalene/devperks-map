@@ -1,0 +1,15 @@
+name: Docker-Sponsored Open Source Program
+provider: Docker
+category: devops
+kind: program
+status: open
+what: Unlimited pulls and egress for the project's public images, a verified badge and Docker Scout
+duration: 1 year, renewable each year
+who: [maintainers]
+conditions: Public Docker Hub repositories with public source code that meet the Open Source Definition. Images or dependencies updated regularly in the past 6 months. No plan to make a profit; donations are fine.
+limits: Docker Scout can be turned on for up to 100 repositories.
+how: Apply through the application page linked from the Docker docs.
+card: unknown
+official_countries: unknown
+source: https://docs.docker.com/docker-hub/repos/manage/trusted-content/dsos-program/
+last_checked: 2026-12-26

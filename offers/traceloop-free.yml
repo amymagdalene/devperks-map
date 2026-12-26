@@ -1,0 +1,14 @@
+name: Traceloop Free
+provider: Traceloop
+category: ai
+kind: free-plan
+status: open
+what: LLM tracing and evaluation with all features, up to 50,000 spans a month
+duration: No end date
+who: [everyone]
+conditions: Traceloop joined ServiceNow in March 2026 and says it will announce product changes in advance. The plan card says up to 5 seats; the FAQ on the same page says no seat limit.
+limits: 50,000 spans a month, 24 hours of data retention.
+card: unknown
+official_countries: unknown
+source: https://www.traceloop.com/pricing
+last_checked: 2026-12-26

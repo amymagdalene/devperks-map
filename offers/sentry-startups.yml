@@ -1,0 +1,16 @@
+name: Sentry for Startups
+provider: Sentry
+category: monitoring
+kind: credit
+status: open
+what: $5,000 in Sentry credits
+duration: 12 months
+who: [startups]
+conditions: Early-stage companies; the pages list no funding or age limits. Credits only work after you upgrade to the Team or Business plan and add a card. Seer and other AI features are always billed to the card.
+limits: Credits pay for the plan and extra usage until they expire; months of an annual plan after that date are charged to the card.
+how: Create your Sentry organization first, then apply with its slug. Credits go to one organization per startup.
+after: When credits run out or expire the card is charged and the plan keeps renewing. Cancel the paid plan before then to return to the free Developer plan.
+card: yes
+official_countries: unknown
+source: https://sentry.io/for/startups/faq/
+last_checked: 2026-12-26

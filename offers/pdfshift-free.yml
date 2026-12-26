@@ -1,0 +1,14 @@
+name: PDFShift Free
+provider: PDFShift
+category: apis
+kind: free-plan
+status: open
+what: 50 HTML-to-PDF conversion credits a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 50 credits a month, files up to 15 MB, 30 second timeout. One credit covers 5 MB of output, so larger PDFs use more.
+card: no
+official_countries: unknown
+source: https://pdfshift.io/pricing/
+last_checked: 2026-12-26

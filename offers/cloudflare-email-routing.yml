@@ -1,0 +1,14 @@
+name: Cloudflare Email Routing
+provider: Cloudflare
+category: email
+kind: free-plan
+status: open
+what: Free forwarding of custom-domain addresses to any inbox, on the Workers Free plan
+duration: No end date
+who: [everyone]
+conditions: You onboard a domain in your Cloudflare account. On the Workers Free plan, Email Sending only delivers to destination addresses verified in your account.
+card: no
+official_countries: unknown
+limits: Unlimited inbound email, 200 routing rules per domain, 25 MiB per message. Sending to other recipients needs the Workers Paid plan.
+source: https://developers.cloudflare.com/email-service/platform/pricing/
+last_checked: 2026-12-26

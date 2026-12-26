@@ -1,0 +1,15 @@
+name: Flotiq Free
+provider: Flotiq
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 100,000 API calls a month, 1,000 objects and 2 team members
+duration: No end date
+who: [everyone]
+conditions: For testing ideas and small projects. Community support.
+limits: 100,000 API calls per rolling 30 days, 1,000 objects, 20 object types, 200 MB file quota, 2 team members, 1 official plugin, 1 webhook.
+after: At a limit you cannot add more items until you delete some or upgrade. Basic is 37 USD a month.
+card: no
+official_countries: unknown
+source: https://flotiq.com/pricing/
+last_checked: 2026-12-26

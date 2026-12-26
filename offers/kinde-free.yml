@@ -1,0 +1,14 @@
+name: Kinde Free
+provider: Kinde
+category: security
+kind: free-plan
+status: open
+what: Authentication for 10,500 monthly active users, with unlimited team seats
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+card: no
+official_countries: unknown
+limits: 10,500 monthly active users, 5 monthly active organizations, 2,000 machine-to-machine tokens, 1 enterprise SSO connection.
+source: https://kinde.com/pricing/
+last_checked: 2026-12-26

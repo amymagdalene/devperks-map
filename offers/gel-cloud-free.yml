@@ -1,0 +1,13 @@
+name: "Gel Cloud Free"
+provider: "Gel"
+category: database
+kind: free-plan
+status: closed
+what: "Hosted Gel (formerly EdgeDB) database"
+duration: "Ended"
+who: [everyone]
+conditions: "Gel Data closed Gel Cloud to new accounts on 2 December 2025, when its team joined Vercel, and set the shutdown for 31 January 2026. Gel itself stays open source."
+card: unknown
+official_countries: unknown
+source: https://www.geldata.com/blog/gel-joins-vercel
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: NewsCatcher Free plan
+provider: NewsCatcher
+category: apis
+kind: free-plan
+status: open
+what: 10,000 free news API credits every 30 days
+duration: No end date
+who: [everyone]
+conditions: Commercial data rights are included. Free credits are spent first and do not roll over. Only successful requests are charged.
+limits: 10,000 credits every 30 days. 1 call a second. News API covers the last 30 days. One monitor in Fast mode is free and pauses after 14 days unread.
+after: More credits can be bought from $25 for 25,000 credits, valid for 12 months.
+card: unknown
+official_countries: unknown
+source: https://www.newscatcherapi.com/pricing
+last_checked: 2026-12-26

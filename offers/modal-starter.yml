@@ -1,0 +1,16 @@
+name: Modal Starter plan
+provider: Modal
+category: ai-api
+kind: free-plan
+status: open
+what: "$30 a month in compute credit for serverless GPU and CPU functions, on a $0 plan"
+duration: No end date
+who: [everyone]
+conditions: Modal needs a payment method on file before you can use it. The credit is a monthly allotment per workspace and covers Functions and Sandboxes only, not Model API tokens.
+limits: Up to 3 seats. $30 of included compute and 1 TiB of network egress a month.
+after: Use past the monthly credit is billed to your payment method; you can set a monthly spend limit.
+trains_on_data: unknown
+card: yes
+official_countries: unknown
+source: https://modal.com/pricing
+last_checked: 2026-12-26

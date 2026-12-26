@@ -1,0 +1,14 @@
+name: Netdata Cloud Community
+provider: Netdata
+category: monitoring
+kind: free-plan
+status: open
+what: Real-time infrastructure monitoring for up to 5 connected nodes
+duration: No end date
+who: [everyone]
+conditions: For small setups. Metrics stay on your own machines, so you supply the storage. Application logs, traces and Slack alerts are not listed as part of it.
+limits: "5 connected nodes, 1 custom dashboard per room. Alerts by email, Discord and mobile app."
+card: unknown
+official_countries: unknown
+source: https://www.netdata.cloud/pricing/
+last_checked: "2026-12-26"

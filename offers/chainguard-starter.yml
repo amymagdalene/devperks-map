@@ -1,0 +1,15 @@
+name: Chainguard Starter
+provider: Chainguard
+category: security
+kind: free-plan
+status: open
+what: "Hardened minimal container images: 5 images, 100 GB of image downloads and 50,000 dependency pulls a month for 5 users"
+duration: No end date
+who: [everyone]
+conditions: For small projects. No image swaps on this plan, so the 5 chosen images are fixed. Community support only.
+limits: 5 users, 5 container images (all supported versions), 100 GB image downloads, 50,000 dependency pulls, 1M tokens, 100 GB private artifact storage.
+after: The console says which limit was reached; limits reset on their normal cycle, or you can move to Team at $500 a month.
+card: no
+official_countries: unknown
+source: https://www.chainguard.dev/pricing
+last_checked: 2026-12-26

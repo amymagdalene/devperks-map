@@ -1,0 +1,16 @@
+name: fal Startup Program
+provider: fal
+category: ai-api
+kind: credit
+status: open
+what: $1,000 in credits for image, video and audio model APIs, growing to $5,000 as your spending rises
+duration: Not stated on the offer page
+who: [startups]
+conditions: A company with real users, traction or revenue, or one backed by an institutional investor. The page says it is open to teams based in Europe and Asia. One application per company every 3 months.
+limits: $2,500 pack unlocks at $1,000 a month of spending on fal, $5,000 at $2,500 a month; the extra credit is added on request. No reselling or transfer.
+how: Apply on the startup program page. A short intro call is usually part of approval.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://fal.ai/startup-program
+last_checked: 2026-12-26

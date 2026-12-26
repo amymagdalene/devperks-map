@@ -1,0 +1,15 @@
+name: Descope Hello World Startup Plan
+provider: Descope
+category: security
+kind: program
+status: open
+what: Descope Pro tier for sign-in and user management, free for up to 1 year
+duration: Up to 1 year
+who: [startups]
+conditions: Startup up to 3 years old with less than $1M in total bookings or annual recurring revenue.
+limits: SMS through Descope's own connectors is capped at 100 messages a month; with your own connector it is unlimited.
+how: Apply on the Descope for startups page.
+card: unknown
+official_countries: unknown
+source: https://www.descope.com/for-startups
+last_checked: 2026-12-26

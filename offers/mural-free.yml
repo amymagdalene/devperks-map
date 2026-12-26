@@ -1,0 +1,14 @@
+name: Mural Free
+provider: Mural
+category: design
+kind: free-plan
+status: open
+what: Online whiteboard for unlimited members with 3 editable murals at a time and unlimited view-only visitors
+duration: No end date
+who: [everyone]
+conditions: Any number of murals can exist, but only 3 can be edited at one time. Private rooms, guest editing and Mural AI are paid.
+limits: 3 editable murals at a time. 1 workspace. Open rooms only. Visitors can only view.
+card: no
+official_countries: unknown
+source: https://www.mural.co/pricing
+last_checked: 2026-12-26

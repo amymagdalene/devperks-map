@@ -1,0 +1,15 @@
+name: "Mendix Free"
+provider: "Mendix"
+category: tools
+kind: free-plan
+status: open
+what: "Low-code platform with a free cloud environment per app: 1 GiB memory, 0.5 GiB database and 1 GiB files"
+duration: "No end date"
+who: [everyone]
+conditions: "Free apps can be published with unlimited users, but cannot be scaled, and scheduled events do not run. No support plan or uptime guarantee."
+limits: "Per app: 0.5 vCPU, 1 GiB memory, 0.5 GiB database, 1 GiB file storage, one environment. Sleeps after about an hour without use and wakes on the next visit."
+after: "An app asleep for three months or longer may be archived: the running app, its database, files and backups are deleted, while the project stays."
+card: unknown
+official_countries: unknown
+source: https://docs.mendix.com/developerportal/deploy/mendix-cloud-deploy/
+last_checked: 2026-12-26

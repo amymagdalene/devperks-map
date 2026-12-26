@@ -1,0 +1,14 @@
+name: Frankfurter
+provider: Frankfurter
+category: apis
+kind: free-plan
+status: open
+what: Open-source exchange rate API that needs no API key
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, also for commercial use. You can host it yourself.
+limits: No daily or monthly cap; requests are rate-limited to prevent abuse.
+card: no
+official_countries: unknown
+source: https://frankfurter.dev/
+last_checked: 2026-12-26

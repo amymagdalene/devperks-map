@@ -1,0 +1,14 @@
+name: Geocodify Free plan
+provider: Geocodify
+category: apis
+kind: free-plan
+status: open
+what: 30,000 geocoding API calls a month
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. Credit to Geocodify is required on the free plan.
+limits: 30,000 calls a month, 1 request a second.
+card: unknown
+official_countries: unknown
+source: https://geocodify.com/pricing
+last_checked: 2026-12-26

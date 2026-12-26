@@ -1,0 +1,14 @@
+name: Nominatim public geocoding API
+provider: OpenStreetMap Foundation
+category: apis
+kind: free-plan
+status: open
+what: Free geocoding and reverse geocoding on OpenStreetMap data with no API key, at up to 1 request a second
+duration: No end date
+who: [everyone]
+conditions: "Light use only: no heavy or bulk geocoding. Send a Referer or User-Agent that names your app and show the OpenStreetMap credit. Access can be withdrawn at any time."
+limits: At most 1 request a second for the whole app. Scripts that run on a schedule or for more than a day are limited to 4 requests a minute. Cache results.
+card: no
+official_countries: unknown
+source: https://operations.osmfoundation.org/policies/nominatim/
+last_checked: 2026-12-26

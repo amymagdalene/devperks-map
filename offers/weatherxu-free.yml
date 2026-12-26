@@ -1,0 +1,14 @@
+name: WeatherXu Free
+provider: WeatherXu
+category: apis
+kind: free-plan
+status: open
+what: 10,000 weather API calls a month with current conditions and basic forecasts
+duration: No end date
+who: [everyone]
+conditions: Personal use and evaluation only; the terms rule out any commercial use.
+limits: 10,000 API calls a month.
+card: no
+official_countries: unknown
+source: https://weatherxu.com/pricing
+last_checked: 2026-12-26

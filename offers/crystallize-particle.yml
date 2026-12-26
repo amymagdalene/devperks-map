@@ -1,0 +1,15 @@
+name: Crystallize Particle
+provider: Crystallize
+category: backend
+kind: free-plan
+status: open
+what: Headless commerce and product CMS with 100 items, 25 orders, 5 GB bandwidth and 25,000 API calls a month included
+duration: No end date
+who: [everyone]
+conditions: Meant for hobby use and testing. One tenant per project. The items count covers products, documents, folders and assets, per language. Use above the included amounts is billed.
+limits: "Per month: 25 orders, 100 items, 5 GB bandwidth, 25,000 API calls. Unlimited users and languages. Community support."
+after: "Extra use is charged: $2.50 per order, $0.10 per item, $0.50 per GB, $10 per extra 25,000 API calls."
+card: unknown
+official_countries: unknown
+source: https://crystallize.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Aptabase Free
+provider: Aptabase
+category: monitoring
+kind: free-plan
+status: open
+what: Analytics for mobile and desktop apps, up to 20,000 events a month
+duration: No end date
+who: [everyone]
+conditions: No overage fees. Paid plans start at $10 a month.
+limits: 20,000 events a month, unlimited apps, EU or US data residency.
+after: Analytics pause until the next month or an upgrade. There is no overage charge.
+card: no
+official_countries: unknown
+source: https://aptabase.com/pricing
+last_checked: 2026-12-26

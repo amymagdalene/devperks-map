@@ -1,0 +1,15 @@
+name: FormBackend Free
+provider: FormBackend
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 1 form and 50 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For individuals and people trying the service. Notification emails, spam protection, file uploads, webhooks and custom redirects need a paid plan.
+limits: 1 form, 50 submissions a month, 10 spam submissions a month, data export, custom thank-you page, automatic deletion after up to 30 days.
+after: Paid plans start at $5 a month.
+card: no
+official_countries: unknown
+source: https://www.formbackend.com/pricing
+last_checked: 2026-12-26

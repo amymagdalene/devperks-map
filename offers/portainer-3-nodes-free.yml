@@ -1,0 +1,15 @@
+name: Portainer 3 nodes free
+provider: Portainer
+category: devops
+kind: free-plan
+status: open
+what: Portainer Business Edition license for managing Kubernetes, Docker and Podman on up to 3 nodes
+duration: Not stated; the license key can be renewed
+who: [everyone]
+conditions: One license per organization. The key expires and has to be renewed with a form; the new key is sent within 14 days of the expiry date.
+limits: 3 nodes.
+how: Complete the form on the page; the license key is sent by email.
+card: unknown
+official_countries: unknown
+source: https://www.portainer.io/take-3
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Crawlbase Free Requests
+provider: Crawlbase
+category: apis
+kind: credit
+status: open
+what: 1,000 free requests on a web crawling and scraping API, up to 5,000 after setup steps
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Every new account gets 1,000 credits; completing the setup steps raises that to as many as 5,000. Only successful requests count.
+card: no
+official_countries: unknown
+source: https://crawlbase.com/pricing
+last_checked: 2026-12-26

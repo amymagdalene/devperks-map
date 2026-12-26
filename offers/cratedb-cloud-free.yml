@@ -1,0 +1,15 @@
+name: "CrateDB Cloud Free plan"
+provider: "CrateDB"
+category: database
+kind: free-plan
+status: open
+what: "Managed single-node CrateDB cluster with 2 vCPUs, 2 GB RAM and 8 GB storage"
+duration: "No end date"
+who: [everyone]
+conditions: "One free cluster per organization, meant for testing and evaluation. No payment method needed. It cannot be scaled or changed."
+limits: "Single node, 2 vCPUs, 2 GB RAM, 8 GB storage."
+after: "The cluster is suspended after 4 days without use and deleted after 10 more days of inactivity."
+card: no
+official_countries: unknown
+source: https://cratedb.com/pricing
+last_checked: 2026-12-26

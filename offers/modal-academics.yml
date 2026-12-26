@@ -1,0 +1,16 @@
+name: Modal for Academics
+provider: Modal
+category: ai-api
+kind: program
+status: open
+what: Up to $20,000 in Modal compute credit for academic research projects
+duration: Until the conference results are final
+who: [researchers]
+conditions: Graduate students, postdocs and professors in academic labs working on submissions to selected conferences. Undergraduates are not eligible. The amount depends on the project; Modal's pricing page says up to $10,000.
+limits: Credit covers all compute, including GPUs, but not Team or Enterprise subscription fees.
+how: Apply through the form on the Modal for Academics page.
+after: Expired credit is not restored. A payment method is required so that apps keep running, billed per use, after the credit ends.
+card: yes
+official_countries: unknown
+source: https://modal.com/academics
+last_checked: 2026-12-26

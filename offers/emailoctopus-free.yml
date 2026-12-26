@@ -1,0 +1,14 @@
+name: EmailOctopus Free
+provider: EmailOctopus
+category: email
+kind: free-plan
+status: open
+what: Email marketing for up to 2,500 subscribers and 10,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit. Emails carry EmailOctopus branding.
+card: no
+official_countries: unknown
+limits: 2,500 subscribers, 10,000 emails a month, reports kept 30 days. Chat support for the first 30 days only.
+source: https://emailoctopus.com/pricing
+last_checked: 2026-12-26

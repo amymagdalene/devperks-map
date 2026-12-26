@@ -1,0 +1,14 @@
+name: Cerbos Hub free tier
+provider: Cerbos
+category: security
+kind: free-plan
+status: open
+what: Managed authorization policy platform for up to 100 monthly active principals, on top of the open source Cerbos engine
+duration: No end date
+who: [everyone]
+conditions: A principal is any user or non-human identity that needs an authorization decision in the month. The open source engine itself is free to run anywhere.
+limits: 1 workspace, 2 developers, 2 playgrounds, 2 simultaneous policy decision points, 5 custom tenants, 5 policy builds a week, 1 week of audit logs.
+card: unknown
+official_countries: unknown
+source: https://www.cerbos.dev/pricing
+last_checked: 2026-12-26

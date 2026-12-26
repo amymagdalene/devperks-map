@@ -1,0 +1,14 @@
+name: StatusGator Free
+provider: StatusGator
+category: monitoring
+kind: free-plan
+status: open
+what: Monitoring of 3 vendor or service status pages on 1 board with its own status page
+duration: No end date
+who: [everyone]
+conditions: Free forever plan. Paid features can be tried for 14 days without a card.
+limits: "3 monitors, 1 board, 100 status page subscribers, 1 month of data, 10 notifications a month."
+card: unknown
+official_countries: unknown
+source: https://statusgator.com/plans
+last_checked: "2026-12-26"

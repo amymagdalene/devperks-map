@@ -1,0 +1,14 @@
+name: Chromatic Open Source Sponsorship
+provider: Chromatic
+category: testing
+kind: program
+status: open
+what: Free plan with 35,000 snapshots a month for open source UI libraries and design systems
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Community project with over 100 contributors, 40k weekly npm downloads or 10k GitHub stars (any one). A company's own UI library needs over 5 contributors. A government one needs over 5 and must be national level or higher.
+limits: 35,000 snapshots a month, Chrome only. Open source Storybooks are publicly visible.
+card: unknown
+official_countries: unknown
+source: https://www.chromatic.com/docs/open-source/
+last_checked: 2026-12-26

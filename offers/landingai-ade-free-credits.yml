@@ -1,0 +1,13 @@
+name: LandingAI document extraction credits
+provider: LandingAI
+category: ai-api
+kind: credit
+status: open
+what: 1,000 free credits (worth $10) for the Agentic Document Extraction APIs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: A typical page costs about 0.55 to 1.5 credits depending on the model. More credits cost $1 per 100. Without the zero data retention option, data may be used to improve LandingAI's services.
+card: no
+official_countries: unknown
+source: https://landing.ai/pricing-agentic-apis
+last_checked: 2026-12-26

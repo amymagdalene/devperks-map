@@ -1,0 +1,16 @@
+name: Arduino Cloud for students
+provider: Arduino
+category: tools
+kind: program
+status: open
+what: 6 months of the Arduino Cloud Maker plan, plus discounts on boards and certification
+duration: 6 months
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+limits: "Discounts: 50% off the Arduino certification program, 25% off the MKR family and Classics, 30% off Arduino Micro, 50% off Arduino Due."
+how: Sign in on the Arduino page with your GitHub student account to get the codes, then use them at checkout.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://www.arduino.cc/education/github-students
+last_checked: 2026-12-26

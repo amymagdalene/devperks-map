@@ -1,0 +1,15 @@
+name: CodePeel Free
+provider: CodePeel
+category: testing
+kind: free-plan
+status: open
+what: "Automated pull request reviews with security scanning: 30 review units a month on unlimited public and private repositories"
+duration: No end date
+who: [everyone]
+conditions: Aimed at solo developers. Code diffs go to outside AI providers; CodePeel does not train on them but says it cannot control what those providers do.
+limits: 30 review units a month.
+card: no
+official_countries: unknown
+trains_on_data: unknown
+source: https://www.codepeel.com/pricing
+last_checked: 2026-12-26

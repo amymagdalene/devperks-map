@@ -1,0 +1,15 @@
+name: Stability AI API free credits
+provider: Stability AI
+category: ai-api
+kind: credit
+status: open
+what: 25 free credits for the Stable Audio API (1 credit is $0.01)
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Given to get started with the API, which now covers audio only. More credits are bought on the account page.
+limits: One Stable Audio 3.0 generation costs 8 credits, so 25 credits cover about 3.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://docs.stability.ai/pricing
+last_checked: 2026-12-26

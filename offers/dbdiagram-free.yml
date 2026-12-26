@@ -1,0 +1,14 @@
+name: dbdiagram Free
+provider: Holistics (dbdiagram.io)
+category: tools
+kind: free-plan
+status: open
+what: Database schema diagrams from code, with up to 10 diagrams and doc projects and unlimited viewers
+duration: No end date
+who: [everyone]
+conditions: For individuals who share public docs. One editor.
+limits: Up to 10 diagrams and doc projects, 1 editor, unlimited viewers, SQL import and export, export to PDF, PNG and SVG, public sharing.
+card: unknown
+official_countries: unknown
+source: https://dbdiagram.io/pricing
+last_checked: 2026-12-26

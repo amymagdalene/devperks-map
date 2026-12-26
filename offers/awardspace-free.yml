@@ -1,0 +1,14 @@
+name: AwardSpace free hosting
+provider: AwardSpace
+category: hosting
+kind: free-plan
+status: open
+what: Free web hosting for one domain and three subdomains with 5 GB of monthly traffic and no ads
+duration: No end date
+who: [everyone]
+conditions: No credit card at signup. The domain and subdomains share one MySQL database.
+limits: 1 domain, 3 subdomains, 5 GB of traffic a month, 1 shared database (MySQL 5.7).
+card: no
+official_countries: unknown
+source: https://www.awardspace.com/free-hosting/
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Daytona free compute
+provider: Daytona
+category: ai
+kind: credit
+status: open
+what: $200 in free compute for cloud sandboxes that run code written by AI agents
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Included when you sign up. Free credit cannot be spent on GPU sandboxes. Usage is billed per second.
+limits: The first 5 GiB of storage are free.
+after: You add money to the account wallet and pay as you go.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.daytona.io/pricing
+last_checked: 2026-12-26

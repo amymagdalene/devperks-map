@@ -1,0 +1,14 @@
+name: Plunk Free
+provider: Plunk
+category: email
+kind: free-plan
+status: open
+what: Email platform for transactional, campaign and workflow email, 1,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Every email carries a small Plunk badge. Features are the same as the paid plan.
+card: no
+official_countries: unknown
+limits: 1,000 emails a month, sent and received together. An email with attachments counts as two.
+source: https://www.useplunk.com/pricing
+last_checked: 2026-12-26

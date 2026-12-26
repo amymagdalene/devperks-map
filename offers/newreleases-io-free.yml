@@ -1,0 +1,14 @@
+name: NewReleases.io Free
+provider: NewReleases.io
+category: tools
+kind: free-plan
+status: open
+what: Release notifications for projects on GitHub, GitLab, PyPI, Docker Hub and other registries
+duration: No end date
+who: [everyone]
+conditions: The pricing page gives no number of tracked projects for the free plan.
+limits: Notifications by email, Slack, Telegram and custom webhooks, plus the HTTP API.
+card: no
+official_countries: unknown
+source: https://newreleases.io/pricing
+last_checked: 2026-12-26

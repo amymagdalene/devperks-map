@@ -1,0 +1,15 @@
+name: "WeWeb Free"
+provider: "WeWeb"
+category: tools
+kind: free-plan
+status: open
+what: "Visual web app builder with 1 million AI tokens a month and live hosting on a WeWeb subdomain"
+duration: "No end date"
+who: [everyone]
+conditions: "For personal projects. Apps can be published on a WeWeb subdomain; a custom domain and code export are paid."
+limits: "1 million AI tokens a month; WeWeb Cloud Free: 1,000 sessions a month, 500 MB database, 500 MB file storage; the database suspends after 5 idle minutes. MCP server for 14 days only."
+after: "Limits are hard: over them the app may become unavailable until you move to a paid tier."
+card: no
+official_countries: unknown
+source: https://pricing.weweb.io/
+last_checked: 2026-12-26

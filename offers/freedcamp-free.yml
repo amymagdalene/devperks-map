@@ -1,0 +1,14 @@
+name: Freedcamp Free
+provider: Freedcamp
+category: teamwork
+kind: free-plan
+status: open
+what: Project management with unlimited projects, tasks, storage and users, plus calendar, files, time and API
+duration: No end date
+who: [everyone]
+conditions: Unlimited storage is under a fair usage policy. Single files are limited to 10 MB.
+limits: 10 MB per uploaded file. Minimal AI usage.
+card: no
+official_countries: unknown
+source: https://freedcamp.com/pricing
+last_checked: 2026-12-26

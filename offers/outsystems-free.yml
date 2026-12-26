@@ -1,0 +1,15 @@
+name: "OutSystems Personal Edition"
+provider: "OutSystems"
+category: tools
+kind: free-plan
+status: open
+what: "Low-code platform for web and mobile apps: development stage only, 1 GB database and up to 100 internal users"
+duration: "15 days, extended while you keep using it"
+who: [everyone]
+conditions: "For learning and hobby projects. Apps run in a development stage only; there is no production stage and no SLA."
+limits: "8 active components at a time, 1 GB database, 100 internal users, 10 minutes of custom code and 30 minutes of timers a day. Hibernates after 72 hours without activity."
+after: "Use it in the last 5 days of the period and it extends by 7 days, again and again. With no activity by the end, it is deleted; an email warns you 3 days before."
+card: no
+official_countries: unknown
+source: https://success.outsystems.com/support/outsystems_community/outsystems_personal_edition_faq/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: FluidForms Free
+provider: FluidForms
+category: backend
+kind: free-plan
+status: open
+what: Form builder with 100 responses a month and a one-time pack of 10 AI actions
+duration: No end date
+who: [everyone]
+conditions: The 10 AI actions are a lifetime allowance, not monthly. Responses are kept for 30 days. Forms show FluidForms branding.
+limits: 100 responses a month, 10 AI actions in total, 30-day response retention, 1 file per response up to 5 MB.
+after: Without AI actions, AI sections turn into normal form sections. Pro is $49 a month.
+card: no
+official_countries: unknown
+source: https://fluidforms.ai/pricing
+last_checked: 2026-12-26

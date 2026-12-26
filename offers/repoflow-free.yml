@@ -1,0 +1,15 @@
+name: RepoFlow Free plan
+provider: RepoFlow
+category: devops
+kind: free-plan
+status: open
+what: Hosted package registry with 10 GB of storage and 10 GB of bandwidth a month, unlimited users
+duration: No end date
+who: [everyone]
+conditions: For personal use. Selected open-source projects can also get a paid plan free, renewed each year.
+limits: 10 GB stored packages, 10 GB transfer a month, 100 unique packages, 10 AI requests a month, 1 workspace, unlimited users.
+after: "Only the resource that ran out is blocked: uploads when storage is full, downloads until next month when bandwidth runs out."
+card: no
+official_countries: unknown
+source: https://www.repoflow.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Relvato Free
+provider: Relvato
+category: testing
+kind: free-plan
+status: open
+what: Website checks for performance, user journeys, design, security and SEO on 1 site, 100 runs a month
+duration: No end date
+who: [everyone]
+conditions: Runs are started by hand or weekly. Custom monitors and monitors that use AI features are not included.
+limits: "1 site, 100 runs a month, 7 days of history. One email each time a monitor starts failing."
+card: no
+official_countries: unknown
+source: https://www.relvato.com/pricing
+last_checked: "2026-12-26"

@@ -1,0 +1,14 @@
+name: Tuta Free
+provider: Tuta
+category: email
+kind: free-plan
+status: open
+what: Encrypted mailbox with 1 GB of storage and one calendar
+duration: No end date
+who: [everyone]
+conditions: Custom domains and extra alias addresses are on the paid plans.
+card: unknown
+official_countries: unknown
+limits: 1 GB storage, 1 calendar.
+source: https://tuta.com/pricing
+last_checked: 2026-12-26

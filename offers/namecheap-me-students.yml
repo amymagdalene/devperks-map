@@ -1,0 +1,15 @@
+name: Namecheap .me domain for students
+provider: Namecheap
+category: domains
+kind: program
+status: open
+what: One .me domain
+duration: 1 year
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school. The pack also has a separate Namecheap offer for an SSL certificate."
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP]
+source: https://education.github.com/pack
+last_checked: 2026-12-26

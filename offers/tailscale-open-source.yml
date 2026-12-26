@@ -1,0 +1,14 @@
+name: Tailscale Community on GitHub
+provider: Tailscale
+category: security
+kind: program
+status: open
+what: Tailscale free for a GitHub organization that uses it for an open source project
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: GitHub organization working on an open source project with an OSI license, with GitHub as the sign-in method. Meant for shared build tools, test servers and project resources.
+how: Contact Tailscale support. The plan cannot be chosen on the Billing page of the admin console.
+card: unknown
+official_countries: unknown
+source: https://tailscale.com/docs/account/manage-plans/free-plans-discounts
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: CircleCI Open Source Credits
+provider: CircleCI
+category: devops
+kind: free-plan
+status: open
+what: Up to 400,000 credits a month for Linux open source builds, plus 30,000 for macOS builds
+duration: No end date
+who: [maintainers, everyone]
+conditions: Organization on the Free plan building a public repository. The open source allowance does not show in the CircleCI web app.
+limits: 400,000 credits a month for Linux, Arm and Docker open source builds; 30,000 a month for macOS and Windows. Separate from the 30,000 monthly credits for private builds.
+after: Open source builds keep running when the regular credit balance reaches 0; private builds wait for the next month.
+card: unknown
+official_countries: unknown
+source: https://circleci.com/docs/guides/plans-pricing/credits/
+last_checked: 2026-12-26

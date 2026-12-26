@@ -1,0 +1,14 @@
+name: Lens Personal
+provider: Lens
+category: devops
+kind: free-plan
+status: open
+what: The Lens Kubernetes IDE for students, hobbyists and engineers at small organisations
+duration: No end date
+who: [everyone]
+conditions: Organisations with more than $10 million in yearly revenue or funding need a paid subscription, apart from an evaluation of up to 30 days.
+limits: Multi-cluster management, metrics, logs, terminal and Helm are included. EKS, AKS and GKE integration, GitOps, the Security Center and the AI features are paid. Community support.
+card: unknown
+official_countries: unknown
+source: https://lenshq.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Metabase Open Source
+provider: Metabase
+category: tools
+kind: free-plan
+status: open
+what: Self-hosted business intelligence and dashboards with unlimited users
+duration: No end date
+who: [everyone]
+conditions: You run it on your own infrastructure under the AGPL licence. Metabase Cloud is paid after a 14-day trial.
+limits: Unlimited users, questions and dashboards, more than 20 data sources. Embeds carry a Metabase badge. AI features work with your own model.
+card: no
+official_countries: unknown
+source: https://www.metabase.com/pricing/
+last_checked: 2026-12-26

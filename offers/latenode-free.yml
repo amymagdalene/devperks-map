@@ -1,0 +1,14 @@
+name: Latenode Free
+provider: Latenode
+category: tools
+kind: free-plan
+status: open
+what: Workflow automation with 10,000 CPU seconds a month and 5 active workflows
+duration: No end date
+who: [everyone]
+conditions: Billing is by run time, not by step. Use past the free allowance needs the pay-as-you-go plan.
+limits: 10,000 CPU seconds a month, 5 active workflows, 1 run at a time, 3 minutes per run, 3 days of run history.
+card: no
+official_countries: unknown
+source: https://latenode.com/pricing-plans
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: LastPing
+provider: LastPing
+category: monitoring
+kind: free-plan
+status: open
+what: Heartbeat monitoring for cron jobs, CI pipelines and AI agents with no cap on monitors
+duration: No end date
+who: [everyone]
+conditions: Free for individuals. A paid tier for teams may come later. No uptime guarantee on the free tier.
+limits: No cap on checks. Alerts by email, Slack, Discord, Telegram, ntfy, Pushover, Teams, Google Chat or webhook. No SMS or phone calls.
+how: Sign up with Google, GitHub or email.
+card: no
+official_countries: unknown
+source: https://lastping.dev/
+last_checked: "2026-12-26"

@@ -1,0 +1,15 @@
+name: SonarQube Cloud for open source
+provider: Sonar
+category: testing
+kind: free-plan
+status: open
+what: Code quality and security analysis for an unlimited number of public repositories and members
+duration: No end date
+who: [maintainers]
+conditions: For open-source organizations with public repositories under an OSI-approved license. Private projects cannot be analyzed on this plan.
+limits: No limit on public repositories, organization members, branch analysis or pull request analysis. Advanced SAST and custom quality gates included.
+how: Create an organization in SonarQube Cloud and pick the SonarQube for OSS link under the other plans.
+card: unknown
+official_countries: unknown
+source: https://docs.sonarsource.com/sonarqube-cloud/administering-sonarcloud/managing-subscription/subscription-plans/
+last_checked: 2026-12-26

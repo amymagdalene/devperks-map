@@ -1,0 +1,15 @@
+name: Redis Cloud Free
+provider: Redis
+category: database
+kind: free-plan
+status: open
+what: One Redis database with 30 MB of memory on shared infrastructure
+duration: No end date
+who: [everyone]
+conditions: A single 30 MB database per account, meant for learning and prototypes. No card needed.
+card: no
+official_countries: unknown
+limits: 30 MB, one database per account, 30 concurrent connections, no backups.
+after: Redis may delete a free database after 14 days of inactivity. Free databases have no backups, so the data is lost.
+source: https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/
+last_checked: 2026-12-26

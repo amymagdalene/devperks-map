@@ -1,0 +1,15 @@
+name: APITemplate.io Free
+provider: APITemplate.io
+category: apis
+kind: free-plan
+status: open
+what: 50 generated images or PDFs a month from up to 3 templates
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Images made on a free account are deleted after one year.
+limits: 50 images or PDFs a month, 3 templates.
+after: You get an email at 80% and 100% of the monthly quota. The plan is not upgraded for you; you upgrade it yourself.
+card: no
+official_countries: unknown
+source: https://apitemplate.io/pricing/
+last_checked: 2026-12-26

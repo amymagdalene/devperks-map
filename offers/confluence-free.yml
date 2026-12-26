@@ -1,0 +1,14 @@
+name: Confluence Free
+provider: Atlassian
+category: teamwork
+kind: free-plan
+status: open
+what: Team wiki for up to 10 users with unlimited spaces and pages and 2 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Up to 10 users per site. Page and space permissions cannot be set on the Free plan.
+limits: 10 users. 2 GB file storage. 3 active whiteboards per user. 50 automation steps a month for the whole site.
+card: no
+official_countries: unknown
+source: https://www.atlassian.com/software/confluence/pricing
+last_checked: 2026-12-26

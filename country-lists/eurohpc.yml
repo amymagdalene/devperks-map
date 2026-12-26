@@ -1,0 +1,4 @@
+name: EuroHPC eligible countries
+source: https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-policy-and-faq_en
+last_checked: 2026-12-26
+countries: [AL, AM, AT, BA, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FO, FR, GB, GE, GR, HR, HU, IE, IL, IS, IT, LT, LU, LV, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, SE, SI, SK, TN, TR, UA]

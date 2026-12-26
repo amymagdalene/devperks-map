@@ -1,0 +1,14 @@
+name: VoltOps Free
+provider: VoltAgent
+category: ai
+kind: free-plan
+status: open
+what: "Observability for agents built with the open-source VoltAgent framework: 250 traces a month"
+duration: No end date
+who: [everyone]
+conditions: The VoltAgent TypeScript framework is free and open source; this plan is for the hosted VoltOps console.
+limits: 250 traces, 100 actions and 100 triggers a month, 1 seat, 1 project, 1 prompt, 1 knowledge base, 7 days of data retention.
+card: no
+official_countries: unknown
+source: https://voltagent.dev/pricing/
+last_checked: 2026-12-26

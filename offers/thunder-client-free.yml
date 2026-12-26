@@ -1,0 +1,14 @@
+name: Thunder Client Free
+provider: Thunder Client
+category: tools
+kind: free-plan
+status: open
+what: API client inside VS Code, JetBrains IDEs and Cursor with unlimited collections and environments
+duration: No end date
+who: [everyone]
+conditions: Personal and commercial use are both allowed. Git sync, request chaining, scripting and global environments are on the paid plans.
+limits: "Local collection runner: 50 runs a user a month. Collection runs in CI/CD are not limited."
+card: no
+official_countries: unknown
+source: https://www.thunderclient.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Codeac Open-source
+provider: Codeac
+category: testing
+kind: free-plan
+status: open
+what: Automated code review for unlimited public repositories
+duration: No end date
+who: [everyone]
+conditions: Public repositories only. Private repositories need the Pro plan, which has a 14-day trial without a card.
+card: no
+official_countries: unknown
+source: https://www.codeac.io/pricing.html
+last_checked: 2026-12-26

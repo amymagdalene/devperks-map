@@ -1,0 +1,15 @@
+name: AWS Cloud Credit for Research
+provider: AWS
+category: cloud
+kind: credit
+status: open
+what: AWS promotional credit for research; student awards up to $5,000, faculty and staff awards not capped
+duration: Not stated on the offer page
+who: [researchers]
+conditions: Full-time faculty or research staff, or graduate, post-graduate and PhD students, at an accredited research institution. Amounts depend on the proposal.
+limits: EC2 use paid by the credit is limited to on-demand and spot instances.
+how: Submit a research proposal. Reviews run all year and usually take 90 to 120 days; no fast track.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/
+last_checked: 2026-12-26

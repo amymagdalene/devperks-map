@@ -1,0 +1,16 @@
+name: PostHog for Startups
+provider: PostHog
+category: monitoring
+kind: credit
+status: open
+what: $50,000 in PostHog credits, plus partner perks
+duration: 12 months
+who: [startups]
+conditions: Company less than 2 years old with under $5M raised, signed up from 1 Jan 2023 onwards with a company email domain. Personal addresses and new products of older companies are refused. Once per founder and per organization.
+limits: From 14 Sep 2026 credits cannot pay for AI tools such as PostHog AI, PostHog Desktop, Replay Vision, Inbox and the Slack app, or for a BAA.
+how: Sign up to a paid PostHog plan (you pay only for usage), then send the form from an account with your company email. Credit is added if you qualify.
+after: After 12 months or $50,000 you move to another PostHog plan.
+card: unknown
+official_countries: unknown
+source: https://posthog.com/startups
+last_checked: 2026-12-26

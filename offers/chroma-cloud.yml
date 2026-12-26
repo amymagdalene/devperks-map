@@ -1,0 +1,13 @@
+name: Chroma Cloud
+provider: Chroma
+category: database
+kind: free-plan
+status: closed
+what: Managed cloud service for the Chroma vector database
+duration: Ended 22 December 2026
+who: [everyone]
+conditions: "Chroma Cloud was wound down: writes stopped on 7 December 2026 and reads on 22 December 2026. The open-source ChromaDB stays available under the Apache 2.0 licence."
+card: unknown
+official_countries: unknown
+source: https://www.trychroma.com/cloud-wind-down
+last_checked: 2026-12-26

@@ -1,0 +1,17 @@
+name: Amplitude for Startups
+provider: Amplitude
+category: monitoring
+kind: program
+status: open
+what: One year of the Amplitude Growth plan with up to 100 million events a month
+duration: 1 year
+who: [startups]
+conditions: Startups with fewer than 20 employees and less than $10M raised.
+limits: 100 million events a month or, on request, 200,000 monthly tracked users instead. Unlimited teammates.
+how: Create a free Amplitude account, then fill in the startup application inside it.
+after: In year 2 you get 40% off the annual Plus plan, or drop to the free plan (2M events a month) and keep your data and dashboards.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://amplitude.com/startups
+last_checked: 2026-12-26

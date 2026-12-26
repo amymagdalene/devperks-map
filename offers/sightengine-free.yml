@@ -1,0 +1,15 @@
+name: Sightengine Free Tier
+provider: Sightengine
+category: ai-api
+kind: free-plan
+status: open
+what: 2,000 operations a month on an image, video and text moderation API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Meant for testing the API and building proofs of concept.
+limits: 2,000 operations a month, at most 500 a day.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://sightengine.com/pricing
+last_checked: 2026-12-26

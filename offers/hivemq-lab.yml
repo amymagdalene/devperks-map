@@ -1,0 +1,14 @@
+name: HiveMQ Lab
+provider: HiveMQ
+category: backend
+kind: free-plan
+status: open
+what: Free MQTT broker licence for learning and small tests on your own infrastructure
+duration: No end date
+who: [everyone]
+conditions: No card needed. You run it yourself. The licence lasts 30 days and is renewed by hand at no charge. Self-service support only.
+card: no
+official_countries: unknown
+limits: 25 connections, 25 messages a second.
+source: https://www.hivemq.com/pricing/
+last_checked: 2026-12-26

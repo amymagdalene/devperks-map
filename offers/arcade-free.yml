@@ -1,0 +1,15 @@
+name: Arcade Free
+provider: Arcade
+category: ai
+kind: free-plan
+status: open
+what: "Authenticated tool calling for AI agents on Arcade Cloud: 2,000 tool calls a month"
+duration: No end date
+who: [everyone]
+conditions: Community support only. Team has a $25 a month platform fee and charges $0.01 per tool call. Collected data may train Arcade's models, but not content from connected accounts.
+limits: 2,000 tool calls a month.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://www.arcade.dev/pricing/
+last_checked: 2026-12-26

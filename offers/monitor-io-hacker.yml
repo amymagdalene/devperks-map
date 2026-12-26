@@ -1,0 +1,14 @@
+name: Monitor.io Hacker (formerly Cronitor)
+provider: Monitor.io
+category: monitoring
+kind: free-plan
+status: open
+what: 5 monitors for cron jobs, uptime checks and heartbeats, with 1 basic status page
+duration: No end date
+who: [everyone]
+conditions: One user. Cronitor was renamed Monitor.io and cronitor.io now forwards there.
+limits: 5 monitors. 1 status page with 50 subscribers. 100,000 web analytics and error events. Alerts by email and chat tools such as Slack. No SMS alerts or on-call integrations.
+card: no
+official_countries: unknown
+source: https://monitor.io/pricing
+last_checked: 2026-12-26

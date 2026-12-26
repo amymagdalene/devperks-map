@@ -1,0 +1,14 @@
+name: Buf Schema Registry Community
+provider: Buf
+category: devops
+kind: free-plan
+status: open
+what: Hosted Protobuf schema registry with unlimited public repositories and 1 private repository
+duration: No end date
+who: [everyone]
+conditions: The private repository can hold up to 100 types. Teams pay $0.50 per type a month.
+limits: 1 private repository with up to 100 types. Unlimited public repositories.
+card: unknown
+official_countries: unknown
+source: https://buf.build/pricing
+last_checked: 2026-12-26

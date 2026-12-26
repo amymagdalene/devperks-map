@@ -1,0 +1,14 @@
+name: Cisco Networking Academy free courses
+provider: Cisco
+category: learning
+kind: free-plan
+status: open
+what: Free self-paced courses such as Introduction to Cybersecurity, Python Essentials 1, Networking Basics and Ethical Hacker
+duration: No end date
+who: [everyone]
+conditions: Open to anyone who signs up. Some courses are only taught by an instructor through a local academy. Cisco says it serves learners in 195 countries but gives no list.
+limits: "Course lengths shown on the page: Introduction to Cybersecurity 6 hours, Networking Basics 22 hours, Python Essentials 1 30 hours, Ethical Hacker 70 hours."
+card: unknown
+official_countries: unknown
+source: https://www.netacad.com/
+last_checked: 2026-12-26

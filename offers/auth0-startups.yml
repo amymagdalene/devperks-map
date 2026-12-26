@@ -1,0 +1,14 @@
+name: Auth0 for Startups
+provider: Auth0
+category: security
+kind: program
+status: open
+what: One year of the Auth0 B2B Professional plan with up to 100,000 monthly active users
+duration: 12 months
+who: [startups]
+conditions: Venture-backed with less than $5M in funding, less than $1M in annual recurring revenue and less than two years since incorporation. Not for paid Auth0 or Okta customers or past members of the program.
+limits: 100,000 monthly active users, 5 Enterprise connections and 3 third-party APIs.
+card: unknown
+official_countries: unknown
+source: https://auth0.com/startups
+last_checked: 2026-12-26

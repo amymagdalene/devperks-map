@@ -1,0 +1,15 @@
+name: Auth0 Free
+provider: Auth0
+category: security
+kind: free-plan
+status: open
+what: Login and identity service for up to 25,000 monthly active users
+duration: No end date
+who: [everyone]
+conditions: No card needed to sign up. A custom domain needs card verification.
+card: no
+official_countries: unknown
+limits: 25,000 monthly active users, 5 organizations, 1 enterprise connection, 1 custom domain.
+after: If all tenants of a free account show no activity for 150 days, Auth0 schedules them and their data for permanent deletion.
+source: https://auth0.com/pricing
+last_checked: 2026-12-26

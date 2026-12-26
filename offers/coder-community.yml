@@ -1,0 +1,14 @@
+name: Coder Community
+provider: Coder
+category: devops
+kind: free-plan
+status: open
+what: Open-source, self-hosted platform for remote development environments
+duration: No end date
+who: [everyone]
+conditions: For hobbyists and small teams of about 50 or fewer. You install and host it yourself. Premium is paid, with a 30-day trial.
+limits: Unlimited users and workspaces, 5 concurrent Coder Agents, community support.
+card: no
+official_countries: unknown
+source: https://coder.com/pricing
+last_checked: 2026-12-26

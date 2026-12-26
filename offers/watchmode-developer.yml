@@ -1,0 +1,14 @@
+name: Watchmode Developer plan
+provider: Watchmode
+category: apis
+kind: free-plan
+status: open
+what: 2,500 API credits a month for movie, TV and streaming availability data
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use with credit to Watchmode. No card needed.
+limits: 2,500 credits a month. Samples only of sports events and awards data. Refresh or delete cached data within 30 days.
+card: no
+official_countries: unknown
+source: https://api.watchmode.com/
+last_checked: 2026-12-26

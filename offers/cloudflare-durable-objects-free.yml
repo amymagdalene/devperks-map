@@ -1,0 +1,15 @@
+name: "Cloudflare Durable Objects (Workers Free)"
+provider: "Cloudflare"
+category: backend
+kind: free-plan
+status: open
+what: "Stateful serverless objects with SQLite storage: 100,000 requests and 13,000 GB-s of duration a day, 5 GB stored"
+duration: "No end date"
+who: [everyone]
+conditions: "Included in the Workers Free plan. Only SQLite-backed Durable Objects can be used; the key-value storage backend needs the paid plan."
+limits: "Per day: 100,000 requests, 13,000 GB-s duration, 5 million rows read, 100,000 rows written. 5 GB of SQL storage in total. Daily limits reset at 00:00 UTC."
+after: "Over a daily limit, further operations fail with an error until the reset; objects cannot start if the row limits are used up."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/durable-objects/platform/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Permit.io Community
+provider: Permit.io
+category: security
+kind: free-plan
+status: open
+what: Hosted authorization (RBAC, ABAC, ReBAC) for up to 1,000 monthly active users and 20 tenants, with no limit on authorization queries
+duration: No end date
+who: [everyone]
+conditions: Meant for individuals, proofs of concept and small teams. All authorization models can be used through the UI and the API.
+limits: 1,000 MAU, 20 tenants, 25 roles, 50 resource types, 5 condition sets, 2,000 role assignments, 3 environments.
+card: unknown
+official_countries: unknown
+source: https://www.permit.io/pricing
+last_checked: 2026-12-26

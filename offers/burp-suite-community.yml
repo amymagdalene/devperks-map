@@ -1,0 +1,14 @@
+name: Burp Suite Community Edition
+provider: PortSwigger
+category: security
+kind: free-plan
+status: open
+what: Free desktop toolkit of manual tools for testing the security of your own web applications
+duration: No end date
+who: [everyone]
+conditions: Manual tools only; the automated scanner and other features are in the paid Professional edition.
+how: Download the Community Edition from the PortSwigger site.
+card: unknown
+official_countries: unknown
+source: https://portswigger.net/burp/communitydownload
+last_checked: 2026-12-26

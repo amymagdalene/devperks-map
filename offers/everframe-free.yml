@@ -1,0 +1,15 @@
+name: Everframe Free
+provider: Everframe
+category: monitoring
+kind: free-plan
+status: open
+what: Bug and crash reporting for apps with up to 1,000 monthly active installs
+duration: No end date
+who: [everyone]
+conditions: Meant for evaluation and solo QA. The widget shows an Everframe badge.
+limits: "1,000 monthly active installs, unlimited bug and crash reports, apps and seats, 14-day artifact retention, AI triage on 50 reports a month."
+after: Over the install limit you get at least 30 days to upgrade before reports stop. Screenshots, video, audio and session replay are held back in the meantime. No usage charges.
+card: no
+official_countries: unknown
+source: https://everframe.dev/pricing/
+last_checked: "2026-12-26"

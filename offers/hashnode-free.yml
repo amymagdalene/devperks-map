@@ -1,0 +1,14 @@
+name: Hashnode Free
+provider: Hashnode
+category: hosting
+kind: free-plan
+status: open
+what: A hosted developer blog on a hashnode.dev address with unlimited posts, comments and analytics
+duration: No end date
+who: [everyone]
+conditions: No card needed. Custom domains, scheduled posts, GitHub backup and removing Hashnode branding are on the paid Pro plan.
+limits: hashnode.dev address only. Posts can be exported as Markdown.
+card: no
+official_countries: unknown
+source: https://hashnode.com/
+last_checked: 2026-12-26

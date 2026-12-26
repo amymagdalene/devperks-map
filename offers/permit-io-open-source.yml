@@ -1,0 +1,14 @@
+name: Permit.io for open source projects
+provider: Permit.io
+category: security
+kind: program
+status: open
+what: The paid Startup tier of Permit.io at no cost for an open source project and its users
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: For open source projects that need access control. You contact Permit.io and they decide if the project qualifies.
+how: Use the contact link in the open source section of the pricing page.
+card: unknown
+official_countries: unknown
+source: https://www.permit.io/pricing
+last_checked: 2026-12-26

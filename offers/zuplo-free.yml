@@ -1,0 +1,15 @@
+name: Zuplo Free
+provider: Zuplo
+category: backend
+kind: free-plan
+status: open
+what: API gateway for up to 100,000 requests a month, with analytics, logs and traces
+duration: No end date
+who: [everyone]
+conditions: For individuals evaluating it or running a side project. The page asks you to contact the company to get set up.
+limits: 100,000 requests a month, 1 day of analytics, logs and traces, up to 2 developer seats, no custom domains.
+after: Past the request limit you are asked to contact the company about a paid plan.
+card: no
+official_countries: unknown
+source: https://zuplo.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Corgea Free
+provider: Corgea
+category: security
+kind: free-plan
+status: open
+what: Code security scanning (SAST, dependencies, secrets, containers, IaC) for up to 2 team members and 10 repositories
+duration: No end date
+who: [everyone]
+conditions: For individual developers. License checks and code quality scans are paid. A 14-day trial of the Growth plan is also offered.
+limits: 2 team members, 10 repositories, 10 pull request scans a month.
+card: no
+official_countries: unknown
+source: https://corgea.com/pricing
+last_checked: 2026-12-26

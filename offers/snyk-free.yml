@@ -1,0 +1,15 @@
+name: Snyk Free
+provider: Snyk
+category: security
+kind: free-plan
+status: open
+what: Security scans with limits of 200 open-source, 100 code, 300 infrastructure-as-code and 100 container tests
+duration: No end date
+who: [everyone]
+conditions: Limits apply to private repositories only. The plan table gives the code limit per month; the FAQ lists the other limits without a period.
+limits: Open Source 200 tests, Code 100 tests, IaC 300 tests, Container 100 tests. The plan table lists 5 projects.
+after: A Free account with no activity for more than 60 days is set for deletion. Automatic rescans do not count as activity.
+card: unknown
+official_countries: unknown
+source: https://snyk.io/plans/
+last_checked: 2026-12-26

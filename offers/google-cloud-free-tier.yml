@@ -1,0 +1,15 @@
+name: Google Cloud Free Tier
+provider: Google
+category: cloud
+kind: free-plan
+status: open
+what: Monthly free use of 20+ products, such as 1 e2-micro VM, 5 GB of Cloud Storage and 2 million Cloud Run requests
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Cloud billing account in good standing. Google can change or remove the limits with 30 days of notice.
+limits: 1 e2-micro VM in us-west1, us-central1 or us-east1 with 30 GB disk and 1 GB outbound data; Cloud Storage 5 GB in US regions; Cloud Run 2 million requests, 360,000 GB-seconds and 180,000 vCPU-seconds; BigQuery 1 TiB of queries and 10 GiB storage; Cloud Build 2,500 build-minutes. All per month, per billing account.
+after: On a paid billing account, use above the free limits is billed at standard rates. On a Free Trial account it is taken from the $300 credit.
+card: yes
+official_countries: unknown
+source: https://cloud.google.com/free/docs/free-cloud-features
+last_checked: 2026-12-26

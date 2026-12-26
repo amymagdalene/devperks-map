@@ -1,0 +1,14 @@
+name: MongoDB Compass
+provider: MongoDB
+category: tools
+kind: free-plan
+status: open
+what: "Desktop GUI for MongoDB: queries, aggregation pipeline builder, schema analysis, indexes and explain plans"
+duration: No end date
+who: [everyone]
+conditions: The product page lists no editions or usage limits.
+how: Download it from the product page.
+card: no
+official_countries: unknown
+source: https://www.mongodb.com/products/tools/compass
+last_checked: 2026-12-26

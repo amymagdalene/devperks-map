@@ -1,0 +1,14 @@
+name: CurrencyFreaks Open Rates API
+provider: CurrencyFreaks
+category: apis
+kind: free-plan
+status: open
+what: Daily central bank exchange rates for 170 currencies with no sign-up and no API key
+duration: No end date
+who: [everyone]
+conditions: For personal and non-commercial projects only. One rate per currency per day. Commercial use needs a paid plan, from $9.99 a month.
+limits: No monthly or daily quota, but requests are rate-limited per IP address. Daily rates from 127 official sources.
+card: no
+official_countries: unknown
+source: https://currencyfreaks.com/open-rates-api
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Context7 Free
+provider: Context7
+category: ai
+kind: free-plan
+status: open
+what: "Up-to-date library documentation for coding agents over MCP and API: 1,000 API calls a month"
+duration: No end date
+who: [everyone]
+conditions: Public repositories only. Private repositories and team features need Pro at $10 a seat a month. Search queries are stored anonymously to improve results.
+limits: 1,000 API calls a month, shared by the MCP server, CLI and REST API.
+after: Calls are blocked at the limit, apart from 20 bonus calls a day, until the month resets.
+card: unknown
+official_countries: unknown
+source: https://context7.com/plans
+last_checked: 2026-12-26

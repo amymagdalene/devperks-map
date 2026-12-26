@@ -1,0 +1,13 @@
+name: "Anvil Free"
+provider: "Anvil"
+category: hosting
+kind: free-plan
+status: open
+what: "Build and host web apps written only in Python: unlimited apps with cloud hosting"
+duration: "No end date"
+who: [everyone]
+conditions: "Free apps show an Anvil banner. Custom domains and scheduled tasks start on the paid Hobby plan, collaboration on the Business plan. Free education licences are available on request."
+card: unknown
+official_countries: unknown
+source: https://anvil.works/pricing
+last_checked: 2026-12-26

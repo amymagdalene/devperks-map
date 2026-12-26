@@ -1,0 +1,14 @@
+name: "Pipedream Free"
+provider: "Pipedream"
+category: tools
+kind: free-plan
+status: open
+what: "Integration platform with 3,000+ connectors, MCP servers and managed auth, free for development use"
+duration: "No end date"
+who: [everyone]
+conditions: "Development only: serving real external users in production needs the Startup plan ($99 a month billed annually)."
+limits: "Every feature in development, unlimited team members, community support. No production environment."
+card: no
+official_countries: unknown
+source: https://pipedream.com/pricing
+last_checked: 2026-12-26

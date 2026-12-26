@@ -1,0 +1,14 @@
+name: POEditor for open source
+provider: POEditor
+category: tools
+kind: program
+status: open
+what: Free use of the POEditor localization platform for open-source software
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: The software must have an OSI-approved licence.
+how: Create a project on POEditor and fill in the Open Source Project Request in its settings.
+card: unknown
+official_countries: unknown
+source: https://poeditor.com/pricing/
+last_checked: 2026-12-26

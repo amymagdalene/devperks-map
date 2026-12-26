@@ -1,0 +1,14 @@
+name: Finnhub Free plan
+provider: Finnhub
+category: apis
+kind: free-plan
+status: open
+what: Stock market data API with 60 calls a minute
+duration: No end date
+who: [everyone]
+conditions: Personal use only; businesses may not use this plan. Most data covers the US market.
+limits: "60 API calls a minute, and never more than 30 a second; WebSocket streaming for 50 symbols; 1 year of company news."
+card: unknown
+official_countries: unknown
+source: https://finnhub.io/pricing
+last_checked: 2026-12-26

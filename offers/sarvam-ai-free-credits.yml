@@ -1,0 +1,15 @@
+name: Sarvam AI sign-up credits
+provider: Sarvam AI
+category: ai-api
+kind: credit
+status: open
+what: INR 100 in API credit on sign-up for Indian-language speech, translation and chat models
+duration: Credits do not expire
+who: [everyone]
+conditions: One credit balance is shared by all supported APIs. After it is used you pay as you go, with no monthly commitment.
+limits: Pay-as-you-go rates apply to the credit, for example INR 2.00 per 1,000 characters of Bulbul V4 Flash text to speech and INR 0.49 per minute of speech to text.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://www.sarvam.ai/api-pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Google Cloud Pub/Sub free usage
+provider: Google
+category: backend
+kind: free-plan
+status: open
+what: First 10 GiB of Pub/Sub message throughput free every calendar month
+duration: No end date
+who: [everyone]
+conditions: Counted per billing account on the basic message delivery SKU. BigQuery and Cloud Storage subscription throughput is not free.
+card: unknown
+official_countries: unknown
+limits: 10 GiB of throughput a month.
+after: Beyond 10 GiB the price is $40 per TiB.
+source: https://cloud.google.com/pubsub/pricing
+last_checked: 2026-12-26

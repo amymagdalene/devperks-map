@@ -1,0 +1,14 @@
+name: Kreya Free
+provider: Kreya
+category: tools
+kind: free-plan
+status: open
+what: Desktop API client for gRPC, REST, GraphQL, WebSockets and server-sent events, free for individuals
+duration: No end date
+who: [everyone]
+conditions: Offered for individuals. Closed-source app.
+limits: Only the latest request is kept in history. Scripting, tests, collections and snapshot testing are paid.
+card: no
+official_countries: unknown
+source: https://kreya.app/pricing/
+last_checked: 2026-12-26

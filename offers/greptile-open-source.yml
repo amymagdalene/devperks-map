@@ -1,0 +1,15 @@
+name: Greptile for Open Source
+provider: Greptile
+category: ai
+kind: program
+status: open
+what: Free AI code review for qualified open source projects
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: The project must be non-commercial and use an OSI-approved license. Greptile decides which projects qualify.
+how: Use the Apply for OSS button on the pricing page.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://www.greptile.com/pricing
+last_checked: 2026-12-26

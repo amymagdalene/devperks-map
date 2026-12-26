@@ -1,0 +1,15 @@
+name: Latitude Free
+provider: Latitude
+category: ai
+kind: free-plan
+status: open
+what: "Hosted LLM observability and evaluation: 20,000 credits a month, 30 days of data retention, unlimited seats"
+duration: No end date
+who: [everyone]
+conditions: Terms say data of paid accounts is never used to train models, but data of free accounts may be used, aggregated and anonymized, to improve the service. Pro is $99 a month for 100,000 credits.
+limits: 20K credits a month, 30-day retention, unlimited seats, community Slack support.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://latitude.so/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Storj free trial
+provider: Storj
+category: backend
+kind: trial
+status: open
+what: 30 days of S3-compatible object storage, 25 GB of it free, with 2 Object Mount licenses
+duration: 30 days
+who: [everyone]
+conditions: After the trial the paid plans have a minimum monthly fee of $5.
+limits: 25 GB of storage, 2 Object Mount licenses.
+card: no
+official_countries: unknown
+source: https://www.storj.io/pricing/
+last_checked: 2026-12-26

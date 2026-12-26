@@ -1,0 +1,16 @@
+name: Speechmatics free credits
+provider: Speechmatics
+category: ai-api
+kind: credit
+status: open
+what: $100 in sign-up credits for the Speechmatics speech APIs
+duration: 12 months
+who: [everyone]
+conditions: Your audio is not used for training unless you opt in to the discount programme, which is off by default.
+limits: "2 concurrent real-time sessions on the free tier; 10 pre-recorded files a second. Text to speech: the first 1 million characters are free."
+after: API access is paused when the credits run out, until you buy credits or subscribe.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.speechmatics.com/pricing
+last_checked: 2026-12-26

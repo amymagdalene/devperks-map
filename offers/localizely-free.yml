@@ -1,0 +1,15 @@
+name: Localizely Free
+provider: Localizely
+category: tools
+kind: free-plan
+status: open
+what: Localization platform with 250 hosted string keys, 1 project and unlimited users
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 15-day trial of all features and are then moved to the Free plan automatically.
+limits: 250 hosted string keys, 1 project, unlimited users and languages. No API access or change history.
+after: Paid plans start at 500 keys for $19 a month billed monthly.
+card: no
+official_countries: unknown
+source: https://localizely.com/pricing/
+last_checked: 2026-12-26

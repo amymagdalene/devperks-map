@@ -1,0 +1,14 @@
+name: Formester Free
+provider: Formester
+category: backend
+kind: free-plan
+status: open
+what: Online form builder with unlimited forms and unlimited responses
+duration: No end date
+who: [everyone]
+conditions: Meant for individuals. Removing Formester branding and using conditional logic need a paid plan.
+limits: Unlimited forms and responses, all field types, workflows, custom email notifications, payment collection.
+card: unknown
+official_countries: unknown
+source: https://formester.com/pricing/
+last_checked: 2026-12-26

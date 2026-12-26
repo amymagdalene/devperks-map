@@ -1,0 +1,14 @@
+name: Okta Developer Edition
+provider: Okta
+category: security
+kind: free-plan
+status: closed
+what: Free Okta developer org for building sign-in into apps
+duration: Closed to new orgs on 22 May 2025
+who: [everyone]
+conditions: Developer Edition orgs can no longer be created. Sign-up now creates an Integrator Free Plan org, which is for development and testing, not production.
+after: Existing Developer Edition orgs and their resources were deactivated in batches from 18 July 2025.
+card: unknown
+official_countries: unknown
+source: https://developer.okta.com/blog/2025/05/13/okta-developer-edition-changes
+last_checked: 2026-12-26

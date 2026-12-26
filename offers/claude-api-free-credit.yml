@@ -1,0 +1,13 @@
+name: Claude API starter credit
+provider: Anthropic
+category: ai-api
+kind: credit
+status: closed
+what: Free credit for new Claude API accounts
+duration: Not offered
+who: [everyone]
+conditions: Anthropic states the Claude API has no free tier or self-serve trial and new accounts get no free credit. You buy credit, ask sales about a trial, or use the monthly API credit in a paid Max, Ultra or Team plan.
+card: unknown
+official_countries: unknown
+source: https://platform.claude.com/docs/en/about-claude/pricing
+last_checked: 2026-12-26

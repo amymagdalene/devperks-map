@@ -1,0 +1,14 @@
+name: OpenWeather free API access
+provider: OpenWeather
+category: apis
+kind: free-plan
+status: open
+what: Free weather API key with 60 calls a minute and 1,000,000 calls a month
+duration: No end date
+who: [everyone]
+conditions: Covers current weather, the 3-hour forecast for 5 days, air pollution, weather maps and geocoding. Credit to OpenWeather is required.
+limits: 60 calls a minute, 1,000,000 calls a month.
+card: unknown
+official_countries: unknown
+source: https://openweathermap.org/price
+last_checked: 2026-12-26

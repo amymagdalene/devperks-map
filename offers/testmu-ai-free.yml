@@ -1,0 +1,14 @@
+name: TestMu AI Free (formerly LambdaTest)
+provider: TestMu AI
+category: testing
+kind: free-plan
+status: open
+what: One-time 100 automation minutes and 2,000 screenshots, plus short live browser test sessions every month
+duration: No end date
+who: [everyone]
+conditions: LambdaTest was renamed TestMu AI. The automation minutes and screenshots are a lifetime amount and do not renew.
+limits: "Live browser sessions of 2 minutes each, renewed monthly. Real devices: 5 sessions a month of up to 2 minutes. Automation: 100 minutes with 2 parallel tests. Visual testing: 2,000 screenshots."
+card: no
+official_countries: unknown
+source: https://www.testmuai.com/pricing/
+last_checked: 2026-12-26

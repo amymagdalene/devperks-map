@@ -1,0 +1,14 @@
+name: Google Analytics
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: Website and app analytics across devices and platforms at no charge
+duration: No end date
+who: [everyone]
+conditions: Needs a Google account. The standard version is free, and Analytics 360 is the paid one with higher limits.
+limits: User-level data can be kept for 2 or 14 months. If a property grows to the Large size, event-level data is cut to 2 months.
+card: unknown
+official_countries: unknown
+source: https://marketingplatform.google.com/about/analytics/
+last_checked: "2026-12-26"

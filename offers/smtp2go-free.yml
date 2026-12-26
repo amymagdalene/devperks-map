@@ -1,0 +1,15 @@
+name: SMTP2GO Free
+provider: SMTP2GO
+category: email
+kind: free-plan
+status: open
+what: SMTP relay and email API with 1,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit on the plan. Phone and live chat support only for the first 2 weeks.
+card: no
+official_countries: unknown
+limits: 1,000 emails a month, 200 a day, 5 days of reporting. 25 emails an hour until you verify a sender domain.
+after: Emails over the hourly or monthly limit are queued and sent when the limit resets.
+source: https://www.smtp2go.com/pricing/
+last_checked: 2026-12-26

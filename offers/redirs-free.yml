@@ -1,0 +1,14 @@
+name: redirs Free
+provider: redirs
+category: domains
+kind: free-plan
+status: open
+what: Domain redirects with automatic HTTPS for 5 hostnames and 100,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: One user. The www name of a domain does not count as a separate hostname.
+limits: 5 hostnames, 10 rules per hostname, 100,000 requests a month, 1 user.
+card: no
+official_countries: unknown
+source: https://www.redirs.com/
+last_checked: 2026-12-26

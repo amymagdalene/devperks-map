@@ -1,0 +1,14 @@
+name: LogRocket Free
+provider: LogRocket
+category: monitoring
+kind: free-plan
+status: open
+what: Session replay with error tracking for 1,000 sessions a month
+duration: No end date
+who: [everyone]
+conditions: Free with no end date. LogRocket Galileo, the AI part, is not included.
+limits: "1,000 sessions a month. Analytics events, error events and logs are not capped on any plan."
+card: unknown
+official_countries: unknown
+source: https://logrocket.com/pricing
+last_checked: "2026-12-26"

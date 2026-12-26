@@ -1,0 +1,15 @@
+name: E2B Hobby tier
+provider: E2B
+category: ai-api
+kind: credit
+status: open
+what: "$100 one-time usage credit for cloud sandboxes that run code written by AI agents"
+duration: Not stated on the offer page
+who: [everyone]
+conditions: E2B says no credit card is required, but some accounts are asked to verify with a one-time $5 card payment. It is added as credit and is not refundable.
+limits: Sessions up to 1 hour. 10 concurrent sandboxes. Up to 8 vCPUs and 8 GiB RAM per sandbox.
+after: Sandbox use is blocked when the credit runs out, until you add a payment method.
+card: unknown
+official_countries: unknown
+source: https://e2b.dev/pricing
+last_checked: 2026-12-26

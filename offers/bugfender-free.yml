@@ -1,0 +1,14 @@
+name: Bugfender Free
+provider: Bugfender
+category: monitoring
+kind: free-plan
+status: open
+what: Remote logging for mobile and web apps with 100,000 log lines a day
+duration: No end date
+who: [everyone]
+conditions: Meant for trying Bugfender in small projects. Logs are kept for 24 hours.
+limits: "100K log lines a day, 24-hour retention, 2,000 devices, unlimited team members."
+card: no
+official_countries: unknown
+source: https://bugfender.com/pricing/
+last_checked: "2026-12-26"

@@ -1,0 +1,14 @@
+name: LocalStack for Open Source
+provider: LocalStack
+category: cloud
+kind: program
+status: open
+what: A free LocalStack for AWS licence (Ultimate tier) and, if wanted, a LocalStack for Snowflake licence
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Open-source projects that make no revenue and are not run by a for-profit company; donations are fine. Needs an OSI-approved licence, a public repository and commits in the last 3 to 6 months.
+how: Apply on the LocalStack for Open Source page.
+card: unknown
+official_countries: unknown
+source: https://www.localstack.cloud/localstack-open-source
+last_checked: 2026-12-26

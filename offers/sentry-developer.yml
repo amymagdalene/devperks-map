@@ -1,0 +1,15 @@
+name: Sentry Developer
+provider: Sentry
+category: monitoring
+kind: free-plan
+status: open
+what: "Error and performance monitoring for one user: 5,000 errors, 5 million spans and 50 session replays a month"
+duration: No end date
+who: [everyone]
+conditions: One user only. New accounts start on a 14-day trial of a paid plan, with no charge, and move to Developer if no plan is picked.
+limits: Also 5 GB of logs, 1 GB of attachments, 1 uptime monitor, 1 cron monitor and 10 custom dashboards. 30-day lookback. Alerts by email only. No profiling. Unlimited projects.
+after: The Developer plan does not allow extra volume beyond the included amount.
+card: unknown
+official_countries: unknown
+source: https://sentry.io/pricing/
+last_checked: 2026-12-26

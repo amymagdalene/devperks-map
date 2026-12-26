@@ -1,0 +1,15 @@
+name: ScreenshotAPI.net Free
+provider: ScreenshotAPI.net
+category: apis
+kind: free-plan
+status: open
+what: 100 website screenshots a month through a screenshot API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 100 credits a month, 10 requests a minute.
+after: Captures stop at the monthly allowance; there is no overage on the free plan.
+card: no
+official_countries: unknown
+source: https://www.screenshotapi.net/pricing
+last_checked: 2026-12-26

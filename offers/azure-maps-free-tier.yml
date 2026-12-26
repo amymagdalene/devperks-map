@@ -1,0 +1,15 @@
+name: Azure Maps free monthly transactions
+provider: Microsoft
+category: apis
+kind: free-plan
+status: open
+what: Free monthly transactions on Gen2 pricing, such as 5,000 base map tile, 5,000 search and 1,000 routing transactions
+duration: No end date
+who: [everyone]
+conditions: Needs an Azure subscription with an Azure Maps account on Gen2 pricing. One base map transaction is 15 tile requests.
+limits: "Per month: 5,000 base map tiles, 5,000 traffic tiles, 1,000 imagery tiles, 1,000 weather tiles, 1,000 static images, 5,000 search, 1,000 routing, 5,000 geolocation, 5,000 time zone, 1,000 traffic, 1,000 weather."
+after: Transactions above the free amount are billed monthly.
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/azure-maps/
+last_checked: 2026-12-26

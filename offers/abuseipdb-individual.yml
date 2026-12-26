@@ -1,0 +1,14 @@
+name: AbuseIPDB Individual
+provider: AbuseIPDB
+category: security
+kind: free-plan
+status: open
+what: "IP reputation API: 1,000 check and report requests a day, plus a basic blocklist of up to 10,000 IPs"
+duration: No end date
+who: [everyone]
+conditions: Free individual account. Higher daily quotas and a customizable blocklist need a paid plan.
+limits: "Per day: 1,000 check/report requests, 100 block checks, 5 bulk reports, 5 basic blacklist downloads of up to 10,000 IPs each."
+card: no
+official_countries: unknown
+source: https://www.abuseipdb.com/pricing
+last_checked: 2026-12-26

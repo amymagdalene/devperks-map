@@ -1,0 +1,15 @@
+name: StackAI Free
+provider: StackAI
+category: ai
+kind: free-plan
+status: open
+what: "No-code builder for AI agents and workflows: 500 runs a month and 2 projects"
+duration: No end date
+who: [everyone]
+conditions: The only other plan listed is custom-priced Enterprise.
+limits: 500 runs a month, 2 projects, 1 seat, community support on Discord.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://www.stackai.com/pricing
+last_checked: 2026-12-26

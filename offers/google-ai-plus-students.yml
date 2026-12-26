@@ -1,0 +1,17 @@
+name: Google AI Plus for students
+provider: Google
+category: ai
+kind: trial
+status: open
+what: Google AI Plus with 400 GB of storage and twice the free Gemini limits
+duration: 1 year
+who: [students]
+conditions: Age 18 or older in higher education, with a personal Google Account. School accounts, supervised accounts and family group members do not qualify. Not for students in the US, who have a separate offer.
+how: Open one.google.com/ai-student, pick the offer, verify through SheerID and add a payment method.
+after: It renews at the normal price, $4.99 a month or the local price, unless you cancel first.
+card: yes
+official_countries: google-ai-plus
+excluded_countries: [US, BO, AL, CA, MO, HK, TN]
+ends: 2026-12-31
+source: https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/
+last_checked: 2026-12-26

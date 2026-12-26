@@ -1,0 +1,14 @@
+name: Mailinator public inboxes
+provider: Mailinator
+category: testing
+kind: free-plan
+status: open
+what: Unlimited public throwaway inboxes at any @mailinator.com address, for testing email flows
+duration: No end date
+who: [everyone]
+conditions: No account needed. Public inboxes can be read by anyone who knows the address, so use test data only. Private domains and the API are on other plans.
+card: no
+official_countries: unknown
+how: Send mail to any name @mailinator.com, then type that name into the inbox field on the site.
+source: https://www.mailinator.com/
+last_checked: 2026-12-26

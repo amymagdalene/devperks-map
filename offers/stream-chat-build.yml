@@ -1,0 +1,14 @@
+name: "Stream Chat Build plan"
+provider: "Stream"
+category: email
+kind: free-plan
+status: open
+what: "In-app chat API free for development: 1,000 monthly active users and 100 concurrent connections"
+duration: "No end date"
+who: [everyone]
+conditions: "For building and testing. Small teams with low revenue can apply separately for the Maker Account, which has a monthly credit and higher limits."
+limits: "1,000 MAU, 100 concurrent connections, community support."
+card: no
+official_countries: unknown
+source: https://getstream.io/chat/pricing/
+last_checked: 2026-12-26

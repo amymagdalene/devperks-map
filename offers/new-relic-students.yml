@@ -1,0 +1,14 @@
+name: New Relic for Students
+provider: New Relic
+category: monitoring
+kind: program
+status: open
+what: "New Relic observability platform: 500 GB of data a month and 3 full platform users"
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school. For current college, university or technical school students; only some bootcamps count."
+how: Verify with GitHub Education, then in New Relic open Help, New Relic for Students, GitHub Education and authorize. It takes 5 to 10 business days.
+card: unknown
+official_countries: unknown
+source: https://newrelic.com/students
+last_checked: 2026-12-26

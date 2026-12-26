@@ -1,0 +1,16 @@
+name: AWS Activate Portfolio
+provider: AWS
+category: cloud
+kind: credit
+status: open
+what: Up to $200,000 in AWS Activate credits
+duration: Not stated on the offer page
+who: [startups]
+conditions: Before Series B, founded in the last 10 years, with a working website, a Paid plan AWS account and an Org ID or invite from an Activate Provider (accelerator, angel or VC). No private equity; no China or Hong Kong AWS accounts.
+limits: A later application must be for a larger amount, and you receive only the difference. Each Org ID works once.
+how: Ask your provider for an email invite (approved in 3-5 days) or its Org ID (7-10 days), then apply on the credits page.
+after: Credits have an expiry date shown in the AWS console and cannot be extended; AWS emails 60 and 30 days before. After that normal AWS charges apply.
+card: yes
+official_countries: unknown
+source: https://aws.amazon.com/startups/credits
+last_checked: 2026-12-26

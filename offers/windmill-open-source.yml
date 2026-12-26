@@ -1,0 +1,14 @@
+name: Windmill Community Edition
+provider: Windmill
+category: tools
+kind: free-plan
+status: open
+what: Self-hosted platform for scripts, workflows and internal apps with unlimited executions
+duration: No end date
+who: [everyone]
+conditions: You host it yourself. Audit logs, SAML and the commercial licence are part of the paid Enterprise Edition.
+limits: 3 workspaces, up to 50 users, 10 users with SSO, 4 groups, 10 GiB workspace object storage, 100 email triggers a day.
+card: no
+official_countries: unknown
+source: https://www.windmill.dev/pricing
+last_checked: 2026-12-26

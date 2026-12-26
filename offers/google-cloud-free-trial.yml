@@ -1,0 +1,16 @@
+name: Google Cloud Free Trial
+provider: Google
+category: cloud
+kind: credit
+status: open
+what: $300 in credit to spend on Google Cloud products
+duration: 90 days
+who: [everyone]
+conditions: New customers who have never paid for Google Cloud, Google Maps Platform or Firebase. A credit card or other payment method is needed at signup.
+limits: The credit cannot pay for Gemini API in AI Studio, partner AI models or Antigravity, nor the Gemini platform for signups from 16 November 2026. No GPUs, Windows Server VMs or Marketplace until you upgrade.
+how: Sign up at cloud.google.com/free with a Google account and verify a payment method.
+after: After 90 days or when the $300 is spent, resources stop. You have 30 days to upgrade before they are deleted. You are charged only if you upgrade to a paid account.
+card: yes
+official_countries: unknown
+source: https://cloud.google.com/free/docs/free-cloud-features
+last_checked: 2026-12-26

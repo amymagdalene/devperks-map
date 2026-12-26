@@ -1,0 +1,16 @@
+name: Mem0 Free
+provider: Mem0
+category: ai
+kind: free-plan
+status: open
+what: "Memory layer for AI apps: 50,000 memory adds and 10,000 retrievals a month with your own LLM key"
+duration: No end date
+who: [everyone]
+conditions: For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that you must connect your own LLM key. Free plan data is used to train Mem0's models.
+limits: "First 30 days: 10,000 adds and 1,000 retrievals a month. With your own LLM key: 50,000 adds and 10,000 retrievals a month. Unlimited end users."
+after: Usage past the limits is billed by use, up to a monthly cap you set.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://mem0.ai/pricing
+last_checked: 2026-12-26

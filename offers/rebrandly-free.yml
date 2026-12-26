@@ -1,0 +1,14 @@
+name: Rebrandly Free
+provider: Rebrandly
+category: tools
+kind: free-plan
+status: open
+what: Link shortener with 10 new links and 10 QR codes a month
+duration: No end date
+who: [everyone]
+conditions: Aimed at individuals who manage a few links.
+limits: 10 links and 10 QR codes a month, 1 custom domain, 1 link gallery. Clicks and scans are not capped. QR codes and the gallery carry a watermark.
+card: no
+official_countries: unknown
+source: https://www.rebrandly.com/pricing
+last_checked: 2026-12-26

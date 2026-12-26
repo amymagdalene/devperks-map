@@ -1,0 +1,15 @@
+name: AI21 free trial credit
+provider: AI21 Labs
+category: ai-api
+kind: credit
+status: open
+what: "$10 in credit for the AI21 APIs, SDK and playground"
+duration: 3 months
+who: [everyone]
+conditions: New accounts only. The docs say billing information is needed to continue after the trial, but not whether it is asked for at sign-up.
+after: When the credit runs out or the three months pass, you must add billing information to keep using the platform.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://docs.ai21.com/docs/usage-cost
+last_checked: 2026-12-26

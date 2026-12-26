@@ -1,0 +1,14 @@
+name: Google Skills credits for students
+provider: Google
+category: learning
+kind: credit
+status: open
+what: 200 Google Skills credits for hands-on cloud labs, courses and skill badges
+duration: Credits expire 1 year after they are issued
+who: [students]
+conditions: Verified college or university students at regionally accredited schools in the listed countries. For-profit schools do not count.
+how: Use Request credits on the Google Cloud for students page.
+card: unknown
+official_countries: google-skills-students
+source: https://cloud.google.com/edu/students
+last_checked: 2026-12-26

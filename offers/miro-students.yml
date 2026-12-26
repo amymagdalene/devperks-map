@@ -1,0 +1,15 @@
+name: Miro Student plan
+provider: Miro
+category: teamwork
+kind: program
+status: open
+what: "Miro whiteboard: unlimited boards, 1 workspace and up to 10 team members"
+duration: 2 years
+who: [students]
+conditions: For students; you apply with the student form on the Miro education page.
+limits: 10 team members, unlimited external visitors, 100 Miro AI credits a month per team.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://miro.com/education-whiteboard/
+last_checked: 2026-12-26

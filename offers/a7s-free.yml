@@ -1,0 +1,15 @@
+name: A7s Free
+provider: A7s
+category: monitoring
+kind: free-plan
+status: open
+what: Web analytics for 5 sites and 100,000 human pageviews a month, with AI traffic shown apart
+duration: No end date
+who: [everyone]
+conditions: Revenue attribution and longer Search Console history are on paid plans.
+limits: 100K human pageviews a month, 5 sites, 1 seat. Raw events kept 30 days, daily totals kept. 1 funnel per site, 100 API and MCP queries a month.
+after: Over the limit you get an email. After 7 days without an upgrade, collection pauses until the next month. Nothing is charged.
+card: no
+official_countries: unknown
+source: https://a7s.ai/pricing
+last_checked: 2026-12-26

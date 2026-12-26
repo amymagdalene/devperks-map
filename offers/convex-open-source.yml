@@ -1,0 +1,14 @@
+name: Convex OSS Program
+provider: Convex
+category: backend
+kind: program
+status: open
+what: Convex Pro free for one team, within the plan's built-in monthly limits
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: The project should be actively maintained, fully open source, built with Convex or planning to use it, and useful to other developers. Funded companies are pointed to the startup program instead.
+how: Apply for credits on the open source program page.
+card: unknown
+official_countries: unknown
+source: https://www.convex.dev/open-source-program
+last_checked: 2026-12-26

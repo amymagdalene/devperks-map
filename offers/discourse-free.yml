@@ -1,0 +1,16 @@
+name: Discourse Free Plan
+provider: Discourse
+category: teamwork
+kind: free-plan
+status: open
+what: Hosted community forum with unlimited members, 500k page views and 20k emails a month
+duration: No end date
+who: [everyone]
+conditions: The site runs on a yourname.discourse.group address and members sign in with Discourse ID.
+limits: 2 staff seats (admins and moderators), 500k page views a month, 20k emails a month, 10 categories, 5 GB storage for uploads.
+how: Choose Get Started on the Free plan, create a Discourse ID and pick an address.
+after: You can move to a paid plan and keep data, members and history. Discourse contacts you about closing a site that has had no activity for a long time.
+card: no
+official_countries: unknown
+source: https://www.discourse.org/free
+last_checked: 2026-12-26

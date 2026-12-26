@@ -1,0 +1,15 @@
+name: Foursquare Places API free calls
+provider: Foursquare
+category: apis
+kind: free-plan
+status: open
+what: First 500 calls a month to Places API Pro endpoints free, then pay as you go
+duration: No end date
+who: [everyone]
+conditions: Pro endpoints with default fields only; photos, tips and other Premium fields are paid from the first call. The pricing page also still mentions 10,000 free calls, but its price table gives 500.
+limits: 500 free Pro calls a month, in force since 1 June 2026.
+after: Pro calls 501 to 100,000 cost $15 per 1,000.
+card: unknown
+official_countries: unknown
+source: https://foursquare.com/pricing/
+last_checked: 2026-12-26

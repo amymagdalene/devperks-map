@@ -1,0 +1,14 @@
+name: Google Fonts
+provider: Google
+category: design
+kind: free-plan
+status: open
+what: Open-source font library to embed in a website with one stylesheet link or to download
+duration: No end date
+who: [everyone]
+conditions: All fonts have open-source licences and can be used in commercial and non-commercial projects. The Developer API, which lists the fonts, needs an API key.
+how: Pick a font and add its stylesheet link to your page, or download the files and host them yourself.
+card: no
+official_countries: unknown
+source: https://developers.google.com/fonts
+last_checked: 2026-12-26

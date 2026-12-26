@@ -1,0 +1,14 @@
+name: MagicBell Builder
+provider: MagicBell
+category: email
+kind: free-plan
+status: open
+what: Notification API for in-app, push, email, SMS and Slack with 1,000 deliveries a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Entry plan with all integrations, unlimited users and unlimited team members. Each channel a notification goes to counts as one delivery.
+card: no
+official_countries: unknown
+limits: 1,000 deliveries a month, 1 project.
+source: https://www.magicbell.com/pricing
+last_checked: 2026-12-26

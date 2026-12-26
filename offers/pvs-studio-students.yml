@@ -1,0 +1,14 @@
+name: PVS-Studio for students and teachers
+provider: PVS-Studio
+category: testing
+kind: program
+status: open
+what: Free temporary license for the PVS-Studio static code analyzer for study and research
+duration: Not stated on the offer page
+who: [students, teachers]
+conditions: For students and teachers in IT majors, for educational and research use only, not for commercial projects.
+how: Fill in the Request a Trial Key form and select Student License.
+card: unknown
+official_countries: unknown
+source: https://pvs-studio.com/en/order/for-students/
+last_checked: 2026-12-26

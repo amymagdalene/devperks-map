@@ -1,0 +1,14 @@
+name: "ShipStatic Free"
+provider: "ShipStatic"
+category: hosting
+kind: free-plan
+status: open
+what: "Static site hosting on one shipstatic.com subdomain, published from the browser, terminal or an AI agent"
+duration: "No end date"
+who: [everyone]
+conditions: "Your own domain needs the Pro plan. There are no bandwidth caps, but a fair use policy applies."
+limits: "1 ShipStatic subdomain, password protection for sites, last 100 deployments kept."
+card: no
+official_countries: unknown
+source: https://www.shipstatic.com/pricing
+last_checked: 2026-12-26

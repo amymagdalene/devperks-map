@@ -1,0 +1,15 @@
+name: AWS Academy
+provider: AWS
+category: learning
+kind: program
+status: open
+what: Free cloud courses and labs taught at member schools, plus 12 months of AWS Skill Builder
+duration: Not stated on the offer page
+who: [students, teachers]
+conditions: Your school must be an AWS Academy member institution; a school applies, not a student. You take the courses through your teacher.
+limits: Teachers also get free AWS certification exams and training sessions.
+how: Check the list of member institutions on the page, or ask your school to apply.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/training/awsacademy/
+last_checked: 2026-12-26

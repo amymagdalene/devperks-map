@@ -1,0 +1,14 @@
+name: "ClouDNS Free DNS"
+provider: "ClouDNS"
+category: domains
+kind: free-plan
+status: open
+what: "Free DNS hosting for one zone with 50 DNS records on 4 unicast DNS servers"
+duration: "No end date"
+who: [everyone]
+conditions: "Anycast servers, more zones and DNS failover checks are on the paid Premium plans."
+limits: "1 DNS zone, 50 DNS records, 500,000 DNS queries a month, 4 unicast DNS servers, mail forwarding included."
+card: unknown
+official_countries: unknown
+source: https://www.cloudns.net/premium/
+last_checked: 2026-12-26

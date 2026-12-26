@@ -1,0 +1,14 @@
+name: Theneo Starter
+provider: Theneo
+category: tools
+kind: free-plan
+status: open
+what: API documentation with 1 public and 2 private projects, up to 2,000 endpoints and 20 team members
+duration: No end date
+who: [everyone]
+conditions: Custom domains start on the Business plan.
+limits: 1 public project, 2 private projects, 20 team members, 2,000 API endpoints, 100 AI search results for readers.
+card: unknown
+official_countries: unknown
+source: https://www.theneo.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Databricks Free Edition
+provider: Databricks
+category: cloud
+kind: free-plan
+status: open
+what: The Databricks data and AI platform for learning, with small serverless compute
+duration: No end date
+who: [everyone]
+conditions: "For students, hobbyists and people learning data and AI. Personal use only: no production or commercial use."
+limits: Small serverless compute only, one 2X-Small SQL warehouse, 5 job tasks at once, up to 3 apps that stop after 24 hours, no GPU model serving. Outbound internet is limited to trusted domains.
+after: Over the quota, compute shuts down for the rest of the day, in extreme cases the rest of the month. Data and settings are not deleted.
+card: unknown
+official_countries: unknown
+source: https://www.databricks.com/learn/free-edition
+last_checked: 2026-12-26

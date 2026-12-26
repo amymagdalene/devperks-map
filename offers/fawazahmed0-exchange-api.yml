@@ -1,0 +1,13 @@
+name: Free Currency Exchange Rates API
+provider: fawazahmed0 (open source)
+category: apis
+kind: free-plan
+status: open
+what: Exchange rates for 200+ currencies served as static JSON files, with no key and no rate limit
+duration: No end date
+who: [everyone]
+conditions: Open-source project run by a volunteer; open to anyone.
+card: no
+official_countries: unknown
+source: https://github.com/fawazahmed0/exchange-api
+last_checked: 2026-12-26

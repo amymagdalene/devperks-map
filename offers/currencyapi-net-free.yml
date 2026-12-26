@@ -1,0 +1,15 @@
+name: CurrencyApi.net Free
+provider: CurrencyApi.net
+category: apis
+kind: free-plan
+status: open
+what: Live currency rate API with 500 requests a month, updated every 60 minutes
+duration: No end date
+who: [everyone]
+conditions: Personal use only. One API key and no technical support.
+limits: 500 requests a month, 10 requests a minute, 1 API key, live rates only, hourly updates.
+after: Essential is $9.99 a month for 20,000 requests.
+card: unknown
+official_countries: unknown
+source: https://currencyapi.net/pricing/
+last_checked: 2026-12-26

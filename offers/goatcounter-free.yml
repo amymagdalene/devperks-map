@@ -1,0 +1,14 @@
+name: GoatCounter hosted
+provider: GoatCounter
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted open source web analytics without cookies, paid for by donations
+duration: No end date
+who: [everyone]
+conditions: Free for reasonable public use. A personal site or a small to medium business is fine, millions of pageviews a day is not.
+how: Sign up on goatcounter.com and add the script or tracking pixel to the site.
+card: unknown
+official_countries: unknown
+source: https://www.goatcounter.com/help/terms
+last_checked: "2026-12-26"

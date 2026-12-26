@@ -1,0 +1,15 @@
+name: FormSubmit
+provider: FormSubmit
+category: backend
+kind: free-plan
+status: open
+what: Free form endpoint that emails HTML form submissions to you, with no account
+duration: No end date
+who: [everyone]
+conditions: "No registration: point the form action at the FormSubmit address and confirm your email address once. The page states no submission limit."
+limits: Submissions are kept for 30 days and can be read through the archive API up to 5 times a day.
+how: Set the form action to the FormSubmit URL with your email, submit once, and confirm the email you receive.
+card: no
+official_countries: unknown
+source: https://formsubmit.co/
+last_checked: 2026-12-26

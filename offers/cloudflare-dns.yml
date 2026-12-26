@@ -1,0 +1,14 @@
+name: Cloudflare DNS on the Free plan
+provider: Cloudflare
+category: domains
+kind: free-plan
+status: open
+what: Authoritative DNS hosting for a domain you own, with no charge or cap on DNS queries and a full API
+duration: No end date
+who: [everyone]
+conditions: You need your own domain and must point its nameservers to Cloudflare.
+limits: 200 DNS records per domain on the Free plan (1,000 for domains added before September 2024).
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/dns/faq/
+last_checked: 2026-12-26

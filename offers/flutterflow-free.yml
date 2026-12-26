@@ -1,0 +1,14 @@
+name: "FlutterFlow Free"
+provider: "FlutterFlow"
+category: tools
+kind: free-plan
+status: open
+what: "Visual builder for Flutter apps: 2 projects, web publishing on a free subdomain and a small AI allowance"
+duration: "No end date"
+who: [everyone]
+conditions: "Source code download, APK download, app store deployment and custom domains need a paid plan. College students and educators can apply separately for a free year of FlutterFlow Studio."
+limits: "2 projects, 1 editor, main branch only, up to 2 free web subdomains; one AI allowance."
+card: unknown
+official_countries: unknown
+source: https://www.flutterflow.io/pricing
+last_checked: 2026-12-26

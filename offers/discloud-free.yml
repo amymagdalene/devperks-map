@@ -1,0 +1,15 @@
+name: Discloud Free plan
+provider: Discloud
+category: hosting
+kind: free-plan
+status: open
+what: Hosting for 1 bot with 100 MB of RAM on a Brazilian bot and app host
+duration: No end date
+who: [everyone]
+conditions: "For bots only: the free plan allows no websites or APIs. The docs say limits for inactivity may apply. The site is in Portuguese, English, Spanish and French."
+limits: 1 bot, 0 sites, 100 MB of RAM. No team access.
+after: Websites, more bots and more memory need a paid plan, starting with Gold (1 GB) and Platinum (2 GB, first plan with sites).
+card: unknown
+official_countries: unknown
+source: https://discloud.com/plans
+last_checked: 2026-12-26

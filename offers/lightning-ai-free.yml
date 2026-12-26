@@ -1,0 +1,14 @@
+name: Lightning AI Free
+provider: Lightning AI
+category: ai
+kind: free-plan
+status: open
+what: One cloud CPU Studio with 16 GB RAM running around the clock, plus 10 GB of free storage
+duration: No end date
+who: [everyone]
+conditions: The free Studio must be restarted every 4 hours. GPUs and extra Studios are pay as you go. Sign-up asks for a phone number to prevent abuse.
+limits: 1 active free CPU Studio with a 4-hour session limit. Up to 2 seats, 50 GB persistent storage limit, 10 GB of it free. No monthly credits on the Free plan.
+card: no
+official_countries: unknown
+source: https://lightning.ai/pricing
+last_checked: 2026-12-26

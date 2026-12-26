@@ -1,0 +1,14 @@
+name: Fibery Free
+provider: Fibery
+category: teamwork
+kind: free-plan
+status: open
+what: Connected workspace for up to 10 users with 10 databases, unlimited entities, docs, formulas and automations
+duration: No end date
+who: [everyone]
+conditions: Every workspace starts with a 14-day trial of the Pro plan. When it ends you choose a paid plan or switch to Free.
+limits: 10 users and 10 guests. 10 databases. 14 days of version history.
+card: unknown
+official_countries: unknown
+source: https://fibery.com/pricing
+last_checked: 2026-12-26

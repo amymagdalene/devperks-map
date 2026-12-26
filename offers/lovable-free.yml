@@ -1,0 +1,15 @@
+name: Lovable Free
+provider: Lovable
+category: ai
+kind: free-plan
+status: open
+what: 5 build credits a day, up to 30 a month, plus 20 Cloud credits a month for hosting
+duration: No end date
+who: [everyone]
+conditions: Daily credits expire each day. Free plan content may train Lovable's models unless you opt out in account settings. Students aged 18 or older get 50% off Pro for up to 12 months, not a free plan.
+limits: 5 build credits a day, capped at 30 a month. 20 Cloud credits and 1 connector credit a month, plus a small grant for AI features in your apps. A simple change costs about 0.5 to 1.7 credits.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://lovable.dev/pricing
+last_checked: 2026-12-26

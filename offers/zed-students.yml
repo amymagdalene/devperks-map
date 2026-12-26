@@ -1,0 +1,15 @@
+name: Zed for Students
+provider: Zed Industries
+category: ai
+kind: program
+status: open
+what: "$10 a month of hosted AI credits and unlimited edit predictions in the Zed editor"
+duration: 1 year
+who: [students]
+conditions: Enrolled at an accredited university, any country, and at least 18. Needs a GitHub account older than 30 days and a current university email. Credits work with one hosted model only.
+how: Apply on the page, sign in with GitHub and give your university email. Unlisted university domains can be added to the public list Zed checks.
+after: After 12 months the plan drops to the free plan automatically.
+card: unknown
+official_countries: all
+source: https://zed.dev/education
+last_checked: 2026-12-26

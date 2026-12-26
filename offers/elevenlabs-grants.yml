@@ -1,0 +1,18 @@
+name: ElevenLabs Grants for startups
+provider: ElevenLabs
+category: ai-api
+kind: program
+status: open
+what: 12 months of free access to the ElevenLabs platform with 33 million text characters
+duration: 12 months
+who: [startups]
+conditions: Startups with fewer than 25 employees, a business email and a plan to earn money. No agencies, consulting firms, one-off projects, products for children or existing enterprise customers. One application per company.
+limits: 33M text characters over the term, which ElevenLabs puts at more than 680 hours of Agents use.
+how: Apply on the grants page; the grant plan is applied to the account you applied with.
+after: When the 12 months end or the characters are used up, the account moves to the Free plan unless you pick a paid one.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://elevenlabs.io/startup-grants
+last_checked: 2026-12-26

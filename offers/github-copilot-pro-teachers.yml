@@ -1,0 +1,17 @@
+name: GitHub Copilot Pro for teachers
+provider: GitHub
+category: ai
+kind: program
+status: open
+what: Copilot Pro at no cost, a $10 a month plan with 1,500 AI credits a month
+duration: While you stay eligible, rechecked every month
+who: [teachers]
+conditions: For teachers verified through GitHub Education. GitHub says accounts that get Pro free this way are left out of its model training. Maintainers of popular open-source projects have a separate route.
+limits: 1,000 base plus 500 flex AI credits a month, as on paid Copilot Pro.
+how: Apply to GitHub Education as a teacher, then open Copilot settings. A GitHub Copilot Pro page offers a Get access button.
+card: unknown
+trains_on_data: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers
+last_checked: 2026-12-26

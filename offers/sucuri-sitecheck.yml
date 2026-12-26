@@ -1,0 +1,13 @@
+name: Sucuri SiteCheck
+provider: Sucuri
+category: security
+kind: free-plan
+status: open
+what: Free remote scan of a website for malware, blocklisting and other security problems
+duration: No end date
+who: [everyone]
+conditions: A remote scanner sees only what is public, so results are not guaranteed. Continuous monitoring and cleanup are paid.
+card: no
+official_countries: unknown
+source: https://sitecheck.sucuri.net/
+last_checked: 2026-12-26

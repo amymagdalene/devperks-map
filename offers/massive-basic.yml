@@ -1,0 +1,15 @@
+name: Massive Basic tier
+provider: Massive
+category: apis
+kind: free-plan
+status: open
+what: Free market data API key with 5 requests a minute for each asset class
+duration: No end date
+who: [everyone]
+conditions: Every asset class you have not paid for stays on its free Basic tier.
+limits: 5 REST requests a minute per asset class. WebSocket connections are counted separately.
+after: Over the limit the API answers with HTTP 429.
+card: unknown
+official_countries: unknown
+source: https://massive.com/knowledge-base/article/what-is-the-request-limit-for-massives-restful-apis
+last_checked: 2026-12-26

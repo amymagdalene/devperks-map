@@ -1,0 +1,15 @@
+name: Neo4j AuraDB Free
+provider: Neo4j
+category: database
+kind: free-plan
+status: open
+what: A hosted graph database with up to 200,000 nodes and 400,000 relationships
+duration: No end date
+who: [everyone]
+conditions: One database, no card needed. Idle instances are paused and, if left paused, deleted with all their data.
+card: no
+official_countries: unknown
+limits: 200,000 nodes and 400,000 relationships.
+after: Paused automatically after 72 hours of inactivity. An instance that stays paused for more than 30 days is deleted and the data is lost.
+source: https://neo4j.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Imagga Free
+provider: Imagga
+category: ai-api
+kind: free-plan
+status: open
+what: 100 API requests a month for image tagging, categorisation, cropping and colour extraction
+duration: No end date
+who: [everyone]
+conditions: Only the basic solutions are included. You are asked to show a "Powered by Imagga" credit with a link.
+limits: 100 API requests a month.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://imagga.com/pricing
+last_checked: 2026-12-26

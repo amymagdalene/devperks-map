@@ -1,0 +1,15 @@
+name: CatchJS for open source
+provider: CatchJS
+category: monitoring
+kind: program
+status: open
+what: JavaScript error tracking on the Development plan, listed at $49 a month
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: For projects with a free software license. You apply with a form and CatchJS replies with login details.
+limits: "1,000 logged errors and 1,000 log API calls a month, 1 domain with its subdomains."
+how: Fill in the form on the open source page with the project's name, code URL and website.
+card: unknown
+official_countries: unknown
+source: https://catchjs.com/Contact/OpenSource
+last_checked: "2026-12-26"

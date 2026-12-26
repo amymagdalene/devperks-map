@@ -1,0 +1,15 @@
+name: Appwrite Cloud Free
+provider: Appwrite
+category: backend
+kind: free-plan
+status: open
+what: Auth, databases, storage, functions and hosting for up to 2 projects
+duration: No end date
+who: [everyone]
+conditions: One Free organization with 2 projects per account. Extra resources cannot be bought. Idle projects are paused.
+card: unknown
+official_countries: unknown
+limits: "2 projects sharing 2 GB storage, 5 GB bandwidth, 750,000 function executions, 75,000 monthly active users, 500,000 database reads and 250,000 writes a month. Per project: 1 database, 1 bucket, 2 functions."
+after: Paused after 7 days without development activity in the console; you can resume it. Deleted, with its data, after 90 days paused. At a resource limit the project freezes until the next billing cycle.
+source: https://appwrite.io/pricing
+last_checked: 2026-12-26

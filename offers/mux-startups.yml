@@ -1,0 +1,15 @@
+name: Mux for Startups
+provider: Mux
+category: backend
+kind: credit
+status: open
+what: $500 in credits for video hosting and streaming; more for startups backed by certain investors
+duration: 1 year from activation
+who: [startups]
+conditions: Must not be an existing Mux customer and must not have received Mux credits before.
+how: Use Apply for Mux credits on the startups page.
+after: Credits not used within a year of activation expire.
+card: no
+official_countries: unknown
+source: https://www.mux.com/startups
+last_checked: 2026-12-26

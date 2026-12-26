@@ -1,0 +1,14 @@
+name: EODHD Free plan
+provider: EODHD
+category: apis
+kind: free-plan
+status: open
+what: 20 financial data API calls a day with one year of price history, plus 500 welcome bonus calls
+duration: No end date
+who: [everyone]
+conditions: No card needed to start. Some data types are not included. A request costs 1 call for end-of-day or live data, 5 for intraday and news, 10 for fundamentals.
+limits: 20 API calls a day, reset at midnight GMT. History depth 1 year. 500 one-time bonus calls.
+card: no
+official_countries: unknown
+source: https://eodhd.com/pricing
+last_checked: 2026-12-26

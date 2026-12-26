@@ -1,0 +1,14 @@
+name: YouTube Data API default quota
+provider: Google
+category: apis
+kind: free-plan
+status: open
+what: Free default quota of 10,000 units a day plus 100 search calls for the YouTube Data API
+duration: No end date
+who: [everyone]
+conditions: Applies to each Google Cloud project that turns the API on. The default quota can change.
+limits: "Per day: 100 search.list calls, 100 videos.insert calls and 10,000 units for all other endpoints together."
+card: unknown
+official_countries: unknown
+source: https://developers.google.com/youtube/v3/getting-started
+last_checked: 2026-12-26

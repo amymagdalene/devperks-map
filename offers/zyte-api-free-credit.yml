@@ -1,0 +1,13 @@
+name: Zyte API Free Credit
+provider: Zyte
+category: apis
+kind: credit
+status: open
+what: $5 in credit to try the Zyte web scraping API
+duration: First billing month
+who: [everyone]
+conditions: Anyone who signs up. The credit is given once and covers your first billing month.
+card: no
+official_countries: unknown
+source: https://www.zyte.com/pricing/
+last_checked: 2026-12-26

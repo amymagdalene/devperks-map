@@ -1,0 +1,15 @@
+name: mybinder.org
+provider: Binder Project
+category: tools
+kind: free-plan
+status: open
+what: Turns a public Git repository into a live Jupyter environment in the browser, with no login
+duration: No end date
+who: [everyone]
+conditions: A public service paid for by donations and grants. It may not be used as the backend of a for-profit product. Sessions are temporary.
+limits: 1 GB RAM guaranteed, 2 GB maximum. Sessions shut down after 10 minutes of inactivity and aim to last up to 6 hours. At most 100 simultaneous users per repository. Outgoing bandwidth is throttled.
+how: Paste a repository URL at mybinder.org and share the launch link.
+card: no
+official_countries: unknown
+source: https://mybinder.readthedocs.io/en/latest/about/user-guidelines.html
+last_checked: 2026-12-26

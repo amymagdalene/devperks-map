@@ -1,0 +1,14 @@
+name: LocalStack for Students
+provider: LocalStack
+category: tools
+kind: program
+status: open
+what: Student plan for the LocalStack AWS emulator, with 1,000 CI credits a month
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+how: Check that your GitHub education benefits are active, then connect your GitHub account to LocalStack.
+card: unknown
+official_countries: unknown
+source: https://www.localstack.cloud/localstack-for-students
+last_checked: 2026-12-26

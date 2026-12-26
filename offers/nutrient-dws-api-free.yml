@@ -1,0 +1,15 @@
+name: Nutrient DWS API Free
+provider: Nutrient
+category: apis
+kind: free-plan
+status: open
+what: $5 of usage a month across Nutrient's document processing APIs
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Processed files carry a watermark and commercial use is limited until you add a pay-as-you-go wallet.
+limits: "$5 of usage a month, unused usage expires. The Viewer stores up to 100 documents and 500 MiB."
+after: Requests pause until the next month, unless you load a wallet with a first payment of $25.
+card: no
+official_countries: unknown
+source: https://www.nutrient.io/api/pricing/
+last_checked: 2026-12-26

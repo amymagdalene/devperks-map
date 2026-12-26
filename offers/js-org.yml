@@ -1,0 +1,14 @@
+name: JS.ORG subdomain
+provider: JS.ORG
+category: domains
+kind: free-plan
+status: open
+what: A free yourproject.js.org subdomain for a GitHub Pages site
+duration: No end date
+who: [everyone]
+conditions: The page must have real content with a clear connection to JavaScript.
+how: Add a CNAME file to your GitHub Pages repo, then open a pull request adding the subdomain to the JS.ORG repository. It goes live within 24 hours.
+card: no
+official_countries: unknown
+source: https://js.org/
+last_checked: 2026-12-26

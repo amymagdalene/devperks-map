@@ -1,0 +1,14 @@
+name: Superhuman Docs Free (formerly Coda)
+provider: Superhuman
+category: teamwork
+kind: free-plan
+status: open
+what: Collaborative docs with connected tables, views, forms, formulas, automations and integrations
+duration: No end date
+who: [everyone]
+conditions: Coda's pricing page now leads to Superhuman. Shared docs have a size limit on Free; unlimited size starts on the paid Pro plan.
+limits: Limited pages and objects in shared docs. 1 GB of attachments per doc. 7 days of version history. Low automation quota. Connected data refreshes by hand only. AI features are trials.
+card: unknown
+official_countries: unknown
+source: https://superhuman.com/plans
+last_checked: 2026-12-26

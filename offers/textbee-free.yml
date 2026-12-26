@@ -1,0 +1,14 @@
+name: textbee Free
+provider: textbee
+category: email
+kind: free-plan
+status: open
+what: SMS API that sends through your own Android phone, 300 messages a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Messages are sent and received through your own Android device.
+card: no
+official_countries: unknown
+limits: 300 messages a month, 50 a day, 1 active device, 3 message templates.
+source: https://textbee.dev/
+last_checked: 2026-12-26

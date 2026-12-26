@@ -1,0 +1,15 @@
+name: Orshot Free
+provider: Orshot
+category: apis
+kind: free-plan
+status: open
+what: 100 credits a month to render images, PDF pages or video seconds from templates
+duration: No end date
+who: [everyone]
+conditions: Starts with a 7 day trial that needs a card, with no charge at sign-up; after it the account stays on the $0 plan.
+limits: "100 credits a month: 1 credit is one image, one PDF page or one second of video. Videos up to 1 minute. Unused credits expire each month."
+after: Rendering pauses until the credits reset, and the API returns an error meanwhile.
+card: yes
+official_countries: unknown
+source: https://orshot.com/pricing
+last_checked: 2026-12-26

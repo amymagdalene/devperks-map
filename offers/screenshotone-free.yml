@@ -1,0 +1,14 @@
+name: ScreenshotOne Free
+provider: ScreenshotOne
+category: apis
+kind: free-plan
+status: open
+what: 100 screenshots a month through a screenshot API, with every feature
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Also renders HTML and PDF.
+limits: 100 screenshots a month.
+card: no
+official_countries: unknown
+source: https://screenshotone.com/pricing/
+last_checked: 2026-12-26

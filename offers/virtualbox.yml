@@ -1,0 +1,13 @@
+name: Oracle VirtualBox
+provider: Oracle
+category: tools
+kind: free-plan
+status: open
+what: Desktop virtualisation software; the base package with full source code is under the GPLv3
+duration: No end date
+who: [everyone]
+conditions: The separate Extension Pack is free only for personal and educational use under the PUEL licence; commercial use of the Extension Pack needs a licence from Oracle.
+card: no
+official_countries: unknown
+source: https://www.virtualbox.org/wiki/Licensing_FAQ
+last_checked: 2026-12-26

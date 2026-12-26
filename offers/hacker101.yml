@@ -1,0 +1,13 @@
+name: Hacker101
+provider: HackerOne
+category: learning
+kind: free-plan
+status: open
+what: Free web security class with video lessons, guides and resources
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, from programmers interested in bug bounties to security professionals.
+card: unknown
+official_countries: unknown
+source: https://www.hacker101.com/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Prefect Cloud Hobby
+provider: Prefect
+category: backend
+kind: free-plan
+status: open
+what: Hosted workflow orchestration with 5 deployments and 500 minutes a month of serverless compute
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 2 users, 1 workspace, up to 5 deployments, 500 minutes a month of Prefect Serverless, run history kept 7 days.
+after: At 5 deployments you cannot add another until you delete one or upgrade.
+card: unknown
+official_countries: unknown
+source: https://www.prefect.io/pricing
+last_checked: 2026-12-26

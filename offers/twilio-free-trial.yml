@@ -1,0 +1,15 @@
+name: Twilio free trial
+provider: Twilio
+category: email
+kind: trial
+status: open
+what: 100 SMS, 100 WhatsApp messages, 3,000 emails and 75 voice minutes to test with
+duration: 30 days
+who: [everyone]
+conditions: Sends only to verified numbers (up to 5), with Twilio templates. SMS and voice work only in your sign-up country.
+card: no
+official_countries: twilio-trial
+limits: 100 SMS, 100 WhatsApp messages, 3,000 emails, 75 voice minutes, 40 verifications and 10,000 video participant minutes. Up to 5 verified recipient numbers. Email goes only to your sign-up address.
+after: The trial account expires 30 days after sign-up and its resources stop working. Upgrade before then to keep building.
+source: https://www.twilio.com/docs/usage/trials
+last_checked: 2026-12-26

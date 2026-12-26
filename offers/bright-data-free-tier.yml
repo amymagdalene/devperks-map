@@ -1,0 +1,15 @@
+name: Bright Data free tier
+provider: Bright Data
+category: apis
+kind: free-plan
+status: open
+what: 5,000 credits a month for web scraping APIs, the browser API and proxies
+duration: No end date
+who: [everyone]
+conditions: Credits reset on the 1st of each month and do not roll over. Failed requests are not billed. The banner describes the free tier as being for businesses.
+limits: "5,000 credits a month: 1 credit per successful request, record or page load, 5 credits per MB of proxy traffic (about 1 GB if spent only on proxies)."
+after: Beyond the credits you pay as you go from an account balance.
+card: no
+official_countries: unknown
+source: https://brightdata.com/pricing
+last_checked: 2026-12-26

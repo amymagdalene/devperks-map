@@ -1,0 +1,15 @@
+name: Browse AI Free
+provider: Browse AI
+category: apis
+kind: free-plan
+status: open
+what: "50 credits a month for no-code web scraping and monitoring: up to 50 pages or 2,500 rows of data"
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. The number of robots is not limited on any plan.
+limits: 50 credits a month, 2 website domains, 3 team members, data kept 90 days, checks at most hourly. One page or fifty rows costs one credit, whichever is more. Heavily protected sites cost 2 to 10 credits a run. Failed tasks cost nothing.
+after: Robots pause when the credits are used up. Credits reset at the end of the billing cycle.
+card: no
+official_countries: unknown
+source: https://www.browse.ai/pricing
+last_checked: 2026-12-26

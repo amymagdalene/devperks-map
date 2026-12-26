@@ -1,0 +1,14 @@
+name: Adobe PDF Services API Free Tier
+provider: Adobe
+category: apis
+kind: free-plan
+status: open
+what: 500 document transactions a month on Adobe's PDF Services API
+duration: No end date
+who: [everyone]
+conditions: Anyone with an Adobe developer account. No commitment.
+limits: 500 document transactions a month.
+card: no
+official_countries: unknown
+source: https://developer.adobe.com/document-services/pricing/main/
+last_checked: 2026-12-26

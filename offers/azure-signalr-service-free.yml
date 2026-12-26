@@ -1,0 +1,14 @@
+name: Azure SignalR Service Free tier
+provider: Microsoft
+category: backend
+kind: free-plan
+status: open
+what: Managed realtime messaging over WebSockets with 20 concurrent connections
+duration: No end date
+who: [everyone]
+conditions: Needs an Azure subscription. The Free tier is limited to one unit.
+card: unknown
+official_countries: unknown
+limits: 20 concurrent connections and 20,000 messages a day per unit, 1 unit at most.
+source: https://azure.microsoft.com/en-us/pricing/details/signalr-service/
+last_checked: 2026-12-26

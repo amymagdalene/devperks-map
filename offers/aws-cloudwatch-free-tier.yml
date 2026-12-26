@@ -1,0 +1,15 @@
+name: Amazon CloudWatch free tier
+provider: AWS
+category: monitoring
+kind: free-plan
+status: open
+what: 5 GB of log data, 10 custom metrics, 10 alarm metrics and 3 dashboards each month
+duration: No end date
+who: [everyone]
+conditions: Needs an AWS account. Basic metrics that AWS services send by default are not charged.
+limits: 5 GB of logs (ingestion, archive, Logs Insights scans), 1,800 minutes of Live Tail, 10 custom or detailed metrics, 1 million API requests, 3 dashboards of up to 50 metrics, 10 standard-resolution alarm metrics, 100 canary runs, 100,000 X-Ray traces.
+after: Usage above the limits is billed at the normal CloudWatch rates.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/cloudwatch/pricing/
+last_checked: 2026-12-26

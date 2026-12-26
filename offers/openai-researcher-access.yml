@@ -1,0 +1,17 @@
+name: OpenAI Researcher Access Program
+provider: OpenAI
+category: ai-api
+kind: credit
+status: open
+what: Up to $1,000 in OpenAI API credits for a research project
+duration: 12 months
+who: [researchers]
+conditions: Researchers in countries the OpenAI API supports, on topics such as responsible use, risks and social impact of AI. Early-stage researchers and those with few resources are encouraged. Reviewed in March, June, September and December.
+limits: Credits work with any publicly available model.
+how: Apply through the SurveyMonkey Apply form linked from the page. Credits arrive 4-6 weeks after a decision.
+after: Credits expire after 1 year and cannot be extended or renewed.
+trains_on_data: no
+card: unknown
+official_countries: openai-api
+source: https://openai.com/form/researcher-access-program/
+last_checked: 2026-12-26

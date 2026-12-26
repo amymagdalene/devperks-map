@@ -1,0 +1,16 @@
+name: Fastly free account
+provider: Fastly
+category: cloud
+kind: free-plan
+status: open
+what: Free monthly usage on the CDN and edge platform, such as 100 GB of bandwidth and 1 million requests
+duration: No end date
+who: [everyone]
+conditions: For testing and small projects. Each product has its own free amount; use above it is billed.
+limits: "Free amounts listed: 100 GB CDN bandwidth, 1 million requests, 5 TLS domains, 100,000 image requests, 10 million Compute requests, 5 GB object storage, 1 GB KV storage."
+after: Use above a free amount is billed to your card automatically at the end of the month.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SD, SY]
+source: https://www.fastly.com/pricing
+last_checked: 2026-12-26

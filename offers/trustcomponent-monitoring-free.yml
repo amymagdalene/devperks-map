@@ -1,0 +1,14 @@
+name: TrustComponent Monitoring Free
+provider: TrustComponent
+category: monitoring
+kind: free-plan
+status: open
+what: "10 monitors with HTTP, ping or TCP checks every 5 minutes and 1 status page"
+duration: No end date
+who: [everyone]
+conditions: Free plan for a first few services, hosted in the EU. Chat app alerts and checks from several countries need a paid plan.
+limits: "10 monitors, 5-minute checks, 1 status page, 1 alert channel (email, or SMS and voice with prepaid credits), 3 months of history."
+card: no
+official_countries: unknown
+source: https://www.trustcomponent.com/en/products/monitoring/pricing
+last_checked: "2026-12-26"

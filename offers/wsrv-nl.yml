@@ -1,0 +1,15 @@
+name: wsrv.nl image proxy
+provider: wsrv.nl
+category: backend
+kind: free-plan
+status: open
+what: "Free image cache and resize service: change images by URL and serve them from a global cache"
+duration: No end date
+who: [everyone]
+conditions: An open-source project with no paid plan. It may be used in your own products; support is best effort and some image source domains are blocked.
+limits: 2,500 uncached images per 10 minutes for each visitor IP address.
+after: Over the limit the IP address is blocked for 1 hour.
+card: no
+official_countries: unknown
+source: https://wsrv.nl/faq/
+last_checked: 2026-12-26

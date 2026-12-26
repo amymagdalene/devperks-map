@@ -1,0 +1,15 @@
+name: Nanonets Free Credits
+provider: Nanonets
+category: ai-api
+kind: credit
+status: open
+what: $50 in credits for document extraction and workflow automation
+duration: No time limit (credits do not expire)
+who: [everyone]
+conditions: Every new account. Usage is billed per workflow block run.
+after: After the credits, the paid plan is $100 a month for 100 credits.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://nanonets.com/pricing
+last_checked: 2026-12-26

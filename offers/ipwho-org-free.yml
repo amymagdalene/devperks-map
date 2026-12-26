@@ -1,0 +1,15 @@
+name: IPWho Free
+provider: IPWho
+category: apis
+kind: free-plan
+status: open
+what: 2,000 IP geolocation requests a day with every data field
+duration: No end date
+who: [everyone]
+conditions: Meant for testing, personal projects and non-profits. Paid plans are for businesses and apps in production.
+limits: 2,000 requests a day. No support.
+after: Going over 2,000 a day repeatedly means you have to move to a paid plan.
+card: no
+official_countries: unknown
+source: https://www.ipwho.org/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Mailgun Free
+provider: Mailgun
+category: email
+kind: free-plan
+status: open
+what: Email API with 3,000 emails a month, up to 100 a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. One user and one custom sending domain. Logs are kept for 1 day.
+card: no
+official_countries: unknown
+limits: 3,000 emails a month, 100 a day, 1 custom sending domain, 1 inbound route, 1 user, 1 API key, 1 day of log retention.
+source: https://www.mailgun.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Requestly Student Program
+provider: Requestly
+category: testing
+kind: program
+status: open
+what: Every Requestly feature for intercepting and mocking HTTP requests
+duration: While you are a student
+who: [students]
+conditions: "Needs a student email address from a school on Requestly's list. The GitHub Student Developer Pack has its own version: the Professional plan for one year."
+how: Sign up with your student email address. If your school's domain is not recognized, write to Requestly.
+card: unknown
+official_countries: unknown
+source: https://requestly.com/student-program/
+last_checked: 2026-12-26

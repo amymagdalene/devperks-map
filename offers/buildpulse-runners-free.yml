@@ -1,0 +1,15 @@
+name: BuildPulse Runners free minutes
+provider: BuildPulse
+category: devops
+kind: free-plan
+status: open
+what: 3,000 free CI runner minutes every month for GitHub Actions, CircleCI or Semaphore jobs
+duration: No end date
+who: [everyone]
+conditions: Applies to BuildPulse's hosted runners. Minutes above the free amount are billed per minute, from $0.004 on the 2 vCPU x64 size.
+limits: 3,000 base minutes a month on every account and runner size; larger runners use them up faster. 250 GB of cache. No minimum spend.
+after: Extra minutes are charged per minute at the listed rate for the runner size.
+card: no
+official_countries: unknown
+source: https://buildpulse.io/pricing
+last_checked: 2026-12-26

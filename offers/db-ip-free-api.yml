@@ -1,0 +1,14 @@
+name: DB-IP Free API
+provider: DB-IP
+category: apis
+kind: free-plan
+status: open
+what: IP to country, state and city lookups, limited to 500 requests a day
+duration: No end date
+who: [everyone]
+conditions: No key is needed. Meant for prototypes and small websites.
+limits: 500 requests a day.
+card: no
+official_countries: unknown
+source: https://db-ip.com/api/free
+last_checked: 2026-12-26

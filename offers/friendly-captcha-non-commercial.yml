@@ -1,0 +1,14 @@
+name: Friendly Captcha for non-commercial sites
+provider: Friendly Captcha
+category: security
+kind: free-plan
+status: open
+what: Privacy-friendly CAPTCHA without image puzzles, free for non-commercial websites with low traffic
+duration: No end date
+who: [everyone]
+conditions: Non-commercial websites with low traffic only. Commercial plans start with a 30-day trial.
+limits: 1 protected domain, 1,000 requests a month.
+card: unknown
+official_countries: unknown
+source: https://friendlycaptcha.com/signup/
+last_checked: 2026-12-26

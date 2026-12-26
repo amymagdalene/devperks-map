@@ -1,0 +1,14 @@
+name: localhost.run free tunnels
+provider: localhost.run
+category: devops
+kind: free-plan
+status: open
+what: SSH tunnel that puts a local web server on a public address, with no client to install and no signup
+duration: No end date
+who: [everyone]
+conditions: Meant as a way to try the service. Free domains change periodically to prevent abuse.
+limits: All free tunnels share one pool of bandwidth. Registering an SSH key makes a free domain last longer. A stable domain needs the paid plan.
+card: no
+official_countries: unknown
+source: https://localhost.run/docs/free-tier
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Rive Free
+provider: Rive
+category: design
+kind: free-plan
+status: open
+what: Interactive animation editor with 3 collaborative files and exports that carry a Rive splash screen
+duration: No end date
+who: [everyone]
+conditions: Exports play a Rive splash screen; paid plans from $9 per seat a month remove it. Companies with more than $10 million in yearly revenue must use the Enterprise plan.
+limits: Rive Editor, 3 collaborative files, .riv export with splash screen, CLI with unlimited local builds and 50 publishes and pushes a month, limited AI agent use.
+card: unknown
+official_countries: unknown
+source: https://rive.app/pricing
+last_checked: 2026-12-26

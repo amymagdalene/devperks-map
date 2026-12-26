@@ -1,0 +1,14 @@
+name: Clockify Free
+provider: CAKE.com
+category: teamwork
+kind: free-plan
+status: open
+what: Time tracker and timesheets with unlimited tracking, reports, calendar and desktop and mobile apps for 5 users
+duration: No end date
+who: [everyone]
+conditions: The free plan covers up to 5 users. Paid features can be tried for 7 days without a card.
+limits: 5 users, including you. Reports cover a date range of up to 1 month. 30 API requests an hour. 3 webhooks.
+card: unknown
+official_countries: unknown
+source: https://clockify.me/pricing
+last_checked: 2026-12-26

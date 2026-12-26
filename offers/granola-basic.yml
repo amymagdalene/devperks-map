@@ -1,0 +1,15 @@
+name: Granola Basic
+provider: Granola
+category: ai
+kind: free-plan
+status: open
+what: AI meeting notes from device audio, chat across meetings, shared folders and templates, with 30 days of meeting history
+duration: No end date
+who: [everyone]
+conditions: Older meetings need the Business plan at $14 a user a month, as do most integrations and API access. Granola trains on anonymized notes unless you opt out in the settings.
+limits: 30 days of meeting history. The Slack integration is included.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.granola.ai/pricing
+last_checked: 2026-12-26

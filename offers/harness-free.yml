@@ -1,0 +1,14 @@
+name: Harness Free plan
+provider: Harness
+category: devops
+kind: free-plan
+status: open
+what: CI/CD, feature flags and other Harness modules for up to 25 users, with 1,000 usage units a month
+duration: No end date
+who: [everyone]
+conditions: Units are spent across all modules, for example 1 unit per deployment event or 60 units per repository built a month. Feature flag requests are paid from the same units.
+limits: 1,000 units a month, reset monthly with no carry-over. Up to 25 users. CI build minutes also use units, at a rate set by machine size. Community support.
+card: no
+official_countries: unknown
+source: https://www.harness.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Internxt Free plan
+provider: Internxt
+category: tools
+kind: free-plan
+status: open
+what: 1 GB of encrypted cloud storage, usable across Internxt's services
+duration: No end date
+who: [everyone]
+conditions: Sign-up needs only a name and an email address. An account with no log-in for one year counts as inactive and its files are removed.
+limits: 1 GB storage.
+after: Internxt emails you 7 days before an account becomes inactive.
+card: no
+official_countries: unknown
+source: https://internxt.com/pricing
+last_checked: 2026-12-26

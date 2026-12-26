@@ -1,0 +1,14 @@
+name: Cal.com Free
+provider: Cal.com
+category: teamwork
+kind: free-plan
+status: open
+what: Scheduling pages for 1 user with unlimited links, calendars and meetings
+duration: No end date
+who: [everyone]
+conditions: For one person. Team features start at $12 per user a month, billed yearly.
+limits: 1 user.
+card: no
+official_countries: unknown
+source: https://cal.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: GIPHY API beta key
+provider: GIPHY
+category: apis
+kind: free-plan
+status: open
+what: GIF search API key limited to 100 calls an hour
+duration: No end date
+who: [everyone]
+conditions: "Apps must show \"Powered By GIPHY\". Every key starts as a beta key; a higher limit needs a production key, which GIPHY reviews and may charge for."
+limits: 100 searches or API calls an hour; 10 uploads a day.
+card: unknown
+official_countries: unknown
+source: https://developers.giphy.com/docs/api/
+last_checked: 2026-12-26

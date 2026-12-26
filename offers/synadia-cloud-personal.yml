@@ -1,0 +1,14 @@
+name: Synadia Cloud Personal
+provider: Synadia
+category: backend
+kind: free-plan
+status: open
+what: Hosted NATS messaging at $0 a month with 10 connections and 5 GiB of storage
+duration: No end date
+who: [everyone]
+conditions: No card needed. Meant for individual developers and hobbyists starting with NATS.
+card: no
+official_countries: unknown
+limits: 2 accounts, 10 connections, 2 leaf nodes, 1 MiB message size, 10 GiB network data, 5 GiB storage.
+source: https://www.synadia.com/cloud
+last_checked: 2026-12-26

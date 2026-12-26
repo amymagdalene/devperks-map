@@ -1,0 +1,14 @@
+name: Revecto Free plan
+provider: Revecto
+category: apis
+kind: free-plan
+status: open
+what: 500 generated PDFs a month
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+limits: "500 PDFs a month, 1 API key, 2 templates, 1 request a second, 2 renders at once."
+card: no
+official_countries: unknown
+source: https://www.revecto.dev/
+last_checked: 2026-12-26

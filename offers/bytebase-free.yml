@@ -1,0 +1,15 @@
+name: Bytebase Free plan
+provider: Bytebase
+category: database
+kind: free-plan
+status: open
+what: Database change management and CI/CD, free for up to 20 seats and 10 database instances
+duration: No end date
+who: [everyone]
+conditions: Self-hosted Free covers 20 seats and 10 instances; the hosted Bytebase Cloud includes 10 seats and 10 instances at no charge.
+limits: "10 database instances (fixed). Seats: 20 self-hosted, 10 on Cloud."
+after: Bytebase does not charge automatically. Over the seat limit you free up a seat or buy more; the 10-instance limit stays.
+card: no
+official_countries: unknown
+source: https://www.bytebase.com/pricing/
+last_checked: 2026-12-26

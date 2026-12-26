@@ -1,0 +1,14 @@
+name: Zoho Flow free edition
+provider: Zoho
+category: tools
+kind: free-plan
+status: open
+what: App integration and automation with up to 5 flows and 100 tasks a month
+duration: No end date
+who: [everyone]
+conditions: Only the base apps and the logic and utility steps are included. Paid plans have a separate 15-day trial.
+limits: 5 flows, 100 tasks a month, 30-day flow history, 15-minute polling.
+card: unknown
+official_countries: unknown
+source: https://www.zoho.com/flow/pricing.html
+last_checked: 2026-12-26

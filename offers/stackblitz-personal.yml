@@ -1,0 +1,13 @@
+name: StackBlitz Personal
+provider: StackBlitz
+category: tools
+kind: free-plan
+status: open
+what: Browser IDE with unlimited public projects and public GitHub repositories
+duration: No end date
+who: [everyone]
+conditions: A GitHub account is needed to save work or collaborate. Private projects and repositories that belong to a GitHub organisation need a paid plan.
+card: unknown
+official_countries: unknown
+source: https://stackblitz.com/pricing
+last_checked: 2026-12-26

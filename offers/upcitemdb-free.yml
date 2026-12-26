@@ -1,0 +1,14 @@
+name: UPCitemdb Free Plan
+provider: UPCitemdb
+category: apis
+kind: free-plan
+status: open
+what: 100 requests a day to a UPC and EAN barcode product lookup API
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, without signing up or using a key.
+limits: 100 lookup and search requests a day combined, of which at most 40 searches; 6 requests a minute.
+card: no
+official_countries: unknown
+source: https://www.upcitemdb.com/wp/docs/main/development/api-rate-limits/
+last_checked: 2026-12-26

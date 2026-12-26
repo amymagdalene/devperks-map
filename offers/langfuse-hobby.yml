@@ -1,0 +1,14 @@
+name: Langfuse Hobby plan
+provider: Langfuse
+category: ai-api
+kind: free-plan
+status: open
+what: 50,000 units a month of LLM tracing, prompts and evaluations on Langfuse Cloud
+duration: No end date
+who: [everyone]
+conditions: Meant for hobby projects and proofs of concept. Langfuse is also open source and can be self-hosted.
+limits: 50,000 units a month. 30 days of data access. 2 users. Community support through GitHub.
+card: no
+official_countries: unknown
+source: https://langfuse.com/pricing
+last_checked: 2026-12-26

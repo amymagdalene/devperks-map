@@ -1,0 +1,16 @@
+name: Scaleway Startup Program
+provider: Scaleway
+category: cloud
+kind: program
+status: open
+what: EUR 1,000 cloud voucher for 12 months; later stages give up to EUR 9,000 or EUR 36,000 in credit
+duration: 12 months for the first voucher; later stages 6 or 12
+who: [startups]
+conditions: Company under 5 years old, under 50 employees and not yet a Scaleway customer. Applications are reviewed weekly by a committee.
+limits: "Founders: one EUR 1,000 voucher. Early Stage: EUR 1,500 a month for 6 months, from EUR 500 a month of use. Growth: EUR 3,000 a month for 12 months, from EUR 1,500 a month of use. No move from Early to Growth."
+how: Fill in the single application form on the Startup Program page.
+after: Use above the voucher amount is billed to you.
+card: unknown
+official_countries: unknown
+source: https://www.scaleway.com/en/startup-program/
+last_checked: 2026-12-26

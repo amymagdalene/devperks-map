@@ -1,0 +1,14 @@
+name: JsonLink Free
+provider: JsonLink
+category: apis
+kind: free-plan
+status: open
+what: 100 credits a month for link metadata, Markdown, screenshot and image extraction
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 100 credits a month, 10 requests a minute and 60 an hour.
+card: no
+official_countries: unknown
+source: https://jsonlink.io/pricing
+last_checked: 2026-12-26

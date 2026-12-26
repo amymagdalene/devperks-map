@@ -1,0 +1,14 @@
+name: CustomJS free tier
+provider: CustomJS
+category: apis
+kind: free-plan
+status: open
+what: "600 API requests a month for running JavaScript, making PDFs, form endpoints and email webhooks"
+duration: No end date
+who: [everyone]
+conditions: Works as an HTTP API and as a module in Make, n8n and Power Automate.
+limits: 600 requests a month.
+card: unknown
+official_countries: unknown
+source: https://www.customjs.space/
+last_checked: 2026-12-26

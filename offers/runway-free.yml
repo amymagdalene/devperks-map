@@ -1,0 +1,14 @@
+name: Runway Free
+provider: Runway
+category: ai
+kind: credit
+status: open
+what: 125 one-time credits for Runway's AI video and image tools, with 5 GB of asset storage
+duration: No end date, credits do not expire
+who: [everyone]
+conditions: The credits are given once and do not refill. For scale, the Gen-4.5 video model uses 12 credits per second.
+limits: 125 credits in total, a selection of models, 5 GB storage. Paid plans with monthly credits start at $12 a month, billed yearly.
+card: unknown
+official_countries: unknown
+source: https://runwayml.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Measure Free
+provider: Measure
+category: monitoring
+kind: free-plan
+status: open
+what: Mobile app monitoring with 5 GB of data a month
+duration: No end date
+who: [everyone]
+conditions: Hosted plan. The project is open source and can be self-hosted without these limits.
+limits: "5 GB of data, 30 days of retention."
+card: no
+official_countries: unknown
+source: https://measure.sh/pricing
+last_checked: "2026-12-26"

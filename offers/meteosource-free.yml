@@ -1,0 +1,14 @@
+name: Meteosource Free plan
+provider: Meteosource
+category: apis
+kind: free-plan
+status: open
+what: 400 weather API calls a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. You must mention Meteosource and link back to it.
+limits: 400 calls a day.
+card: no
+official_countries: unknown
+source: https://www.meteosource.com/pricing
+last_checked: 2026-12-26

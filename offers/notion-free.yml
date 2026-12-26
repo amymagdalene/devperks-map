@@ -1,0 +1,16 @@
+name: Notion Free
+provider: Notion
+category: teamwork
+kind: free-plan
+status: open
+what: Notes, docs, databases, basic forms and basic published sites for one person, with up to 10 guests
+duration: No end date
+who: [everyone]
+conditions: Meant for one person. The number of content blocks is capped, also when you work alone, and deleting blocks does not free up space.
+limits: Limited blocks (the number is not published). Uploads up to 5 MB per file, 512 MB of files in total. 7 days of page history. 10 external guests.
+after: At the block limit you can still read and edit what is there, but cannot add new blocks until you upgrade.
+card: no
+official_countries: unknown
+excluded_countries: [RU]
+source: https://www.notion.com/pricing
+last_checked: 2026-12-26

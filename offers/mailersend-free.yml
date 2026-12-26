@@ -1,0 +1,15 @@
+name: MailerSend Free
+provider: MailerSend
+category: email
+kind: free-plan
+status: open
+what: Transactional email API and SMTP with 500 emails a month
+duration: No end date
+who: [everyone]
+conditions: A card is asked for on the Free plan to prevent abuse, but it is not charged. MailerSend must approve the account first. New accounts get a 14-day trial of Professional features, then move to Free.
+card: yes
+official_countries: unknown
+limits: 500 emails a month, 100 API requests a day, 1 domain, 1 template, 1 user plus 1 accountant, 1 API token, 1 webhook.
+after: No automatic upgrade or charge. To raise the limits you move to a paid plan.
+source: https://www.mailersend.com/pricing
+last_checked: 2026-12-26

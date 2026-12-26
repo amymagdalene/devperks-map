@@ -1,0 +1,16 @@
+name: Digital Earth Africa Sandbox
+provider: Digital Earth Africa
+category: cloud
+kind: free-plan
+status: open
+what: A free JupyterLab workspace with 2 cores and 16 GB of memory for analysing satellite data of Africa
+duration: No end date
+who: [everyone]
+conditions: Only for exploring Earth observation data, not production. Sign-up needs email and phone checks; phone numbers from China, Turkey, the US, the UK, Zambia and Burundi cannot be verified now, so those users write to the helpdesk.
+limits: "Default environment: 2 cores, 16 GB memory. Files can be removed at any time, so export your work regularly."
+how: Sign up at sandbox.digitalearth.africa, confirm the code and start the Default environment.
+after: Data of accounts unused for 3 months may be deleted.
+card: unknown
+official_countries: unknown
+source: https://docs.digitalearthafrica.org/en/latest/sandbox/access.html
+last_checked: 2026-12-26

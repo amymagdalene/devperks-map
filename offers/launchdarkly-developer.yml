@@ -1,0 +1,14 @@
+name: LaunchDarkly Developer
+provider: LaunchDarkly
+category: backend
+kind: free-plan
+status: open
+what: Feature flags with unlimited seats and flags, for 1,000 client-side monthly users
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+card: no
+official_countries: unknown
+limits: 1,000 client-side monthly active users, 5 service connections, 5,000 session replays a month.
+source: https://launchdarkly.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Contentstack Free
+provider: Contentstack
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS free plan with 3 users and 100,000 API calls a month
+duration: No end date
+who: [everyone]
+conditions: For building a first site. No expiry. Going live on your own domain is part of the $29 a month Build plan.
+limits: 3 users, 100,000 API calls, 100 GB bandwidth and 500,000 AI credits a month, 10 content types, 1,000 entries, 1,000 assets, 2 locales. No custom domain or email support.
+card: no
+official_countries: unknown
+source: https://www.contentstack.com/pricing
+last_checked: 2026-12-26

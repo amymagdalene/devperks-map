@@ -1,0 +1,15 @@
+name: ngrok Free
+provider: ngrok
+category: devops
+kind: free-plan
+status: open
+what: "Public tunnels to a local server: 3 online endpoints, 1 GB of data out and 20,000 HTTP requests a month"
+duration: No end date
+who: [everyone]
+conditions: One user. HTTP endpoints show a warning page to visitors first. TCP endpoints need a verified credit card, which is not charged.
+limits: 3 online endpoints. 1 assigned dev domain. 1 GB of data transfer out and 20,000 HTTP/S requests a month. A one-time $5 usage credit lasts a year and cannot pay for data transfer.
+after: When the included usage and the credit are used up, usage stops. There is no overage charge.
+card: no
+official_countries: unknown
+source: https://ngrok.com/pricing
+last_checked: 2026-12-26

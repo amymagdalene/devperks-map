@@ -1,0 +1,14 @@
+name: RAWG API Free plan
+provider: RAWG
+category: apis
+kind: free-plan
+status: open
+what: Video game database API with up to 20,000 requests a month, for non-commercial projects
+duration: No end date
+who: [everyone]
+conditions: Non-commercial projects only. Credit RAWG and add an active link on every page that uses its data.
+limits: 20,000 requests a month.
+card: unknown
+official_countries: unknown
+source: https://rawg.io/apidocs
+last_checked: 2026-12-26

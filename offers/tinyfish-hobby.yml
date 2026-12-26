@@ -1,0 +1,14 @@
+name: TinyFish Hobby
+provider: TinyFish
+category: apis
+kind: free-plan
+status: open
+what: Web search API free up to 500 requests an hour and page fetch API free up to 1,000 URLs a day
+duration: No end date
+who: [everyone]
+conditions: Every account starts on Hobby. The pay-as-you-go Builder mode bills every request; the free allowance returns when you switch back.
+limits: "Search: 30 requests a minute, 500 an hour. Fetch: 150 URLs a minute, 1,000 a day."
+card: no
+official_countries: unknown
+source: https://www.tinyfish.ai/pricing
+last_checked: 2026-12-26

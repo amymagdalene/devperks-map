@@ -1,0 +1,15 @@
+name: "Google Cloud Run free tier"
+provider: "Google"
+category: hosting
+kind: free-plan
+status: open
+what: "Container hosting with 2 million requests, 180,000 vCPU-seconds and 360,000 GiB-seconds free a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs a Google Cloud billing account, which asks for a card or other payment method. Shared by all projects on the account and given as a discount at us-central1 (Tier 1) prices, so it covers less in dearer regions."
+limits: "Request-based billing, per month: 2 million requests, 180,000 vCPU-seconds, 360,000 GiB-seconds. Instance-based billing: 240,000 vCPU-seconds and 450,000 GiB-seconds."
+after: "Use above the free tier is billed. Images kept in Artifact Registry above its own free storage are charged separately."
+card: yes
+official_countries: unknown
+source: https://cloud.google.com/run/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Zipy Free
+provider: Zipy
+category: monitoring
+kind: free-plan
+status: open
+what: Session replay with error tracking for 1,000 sessions a month, mobile replays included
+duration: No end date
+who: [everyone]
+conditions: Email support with a 72-hour response time.
+limits: "1,000 sessions a month, 15 days of data retention, up to 2 projects."
+card: unknown
+official_countries: unknown
+source: https://www.zipy.ai/pricing
+last_checked: "2026-12-26"

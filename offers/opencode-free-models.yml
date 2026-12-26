@@ -1,0 +1,15 @@
+name: OpenCode free models
+provider: OpenCode
+category: ai
+kind: free-plan
+status: open
+what: A changing set of models that cost nothing inside the OpenCode coding agent, such as DeepSeek V4.1 Flash Free
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Each free model is there for a limited time and the list changes. Chat models work only inside OpenCode. Several makers use the data to improve their models; a few, such as DeepSeek V4.1 Flash Free, do not.
+limits: Embedding, transcription and speech models are not included. Muse Ember 1.1 Free is limited to certain regions.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://opencode.ai/docs/console/models/
+last_checked: 2026-12-26

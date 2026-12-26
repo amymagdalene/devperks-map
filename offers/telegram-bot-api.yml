@@ -1,0 +1,15 @@
+name: Telegram Bot API
+provider: Telegram
+category: email
+kind: free-plan
+status: open
+what: HTTP API for building chat bots that message their users at no cost
+duration: No end date
+who: [everyone]
+conditions: Free by default, with rate limits on how fast a bot can send. You need a Telegram account to create a bot.
+card: no
+official_countries: unknown
+limits: About 1 message a second in a single chat, 20 a minute in a group, 30 a second for broadcasts. Bots can send files up to 50 MB.
+after: Broadcasting faster than 30 messages a second is optional and costs 0.1 Stars per extra message.
+source: https://core.telegram.org/bots/faq
+last_checked: 2026-12-26

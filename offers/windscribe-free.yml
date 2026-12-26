@@ -1,0 +1,14 @@
+name: Windscribe Free
+provider: Windscribe
+category: security
+kind: free-plan
+status: open
+what: VPN with 10 GB of data a month (2 GB without an email address), servers in 10 countries and unlimited devices
+duration: No end date
+who: [everyone]
+conditions: "The data cap is the limit: 10 GB a month when you give an email address, 2 GB without one. More data and countries are paid."
+limits: 10 GB a month with email or 2 GB without, 10 country locations, unlimited devices on one account.
+card: no
+official_countries: unknown
+source: https://windscribe.com/features/use-for-free
+last_checked: 2026-12-26

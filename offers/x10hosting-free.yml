@@ -1,0 +1,15 @@
+name: "x10Hosting Basic"
+provider: "x10Hosting"
+category: hosting
+kind: free-plan
+status: open
+what: "Free PHP and MySQL web hosting with 500 MB web space, 2 databases, email and a DirectAdmin panel"
+duration: "No end date"
+who: [everyone]
+conditions: "One account per person. Add a site within 5 days of signing up. Support is through forums and Discord."
+limits: "500 MB web space, 3 domains, 2 MySQL databases, app installer with 300+ apps."
+after: "Sign in at least every 30 days. Inactive accounts are suspended, then removed with their data after 21 days."
+card: no
+official_countries: unknown
+source: https://x10hosting.com/
+last_checked: 2026-12-26

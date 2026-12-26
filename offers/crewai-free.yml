@@ -1,0 +1,15 @@
+name: CrewAI Free
+provider: CrewAI
+category: ai
+kind: free-plan
+status: open
+what: Hosted agent workflow platform with the visual editor, GitHub integration and 50 workflow executions a month
+duration: No end date
+who: [everyone]
+conditions: The only other plan is custom-priced. The terms let CrewAI use customer data to train and develop models. The open-source CrewAI framework is separate from this hosted plan.
+limits: 50 workflow executions a month.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://crewai.com/pricing
+last_checked: 2026-12-26

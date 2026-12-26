@@ -1,0 +1,14 @@
+name: Kit Newsletter free plan
+provider: Kit
+category: email
+kind: free-plan
+status: open
+what: Newsletter platform, free for up to 10,000 subscribers
+duration: No end date
+who: [everyone]
+conditions: The pricing page says no card is needed to start. Higher plans are paid and priced by subscriber count.
+card: no
+official_countries: unknown
+limits: Up to 10,000 subscribers, 1 automation, unlimited landing pages, forms and email broadcasts. Digital sales carry a 3.5% + 30c fee.
+source: https://kit.com/pricing
+last_checked: 2026-12-26

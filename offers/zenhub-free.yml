@@ -1,0 +1,14 @@
+name: Zenhub Free
+provider: Zenhub
+category: teamwork
+kind: free-plan
+status: open
+what: Project boards, roadmaps and sprint planning on top of GitHub issues, with 1 workspace and 2 repositories
+duration: No end date
+who: [everyone]
+conditions: A new account starts with a 14-day trial of the Teams plan, then can continue on Free. AI labels and workspace automations are not in the free plan.
+limits: 1 team workspace. Up to 50 users. 1 GitHub organization. 2 connected repositories. 250 issues.
+card: unknown
+official_countries: unknown
+source: https://www.zenhub.com/pricing
+last_checked: 2026-12-26

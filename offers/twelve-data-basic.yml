@@ -1,0 +1,14 @@
+name: Twelve Data Basic plan
+provider: Twelve Data
+category: apis
+kind: free-plan
+status: open
+what: Market data API with 8 API credits a minute and 800 a day
+duration: No end date
+who: [everyone]
+conditions: Personal or internal use only; Basic is not licensed for commercial use, and data may not be shown to people outside your organisation.
+limits: 8 API credits a minute, 800 a day.
+card: unknown
+official_countries: unknown
+source: https://twelvedata.com/pricing
+last_checked: 2026-12-26

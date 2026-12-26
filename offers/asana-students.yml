@@ -1,0 +1,17 @@
+name: Asana for Students
+provider: Asana
+category: teamwork
+kind: program
+status: open
+what: Asana Starter plan free for 12 months
+duration: 12 months
+who: [students]
+conditions: Age 18 or older and enrolled at an accredited higher education institution, anywhere in the world. Goodstack checks a student ID, enrollment certificate or tuition receipt from the current term or the last six months.
+limits: Up to 50 seats.
+how: Create an Asana account, apply from the students page, then enter the discount code and your card details at checkout. Nothing is charged until the free year ends.
+after: When the free period ends you are charged Asana's current price unless you cancel.
+card: yes
+official_countries: all
+excluded_countries: [CU, IR, KP, SY]
+source: https://asana.com/industry/students
+last_checked: 2026-12-26

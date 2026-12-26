@@ -1,0 +1,14 @@
+name: Craft CMS Solo
+provider: Craft CMS
+category: backend
+kind: free-plan
+status: open
+what: Self-hosted CMS, free with one user account
+duration: No end date
+who: [everyone]
+conditions: Meant for a site you build for yourself or a friend. Client work is allowed but the company does not recommend Solo for it.
+limits: 1 user account, content modeling, multi-site and localization, Twig and GraphQL, MCP server.
+card: no
+official_countries: unknown
+source: https://craftcms.com/pricing
+last_checked: 2026-12-26

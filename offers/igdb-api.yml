@@ -1,0 +1,15 @@
+name: IGDB API
+provider: Twitch
+category: apis
+kind: free-plan
+status: open
+what: Free video game database API for non-commercial use
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only; commercial projects need a partnership. You need a Twitch account.
+limits: 4 requests a second and up to 8 open requests at once.
+after: Over the limit the API returns 429.
+card: unknown
+official_countries: unknown
+source: https://api-docs.igdb.com/
+last_checked: 2026-12-26

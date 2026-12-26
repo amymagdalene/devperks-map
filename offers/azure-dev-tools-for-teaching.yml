@@ -1,0 +1,14 @@
+name: Azure Dev Tools for Teaching
+provider: Microsoft
+category: tools
+kind: program
+status: open
+what: Microsoft developer tools and software to download at no cost for students and faculty
+duration: While your institution has a subscription
+who: [students, teachers]
+conditions: "Your school must already be in the program: since 15 August 2025 no new administrators can sign up. Faculty use is non-commercial and tied to an approved course. Offered in more than 140 countries, with no list given."
+how: Sign in to the Azure portal with your school credentials. Students do not need an Azure subscription for the software.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/azure/education-hub/azure-dev-tools-teaching/about-program
+last_checked: 2026-12-26

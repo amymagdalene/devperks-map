@@ -1,0 +1,14 @@
+name: Formfeed Free
+provider: Formfeed
+category: apis
+kind: free-plan
+status: open
+what: 100 PDF documents a month, up to five pages each, generated from JSON
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: "100 units a month: a unit is a PDF of up to 5 pages or one image. 5 templates and 20 test e-invoices a day. Test renders are free."
+card: no
+official_countries: unknown
+source: https://formfeed.dev/
+last_checked: 2026-12-26

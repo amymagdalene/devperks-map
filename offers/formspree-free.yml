@@ -1,0 +1,14 @@
+name: Formspree Free
+provider: Formspree
+category: backend
+kind: free-plan
+status: open
+what: Form backend for static sites with 50 submissions a month
+duration: No end date
+who: [everyone]
+conditions: Any number of forms. The dashboard shows only the last 30 days of submissions.
+card: unknown
+official_countries: unknown
+limits: 50 submissions a month, 2 linked emails, 30 days of submission history.
+source: https://formspree.io/plans
+last_checked: 2026-12-26

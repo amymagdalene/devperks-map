@@ -1,0 +1,15 @@
+name: Form Plume Free
+provider: Form Plume
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 500 submissions a month and unlimited forms
+duration: No end date
+who: [everyone]
+conditions: Described as the plan for experiments, personal sites and launch pages.
+limits: 500 submissions a month, unlimited forms, 1 member, 1 signed webhook, 100 MB file storage, submissions kept for 60 days.
+after: Pro is from $9 a month for 10,000 submissions.
+card: unknown
+official_countries: unknown
+source: https://formplume.com/pricing
+last_checked: 2026-12-26

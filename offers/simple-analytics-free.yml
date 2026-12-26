@@ -1,0 +1,14 @@
+name: Simple Analytics Free
+provider: Simple Analytics
+category: monitoring
+kind: free-plan
+status: open
+what: Privacy-first web analytics with unlimited pageviews under fair use
+duration: No end date
+who: [everyone]
+conditions: For hobby sites, with a Simple Analytics badge on the site. Sign-up starts a 14-day trial of all features, then you pick the free plan.
+limits: 1 user, 5 websites. Only the latest 30 days of data are kept, older data is deleted.
+card: no
+official_countries: unknown
+source: https://www.simpleanalytics.com/pricing
+last_checked: 2026-12-26

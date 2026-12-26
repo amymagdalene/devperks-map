@@ -1,0 +1,14 @@
+name: Jam Free
+provider: Jam
+category: testing
+kind: free-plan
+status: open
+what: "30 bug reports a month from the browser, with console and network logs"
+duration: No end date
+who: [everyone]
+conditions: Free for everyone, aimed at small teams.
+limits: "30 Jams and 5 recording links a month, recordings up to 5 minutes. Jira and Linear connections, webhooks and MCP debugging included."
+card: unknown
+official_countries: unknown
+source: https://jam.dev/pricing
+last_checked: "2026-12-26"

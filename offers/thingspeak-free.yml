@@ -1,0 +1,15 @@
+name: ThingSpeak Free
+provider: MathWorks
+category: tools
+kind: free-plan
+status: open
+what: IoT data service for non-commercial projects, up to 3 million messages a year
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. Commercial users get one time-limited evaluation. One free licence per person.
+limits: 3 million messages a year, 4 channels, one update every 15 seconds per channel.
+after: Channels stop accepting new data when the messages run out.
+card: unknown
+official_countries: unknown
+source: https://thingspeak.mathworks.com/pages/license_faq
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Trello Free
+provider: Atlassian
+category: teamwork
+kind: free-plan
+status: open
+what: Kanban boards with unlimited cards, up to 10 boards and 10 collaborators per Workspace
+duration: No end date
+who: [everyone]
+conditions: Unlimited boards start at $5 per user a month, billed yearly.
+limits: 10 boards and 10 collaborators per Workspace. Files up to 10 MB each. 250 Workspace command runs a month.
+card: unknown
+official_countries: unknown
+source: https://trello.com/pricing
+last_checked: 2026-12-26

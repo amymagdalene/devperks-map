@@ -1,0 +1,16 @@
+name: Roboflow research credits
+provider: Roboflow
+category: ai
+kind: program
+status: open
+what: "A research plan for computer vision work: 50 credits a month, 15 team members and 20 projects"
+duration: Not stated on the offer page
+who: [researchers, students]
+conditions: For researchers and students who apply. The RF-DETR research licence is non-commercial. Content may be used to train models unless a workspace admin turns off the data use setting.
+limits: 50 credits a month, 15 team members, 20 projects.
+how: Use Apply for Research Credits on the research page.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://research.roboflow.com/
+last_checked: 2026-12-26

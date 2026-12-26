@@ -1,0 +1,14 @@
+name: "restdb.io Development plan"
+provider: "restdb.io"
+category: database
+kind: free-plan
+status: open
+what: "Hosted NoSQL database with a REST API: 2,500 records, 500 API calls a day and 100 MB media storage"
+duration: "No end date"
+who: [everyone]
+conditions: "For development. No automatic backups, only manual snapshots, and limited support."
+limits: "2,500 records, 1 API call a second and 500 a day, 100 MB media storage with 1 MB per file, 3 users, 1 custom domain."
+card: no
+official_countries: unknown
+source: https://restdb.io/pricing/
+last_checked: 2026-12-26

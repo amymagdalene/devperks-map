@@ -1,0 +1,14 @@
+name: Cirun Open Source plan
+provider: Cirun
+category: devops
+kind: free-plan
+status: open
+what: Free use of Cirun to run GitHub Actions on your own cloud machines, for unlimited public repositories
+duration: No end date
+who: [everyone]
+conditions: Public repositories only. Cirun manages runners in your own cloud account, so you still pay your cloud provider for the machines.
+limits: Unlimited public repositories and runners, including ARM and GPU runners, on all supported clouds.
+card: unknown
+official_countries: unknown
+source: https://cirun.io/pricing/
+last_checked: 2026-12-26

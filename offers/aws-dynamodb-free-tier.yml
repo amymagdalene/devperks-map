@@ -1,0 +1,15 @@
+name: "Amazon DynamoDB free tier"
+provider: "AWS"
+category: database
+kind: free-plan
+status: open
+what: "25 GB of NoSQL storage with 25 write and 25 read capacity units, enough for about 200 million requests a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Provisioned capacity on the Standard table class only, counted per Region and paying account. Most sign-ups need no payment method. A new Free plan account closes after 6 months, unless you upgrade."
+limits: "Per month: 25 GB storage, 25 WCUs and 25 RCUs of provisioned capacity, 2.5 million stream read requests, 1 GB data transfer out shared with other AWS services (15 GB in the first 12 months)."
+after: "Storage and capacity above the allowance are billed at the normal rates, for example $0.25 per extra GB."
+card: no
+official_countries: unknown
+source: https://aws.amazon.com/dynamodb/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Axiom Personal
+provider: Axiom
+category: monitoring
+kind: free-plan
+status: open
+what: Log and event data platform with 500 GB of data loading a month, 25 GB of storage and 30-day retention
+duration: No end date
+who: [everyone]
+conditions: Described as a permanent plan. Some limits on datasets and fields are soft limits without stated numbers.
+limits: 500 GB of data loading compute a month. 10 GB-hours of query compute a month. 25 GB of storage. 30-day retention.
+card: no
+official_countries: unknown
+source: https://axiom.co/pricing
+last_checked: 2026-12-26

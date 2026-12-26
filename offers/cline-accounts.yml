@@ -1,0 +1,14 @@
+name: Cline accounts and credits
+provider: Cline
+category: ai
+kind: free-plan
+status: closed
+what: Cline accounts with hosted models for the open-source coding agent
+duration: Sign-ups closed 16 December 2026
+who: [everyone]
+conditions: Cline is joining Replit. Existing credits and ClinePass work until 15 January 2027. The Apache 2.0 code stays on GitHub and runs with your own keys or local models.
+after: User data is deleted over the 60 days after the announcement.
+card: unknown
+official_countries: unknown
+source: https://cline.bot/
+last_checked: 2026-12-26

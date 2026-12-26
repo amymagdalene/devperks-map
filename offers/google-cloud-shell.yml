@@ -1,0 +1,15 @@
+name: Google Cloud Shell
+provider: Google
+category: cloud
+kind: free-plan
+status: open
+what: Browser terminal and editor on a temporary Linux VM with 5 GB of persistent home storage, 50 hours a week
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Cloud account. For interactive use only. The home directory is deleted after 120 days without use, with an email warning first.
+limits: 50 hours a week by default. Sessions end after 12 hours, or after 40 minutes of inactivity. 5 GB persistent disk for the home directory.
+after: When the weekly quota is used up, wait for it to reset. A deleted home directory cannot be recovered.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/shell/docs/quotas-limits
+last_checked: 2026-12-26

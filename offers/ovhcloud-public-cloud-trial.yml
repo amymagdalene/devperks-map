@@ -1,0 +1,16 @@
+name: OVHcloud Public Cloud free trial
+provider: OVHcloud
+category: cloud
+kind: credit
+status: open
+what: US$200 in credit for a first Public Cloud project
+duration: 1 month
+who: [everyone]
+conditions: For new or existing customers who have never created a Public Cloud project. A valid payment method must be saved in the account before the trial starts.
+limits: The voucher works on one Public Cloud project only and does not cover free offers or beta services.
+how: Create an OVHcloud account, add a payment method and create your first Public Cloud project; the voucher is activated with the project.
+after: When the credit is used up, further use is billed automatically to the default payment method.
+card: yes
+official_countries: unknown
+source: https://www.ovhcloud.com/en/public-cloud/free-trial/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Codecov for students and teachers
+provider: Codecov
+category: testing
+kind: program
+status: open
+what: Code coverage reports on public and private repositories
+duration: While you are a student or educator
+who: [students, teachers]
+conditions: Students get it through the GitHub Student Developer Pack or Treehouse Student Perks. Codecov says it is free for educators too, but the page gives no steps for them.
+how: Students in the GitHub pack get access automatically.
+card: unknown
+official_countries: unknown
+source: https://about.codecov.io/for/education/
+last_checked: 2026-12-26

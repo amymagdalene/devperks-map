@@ -1,0 +1,16 @@
+name: openrouteservice Collaborative plan
+provider: HeiGIT
+category: apis
+kind: program
+status: open
+what: "Free higher routing API quotas: 10,000 directions, 2,500 isochrone and 15,000 geocoding requests a day"
+duration: No end date
+who: [researchers, teachers, nonprofits]
+conditions: For applications in humanitarian, academic, governmental or not-for-profit organisations. Credit openrouteservice and OpenStreetMap; results are licensed CC BY-SA 4.0.
+limits: "Daily / per minute: Directions 10,000/60, Export 500/10, Isochrones 2,500/40, Matrix 2,500/60, Snap 10,000/150, Elevation 10,000/60, Geocoding 15,000/150, Optimization 2,500/60, POIs 2,500/90."
+how: Open an account, then apply for the upgrade in the dashboard with your organisation email.
+after: Over the limit the API returns an error. Going over it again and again can get the account blocked.
+card: unknown
+official_countries: unknown
+source: https://account.heigit.org/info/plans
+last_checked: 2026-12-26

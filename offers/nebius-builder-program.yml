@@ -1,0 +1,16 @@
+name: Nebius AI Builder Program
+provider: Nebius
+category: ai-api
+kind: program
+status: open
+what: "$25 Token Factory credit, $25 AI Cloud GPU credit, $25 Tavily credit and $50 Toloka credit"
+duration: Credits expire 90 days after they are issued
+who: [everyone]
+conditions: Free membership after registration; sign-ups are screened by country and sanctions lists. For prototyping, not production or revenue work. One account per person. Partner credits follow the partner's own terms.
+how: Sign up on the Builder Program page and say what you are building; the credits arrive as promo codes.
+after: Unused credit is lost at expiry. Further use is pay-as-you-go.
+trains_on_data: unknown
+card: no
+official_countries: unknown
+source: https://dev.nebius.com/builders
+last_checked: 2026-12-26

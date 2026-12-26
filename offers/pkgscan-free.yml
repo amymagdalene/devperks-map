@@ -1,0 +1,14 @@
+name: pkgscan.dev Free
+provider: Yeeth Security
+category: security
+kind: free-plan
+status: open
+what: "Malware and vulnerability scanner for software packages: 5 package scans a month and automatic scans for up to 5 repositories"
+duration: No end date
+who: [everyone]
+conditions: Reading existing reports needs no account. Every scan result is public.
+limits: 5 public package scans a month, 5 onboarded repositories with automatic Lite Scans.
+card: unknown
+official_countries: unknown
+source: https://www.pkgscan.dev/
+last_checked: 2026-12-26

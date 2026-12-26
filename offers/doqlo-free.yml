@@ -1,0 +1,14 @@
+name: Doqlo Free plan
+provider: Doqlo
+category: apis
+kind: free-plan
+status: open
+what: 100 filled PDF forms a month from the web app or API
+duration: No end date
+who: [everyone]
+conditions: API access is included within the free limits.
+limits: 100 output PDFs a month; source PDFs up to 20 MiB.
+card: unknown
+official_countries: unknown
+source: https://doqlo.com/pricing
+last_checked: 2026-12-26

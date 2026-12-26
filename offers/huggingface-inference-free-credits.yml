@@ -1,0 +1,13 @@
+name: Hugging Face free inference credits
+provider: Hugging Face
+category: ai-api
+kind: credit
+status: closed
+what: Monthly Inference Providers credits for free accounts
+duration: Ended; date not stated
+who: [everyone]
+conditions: Free accounts now get no monthly credits and must buy credits to use Inference Providers. Only PRO ($2.00 a month in credits) and Team or Enterprise plans include them.
+card: unknown
+official_countries: unknown
+source: https://huggingface.co/docs/inference-providers/pricing
+last_checked: 2026-12-26

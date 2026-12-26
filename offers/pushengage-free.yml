@@ -1,0 +1,14 @@
+name: PushEngage Free
+provider: PushEngage
+category: email
+kind: free-plan
+status: open
+what: Web push notifications for up to 200 subscribers
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit. Works with web push or app push.
+card: no
+official_countries: unknown
+limits: 200 subscribers, 30 campaigns, 1 site and 1 app.
+source: https://www.pushengage.com/pricing/
+last_checked: 2026-12-26

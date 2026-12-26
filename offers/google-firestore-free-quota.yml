@@ -1,0 +1,15 @@
+name: "Firestore free quota"
+provider: "Google"
+category: database
+kind: free-plan
+status: open
+what: "One document database per project with 1 GiB stored, 50,000 reads and 20,000 writes a day"
+duration: "No end date"
+who: [everyone]
+conditions: "One free database per project; extra named databases get no free quota. TTL deletes, point-in-time recovery, backups and restores need billing turned on."
+limits: "1 GiB stored data, 50,000 document reads and 20,000 document writes a day, 10 GiB outbound data transfer a month. Daily quotas reset around midnight Pacific time."
+after: "For more than the free quota you must turn on billing for the project."
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/firestore/pricing
+last_checked: 2026-12-26

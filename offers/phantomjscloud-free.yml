@@ -1,0 +1,14 @@
+name: PhantomJsCloud Free Plan
+provider: PhantomJsCloud
+category: apis
+kind: free-plan
+status: open
+what: About 500 page renders a day (screenshots, PDF, HTML or text) through a browser rendering API
+duration: No end date
+who: [everyone]
+conditions: Without a card check, custom scripts, uploaded HTML, cookies and custom headers work only on the service's example pages. Adding a card, with no purchase, lifts that.
+limits: About 500 pages a day, counted as 2 seconds and 50 KB per page; heavier pages give fewer. Proxies and multi-page requests need a paid account.
+card: no
+official_countries: unknown
+source: https://phantomjscloud.com/pricing.html
+last_checked: 2026-12-26

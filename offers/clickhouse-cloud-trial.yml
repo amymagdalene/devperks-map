@@ -1,0 +1,14 @@
+name: ClickHouse Cloud trial credit
+provider: ClickHouse
+category: database
+kind: credit
+status: open
+what: $300 in credit for ClickHouse Cloud
+duration: 30 days
+who: [everyone]
+conditions: For each new ClickHouse Cloud organization. No card needed to start the trial. There is no ongoing free cloud plan.
+card: no
+official_countries: unknown
+after: The trial ends when the credit is used or after 30 days, whichever is first. The organization then moves to pay-as-you-go.
+source: https://clickhouse.com/pricing
+last_checked: 2026-12-26

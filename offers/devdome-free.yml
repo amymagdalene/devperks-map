@@ -1,0 +1,15 @@
+name: DevDome Free
+provider: DevDome
+category: monitoring
+kind: free-plan
+status: open
+what: Cookieless web analytics that counts 50,000 human pageviews a month across any number of sites
+duration: No end date
+who: [everyone]
+conditions: Only pageviews from people count toward the allowance, bots are filtered out.
+limits: 50,000 human pageviews a month, 90 days of analytics history, hourly uptime checks. Stats API and MCP server included.
+after: 7 days after the 100% email, dashboards shrink to visitors and pageviews of the last 7 days until you upgrade or the month resets.
+card: no
+official_countries: unknown
+source: https://devdome.com/pricing/
+last_checked: 2026-12-26

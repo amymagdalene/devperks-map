@@ -1,0 +1,15 @@
+name: Linkup monthly credit
+provider: Linkup
+category: apis
+kind: credit
+status: open
+what: $20 of web search API credit at sign-up, topped back up to $20 each month, about 4,000 searches
+duration: No end date
+who: [everyone]
+conditions: For accounts that sign up with a professional email address; the monthly top-up is for eligible accounts. The terms let Linkup train on prompts and other client data.
+after: You add money to the account to go beyond the credit.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://docs.linkup.so/pages/documentation/platform/pricing
+last_checked: 2026-12-26

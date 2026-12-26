@@ -1,0 +1,15 @@
+name: Gemini app free plan
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: The Gemini assistant with image generation, limited Google Flow access and Gemini Notebook
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Account. Model choice is automatic. Depending on your activity settings, Google uses chats to train its models.
+limits: Usage is counted by compute and refreshes every five hours until a weekly limit is reached. Google does not publish the amounts. 15 GB of shared storage.
+card: unknown
+trains_on_data: yes
+official_countries: gemini-app
+source: https://gemini.google/subscriptions/
+last_checked: 2026-12-26

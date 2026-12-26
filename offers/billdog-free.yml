@@ -1,0 +1,15 @@
+name: BillDog Free
+provider: BillDog
+category: backend
+kind: free-plan
+status: open
+what: In-app paywalls free up to $3,000 in monthly tracked revenue, analytics free up to 1 million events a month
+duration: No end date
+who: [everyone]
+conditions: All limits are per month. MTR is monthly tracked revenue. Error tracking is free.
+limits: Paywalls up to $3,000 MTR a month, analytics up to 1 million events a month.
+after: In months above $3,000 MTR the fee is 0.5% of all tracked revenue. If you cancel a paid plan the app keeps running on the Free plan.
+card: unknown
+official_countries: unknown
+source: https://billdog.io/pricing
+last_checked: 2026-12-26

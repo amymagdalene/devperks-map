@@ -1,0 +1,15 @@
+name: Swarmia Free
+provider: Swarmia
+category: teamwork
+kind: free-plan
+status: open
+what: Engineering productivity and delivery metrics platform, free for companies with up to 9 developers
+duration: No end date
+who: [everyone]
+conditions: Only for companies with 9 developers or fewer. Has the Standard plan features except HR system integrations and Swarmia AI.
+limits: 9 developers.
+after: From the 10th developer a paid plan is needed, priced per developer a month.
+card: unknown
+official_countries: unknown
+source: https://www.swarmia.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Formgong Free
+provider: Formgong
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 250 submissions a month
+duration: No end date
+who: [everyone]
+conditions: Sized for a portfolio or side project. Forms and emails carry a Formgong link.
+limits: 250 submissions a month, 3 email recipients and 3 webhooks per form, forms can be locked to your own domain.
+after: Starter is $6 a month for 1,000 submissions and no Formgong link.
+card: unknown
+official_countries: unknown
+source: https://formgong.com/en/pricing
+last_checked: 2026-12-26

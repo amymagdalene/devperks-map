@@ -1,0 +1,15 @@
+name: CloudAMQP free plans
+provider: CloudAMQP
+category: backend
+kind: free-plan
+status: open
+what: A shared RabbitMQ or LavinMQ message broker with 1 to 2 million messages a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Free for as long as you like, but idle instances are deleted.
+card: no
+official_countries: unknown
+limits: "Little Lemur (RabbitMQ): 1 million messages a month, 20 connections, 100 queues. Loyal Lemming (LavinMQ): 2 million messages a month, 40 connections, 200 queues."
+after: A free instance with no messages published or consumed for two months is deleted after a warning email.
+source: https://www.cloudamqp.com/plans.html
+last_checked: 2026-12-26

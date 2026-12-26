@@ -1,0 +1,14 @@
+name: Toggl Free
+provider: Toggl
+category: teamwork
+kind: free-plan
+status: open
+what: Time tracking for up to 3 users with manual and live timers, calendar integrations, unlimited projects and task boards
+duration: No end date
+who: [everyone]
+conditions: Teams of more than 3 need a paid plan. Billable rates, timeline views, milestones and approvals are also paid. Paid plans have a 30-day trial.
+limits: 3 users. Reports cover your own time only. Tasks can be assigned only to yourself.
+card: no
+official_countries: unknown
+source: https://toggl.com/pricing
+last_checked: 2026-12-26

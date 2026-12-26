@@ -1,0 +1,14 @@
+name: TheSportsDB free sports API
+provider: TheSportsDB
+category: apis
+kind: free-plan
+status: open
+what: Free sports data API with 30 requests a minute
+duration: No end date
+who: [everyone]
+conditions: "No sign-up: the documentation gives a shared free key. Player and event search and season lists; most queries return limited results."
+limits: 30 requests a minute.
+card: no
+official_countries: unknown
+source: https://www.thesportsdb.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,4 @@
+name: Stripe global availability
+source: https://stripe.com/global
+last_checked: 2026-12-26
+countries: [AE, AT, AU, BE, BG, BR, CA, CH, CI, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GH, GI, GR, HK, HR, HU, ID, IE, IN, IT, JP, KE, LI, LT, LU, LV, MT, MX, MY, NG, NL, NO, NZ, PL, PT, RO, SE, SG, SI, SK, TH, US, ZA]

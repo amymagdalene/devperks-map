@@ -1,0 +1,14 @@
+name: "InfluxDB Cloud Serverless Free Plan"
+provider: "InfluxData"
+category: database
+kind: free-plan
+status: closed
+what: "Hosted time series database with 2 buckets and 30 days of data retention"
+duration: "Closed to new accounts"
+who: [everyone]
+conditions: "InfluxData says new sign-ups for Cloud Serverless are temporarily paused, with no return date. Existing accounts keep working."
+limits: "For existing accounts: 5 MB of writes and 300 MB of query responses per 5 minutes, 2 buckets, 30 days of retention."
+card: unknown
+official_countries: unknown
+source: https://docs.influxdata.com/influxdb3/cloud-serverless/sign-up/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Schematic Free
+provider: Schematic
+category: backend
+kind: free-plan
+status: open
+what: Feature flags and entitlements for SaaS billing with unlimited flags and 500,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Works with Stripe, Clerk and WorkOS. Limited to 10 paying subscriptions, 2 company overrides and 1 custom plan.
+limits: 500,000 events a month, 10 monetized subscriptions, unlimited flags, companies and environments, 2 company overrides, 1 custom plan, 7-day audit log.
+card: no
+official_countries: unknown
+source: https://schematichq.com/pricing
+last_checked: 2026-12-26

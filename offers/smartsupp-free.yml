@@ -1,0 +1,14 @@
+name: Smartsupp Free
+provider: Smartsupp
+category: email
+kind: free-plan
+status: open
+what: Live chat for websites with 1 operator and 25 conversations a month
+duration: No end date
+who: [everyone]
+conditions: New accounts get a 14-day trial of paid features without a card.
+card: no
+official_countries: unknown
+limits: 1 operator, 25 conversations a month, 14-day history.
+source: https://www.smartsupp.com/pricing/
+last_checked: 2026-12-26

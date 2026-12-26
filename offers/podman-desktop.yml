@@ -1,0 +1,13 @@
+name: Podman Desktop
+provider: Podman Desktop
+category: devops
+kind: free-plan
+status: open
+what: Open-source desktop tool for working with containers and Kubernetes
+duration: No end date
+who: [everyone]
+conditions: Free and open source.
+card: no
+official_countries: unknown
+source: https://podman-desktop.io/
+last_checked: 2026-12-26

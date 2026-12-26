@@ -1,0 +1,15 @@
+name: ipbase Free plan
+provider: ipbase
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation requests a month
+duration: No end date
+who: [everyone]
+conditions: For testing and non-commercial projects. No card needed. Security fields are not filled in.
+limits: 1,000 requests a month, 10 a minute.
+after: The free plan stops at its monthly quota.
+card: no
+official_countries: unknown
+source: https://ipbase.com/pricing
+last_checked: 2026-12-26

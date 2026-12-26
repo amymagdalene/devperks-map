@@ -1,0 +1,14 @@
+name: Otterwatch Free
+provider: Otterwatch
+category: security
+kind: free-plan
+status: open
+what: Daily SSL certificate and reachability checks for 5 domains, with expiry alerts by email
+duration: No end date
+who: [everyone]
+conditions: Deeper SSL and security checks are in Pro at $15 a month.
+limits: 5 monitored domains, daily checks, expiry alerts 30, 7 and 1 day ahead.
+card: no
+official_countries: unknown
+source: https://otterwatch.dev/
+last_checked: 2026-12-26

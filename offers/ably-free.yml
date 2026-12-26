@@ -1,0 +1,15 @@
+name: Ably Free
+provider: Ably
+category: backend
+kind: free-plan
+status: open
+what: Realtime messaging platform for up to 500 monthly active users
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit. Best-effort community and email support.
+card: no
+official_countries: unknown
+limits: 500 monthly active users, 6 million messages a month, 500 concurrent connections, 500 concurrent channels.
+after: Free accounts are not charged. Past a limit the account is restricted, for example new connections are rejected, until usage drops or the month ends.
+source: https://ably.com/pricing
+last_checked: 2026-12-26

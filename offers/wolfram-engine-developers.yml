@@ -1,0 +1,14 @@
+name: Free Wolfram Engine for Developers
+provider: Wolfram
+category: tools
+kind: free-plan
+status: open
+what: The Wolfram Language engine to install and call from your own programs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: For pre-production software development only; production use needs a paid license. You sign in with a Wolfram ID and accept the terms.
+how: Download the engine, then sign in and accept the terms of use to get the license.
+card: unknown
+official_countries: unknown
+source: https://www.wolfram.com/engine/
+last_checked: 2026-12-26

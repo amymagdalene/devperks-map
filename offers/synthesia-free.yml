@@ -1,0 +1,15 @@
+name: Synthesia Basic
+provider: Synthesia
+category: ai
+kind: free-plan
+status: open
+what: "AI presenter videos: 10 minutes of Studio video or dubbing a month plus 500 credits"
+duration: No end date
+who: [everyone]
+conditions: Videos carry a watermark. The one AI-generated Syren video, up to 3 minutes, is a limited promotion.
+limits: 10 minutes of Studio video or dubbing, 500 credits, 3 survey responses and 10 roleplay sessions a month; 1 editor.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.synthesia.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Microsoft for Startups
+provider: Microsoft
+category: cloud
+kind: credit
+status: open
+what: $200 in Azure credits, then $4,800 more after verification; up to $150,000 as you grow, $350,000 with an investor code
+duration: 90 days, then 180 days; 2 years from the $25,000 stage
+who: [startups]
+conditions: New to Azure for the $200 start. Private, for-profit company that owns a software product, before Series C, with no more than $350,000 in past free Azure credits. No agencies, consultancies, schools, public bodies or crypto mining.
+limits: The $5,000 stage needs business verification. Later stages need verified progress and Azure use. An investor code gives 2 years from approval. Activate credits within 90 days; no extensions.
+how: Apply at startups.microsoft.com with or without an investor code, verify with LinkedIn and create an Azure account. Reviews usually take about three business days.
+after: The subscription turns into pay-as-you-go and the card is charged. Services the credits do not cover are charged from the start.
+card: yes
+official_countries: azure
+source: https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application
+last_checked: 2026-12-26

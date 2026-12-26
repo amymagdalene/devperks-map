@@ -1,0 +1,14 @@
+name: Authgear Free
+provider: Authgear
+category: security
+kind: free-plan
+status: open
+what: Hosted sign-in service with unlimited monthly active users for up to 2 applications and 2 admin seats
+duration: No end date
+who: [everyone]
+conditions: Support is the knowledge base and community only. Paid plans add more applications and seats.
+limits: 2 applications, 2 admin seats, 100 SMS or WhatsApp messages, logs kept for 1 day.
+card: no
+official_countries: unknown
+source: https://www.authgear.com/pricing/
+last_checked: 2026-12-26

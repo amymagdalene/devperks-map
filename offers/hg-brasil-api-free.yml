@@ -1,0 +1,16 @@
+name: HG Brasil API free plan
+provider: HG Brasil
+category: apis
+kind: free-plan
+status: open
+what: 30 finance requests a day, weather for 1 city a day and 3 IP lookups a day from Brazilian data APIs
+duration: No end date
+who: [everyone]
+conditions: The free key covers all three APIs with small daily limits, so it suits tests and personal projects. The site and docs are in Portuguese.
+limits: "Finance: 30 requests a day, 1 ticker per request, IPCA and SELIC indicators, 30 days of history. Weather: 1 city a day, 3-day forecast. IP lookup: 3 requests a day."
+how: Use the free key button on the pricing page and create an HG Brasil account.
+after: Higher limits need a paid plan, from BRL 47.90 a month.
+card: unknown
+official_countries: unknown
+source: https://hgbrasil.com/pricing/
+last_checked: 2026-12-26

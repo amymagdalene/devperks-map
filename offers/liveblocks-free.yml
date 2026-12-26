@@ -1,0 +1,14 @@
+name: Liveblocks Free
+provider: Liveblocks
+category: backend
+kind: free-plan
+status: open
+what: Realtime collaboration infrastructure for up to 500 monthly active rooms
+duration: No end date
+who: [everyone]
+conditions: No card needed. Meant for personal development, prototyping and testing. Includes free monthly credits.
+card: no
+official_countries: unknown
+limits: 500 monthly active rooms, unlimited monthly active users, 512 MB of file storage.
+source: https://liveblocks.io/pricing
+last_checked: 2026-12-26

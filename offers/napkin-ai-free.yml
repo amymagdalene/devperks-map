@@ -1,0 +1,15 @@
+name: Napkin AI Free
+provider: Napkin AI
+category: ai
+kind: free-plan
+status: open
+what: "Turns text into diagrams and visuals: 500 AI credits a week, unlimited editing and PNG or PDF export"
+duration: No end date
+who: [everyone]
+conditions: Visuals carry Napkin branding. About one credit is used per word selected. Anonymized usage data may be used to improve its AI; you can opt out in the settings.
+limits: 500 AI credits a week.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.napkin.ai/pricing/
+last_checked: 2026-12-26

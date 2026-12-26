@@ -1,0 +1,14 @@
+name: Kraken.io free account
+provider: Kraken.io
+category: backend
+kind: credit
+status: open
+what: 100 MB of image optimization quota for testing the Kraken.io API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Every plan starts as a free account with the testing quota. Paid plans start at $5 a month for 500 MB of images.
+limits: 100 MB of images.
+card: no
+official_countries: unknown
+source: https://kraken.io/pricing
+last_checked: 2026-12-26

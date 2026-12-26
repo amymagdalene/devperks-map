@@ -1,0 +1,13 @@
+name: Anyscale free credits
+provider: Anyscale
+category: ai
+kind: credit
+status: open
+what: $100 in Anyscale credits for running Ray workloads such as batch inference, training and model serving
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Comes with a free Anyscale account. The page also advertises $500 in credits for KubeRay users.
+card: unknown
+official_countries: unknown
+source: https://www.anyscale.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: VPNDetection Free plan
+provider: VPNDetection
+category: security
+kind: free-plan
+status: open
+what: "50,000 IP lookups a month with VPN, Tor and relay flags, country and ASN"
+duration: No end date
+who: [everyone]
+conditions: No card needed. Commercial use is allowed, but not reselling the answers or using them in a rival service. Hosting, CDN, bot and proxy detection are not included.
+limits: "50,000 lookups a month."
+card: no
+official_countries: unknown
+source: https://vpndetection.io/
+last_checked: 2026-12-26

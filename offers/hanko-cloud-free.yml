@@ -1,0 +1,15 @@
+name: Hanko Cloud Starter
+provider: Hanko
+category: security
+kind: free-plan
+status: open
+what: Hosted passkey and sign-in service with 10,000 monthly active users free
+duration: No end date
+who: [everyone]
+conditions: Community support only. Hanko Cloud is hosted in Germany (AWS Frankfurt).
+limits: 10,000 monthly active users, 2 projects.
+after: Sign-ups and logins are not blocked at the limit. If you stay above it for more than one month in a row, Hanko asks you to move to a paid plan.
+card: no
+official_countries: unknown
+source: https://www.hanko.io/pricing
+last_checked: 2026-12-26

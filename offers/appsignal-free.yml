@@ -1,0 +1,15 @@
+name: AppSignal Free
+provider: AppSignal
+category: monitoring
+kind: free-plan
+status: open
+what: Application monitoring with 30,000 requests and 1 GB of logs a month
+duration: No end date
+who: [everyone]
+conditions: Permanent free plan aimed at startups, hobby and side projects. Data is kept for 5 days.
+limits: "30K requests a month, 1 GB of logging, 5-day retention."
+after: Monitoring keeps running over the limit with no overage charge. A 30-day usage review decides whether a bigger plan is needed.
+card: unknown
+official_countries: unknown
+source: https://www.appsignal.com/plans
+last_checked: "2026-12-26"

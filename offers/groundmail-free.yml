@@ -1,0 +1,15 @@
+name: Groundmail Free
+provider: Groundmail
+category: email
+kind: free-plan
+status: open
+what: Transactional email API with 3,000 emails a month, inbound included
+duration: No end date
+who: [everyone]
+conditions: No card is needed to sign up, but one must be added before you can send to other people. The free plan is never charged.
+card: yes
+official_countries: unknown
+limits: 3,000 emails a month, 100 a day, up to 3 domains, 3 agent mailboxes. Received emails do not count.
+after: Sending stops at the limit. Going further means pay as you go, from $15 a month.
+source: https://groundmail.dev/pricing/
+last_checked: 2026-12-26

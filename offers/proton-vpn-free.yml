@@ -1,0 +1,15 @@
+name: Proton VPN Free
+provider: Proton
+category: security
+kind: free-plan
+status: open
+what: VPN for 1 device with no data limit, no ads and no logs, with servers in 10 countries
+duration: No end date
+who: [everyone]
+conditions: One device at a time and medium speed. Paid plans allow up to 10 devices, faster connections, a choice of 110+ countries and streaming.
+limits: 1 device at a time, servers in 10 countries, no data limit.
+how: Create a free Proton account and download the VPN app.
+card: no
+official_countries: unknown
+source: https://protonvpn.com/free-vpn
+last_checked: 2026-12-26

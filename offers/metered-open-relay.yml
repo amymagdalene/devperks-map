@@ -1,0 +1,15 @@
+name: Open Relay free TURN server
+provider: Metered
+category: backend
+kind: free-plan
+status: open
+what: 20 GB of free WebRTC TURN server usage every month
+duration: No end date
+who: [everyone]
+conditions: Needs a free Metered account for the API key. Runs on ports 80 and 443.
+limits: 20 GB of TURN usage a month. The same free account also covers signalling with 100 connections and 100,000 messages a month.
+how: Sign up for a free account to get the API key.
+card: unknown
+official_countries: unknown
+source: https://www.metered.ca/tools/openrelay/
+last_checked: 2026-12-26

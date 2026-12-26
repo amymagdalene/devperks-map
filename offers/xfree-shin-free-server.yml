@@ -1,0 +1,14 @@
+name: Shin-Free Server
+provider: Xserver
+category: hosting
+kind: free-plan
+status: open
+what: Free web hosting in Japan with 10 GB of SSD space, PHP, MySQL and WordPress, with no ads shown
+duration: No end date
+who: [everyone]
+conditions: "The site and control panel are in Japanese. No support and no email accounts: Xserver recommends it for people who can keep their own software updated."
+limits: 10 GB SSD, 10 custom domains, 50 subdomains, 5 MySQL databases, PHP 8 or 7, free SSL for custom domains.
+card: unknown
+official_countries: unknown
+source: https://www.xfree.ne.jp/
+last_checked: 2026-12-26

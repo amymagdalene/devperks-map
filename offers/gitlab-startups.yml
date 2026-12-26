@@ -1,0 +1,17 @@
+name: GitLab for Startups
+provider: GitLab
+category: devops
+kind: program
+status: open
+what: GitLab Ultimate free for one year for up to 20 seats, SaaS or self-managed
+duration: 1 year
+who: [startups]
+conditions: Pre-seed or seed stage with up to $5M in external funding, shown by a Crunchbase or Pitchbook profile or an investor or accelerator page. Series A or B startups up to $20M get a discount instead. Support is not included.
+limits: Up to 20 seats.
+how: Apply on the GitLab for Startups page with a link that proves your funding.
+after: In year two pre-seed and seed startups get 50% off any tier for up to 20 users, then normal pricing.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://about.gitlab.com/solutions/startups/
+last_checked: 2026-12-26

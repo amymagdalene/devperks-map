@@ -1,0 +1,14 @@
+name: AlertKick Free
+provider: AlertKick
+category: monitoring
+kind: free-plan
+status: open
+what: On-call paging for 10 users with 5 uptime monitors, 5 heartbeats and a status page
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. The server agent with metrics and security events is on paid plans only.
+limits: "5 monitors and 5 heartbeats checked every 5 minutes, 7-day retention, 1 on-call roster, 1 escalation policy, 5 alert source connections, 10 users."
+card: no
+official_countries: unknown
+source: https://alertkick.com/pricing/
+last_checked: "2026-12-26"

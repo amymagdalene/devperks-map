@@ -1,0 +1,15 @@
+name: Checkly Hobby
+provider: Checkly
+category: testing
+kind: free-plan
+status: open
+what: 10,000 API check runs and 1,000 browser check runs a month, plus 10 uptime monitors
+duration: No end date
+who: [everyone]
+conditions: One user.
+limits: Checks every 2 minutes at the fastest. 6 public locations, 3 per check. 1 status page with 250 subscribers. 1 dashboard. Raw data kept 7 days, aggregated data 30 days. Alerts by email, Slack and webhook only.
+after: "A hard cap: checks stop running when the month's runs are used up. Emails are sent at 80% and 100%."
+card: no
+official_countries: unknown
+source: https://www.checklyhq.com/pricing/
+last_checked: 2026-12-26

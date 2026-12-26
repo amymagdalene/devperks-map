@@ -1,0 +1,13 @@
+name: GitHub Desktop
+provider: GitHub
+category: devops
+kind: free-plan
+status: open
+what: Open-source desktop Git client for repositories on GitHub and other Git hosts
+duration: No end date
+who: [everyone]
+conditions: Free and open source.
+card: no
+official_countries: unknown
+source: https://docs.github.com/en/desktop/overview/about-github-desktop
+last_checked: 2026-12-26

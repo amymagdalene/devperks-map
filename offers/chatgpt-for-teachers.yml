@@ -1,0 +1,16 @@
+name: ChatGPT for Teachers
+provider: OpenAI
+category: ai
+kind: program
+status: open
+what: A free ChatGPT workspace for school staff, with admin controls and single sign-on
+duration: Until June 2028
+who: [teachers]
+conditions: Only for people employed by an accredited K-12 school or district in the United States. Not for students. Three OpenAI pages say June 2028; the FAQ on the general pricing page still says June 2027.
+how: Verify your educator status through SheerID, then create a workspace and invite other verified staff.
+after: OpenAI may introduce pricing after June 2028 and says it will give notice first.
+card: unknown
+trains_on_data: no
+official_countries: [US]
+source: https://chatgpt.com/plans/k12-teachers/
+last_checked: 2026-12-26

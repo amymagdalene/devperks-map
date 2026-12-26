@@ -1,0 +1,14 @@
+name: Pinggy Free
+provider: Pinggy
+category: devops
+kind: free-plan
+status: open
+what: Tunnels to localhost over SSH with one command, no signup and no download
+duration: No end date
+who: [everyone]
+conditions: Each tunnel ends after 60 minutes and gets a random subdomain.
+limits: 60-minute tunnel timeout. Random subdomains. HTTP(S), TCP, UDP and TLS tunnels; UDP needs the Pinggy command-line tool.
+card: no
+official_countries: unknown
+source: https://pinggy.io/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Lago open-source edition
+provider: Lago
+category: backend
+kind: free-plan
+status: open
+what: Open-source usage-based billing software, free to run on your own servers
+duration: No end date
+who: [everyone]
+conditions: AGPLv3 licence. You host and operate it yourself. The hosted Lago Cloud is paid after a one-time free allowance.
+card: no
+official_countries: unknown
+source: https://getlago.com/pricing
+last_checked: 2026-12-26

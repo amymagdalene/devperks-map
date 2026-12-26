@@ -1,0 +1,14 @@
+name: Shorebird Hobby
+provider: Shorebird
+category: devops
+kind: free-plan
+status: open
+what: Over-the-air code updates for Flutter apps with 5,000 patch installs a month
+duration: No end date
+who: [everyone]
+conditions: The Pro plan with 25,000 patch installs costs $20 a month.
+limits: 5,000 patch installs a month, 5 apps, access for the owner only. Extra installs and extra apps are not available on this plan.
+card: unknown
+official_countries: unknown
+source: https://shorebird.dev/pricing/
+last_checked: 2026-12-26

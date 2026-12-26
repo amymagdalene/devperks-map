@@ -1,0 +1,14 @@
+name: reCAPTCHA free assessments
+provider: Google
+category: security
+kind: free-plan
+status: open
+what: Bot protection for sites and mobile apps, free up to 10,000 assessments per calendar month
+duration: No end date
+who: [everyone]
+conditions: The 10,000 free assessments are per organization and add up across all accounts and sites.
+after: 10,001 to 100,000 assessments in a month cost a flat $8; above that it is $1 per 1,000 assessments.
+card: unknown
+official_countries: unknown
+source: https://docs.cloud.google.com/recaptcha/docs/compare-tiers
+last_checked: 2026-12-26

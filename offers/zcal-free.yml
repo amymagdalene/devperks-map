@@ -1,0 +1,14 @@
+name: zcal Free
+provider: zcal
+category: teamwork
+kind: free-plan
+status: open
+what: Meeting scheduling for individuals with unlimited booking links and calendar accounts, polls and reminders
+duration: No end date
+who: [everyone]
+conditions: For individuals. Teams, round robin, SMS reminders and removing the zcal branding are paid.
+limits: Group events take up to 5 people per time slot. 1 welcome video. 3% fee on payments taken through booking pages.
+card: unknown
+official_countries: unknown
+source: https://zcal.co/pricing
+last_checked: 2026-12-26

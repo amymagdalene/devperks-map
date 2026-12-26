@@ -1,0 +1,14 @@
+name: Loom Starter
+provider: Loom
+category: teamwork
+kind: free-plan
+status: open
+what: Screen recording with up to 25 videos per person, 5 minutes each
+duration: No end date
+who: [everyone]
+conditions: Recordings stop at 5 minutes. Unlimited videos and length need a paid plan.
+limits: 25 videos per person. 5 minutes per recording. Video quality up to 720p. Up to 10 users in a workspace linked to an Atlassian account; loom.com lists 50 members.
+card: no
+official_countries: unknown
+source: https://www.loom.com/pricing
+last_checked: 2026-12-26

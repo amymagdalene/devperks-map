@@ -1,0 +1,15 @@
+name: Unsplash API
+provider: Unsplash
+category: apis
+kind: free-plan
+status: open
+what: "Free photo API: 50 requests an hour in demo mode, 1,000 an hour after approval for production"
+duration: No end date
+who: [everyone]
+conditions: You must credit the photographer and Unsplash, and load images from the returned URLs (hotlinking). Production access needs an application that follows the API guidelines.
+limits: 50 requests an hour in demo mode. 1,000 an hour in production. Image file requests do not count.
+how: Register as a developer, create an application, then apply for production when ready.
+card: unknown
+official_countries: unknown
+source: https://unsplash.com/documentation
+last_checked: 2026-12-26

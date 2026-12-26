@@ -1,0 +1,16 @@
+name: HeyDeer Free
+provider: HeyDeer
+category: testing
+kind: free-plan
+status: open
+what: "Automated GitHub pull request reviews: 300 credits a month (about 15 reviews), with 1,000 credits in the first month"
+duration: No end date
+who: [everyone]
+conditions: One review at a time per repository. No seat fees. Reviews of public repositories are free up to a fair-use limit.
+limits: 300 credits a month, 1 review at a time per repository.
+after: When the credits run out, new reviews need add-on credits or wait for the next month. Unused monthly credits expire.
+card: no
+official_countries: unknown
+trains_on_data: no
+source: https://heydeer.ai/pricing
+last_checked: 2026-12-26

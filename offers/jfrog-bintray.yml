@@ -1,0 +1,13 @@
+name: JFrog Bintray and JCenter
+provider: JFrog
+category: devops
+kind: free-plan
+status: closed
+what: Free hosting and distribution of open-source binaries and packages (shut down)
+duration: Ended on 1 May 2021
+who: [everyone]
+conditions: JFrog closed Bintray, GoCenter and ChartCenter on 1 May 2021 and blocked access to the UI and REST API. JCenter stopped taking new packages on 31 March 2021.
+card: unknown
+official_countries: unknown
+source: https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Appsmith Free"
+provider: "Appsmith"
+category: tools
+kind: free-plan
+status: open
+what: "Low-code builder for internal tools and dashboards: up to 5 users and 5 workspaces on the cloud"
+duration: "No end date"
+who: [everyone]
+conditions: "For individual developers and small teams. Apps carry Appsmith branding. New sign-ups start with a 15-day Business trial and can then stay on Free. The open-source Community edition can be self-hosted for free."
+limits: "5 cloud users, 5 workspaces, Git version control with 3 repos, Google SSO, 3 standard roles, public apps, community support."
+card: unknown
+official_countries: unknown
+source: https://www.appsmith.com/pricing
+last_checked: 2026-12-26

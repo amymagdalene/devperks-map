@@ -1,0 +1,14 @@
+name: Hugging Face Hub free storage
+provider: Hugging Face
+category: ai
+kind: free-plan
+status: open
+what: Hosting for public models and datasets on a best-effort basis, plus 100 GB of private storage
+duration: No end date
+who: [everyone]
+conditions: Public storage has no fixed quota, but large uploads are expected to be useful to other people and abuse controls apply. Extra storage grants exist for high-impact open-source work.
+limits: 100 GB private storage for a free user or organization. No single file over 500 GB.
+card: unknown
+official_countries: unknown
+source: https://huggingface.co/docs/hub/storage-limits
+last_checked: 2026-12-26

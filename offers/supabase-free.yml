@@ -1,0 +1,15 @@
+name: Supabase Free
+provider: Supabase
+category: database
+kind: free-plan
+status: open
+what: Postgres backend with a 500 MB database, 1 GB file storage and auth for 50,000 monthly users
+duration: No end date
+who: [everyone]
+conditions: Limit of 2 active projects. A project with no activity for 1 week is paused.
+card: unknown
+official_countries: unknown
+limits: "2 active projects. Per project: 500 MB database, shared CPU with 500 MB RAM, 1 GB file storage, 5 GB egress, 50,000 monthly active users."
+after: Paused after about a week with little activity, with a warning email first. You can restore a paused project for up to 1 year. Paused projects do not count toward the limit of 2.
+source: https://supabase.com/pricing
+last_checked: 2026-12-26

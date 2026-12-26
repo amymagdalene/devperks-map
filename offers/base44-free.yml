@@ -1,0 +1,15 @@
+name: Base44 Free
+provider: Base44
+category: ai
+kind: free-plan
+status: open
+what: "App builder driven by chat: 25 message credits and 100 integration credits a month, up to 5 apps"
+duration: No end date
+who: [everyone]
+conditions: Credit use depends on the action and the model. The terms let Base44 train its models on customer data. Not for residents of US-embargoed countries. Paid plans start at $16 a month for 100 message credits.
+limits: 25 message credits a month, 100 integration credits a month, 5 apps; sign-in, database and analytics included.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://base44.com/pricing
+last_checked: 2026-12-26

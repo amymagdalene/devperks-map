@@ -1,0 +1,15 @@
+name: Tuist Air
+provider: Tuist
+category: devops
+kind: free-plan
+status: open
+what: "Build cache and CI runners for Xcode, Gradle and Bazel projects: 100 GB of downloads and 100 macOS or 2,500 Linux minutes a month"
+duration: No end date
+who: [everyone]
+conditions: All features are included. Linux minutes are counted on a 2 vCPU, 8 GB machine. Cache uploads and storage are free.
+limits: "Per month: 100 GB of cache downloads, 1 million cache requests, 100 macOS or 2,500 Linux runner minutes, 5 million passing test cases. 100 GB of cache volumes."
+after: Remote execution pauses when the free minutes run out, until the next month or an upgrade. The paid plan charges only for use above the free amounts.
+card: no
+official_countries: unknown
+source: https://tuist.dev/pricing
+last_checked: 2026-12-26

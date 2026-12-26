@@ -1,0 +1,16 @@
+name: Agenta Hobby
+provider: Agenta
+category: ai
+kind: free-plan
+status: open
+what: "Hosted AI agent platform: 500 sign-up credits, then 75 free credits a day on up to 10 days a month"
+duration: No end date
+who: [everyone]
+conditions: Credits pay for the included models and for the time agents run, even with your own model key. Daily credits expire at midnight UTC.
+limits: 75 credits a day on up to 10 days a month, 2 concurrent tasks, 1 project, 2 members.
+after: Running tasks finish, then new ones wait for the next daily credits. Starter is $29 a month with 2,900 credits.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://agenta.ai/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Bruno Open Source
+provider: Bruno
+category: tools
+kind: free-plan
+status: open
+what: Desktop API client for REST, GraphQL and gRPC that saves collections as plain files you can keep in Git
+duration: No end date
+who: [everyone]
+conditions: The core app is open source under the MIT licence and works offline. Committing, pushing and branching from inside the app need the Pro plan, from $6 per user a month billed yearly; using Git yourself is free.
+limits: 2 workspaces. 5 OpenAPI syncs a month. Community support only.
+how: Download the app for Windows, macOS or Linux. No account is needed.
+card: no
+official_countries: unknown
+source: https://www.usebruno.com/pricing
+last_checked: 2026-12-26

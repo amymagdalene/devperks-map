@@ -1,0 +1,15 @@
+name: Estuary Free plan
+provider: Estuary
+category: backend
+kind: free-plan
+status: open
+what: Data pipelines with up to 10 GB of data moved a month and 2 connectors
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+limits: "10 GB a month and 2 connector instances. Data is counted both when it is read and when it is delivered."
+after: Going over starts a 30-day free trial of the Cloud plan by itself. Staying on Cloud after that needs a payment method.
+card: no
+official_countries: unknown
+source: https://estuary.dev/pricing/
+last_checked: 2026-12-26

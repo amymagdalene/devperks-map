@@ -1,0 +1,14 @@
+name: Static Forms Free
+provider: Static Forms
+category: backend
+kind: free-plan
+status: open
+what: Form backend for static sites with 250 submissions every 30 days
+duration: No end date
+who: [everyone]
+conditions: For personal projects and side sites. File uploads and integrations start on the $6 a month Starter plan.
+limits: 250 submissions every 30 days, 1 year of submission storage with the last 30 days shown in the inbox.
+card: no
+official_countries: unknown
+source: https://www.staticforms.dev/pricing
+last_checked: 2026-12-26

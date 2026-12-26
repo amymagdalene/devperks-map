@@ -1,0 +1,15 @@
+name: Zapier Free
+provider: Zapier
+category: tools
+kind: free-plan
+status: open
+what: 100 automation tasks a month with two-step Zaps
+duration: No end date
+who: [everyone]
+conditions: Zaps are limited to two steps. Multi-step Zaps start at $19.99 a month, billed yearly.
+limits: 100 tasks a month. Two-step Zaps only, but as many Zaps as you like. New data is checked every 15 minutes.
+after: New accounts start on a free trial of the Professional plan.
+card: no
+official_countries: unknown
+source: https://zapier.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Neocities Free
+provider: Neocities
+category: hosting
+kind: free-plan
+status: open
+what: Static website hosting with 1 GB storage and 200 GB bandwidth, with no advertising
+duration: No end date
+who: [everyone]
+conditions: One site on a neocities.org subdomain. Custom domains, more than one site and uploads of any file type need the $5 a month Supporter plan.
+limits: 1 GB storage, 200 GB bandwidth, 90 days of site stats history.
+card: unknown
+official_countries: unknown
+source: https://neocities.org/supporter
+last_checked: 2026-12-26

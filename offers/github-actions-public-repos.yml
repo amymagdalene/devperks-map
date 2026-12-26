@@ -1,0 +1,15 @@
+name: GitHub Actions for public repositories
+provider: GitHub
+category: devops
+kind: free-plan
+status: open
+what: Standard GitHub-hosted runners at no charge for workflows in public repositories
+duration: No end date
+who: [everyone]
+conditions: Public repositories only. Larger runners are billed even there. Private repositories use the plan's included amount instead.
+limits: Self-hosted runners are free on any repository. Cache storage is 10 GB per repository. Runs for GitHub Pages and Dependabot are also free.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/billing/concepts/product-billing/github-actions
+last_checked: 2026-12-26

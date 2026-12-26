@@ -1,0 +1,15 @@
+name: Gizmo Analytics Free
+provider: Gizmo Analytics
+category: monitoring
+kind: free-plan
+status: open
+what: Web analytics for any number of sites with 10,000 page views and events a month
+duration: No end date
+who: [everyone]
+conditions: Free forever plan with the tracker, dashboard and MCP access.
+limits: 10,000 page views and events a month, 30-day retention, unlimited sites, 50 MCP queries a day.
+after: Events above the limit are counted but hidden until you upgrade. Collection stops at five times the limit.
+card: no
+official_countries: unknown
+source: https://gizmoanalytics.io/en/pricing
+last_checked: 2026-12-26

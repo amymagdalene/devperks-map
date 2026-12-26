@@ -1,0 +1,14 @@
+name: GitHub Models free tier
+provider: GitHub
+category: ai-api
+kind: free-plan
+status: closed
+what: Free rate-limited access to a catalog of AI models with a GitHub account
+duration: Ended 30 July 2026
+who: [everyone]
+conditions: "GitHub Models was fully retired: the playground, model catalog, inference API and bring-your-own-key are gone for everyone. GitHub points to Azure AI Foundry or Copilot instead."
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/github-models
+last_checked: 2026-12-26

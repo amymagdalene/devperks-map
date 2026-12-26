@@ -1,0 +1,14 @@
+name: MobaXterm Home Edition
+provider: Mobatek
+category: tools
+kind: free-plan
+status: open
+what: Windows terminal with SSH, X server, RDP, VNC and SFTP browser, limited to 12 saved sessions
+duration: No end date
+who: [everyone]
+conditions: Allowed at work if you download and install it yourself. Rolling it out across a company needs the Professional Edition.
+limits: 12 sessions, 2 SSH tunnels, 4 macros, 360 seconds for TFTP, NFS and Cron daemons.
+card: no
+official_countries: unknown
+source: https://mobaxterm.mobatek.net/download.html
+last_checked: 2026-12-26

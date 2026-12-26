@@ -1,0 +1,14 @@
+name: ScrapingAnt Free
+provider: ScrapingAnt
+category: apis
+kind: free-plan
+status: open
+what: 10,000 web scraping API credits a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 10,000 credits a month. A request costs 1 to 25 credits; the default one, Chrome rendering with standard proxies, costs 10.
+card: no
+official_countries: unknown
+source: https://scrapingant.com/
+last_checked: 2026-12-26

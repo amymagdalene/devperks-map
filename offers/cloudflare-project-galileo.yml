@@ -1,0 +1,14 @@
+name: Cloudflare Project Galileo
+provider: Cloudflare
+category: cloud
+kind: program
+status: open
+what: "Cloudflare Business plan benefits at no cost: DDoS protection, WAF, CDN, Workers, Zero Trust access"
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Organizations working in human rights, civil society, journalism or democracy, with a live website. One of Cloudflare's partner organizations must propose or approve each participant. Some countries cannot be served.
+how: Send the form on the page with your domain, mission and nonprofit status.
+card: unknown
+official_countries: unknown
+source: https://www.cloudflare.com/galileo/
+last_checked: 2026-12-26

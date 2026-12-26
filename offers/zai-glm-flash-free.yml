@@ -1,0 +1,14 @@
+name: Z.ai free GLM Flash models
+provider: Z.ai (Zhipu AI)
+category: ai-api
+kind: free-plan
+status: open
+what: API use of GLM-4.7-Flash, GLM-4.5-Flash and the vision model GLM-4.6V-Flash at no charge for input and output
+duration: No end date
+who: [everyone]
+conditions: Only these three Flash models are free; every other model is billed per token. The pricing page gives no rate limits or quota for the free models.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://docs.z.ai/guides/overview/pricing
+last_checked: 2026-12-26

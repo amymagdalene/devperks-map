@@ -1,0 +1,14 @@
+name: Instatus Starter
+provider: Instatus
+category: monitoring
+kind: free-plan
+status: open
+what: 1 public status page with 15 monitors checked every 2 minutes
+duration: No end date
+who: [everyone]
+conditions: No custom domain on this plan. More status pages mean creating more projects.
+limits: 200 subscribers. 5 teammates. 15 monitors, each run every 2 minutes. 2 teammates can be on call.
+card: no
+official_countries: unknown
+source: https://instatus.com/pricing
+last_checked: 2026-12-26

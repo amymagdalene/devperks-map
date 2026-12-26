@@ -1,0 +1,16 @@
+name: Gamma Free
+provider: Gamma
+category: ai
+kind: free-plan
+status: open
+what: AI presentation and document maker with 400 one-time AI credits
+duration: No end date
+who: [everyone]
+conditions: Credits on the Free plan do not refresh. Content may be used to train AI models unless you turn that off in Settings, Data control.
+limits: 400 AI credits in total; generation is metered per slide and per image.
+after: When the credits are used up, AI actions need referral credits or a paid plan.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://help.gamma.app/en/articles/7834324-how-do-ai-credits-work-in-gamma
+last_checked: 2026-12-26

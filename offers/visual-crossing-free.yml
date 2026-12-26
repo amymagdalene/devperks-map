@@ -1,0 +1,14 @@
+name: Visual Crossing Weather Free plan
+provider: Visual Crossing
+category: apis
+kind: free-plan
+status: open
+what: 1,000 weather records a day from the forecast and history API
+duration: No end date
+who: [everyone]
+conditions: No payment details needed. Commercial use is allowed; credit to Visual Crossing is required.
+limits: 1,000 records a day. A 15-day forecast query counts as one record; each history record returned counts as one.
+card: no
+official_countries: unknown
+source: https://www.visualcrossing.com/weather-data-editions/
+last_checked: 2026-12-26

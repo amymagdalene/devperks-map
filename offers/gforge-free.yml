@@ -1,0 +1,14 @@
+name: GForge Free Edition
+provider: GForge
+category: teamwork
+kind: free-plan
+status: open
+what: Project management, issue tracking and code hosting with all features for up to 5 active users
+duration: No end date
+who: [everyone]
+conditions: The no-card, no-time-limit terms are for the self-hosted Free Edition. On GForge's own hosting the first 5 users are free, and open source projects are free.
+limits: 5 active users. Unlimited public and private projects.
+card: no
+official_countries: unknown
+source: https://gforge.com/pricing/
+last_checked: 2026-12-26

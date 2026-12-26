@@ -1,0 +1,14 @@
+name: DigitalOcean credit for students
+provider: DigitalOcean
+category: cloud
+kind: credit
+status: closed
+what: $200 in DigitalOcean credit that came with the GitHub Student Developer Pack
+duration: Ended on 31 July 2026
+who: [students]
+conditions: GitHub announced that DigitalOcean was leaving the pack. The credit could be claimed until 31 July 2026, and credit already claimed could be used until 1 August 2026.
+after: Any credit left after 1 August 2026 expired.
+card: unknown
+official_countries: unknown
+source: https://github.com/github-education-resources/Student-Developer-Pack-Current-Partners-FAQ/blob/main/SDP-changelog.md
+last_checked: 2026-12-26

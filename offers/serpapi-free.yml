@@ -1,0 +1,14 @@
+name: SerpApi Free
+provider: SerpApi
+category: apis
+kind: free-plan
+status: open
+what: 250 search engine result API searches a month
+duration: No end date
+who: [everyone]
+conditions: Only successful searches count; cached and failed ones do not. The first paid plan has 1,000 searches a month.
+limits: 250 searches a month, 50 successful searches an hour.
+card: unknown
+official_countries: unknown
+source: https://serpapi.com/pricing
+last_checked: 2026-12-26

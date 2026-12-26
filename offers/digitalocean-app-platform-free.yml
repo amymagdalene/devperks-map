@@ -1,0 +1,15 @@
+name: DigitalOcean App Platform free tier
+provider: DigitalOcean
+category: hosting
+kind: free-plan
+status: open
+what: Up to 3 apps made only of static sites, with 1 GiB of outbound data for each app
+duration: No end date
+who: [everyone]
+conditions: Static site components only. Services, workers, jobs and databases are paid.
+limits: 3 free static apps; each further static app costs $3 a month. 1 GiB outbound data per app, then $0.02 per GiB.
+after: Extra apps and extra data transfer are billed.
+card: unknown
+official_countries: unknown
+source: https://docs.digitalocean.com/products/app-platform/details/pricing/
+last_checked: 2026-12-26

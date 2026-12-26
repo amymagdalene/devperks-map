@@ -1,0 +1,13 @@
+name: Utterances
+provider: Utterances
+category: email
+kind: free-plan
+status: open
+what: Open-source comments widget for websites, backed by GitHub issues
+duration: No end date
+who: [everyone]
+conditions: Always free, with no ads or tracking. Visitors sign in with GitHub to comment, and each page's comments are stored in a GitHub issue.
+card: no
+official_countries: unknown
+source: https://utteranc.es/
+last_checked: 2026-12-26

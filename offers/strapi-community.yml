@@ -1,0 +1,14 @@
+name: Strapi Community Edition
+provider: Strapi
+category: backend
+kind: free-plan
+status: open
+what: Open-source headless CMS under the MIT licence with unlimited entries and API calls when self-hosted
+duration: No end date
+who: [everyone]
+conditions: You host it yourself. Community support only; paid self-hosted plans start at $45 a month.
+limits: Unlimited usage, role-based access control, REST and GraphQL APIs.
+card: no
+official_countries: unknown
+source: https://strapi.io/pricing-cms
+last_checked: 2026-12-26

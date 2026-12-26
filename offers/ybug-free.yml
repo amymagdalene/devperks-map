@@ -1,0 +1,14 @@
+name: Ybug Free
+provider: Ybug
+category: testing
+kind: free-plan
+status: open
+what: Website feedback and bug reporting widget for 1 project with 50 screenshots a month
+duration: No end date
+who: [everyone]
+conditions: For solo testing. New accounts get a 10-day trial of paid features, then move to Free. Browser extensions and integrations are not included.
+limits: "1 project, 1 team member, unlimited feedback and reporters, 50 screenshots a month."
+card: no
+official_countries: unknown
+source: https://ybug.io/pricing
+last_checked: "2026-12-26"

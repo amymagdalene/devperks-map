@@ -1,0 +1,15 @@
+name: MapTiler Free
+provider: MapTiler
+category: apis
+kind: free-plan
+status: open
+what: Maps API with 5,000 map sessions and 100,000 API requests a month
+duration: No end date
+who: [everyone]
+conditions: For testing, prototypes, personal or non-commercial use. No card needed.
+card: no
+official_countries: unknown
+limits: 5,000 sessions a month, 100,000 API requests a month.
+after: At the limit the service pauses until the next month unless you upgrade.
+source: https://www.maptiler.com/cloud/pricing/
+last_checked: 2026-12-26

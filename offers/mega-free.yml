@@ -1,0 +1,15 @@
+name: MEGA free plan
+provider: MEGA
+category: teamwork
+kind: free-plan
+status: open
+what: 20 GB of end-to-end encrypted cloud storage with file sharing and sync
+duration: No end date
+who: [everyone]
+conditions: One free account per person. Downloads are capped by data used from your IP address in the last six hours; the amount varies.
+limits: 20 GB of storage. Limited download transfer per six hours (amount not published).
+after: MEGA may close a free account and remove its files after 3 months of inactivity, once it has given notice.
+card: unknown
+official_countries: unknown
+source: https://mega.io/storage
+last_checked: 2026-12-26

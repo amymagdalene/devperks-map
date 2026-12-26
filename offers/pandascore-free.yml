@@ -1,0 +1,14 @@
+name: PandaScore free plan
+provider: PandaScore
+category: apis
+kind: free-plan
+status: open
+what: Esports data API with 1,000 requests an hour
+duration: No end date
+who: [everyone]
+conditions: No card needed. Covers schedules, results and context data only. Betting products may not use it.
+limits: 1,000 requests an hour.
+card: no
+official_countries: unknown
+source: https://pandascore.co/pricing
+last_checked: 2026-12-26

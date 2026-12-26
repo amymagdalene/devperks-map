@@ -1,0 +1,14 @@
+name: Socket Free
+provider: Socket
+category: security
+kind: free-plan
+status: open
+what: Dependency supply-chain scanning for one developer seat, with 1,000 scans a month
+duration: No end date
+who: [everyone]
+conditions: One developer seat. Public projects under an OSI-approved licence can ask for a free upgrade.
+limits: Unlimited public and private repositories. 4 package ecosystems. 10,000 dependencies tracked. Scans kept 14 days. 500 API requests an hour and 1 API token.
+card: unknown
+official_countries: unknown
+source: https://socket.dev/pricing
+last_checked: 2026-12-26

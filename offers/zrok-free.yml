@@ -1,0 +1,14 @@
+name: zrok Free plan
+provider: NetFoundry
+category: devops
+kind: free-plan
+status: open
+what: Tunnels and private sharing of local services with 5 GB of data a day
+duration: No end date
+who: [everyone]
+conditions: Public shares from unverified free accounts first show an anti-phishing page; adding a credit card removes it. zrok is open source and can be self-hosted.
+limits: 5 GB a day, 25 environments, 50 share backends, 50 private access frontends.
+card: no
+official_countries: unknown
+source: https://zrok.io/pricing/
+last_checked: 2026-12-26

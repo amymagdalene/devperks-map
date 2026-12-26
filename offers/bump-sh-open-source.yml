@@ -1,0 +1,14 @@
+name: Bump.sh for open source
+provider: Bump.sh
+category: tools
+kind: program
+status: open
+what: The Bump.sh Pro plan for API documentation at no cost for open-source projects
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: For open-source projects. Bump.sh reviews each project that is submitted. There is no permanent free plan otherwise, only a 14-day trial.
+how: Submit the project through the open-source link on the pricing page.
+card: unknown
+official_countries: unknown
+source: https://bump.sh/pricing/
+last_checked: 2026-12-26

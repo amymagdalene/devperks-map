@@ -1,0 +1,16 @@
+name: Roboflow Free Tier
+provider: Roboflow
+category: ai-api
+kind: free-plan
+status: open
+what: "10 credits a month for computer vision: enough to train about 30 models or run 80,000 inferences"
+duration: No end date
+who: [everyone]
+conditions: For individuals and startups. New projects start public on Roboflow Universe unless you uncheck that. Content in new workspaces may be used to train models unless an admin turns it off under Data use.
+limits: 10 credits a month. 20 projects. Unlimited admin seats. Model weights can be downloaded for supported models.
+after: More use needs prepaid credits or a monthly credit pack from $39.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://roboflow.com/pricing
+last_checked: 2026-12-26

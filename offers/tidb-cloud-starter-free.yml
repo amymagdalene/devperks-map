@@ -1,0 +1,15 @@
+name: TiDB Cloud Starter free quota
+provider: PingCAP
+category: database
+kind: free-plan
+status: open
+what: Up to 5 MySQL-compatible instances, each with 5 GiB of row storage and 50 million request units a month
+duration: No end date
+who: [everyone]
+conditions: Free quota for the first 5 instances in an organization. No card to start; one is needed only for more instances or paid usage.
+card: no
+official_countries: unknown
+limits: "Per instance each month: 5 GiB row storage, 5 GiB columnar storage, 50 million request units. Per organization: 25 GiB row, 25 GiB columnar, 250 million request units."
+after: An instance that uses up its free quota is throttled until the next month or until it is upgraded.
+source: https://www.pingcap.com/tidb-cloud-starter-pricing-details/
+last_checked: 2026-12-26

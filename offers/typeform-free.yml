@@ -1,0 +1,14 @@
+name: Typeform Free
+provider: Typeform
+category: backend
+kind: free-plan
+status: open
+what: Form builder with unlimited forms and 10 responses a month
+duration: No end date
+who: [everyone]
+conditions: Meant for trying Typeform. The 10 responses are shared by all your forms. Removing branding, payments and file upload questions need a paid plan.
+limits: 10 responses a month, unlimited forms.
+card: unknown
+official_countries: unknown
+source: https://www.typeform.com/pricing
+last_checked: 2026-12-26

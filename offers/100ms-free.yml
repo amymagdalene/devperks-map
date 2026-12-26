@@ -1,0 +1,14 @@
+name: 100ms Free
+provider: 100ms
+category: backend
+kind: free-plan
+status: open
+what: Live video SDK with 10,000 conferencing minutes a month at no charge
+duration: No end date
+who: [everyone]
+conditions: The free minutes renew every month. Usage above them is billed per minute.
+card: unknown
+official_countries: unknown
+limits: "Per month: 10,000 conferencing minutes, 10,000 streaming minutes, 1,000 encoding minutes, 300 recording minutes, 300 live transcription minutes, 300 RTMP-out minutes."
+source: https://www.100ms.live/pricing
+last_checked: 2026-12-26

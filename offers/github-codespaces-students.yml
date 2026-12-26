@@ -1,0 +1,17 @@
+name: GitHub Codespaces for students
+provider: GitHub
+category: tools
+kind: program
+status: open
+what: 180 core hours and 20 GB of storage a month for Codespaces on your personal account
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+limits: The same monthly allowance as a GitHub Pro account. Codespaces opened in GitHub Classroom assignments are charged to the classroom's organization, not to you.
+how: Apply for GitHub Education with a school email or proof of enrolment.
+after: Student status lasts 2 years, then you have to verify again.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/education/about-github-education/github-education-for-students/about-github-education-for-students
+last_checked: 2026-12-26

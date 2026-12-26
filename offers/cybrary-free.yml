@@ -1,0 +1,14 @@
+name: Cybrary Free
+provider: Cybrary
+category: learning
+kind: free-plan
+status: open
+what: Limited access to cybersecurity career, skill and certification prep paths, up to 10 activities a day
+duration: No end date
+who: [everyone]
+conditions: Only part of the catalog is open. Full paths, labs, challenges and practice exams need a paid plan.
+limits: 10 activities a day.
+card: unknown
+official_countries: unknown
+source: https://www.cybrary.it/upgrade
+last_checked: 2026-12-26

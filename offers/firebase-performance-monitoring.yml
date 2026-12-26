@@ -1,0 +1,13 @@
+name: Firebase Performance Monitoring
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: App performance monitoring at no cost
+duration: No end date
+who: [everyone]
+conditions: Part of the no-cost Spark plan, which needs no payment method. Needs a Firebase project and the SDK in the app.
+card: no
+official_countries: unknown
+source: https://firebase.google.com/pricing
+last_checked: 2026-12-26

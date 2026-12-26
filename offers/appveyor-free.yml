@@ -1,0 +1,14 @@
+name: AppVeyor Free
+provider: AppVeyor
+category: devops
+kind: free-plan
+status: open
+what: CI/CD for an unlimited number of public projects with 1 concurrent job
+duration: No end date
+who: [everyone]
+conditions: Public projects only. Private projects need a paid plan from $29 a month, after a 14-day trial.
+limits: 1 concurrent job and 5 self-hosted jobs. A build job can run for up to 60 minutes. Further builds wait in a queue.
+card: unknown
+official_countries: unknown
+source: https://www.appveyor.com/pricing/
+last_checked: 2026-12-26

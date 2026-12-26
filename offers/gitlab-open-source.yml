@@ -1,0 +1,17 @@
+name: GitLab for Open Source
+provider: GitLab
+category: devops
+kind: program
+status: open
+what: GitLab Ultimate features, SaaS or self-managed, with 50,000 compute minutes
+duration: 1 year, renewable each year
+who: [maintainers]
+conditions: Every project in the group must use an OSI-approved license and be public. Donations are fine, profit is not. Personal namespaces do not qualify. No support. GitLab does not serve US-embargoed countries.
+limits: 50,000 compute minutes, counted with a program-specific cost factor. GitLab Credits for the Duo Agent Platform cannot be bought on this plan.
+how: Check the requirements, create a GitLab account or start an Ultimate trial, then apply on the program page.
+after: If you do not renew each year the account is downgraded.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://about.gitlab.com/solutions/open-source/join/
+last_checked: 2026-12-26

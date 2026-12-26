@@ -1,0 +1,14 @@
+name: Teamplify Free
+provider: Teamplify
+category: teamwork
+kind: free-plan
+status: open
+what: Engineering team analytics and daily stand-ups for up to 5 users, with all integrations and single sign-on
+duration: No end date
+who: [everyone]
+conditions: Core features in a basic form. History is limited to the last 30 days.
+limits: 5 users. 30 days of historical data.
+card: no
+official_countries: unknown
+source: https://teamplify.com/pricing/
+last_checked: 2026-12-26

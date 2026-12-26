@@ -1,0 +1,15 @@
+name: ClickUp Free Forever
+provider: ClickUp
+category: teamwork
+kind: free-plan
+status: open
+what: Project management with unlimited tasks and members, docs, Kanban boards and sprints
+duration: No end date
+who: [everyone]
+conditions: Storage is very small. Unlimited storage needs a paid plan.
+limits: 60 MB of storage. 100 automation actions per workspace a month.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, RU, SY]
+source: https://clickup.com/pricing
+last_checked: 2026-12-26

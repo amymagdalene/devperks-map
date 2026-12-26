@@ -1,0 +1,14 @@
+name: Storyblok Starter
+provider: Storyblok
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 1 space, 100,000 API requests and 100 GB of traffic a month
+duration: No end date
+who: [everyone]
+conditions: For testing and personal projects. No card needed.
+card: no
+official_countries: unknown
+limits: 1 space, 1 seat (up to 2), 100,000 API requests and 100 GB traffic a month, 2 locales.
+source: https://www.storyblok.com/pricing
+last_checked: 2026-12-26

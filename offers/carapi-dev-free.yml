@@ -1,0 +1,14 @@
+name: CarAPI.dev Free plan
+provider: CarAPI.dev
+category: apis
+kind: free-plan
+status: open
+what: 100 vehicle data API requests a month
+duration: No end date
+who: [everyone]
+conditions: For testing and personal or small projects. Lasting production use in a commercial product needs a paid plan. All endpoints included.
+limits: 100 requests a month.
+card: unknown
+official_countries: unknown
+source: https://carapi.dev/
+last_checked: 2026-12-26

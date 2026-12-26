@@ -1,0 +1,14 @@
+name: CloudConvert Free
+provider: CloudConvert
+category: apis
+kind: free-plan
+status: open
+what: 10 file conversions a day through the web app or API
+duration: No end date
+who: [everyone]
+conditions: Meant for personal use, testing and hobby projects.
+limits: 10 conversion credits a day, reset daily. 5 minutes of processing per conversion, 5 tasks at the same time, low priority.
+card: no
+official_countries: unknown
+source: https://cloudconvert.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: LocalXpose Starter
+provider: LocalXpose
+category: devops
+kind: free-plan
+status: open
+what: 2 active HTTP or HTTPS tunnels to a local server
+duration: No end date
+who: [everyone]
+conditions: HTTP and HTTPS only. Custom domains are listed on the paid plan only.
+limits: 2 active tunnels.
+card: no
+official_countries: unknown
+source: https://localxpose.io/pricing
+last_checked: 2026-12-26

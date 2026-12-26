@@ -1,0 +1,15 @@
+name: PDFBolt Free
+provider: PDFBolt
+category: apis
+kind: free-plan
+status: open
+what: 50 PDF documents a month from an HTML-to-PDF API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. AI template generation asks for a card for verification, without a charge.
+limits: 50 documents a month, 20 requests a minute, 1 at a time, PDFs up to 2 MB, 1 template, 1 AI template generation.
+after: Requests past the quota are blocked with a 403 error. Unused documents do not carry over.
+card: no
+official_countries: unknown
+source: https://pdfbolt.com/pricing
+last_checked: 2026-12-26

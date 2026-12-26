@@ -1,0 +1,15 @@
+name: BALLDONTLIE Free tier
+provider: BALLDONTLIE
+category: apis
+kind: free-plan
+status: open
+what: Sports data API with free endpoints at 5 requests a minute
+duration: No end date
+who: [everyone]
+conditions: Only the endpoints marked free are included. Commercial use is allowed and no credit is needed.
+limits: 5 requests a minute.
+how: Create a free account to get an API key.
+card: unknown
+official_countries: unknown
+source: https://www.balldontlie.io/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Educative for students
+provider: Educative
+category: learning
+kind: program
+status: open
+what: 6 months of access to over 70 courses, plus 30% off Standard, Premium and Premium Plus plans
+duration: 6 months
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+how: Verify with GitHub through the Claim Offer button on Educative's student page.
+card: no
+official_countries: unknown
+source: https://www.educative.io/github-students
+last_checked: 2026-12-26

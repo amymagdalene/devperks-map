@@ -1,0 +1,16 @@
+name: Slack for Nonprofits
+provider: Slack
+category: teamwork
+kind: program
+status: open
+what: Free upgrade to the Slack Pro plan for workspaces with 250 or fewer members
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Valid charitable status with the IRS, a local tax service or charity commission, or a TechSoup partner. Not for religious, political, government, school or hospital organizations, or private foundations.
+limits: Above 250 members the Pro plan is 85% off instead of free. Business+ is 85% off at any size.
+how: Send the Slack for Nonprofits application form; the upgrade is applied within three days of approval.
+after: Fees paid before approval are not refunded.
+card: unknown
+official_countries: unknown
+source: https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Amp Free
+provider: Amp
+category: ai
+kind: free-plan
+status: closed
+what: A free mode of the Amp coding agent, at first paid for by ads
+duration: Paused, with no plan to bring it back
+who: [everyone]
+conditions: Amp says the free mode is paused and it does not intend to restore it. The current Hobby tier has no fee but includes no credits; you bring your own model subscription or key.
+card: unknown
+official_countries: unknown
+source: https://ampcode.com/news/amp-free
+last_checked: 2026-12-26

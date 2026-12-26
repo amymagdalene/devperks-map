@@ -1,0 +1,14 @@
+name: Free Currency API
+provider: freecurrencyapi
+category: apis
+kind: free-plan
+status: open
+what: 1,000 requests a month to daily exchange rates for 33 currencies, with history back to 1999
+duration: No end date
+who: [everyone]
+conditions: For hobby and personal projects. Commercial use needs a paid plan on currencyapi.com.
+limits: 1,000 requests a month, 10 a minute. Failed requests are not counted.
+card: no
+official_countries: unknown
+source: https://freecurrencyapi.com/
+last_checked: 2026-12-26

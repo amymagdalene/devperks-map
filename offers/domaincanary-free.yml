@@ -1,0 +1,14 @@
+name: DomainCanary Free
+provider: DomainCanary
+category: email
+kind: free-plan
+status: open
+what: DMARC monitoring for your first domain at $0
+duration: No end date
+who: [everyone]
+conditions: No card needed. Business features can be tried for 30 days. Extra domains are paid.
+card: no
+official_countries: unknown
+limits: 1 domain, weekly Monday digest, report detail kept 90 days.
+source: https://domaincanary.com/pricing
+last_checked: 2026-12-26

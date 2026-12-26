@@ -1,0 +1,14 @@
+name: vpnapi.io Free Plan
+provider: vpnapi.io
+category: apis
+kind: free-plan
+status: open
+what: 1,000 requests a day to an API that detects VPN, proxy and Tor IP addresses
+duration: No end date
+who: [everyone]
+conditions: Needs an API key from a free account. Speed can vary with the load from other free users.
+limits: 1,000 requests a day.
+card: unknown
+official_countries: unknown
+source: https://vpnapi.io/pricing
+last_checked: 2026-12-26

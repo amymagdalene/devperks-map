@@ -1,0 +1,14 @@
+name: DB Designer Free
+provider: DB Designer
+category: tools
+kind: free-plan
+status: open
+what: Online database schema design tool for 2 database models with 10 tables each
+duration: No end date
+who: [everyone]
+conditions: One free account per person or company. The terms let work made on the free plan be public and reused by anyone; a paid plan suspends that licence.
+limits: 2 database models, 10 tables per model.
+card: no
+official_countries: unknown
+source: https://www.dbdesigner.net/plans/
+last_checked: 2026-12-26

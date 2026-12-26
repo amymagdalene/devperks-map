@@ -1,0 +1,13 @@
+name: Fortinet Training Institute free courses
+provider: Fortinet
+category: learning
+kind: free-plan
+status: open
+what: Self-paced security courses on secure networking, cloud security, security operations and zero trust
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. The self-paced courses are free; on-demand labs are sold separately.
+card: unknown
+official_countries: unknown
+source: https://www.fortinet.com/training/cybersecurity-professionals
+last_checked: 2026-12-26

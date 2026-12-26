@@ -1,0 +1,15 @@
+name: EmailJS Free
+provider: EmailJS
+category: email
+kind: free-plan
+status: open
+what: Send email straight from front-end code, 200 requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed, only a name and email address. Meant for testing and small projects.
+card: no
+official_countries: unknown
+limits: 200 requests a month, 2 email templates, requests up to 50 KB.
+after: Once the monthly quota is used up, further API requests are refused; there are no overage fees.
+source: https://www.emailjs.com/pricing/
+last_checked: 2026-12-26

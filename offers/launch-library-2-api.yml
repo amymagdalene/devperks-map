@@ -1,0 +1,14 @@
+name: Launch Library 2 API
+provider: The Space Devs
+category: apis
+kind: free-plan
+status: open
+what: Free rocket launch and space event database API, 15 requests an hour without a key
+duration: No end date
+who: [everyone]
+conditions: The whole database is open to everyone with no sign-up. Patreon supporters get a key with higher limits.
+limits: 15 requests an hour without a key.
+card: no
+official_countries: unknown
+source: https://thespacedevs.com/llapi
+last_checked: 2026-12-26

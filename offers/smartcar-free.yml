@@ -1,0 +1,14 @@
+name: Smartcar Free
+provider: Smartcar
+category: apis
+kind: free-plan
+status: open
+what: Connected-car API access for 1 real vehicle and 3 simulated vehicles
+duration: No end date
+who: [everyone]
+conditions: For individuals exploring the API. Only some vehicle signals are available.
+limits: 1 connected vehicle, 3 simulated vehicles, 1 application, 2 integrations, 1-day log history.
+card: no
+official_countries: unknown
+source: https://smartcar.com/pricing
+last_checked: 2026-12-26

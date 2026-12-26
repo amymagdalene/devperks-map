@@ -1,0 +1,15 @@
+name: Mintlify OSS Program
+provider: Mintlify
+category: tools
+kind: program
+status: open
+what: Mintlify Pro documentation plan free with no end date
+duration: No end date
+who: [maintainers]
+conditions: Non-commercial project under a recognized open source license such as MIT, Apache 2.0 or GPL. It must not be venture-backed, funded by revenue, or owned or mostly maintained by a for-profit company.
+limits: Pro includes custom domains, advanced analytics, API playgrounds and AI workflows.
+how: Apply on the OSS program page.
+card: unknown
+official_countries: unknown
+source: https://www.mintlify.com/oss-program
+last_checked: 2026-12-26

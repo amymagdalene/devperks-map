@@ -1,0 +1,15 @@
+name: Upstash Redis Free
+provider: Upstash
+category: database
+kind: free-plan
+status: open
+what: One serverless Redis database with 250 MB of data and 500,000 commands a month
+duration: No end date
+who: [everyone]
+conditions: A free account can have 1 database. No card needed; adding one moves the database to pay-as-you-go.
+card: no
+official_countries: unknown
+limits: 1 database, 250 MB data size, 500,000 commands a month, 10 GB bandwidth a month, 10 MB maximum request size.
+after: A free database with no requests is deleted after about 30 days. Warning emails come first, and a backup is kept so you can restore it into a new database.
+source: https://upstash.com/pricing/redis
+last_checked: 2026-12-26

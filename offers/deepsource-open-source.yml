@@ -1,0 +1,14 @@
+name: DeepSource Open Source
+provider: DeepSource
+category: testing
+kind: free-plan
+status: open
+what: Automated code review for public repositories with unlimited team members
+duration: No end date
+who: [everyone]
+conditions: Public repositories only. There is no free plan for private repositories, only a 14-day trial.
+limits: 1,000 pull requests reviewed a month. 1,000 automated code formatting runs a month. AI review and Autofix are pay-as-you-go.
+card: unknown
+official_countries: unknown
+source: https://deepsource.com/pricing
+last_checked: 2026-12-26

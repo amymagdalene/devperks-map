@@ -1,0 +1,16 @@
+name: Datadog Free tier
+provider: Datadog
+category: monitoring
+kind: free-plan
+status: open
+what: Infrastructure monitoring for up to 5 hosts with 1-day metric retention
+duration: No end date
+who: [everyone]
+conditions: New accounts start on a 14-day free trial, with no card. When it ends you can move to the Free tier.
+limits: Up to 5 Basic hosts. Metrics kept for 1 day. LLM Observability has its own free tier of 40,000 LLM spans a month kept 15 days.
+after: More hosts or longer retention need a paid plan.
+card: no
+official_countries: unknown
+excluded_countries: [BY, RU]
+source: https://www.datadoghq.com/pricing/
+last_checked: 2026-12-26

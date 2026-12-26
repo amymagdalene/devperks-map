@@ -1,0 +1,13 @@
+name: Earthly Cloud free tier
+provider: Earthly
+category: devops
+kind: free-plan
+status: closed
+what: Free tier of Earthly Satellites remote build runners (shut down)
+duration: Ended in 2025
+who: [everyone]
+conditions: In April 2025 Earthly said it would phase out its Satellite services and their free tiers within three months, and stop active maintenance of the open-source Earthly project.
+card: unknown
+official_countries: unknown
+source: https://earthly.dev/blog/shutting-down-earthfiles-cloud/
+last_checked: 2026-12-26

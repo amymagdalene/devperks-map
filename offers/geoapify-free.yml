@@ -1,0 +1,15 @@
+name: Geoapify Free plan
+provider: Geoapify
+category: apis
+kind: free-plan
+status: open
+what: 3,000 credits a day for map tiles, geocoding, places, routing and isoline APIs
+duration: No end date
+who: [everyone]
+conditions: Commercial and production use is allowed if you stay within the limits and show the required Geoapify and data-source credit. No card needed.
+limits: 3,000 credits a day, up to 5 requests a second, isochrones up to 15 minutes, isodistances up to 10 km. One request usually costs one credit.
+after: Limits are soft. If usage stays above the quota, Geoapify asks you to upgrade and can block the account if you do not answer.
+card: no
+official_countries: unknown
+source: https://www.geoapify.com/pricing/
+last_checked: 2026-12-26

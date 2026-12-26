@@ -1,0 +1,16 @@
+name: E2B for Startups
+provider: E2B
+category: ai-api
+kind: program
+status: open
+what: "$20,000 one-time credit and the Pro tier for cloud sandboxes that run code written by AI agents"
+duration: 12 months
+who: [startups]
+conditions: Incorporated startups under 3 years old that raised less than $5M. You must show an E2B badge and post about the program within 7 days. YC, a16z Speedrun and Antler teams apply through their own portals.
+limits: 100 concurrent sandboxes, sessions up to 24 hours. Credit does not cover the concurrency add-on. One grant per team, no renewal. Teams already on Pro get the credit but still pay for Pro.
+how: Sign up for E2B, then send the form on the startups page with a work email address.
+after: Unused credit expires and Pro is billed to your payment method. With none on file, the workspace is blocked. Some accounts must verify at sign-up with a $5 card payment.
+card: unknown
+official_countries: unknown
+source: https://e2b.dev/startups
+last_checked: 2026-12-26

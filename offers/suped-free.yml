@@ -1,0 +1,14 @@
+name: Suped Free
+provider: Suped
+category: email
+kind: free-plan
+status: open
+what: DMARC monitoring for 1 domain and up to 1,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Includes hosted DMARC, unlimited users and alerts.
+card: no
+official_countries: unknown
+limits: 1 domain, 1,000 emails a month, 14 days of report retention.
+source: https://www.suped.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Postmark Free
+provider: Postmark
+category: email
+kind: free-plan
+status: open
+what: Transactional email with 100 emails a month for testing an integration
+duration: No end date
+who: [everyone]
+conditions: No card needed and it does not expire. No overages on this plan.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+limits: 100 emails a month.
+source: https://postmarkapp.com/pricing
+last_checked: 2026-12-26

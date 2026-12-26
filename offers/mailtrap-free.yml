@@ -1,0 +1,16 @@
+name: Mailtrap Free
+provider: Mailtrap
+category: email
+kind: free-plan
+status: open
+what: Email sending with 4,000 emails a month, plus a test inbox with 50 test emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. One sending domain and one user.
+card: no
+official_countries: unknown
+excluded_countries: [BY, RU]
+limits: "Sending: 4,000 emails a month, 150 a day, 1 domain, 3 days of logs. Sandbox: 50 test emails a month, 1 sandbox."
+after: Sending stops at the monthly limit until the next billing period or an upgrade.
+source: https://mailtrap.io/pricing/
+last_checked: 2026-12-26

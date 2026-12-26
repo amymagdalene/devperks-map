@@ -1,0 +1,14 @@
+name: Chatwoot Hacker
+provider: Chatwoot
+category: email
+kind: free-plan
+status: open
+what: Hosted customer chat inbox at $0 for up to 2 agents
+duration: No end date
+who: [everyone]
+conditions: Live chat channel only. Voice and the Captain AI features are not in this plan. Chatwoot can also be self-hosted.
+card: unknown
+official_countries: unknown
+limits: 2 agents, 500 conversations a month.
+source: https://www.chatwoot.com/pricing
+last_checked: 2026-12-26

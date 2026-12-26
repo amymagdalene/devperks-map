@@ -1,0 +1,14 @@
+name: DocuGenerate Free
+provider: DocuGenerate
+category: apis
+kind: free-plan
+status: open
+what: 20 documents a month generated from Word templates, with full API access
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 20 documents a month, 2 templates, one document at a time.
+card: no
+official_countries: unknown
+source: https://www.docugenerate.com/pricing/
+last_checked: 2026-12-26

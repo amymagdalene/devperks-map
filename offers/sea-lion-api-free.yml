@@ -1,0 +1,17 @@
+name: SEA-LION free API
+provider: AI Singapore
+category: ai-api
+kind: free-plan
+status: open
+what: A free API key for the SEA-LION models for Southeast Asian languages, limited to 10 requests a minute
+duration: No end date
+who: [everyone]
+conditions: Meant for proof-of-concept work, not production. Sign in to the SEA-LION Playground with a Google account. One API key per user.
+limits: 10 requests per minute per user. The FAQ says the limit on the free tier cannot be raised.
+how: Sign in to the SEA-LION Playground, open the API Key Manager and create a trial API key.
+after: For more use, run the open models yourself or through a cloud partner such as AWS or Google Cloud.
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://docs.sea-lion.ai/overview/readme/faq
+last_checked: 2026-12-26

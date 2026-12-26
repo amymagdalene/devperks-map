@@ -1,0 +1,16 @@
+name: GitHub Secure Open Source Fund
+provider: GitHub
+category: security
+kind: program
+status: open
+what: $10,000 per project, $10,000 in Azure credits and security training
+duration: 3-week program, with check-ins at 6 and 12 months
+who: [maintainers]
+conditions: Maintainer aged 18 or older, alone or in a team of 2, in a region GitHub Sponsors supports. Clear license, proven adoption and a governance structure. Not for GitHub or parent company staff. About 20 hours, in Pacific time.
+limits: "Paid in parts: $6,000 during the program, $2,000 at the 6-month check-in and $2,000 at the 12-month check-in."
+how: Apply from the program page; applications are open all year round and selected projects have a video interview.
+card: unknown
+official_countries: github-sponsors
+excluded_countries: [KP]
+source: https://github.com/open-source/github-secure-open-source-fund
+last_checked: 2026-12-26

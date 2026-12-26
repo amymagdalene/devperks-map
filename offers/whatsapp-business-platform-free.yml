@@ -1,0 +1,15 @@
+name: WhatsApp Business Platform free messages
+provider: Meta
+category: email
+kind: free-plan
+status: open
+what: 1,000 free service messages a month per business phone number
+duration: No end date
+who: [everyone]
+conditions: Service messages only. Replies inside an open free entry point window, such as after a click on an ad, are also not charged. Other business messages are billed at Meta's published rates.
+card: no
+official_countries: unknown
+limits: 1,000 delivered service messages a month per business phone number. Unused ones do not roll over.
+after: From the 1,001st service message in a month, Meta charges its published rates. Without a payment method on file, further service messages are not delivered.
+source: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+last_checked: 2026-12-26

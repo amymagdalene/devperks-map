@@ -1,0 +1,13 @@
+name: Gitea Cloud trial
+provider: Gitea
+category: devops
+kind: trial
+status: open
+what: 30 days of a managed Gitea instance for Git hosting
+duration: 30 days
+who: [everyone]
+conditions: A single-tenant instance managed by the company behind Gitea. The self-hosted open-source Gitea stays free under the MIT license.
+card: unknown
+official_countries: unknown
+source: https://about.gitea.com/products/cloud/
+last_checked: 2026-12-26

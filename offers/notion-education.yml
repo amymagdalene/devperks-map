@@ -1,0 +1,17 @@
+name: Notion Education plan
+provider: Notion
+category: teamwork
+kind: program
+status: open
+what: One-member workspace with Plus plan features, 10 GB of file storage and 30-day version history
+duration: No end date, but you verify every year
+who: [students, teachers]
+conditions: Students and teachers at colleges and universities in the World Higher Education Database, signed in with the school email. School pupils and teachers (K-12) do not qualify.
+limits: One member, up to 100 guests. Each school email can claim it once, for one workspace.
+how: Sign in with your school email on the Free plan, then choose Get free education plan in the plan settings.
+after: If you can no longer verify, the workspace moves to the Free plan with 512 MB of storage. Existing files stay, but you cannot upload while over the limit.
+card: unknown
+official_countries: unknown
+excluded_countries: [RU]
+source: https://www.notion.com/help/notion-for-education
+last_checked: 2026-12-26

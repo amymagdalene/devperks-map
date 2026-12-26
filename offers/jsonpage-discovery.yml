@@ -1,0 +1,15 @@
+name: Jsonpage Discovery
+provider: Jsonpage
+category: apis
+kind: free-plan
+status: open
+what: 300 requests a day to a company data API for France and other countries
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. No overage is billed.
+limits: 300 requests a day, reset at midnight UTC, and 30 requests a minute.
+after: The API answers 429 until midnight UTC.
+card: no
+official_countries: unknown
+source: https://jsonpage.com/en/
+last_checked: 2026-12-26

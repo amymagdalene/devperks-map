@@ -1,0 +1,15 @@
+name: World Air Quality Index API
+provider: World Air Quality Index Project
+category: apis
+kind: free-plan
+status: open
+what: Free air quality API with a default quota of 1,000 requests a second
+duration: No end date
+who: [everyone]
+conditions: The data may not be sold, used in paid apps or services, or redistributed as a cache or archive. Credit is required. For-profit public use needs an agreement with the project.
+limits: Default quota of 1,000 requests a second.
+how: Request your own token on the data platform page.
+card: unknown
+official_countries: unknown
+source: https://aqicn.org/api/
+last_checked: 2026-12-26

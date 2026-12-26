@@ -1,0 +1,15 @@
+name: "Azure Static Web Apps Free plan"
+provider: "Microsoft"
+category: hosting
+kind: free-plan
+status: open
+what: "Static site hosting with 100 GB bandwidth a month, SSL certificates and 2 custom domains per app"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for hobby and personal projects; no SLA. Needs an Azure subscription."
+limits: "100 GB bandwidth a month per subscription, 2 custom domains per app, 500 MB storage per app with at most 250 MB per environment, managed APIs only."
+after: "If the site goes over the quota, Azure stops serving it; there is no overage billing on the Free plan."
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/app-service/static/
+last_checked: 2026-12-26

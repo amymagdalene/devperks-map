@@ -1,0 +1,14 @@
+name: VPS Snaps Free
+provider: VPS Snaps
+category: devops
+kind: free-plan
+status: open
+what: Scheduled snapshots and file backups for 1 server, once a day, written to storage you own
+duration: No end date
+who: [everyone]
+conditions: Database backups need the Standard plan or higher. You bring your own cloud account and storage bucket.
+limits: 1 server, 1 backup job, a backup every 24 hours, 1-day retention, 1 storage destination, 1 team member.
+card: no
+official_countries: unknown
+source: https://vpssnaps.com/pricing
+last_checked: 2026-12-26

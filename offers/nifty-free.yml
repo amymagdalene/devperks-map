@@ -1,0 +1,14 @@
+name: Nifty Free
+provider: Nifty
+category: teamwork
+kind: free-plan
+status: open
+what: Project management with unlimited members, 2 active projects and 500 tasks
+duration: No end date
+who: [everyone]
+conditions: Open, completed and archived tasks all count toward the 500 per workspace.
+limits: 2 active projects. 500 tasks. 100 MB of storage. 1 guest or client.
+card: no
+official_countries: unknown
+source: https://niftypm.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: TridentStack free tier
+provider: TridentStack
+category: security
+kind: free-plan
+status: open
+what: Patch, vulnerability and compliance management for up to 200 Windows, macOS and Linux endpoints
+duration: No end date
+who: [everyone]
+conditions: Free for the first 200 endpoints; an agent is installed on each machine.
+limits: 200 endpoints.
+card: no
+official_countries: unknown
+source: https://tridentstack.com/
+last_checked: 2026-12-26

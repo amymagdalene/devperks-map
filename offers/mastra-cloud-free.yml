@@ -1,0 +1,15 @@
+name: Mastra Platform Free
+provider: Mastra
+category: ai
+kind: free-plan
+status: open
+what: "Hosting for agents built with the Mastra TypeScript framework: unlimited agents, users and deployments"
+duration: No end date
+who: [everyone]
+conditions: Dedicated always-on projects start with Starter at $25 a month. The Mastra framework itself is open source.
+limits: 360 GB-hours of memory and 40 vCPU-hours for serverless projects, 100K observability events, 10 GB shared egress, 5 connections.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://mastra.ai/pricing
+last_checked: 2026-12-26

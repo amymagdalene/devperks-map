@@ -1,0 +1,14 @@
+name: Webex Free
+provider: Cisco
+category: teamwork
+kind: free-plan
+status: open
+what: Video meetings of up to 40 minutes with up to 100 attendees, screen sharing, whiteboards and local recording
+duration: No end date
+who: [everyone]
+conditions: Any number of meetings, each limited to 40 minutes.
+limits: 40 minutes per meeting. 100 attendees per meeting.
+card: no
+official_countries: unknown
+source: https://pricing.webex.com/us/en/hybrid-work/meetings/
+last_checked: 2026-12-26

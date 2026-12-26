@@ -1,0 +1,15 @@
+name: LayerCall free lookups
+provider: LayerCall
+category: security
+kind: free-plan
+status: open
+what: 1,000 fraud and trust scoring lookups a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Each signal checked counts as one lookup, so a full sign-up check uses about five.
+limits: 1,000 lookups a month.
+after: Usage is capped at the free amount and never billed.
+card: no
+official_countries: unknown
+source: https://www.layercall.com/
+last_checked: 2026-12-26

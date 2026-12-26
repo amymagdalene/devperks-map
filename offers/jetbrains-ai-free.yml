@@ -1,0 +1,14 @@
+name: JetBrains AI Free
+provider: JetBrains
+category: ai
+kind: free-plan
+status: open
+what: 3 AI credits every 30 days for cloud AI features in JetBrains IDEs, each credit worth $1
+duration: No end date
+who: [everyone]
+conditions: Needs IDE version 2025.1 or later. Not offered in Android Studio, the Community editions of PyCharm and IntelliJ IDEA, or the free mode of PyCharm. Only in JetBrains AI service territories.
+limits: 3 AI credits per 30 days; credits are used only by features that run on cloud models. A separate AI Trial gives 10 credits once.
+card: unknown
+official_countries: jetbrains-ai
+source: https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
+last_checked: 2026-12-26

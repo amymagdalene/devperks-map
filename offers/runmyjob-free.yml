@@ -1,0 +1,15 @@
+name: RunJob Free plan
+provider: RunJob
+category: devops
+kind: free-plan
+status: open
+what: CI runners for GitHub Actions and GitLab CI with 400 vCPU-minutes and 800 GB-minutes a month
+duration: No end date
+who: [everyone]
+conditions: Billing follows measured CPU and memory load. On GitHub it works with organization accounts only. The job cache is not part of the free plan.
+limits: 400 vCPU-minutes and 800 GB-minutes of memory a month, 10 concurrent jobs, 1 GitHub or GitLab integration, up to 12 vCPU and 32 GB of memory per job.
+after: "Over the included amounts: 0.00002 euros per vCPU-second and 0.000001 euros per GB-second."
+card: unknown
+official_countries: unknown
+source: https://runjob.eu/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Suno Free
+provider: Suno
+category: ai
+kind: free-plan
+status: open
+what: 50 song credits a day for AI music generation with the free model
+duration: No end date
+who: [everyone]
+conditions: No commercial rights to the songs, no song downloads and no extra credit purchases. Suno's privacy policy lets it train its models on what you submit.
+limits: 50 credits a day that do not carry over. Uploads up to 8 minutes of audio. 4 generations at once in a shared queue. No stem separation.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://suno.com/pricing
+last_checked: 2026-12-26

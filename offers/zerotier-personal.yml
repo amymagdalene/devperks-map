@@ -1,0 +1,14 @@
+name: ZeroTier Personal
+provider: ZeroTier
+category: security
+kind: free-plan
+status: open
+what: Virtual private network for 10 devices on one network
+duration: No end date
+who: [everyone]
+conditions: Personal, non-commercial use only.
+limits: 10 devices. 1 network. 1 network admin.
+card: unknown
+official_countries: unknown
+source: https://www.zerotier.com/pricing/
+last_checked: 2026-12-26

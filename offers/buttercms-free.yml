@@ -1,0 +1,14 @@
+name: ButterCMS Free
+provider: ButterCMS
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 50,000 API calls and 100 GB bandwidth a month, 5 pages and 50 blog posts
+duration: No end date
+who: [everyone]
+conditions: For freelancers and developers building small projects or MVPs.
+limits: 50,000 API calls a month, 100 GB bandwidth a month, 5 pages, 50 blog posts, 50 collections, 500 assets, 2 roles, 2 templates, unlimited users.
+card: no
+official_countries: unknown
+source: https://buttercms.com/pricing/
+last_checked: 2026-12-26

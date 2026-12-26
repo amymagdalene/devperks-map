@@ -1,0 +1,16 @@
+name: pp.ua domain
+provider: pp.ua
+category: domains
+kind: free-plan
+status: open
+what: A free yourname.pp.ua domain for individuals
+duration: 1 year, renewable
+who: [everyone]
+conditions: Registered through an accredited registrar, who may charge a service fee. You need a mobile phone for the SMS code, and again for each yearly renewal.
+limits: Names need at least 3 characters. At most 3 SMS codes a month.
+how: Check the name on dig.ua, register it with an accredited registrar, then confirm it with the SMS code.
+after: A domain that is not confirmed is deleted 5 days after registration.
+card: unknown
+official_countries: unknown
+source: https://pp.ua/eng/policy.html
+last_checked: 2026-12-26

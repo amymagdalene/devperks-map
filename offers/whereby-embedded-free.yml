@@ -1,0 +1,15 @@
+name: Whereby Embedded free testing tier
+provider: Whereby
+category: backend
+kind: free-plan
+status: open
+what: Video call API and embeddable rooms with up to 2,000 participant minutes a month
+duration: No end date
+who: [everyone]
+conditions: Meant for testing the API. No extra minutes can be bought on this tier, there is no support SLA and white labelling is limited.
+limits: 2,000 participant minutes a month. 30 minutes per meeting.
+after: More minutes need the paid plan at $10.99 a month plus usage.
+card: unknown
+official_countries: unknown
+source: https://whereby.com/information/embedded/pricing
+last_checked: 2026-12-26

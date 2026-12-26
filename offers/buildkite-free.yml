@@ -1,0 +1,14 @@
+name: Buildkite Free
+provider: Buildkite
+category: devops
+kind: free-plan
+status: open
+what: CI/CD for up to 5 users with 2,000 hosted Linux vCPU minutes and 250,000 test executions a month
+duration: No end date
+who: [everyone]
+conditions: Up to 5 active users, counted as people who use it in a given month.
+limits: Up to 10 concurrent jobs on your own agents. Hosted agents are Linux AMD64, small size only. 1 GB a month of package registry storage and transfer. 1 GB a month of test traces. Builds are kept for 30 days.
+card: no
+official_countries: unknown
+source: https://buildkite.com/pricing/
+last_checked: 2026-12-26

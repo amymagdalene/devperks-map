@@ -1,0 +1,14 @@
+name: "Leapcell Hobby"
+provider: "Leapcell"
+category: hosting
+kind: free-plan
+status: open
+what: "Serverless app hosting for up to 20 projects, with 100,000 invocations a month and 1 PostgreSQL database"
+duration: "No end date"
+who: [everyone]
+conditions: "For personal, non-commercial use only. Leapcell may shut down Hobby projects without notice."
+limits: "Per month: 100,000 invocations, 3 GB-hours of compute, 2 GB outgoing data, 60 build minutes, 10,000 async calls, 100 MB of logs. Up to 3 vCPUs and 4 GB RAM per project."
+card: unknown
+official_countries: unknown
+source: https://leapcell.io/pricing
+last_checked: 2026-12-26

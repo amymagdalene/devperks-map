@@ -1,0 +1,15 @@
+name: Pareto Security Starter
+provider: Pareto Security
+category: security
+kind: free-plan
+status: open
+what: Cloud dashboard for device security checks with all Team plan features, for up to 5 devices
+duration: No end date
+who: [everyone]
+conditions: Limited to 5 devices. Sign-up needs a work email; personal email providers are refused. The macOS, Linux and Windows checker apps themselves are free and open source.
+limits: 5 devices. The paid Team plan is $5 per device a month.
+after: Past 5 devices you upgrade to the Team or Business plan.
+card: no
+official_countries: unknown
+source: https://paretosecurity.com/pricing/
+last_checked: 2026-12-26

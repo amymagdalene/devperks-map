@@ -1,0 +1,15 @@
+name: TinaCMS Free
+provider: TinaCMS
+category: backend
+kind: free-plan
+status: open
+what: Git-backed CMS cloud with 2 users, unlimited projects and collections, and 100 GB bandwidth a month
+duration: No end date
+who: [everyone]
+conditions: Described as the plan for trying TinaCMS. Community support only.
+limits: 2 users, 3 roles, unlimited projects and collections, 100 GB bandwidth a month.
+after: The Team plan is $24 per project a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://tina.io/pricing
+last_checked: 2026-12-26

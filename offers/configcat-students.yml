@@ -1,0 +1,14 @@
+name: ConfigCat for students
+provider: ConfigCat
+category: devops
+kind: program
+status: open
+what: "ConfigCat Pro plan: 1,000 feature flags and settings, unlimited seats"
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+how: Verify with the GitHub Student Developer Pack and sign up to ConfigCat with your GitHub account.
+card: unknown
+official_countries: unknown
+source: https://configcat.com/student/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Eclipse IDE
+provider: Eclipse Foundation
+category: tools
+kind: free-plan
+status: open
+what: Free and open-source desktop IDE
+duration: No end date
+who: [everyone]
+conditions: Released under the Eclipse Public License 2.0.
+card: no
+official_countries: unknown
+source: https://eclipseide.org/
+last_checked: 2026-12-26

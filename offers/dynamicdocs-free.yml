@@ -1,0 +1,14 @@
+name: DynamicDocs Free plan
+provider: Advicement
+category: apis
+kind: free-plan
+status: open
+what: 50 JSON-to-PDF API calls a month
+duration: No end date
+who: [everyone]
+conditions: Uses the ready-made PDF templates only; private LaTeX templates need a paid plan.
+limits: 50 API calls a month.
+card: unknown
+official_countries: unknown
+source: https://advicement.io/dynamic-documents-api/pricing
+last_checked: 2026-12-26

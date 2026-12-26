@@ -1,0 +1,15 @@
+name: Codex on the free ChatGPT plan
+provider: OpenAI
+category: ai
+kind: free-plan
+status: open
+what: The Codex coding agent in the desktop app with the GPT-6 Luna model at standard speed
+duration: No end date
+who: [everyone]
+conditions: Meant for quick coding tasks and still being rolled out. Codex on the web, in the CLI, in the IDE extension and on iOS is listed from the Plus plan. Chats may be used for training unless you opt out.
+limits: Desktop app only, one model, no built-in image generation. OpenAI does not publish the task allowance for the Free plan.
+card: unknown
+trains_on_data: yes
+official_countries: chatgpt
+source: https://learn.chatgpt.com/docs/pricing
+last_checked: 2026-12-26

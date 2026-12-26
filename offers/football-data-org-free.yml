@@ -1,0 +1,14 @@
+name: football-data.org Free plan
+provider: football-data.org
+category: apis
+kind: free-plan
+status: open
+what: Football fixtures, delayed scores and league tables for 12 top competitions at 10 calls a minute
+duration: No end date
+who: [everyone]
+conditions: Free with no end date. Scores and schedules are delayed. Your app or site must credit football-data.org.
+limits: 10 calls a minute. Includes the Champions League, World Cup, European Championship and nine national leagues.
+card: unknown
+official_countries: unknown
+source: https://www.football-data.org/pricing
+last_checked: 2026-12-26

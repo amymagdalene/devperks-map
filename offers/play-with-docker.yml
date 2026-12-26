@@ -1,0 +1,13 @@
+name: "Play with Docker"
+provider: "Docker"
+category: learning
+kind: free-plan
+status: closed
+what: "Free Alpine Linux virtual machine in the browser for trying Docker commands"
+duration: "Ended"
+who: [everyone]
+conditions: "A notice on the playground says it is unavailable from 1 March 2026 and points to Docker Docs for labs and guides."
+card: unknown
+official_countries: unknown
+source: https://labs.play-with-docker.com/
+last_checked: 2026-12-26

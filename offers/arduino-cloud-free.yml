@@ -1,0 +1,16 @@
+name: Arduino Cloud Free
+provider: Arduino
+category: tools
+kind: free-plan
+status: open
+what: IoT cloud with 2 Things, dashboards and the online Arduino editor
+duration: No end date
+who: [everyone]
+conditions: The Cloud Editor is always free. Paid plans can be tried for 30 days, which needs a credit card at sign-up.
+limits: 2 Things with 5 variables each, 1 day of data retention, 10 MB of data a month, 25 compilations a day, 30 AI assistant requests a month. No API, triggers or over-the-air updates.
+after: Over the compile quota you wait until the next day. With full sketch storage, sketches cannot be edited until space is freed.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://cloud.arduino.cc/plans/
+last_checked: 2026-12-26

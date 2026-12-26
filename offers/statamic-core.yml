@@ -1,0 +1,15 @@
+name: Statamic Core
+provider: Statamic
+category: backend
+kind: free-plan
+status: open
+what: Self-hosted flat-file CMS, free with 1 admin user and 1 content form
+duration: No end date
+who: [everyone]
+conditions: The Core edition is free to use for any purpose. More users and forms need Statamic Pro.
+limits: 1 admin user, 1 form, unlimited collections and taxonomies, all fieldtypes, asset management, live preview.
+after: Statamic Pro, for more users and forms, costs $349.
+card: no
+official_countries: unknown
+source: https://statamic.com/pricing
+last_checked: 2026-12-26

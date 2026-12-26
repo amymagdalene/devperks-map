@@ -1,0 +1,14 @@
+name: Polar Starter
+provider: Polar
+category: backend
+kind: free-plan
+status: open
+what: Merchant of record payments with no monthly fee; 5% plus 50 cents per transaction
+duration: No end date
+who: [everyone]
+conditions: "Not free of fees: no monthly charge, but each sale costs 5% plus 50 cents, plus 1.5% for cards from outside the US. Each dispute costs $15, and Stripe payout fees apply."
+limits: Standard support. Paid plans lower the rate, from 3.8% plus 40 cents on Pro at $20 a month. You must be in a country where Polar can pay out; buyers in Cuba, Iran, North Korea, Russia and Syria are blocked.
+card: unknown
+official_countries: polar
+source: https://polar.sh/resources/pricing
+last_checked: 2026-12-26

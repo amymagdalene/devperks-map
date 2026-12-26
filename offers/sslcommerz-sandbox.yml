@@ -1,0 +1,14 @@
+name: SSLCOMMERZ sandbox
+provider: SSLCOMMERZ
+category: backend
+kind: free-plan
+status: open
+what: "Test environment for the SSLCOMMERZ payment gateway: dummy payments with no real money, with simulated IPN callbacks"
+duration: No end date
+who: [everyone]
+conditions: "A test environment only: every payment is a dummy payment and no real money is needed or moved. The API accepts TLS 1.2 or newer."
+how: Fill in the short form on the developer registration page to create a sandbox account.
+card: unknown
+official_countries: unknown
+source: https://developer.sslcommerz.com/registration/
+last_checked: 2026-12-26

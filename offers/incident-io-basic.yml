@@ -1,0 +1,14 @@
+name: incident.io Basic
+provider: incident.io
+category: monitoring
+kind: free-plan
+status: open
+what: Incident response in Slack or Microsoft Teams with on-call for one team and a status page
+duration: No end date
+who: [everyone]
+conditions: Basic plan listed as free forever.
+limits: Single team on-call, a status page, essential incident automation.
+card: unknown
+official_countries: unknown
+source: https://incident.io/pricing
+last_checked: "2026-12-26"

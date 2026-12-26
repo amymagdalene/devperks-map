@@ -1,0 +1,16 @@
+name: Brave Search API monthly credits
+provider: Brave
+category: apis
+kind: credit
+status: open
+what: $5 in credits every month on the Search plan, enough for 1,000 web search API requests
+duration: No end date
+who: [everyone]
+conditions: A credit card is asked for at sign-up to prevent abuse. The Answers plan also includes $5 of credit a month. Storing results or using them to train models needs a custom plan.
+limits: "Search plan: $5 per 1,000 requests, 50 queries a second. Answers plan: $4 per 1,000 requests plus tokens, 2 queries a second."
+after: More requests are paid from prepaid credits you choose to buy; there is no subscription.
+trains_on_data: no
+card: yes
+official_countries: unknown
+source: https://brave.com/search/api/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Fivetran Free
+provider: Fivetran
+category: tools
+kind: free-plan
+status: open
+what: Managed data pipelines with 500,000 monthly active rows and 5,000 model runs a month
+duration: No end date
+who: [everyone]
+conditions: New accounts also get a 14-day trial of the paid features.
+limits: 500,000 monthly active rows for connections, 3,500 monthly active rows for activations, 5,000 monthly model runs for transformations.
+after: The first time you pass the model-run limit, transformations keep working in the next cycle. The second time, Fivetran freezes connections, transformation jobs and the account.
+card: unknown
+official_countries: unknown
+source: https://www.fivetran.com/pricing
+last_checked: 2026-12-26

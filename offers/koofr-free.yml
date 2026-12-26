@@ -1,0 +1,14 @@
+name: Koofr Free
+provider: Koofr
+category: teamwork
+kind: free-plan
+status: open
+what: 10 GB of cloud storage with two-way sync, file versioning and no file size limit
+duration: No end date
+who: [everyone]
+conditions: Free account with no end date. Paid plans add more space.
+limits: 10 GB. Deleted files kept 7 days. Sharing with up to 10 Koofr users. 10 public links that last 14 days. 10 receive links. 50 GB of public transfer a day. 1 Vault safe box.
+card: no
+official_countries: unknown
+source: https://koofr.eu/pricing/
+last_checked: 2026-12-26

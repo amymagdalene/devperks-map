@@ -1,0 +1,15 @@
+name: Webstudio Free
+provider: Webstudio
+category: hosting
+kind: free-plan
+status: open
+what: Open-source visual site builder with unlimited projects and pages on a wstd.io subdomain
+duration: No end date
+who: [everyone]
+conditions: Sites are published to one wstd.io subdomain. A custom domain needs Pro. Webstudio is open source.
+limits: Unlimited projects and pages, 250 MB asset storage, 50 assets per project, 300 form submissions a month, 10 publishes a day.
+after: Pro is $15 a month billed yearly, with custom domains and 100,000 page views a month.
+card: unknown
+official_countries: unknown
+source: https://webstudio.is/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: AWS Educate
+provider: AWS
+category: learning
+kind: free-plan
+status: open
+what: Self-paced cloud courses, hands-on labs and digital badges
+duration: No end date
+who: [everyone]
+conditions: Open to anyone age 13 or older with an email address; you do not have to be a student. The job board is for learners 18 or older.
+card: no
+official_countries: unknown
+source: https://aws.amazon.com/education/awseducate/
+last_checked: 2026-12-26

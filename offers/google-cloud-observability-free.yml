@@ -1,0 +1,15 @@
+name: Google Cloud Observability free allotment
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: 50 GiB of logs per project, 150 MiB of metrics and 2.5 million trace spans each month
+duration: No end date
+who: [everyone]
+conditions: Applies to Cloud Logging, Cloud Monitoring and Cloud Trace in any Google Cloud project. Usage above the allotment is billed.
+limits: Logging 50 GiB per project a month, Monitoring 150 MiB per billing account for metrics charged by bytes, Trace 2.5 million spans per billing account, uptime checks 1 million runs per project.
+after: Above the allotment logs cost $0.50 per GiB and trace spans $0.20 per million.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/products/observability/pricing
+last_checked: 2026-12-26

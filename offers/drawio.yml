@@ -1,0 +1,14 @@
+name: draw.io
+provider: draw.io
+category: design
+kind: free-plan
+status: open
+what: Diagram editor in the browser or as a desktop app, with real-time collaboration and no sign-up
+duration: No end date
+who: [everyone]
+conditions: Files are saved to your own storage, such as Google Drive, OneDrive, GitHub or your computer. Source code is under Apache 2.0.
+how: Open the editor in a browser. No account is needed.
+card: no
+official_countries: unknown
+source: https://www.drawio.com/
+last_checked: 2026-12-26

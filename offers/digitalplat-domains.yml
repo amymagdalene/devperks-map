@@ -1,0 +1,16 @@
+name: DigitalPlat Domains
+provider: DigitalPlat
+category: domains
+kind: free-plan
+status: open
+what: A free subdomain under dpdns.org, us.kg, qzz.io, xx.kg or qd.je that works with your own DNS provider
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Age 13 or older. The account form asks for your real name, phone number and postal address. Names are checked for abuse, and a suffix can be paused or withdrawn.
+limits: "A limited number of free name slots per account. More slots cost a one-time fee. No DNS editor for records: you need an outside DNS host."
+how: Create an account, choose an available name, then point it to your DNS provider.
+after: Names have an expiry date and must be renewed in the dashboard. Renewal rules differ by suffix.
+card: unknown
+official_countries: all
+source: https://domain.digitalplat.org/
+last_checked: 2026-12-26

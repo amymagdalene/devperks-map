@@ -1,0 +1,14 @@
+name: Wasabi free trial
+provider: Wasabi
+category: backend
+kind: trial
+status: open
+what: 100 GB of S3-compatible hot cloud storage for 30 days
+duration: 30 days with a company email; 14 days with a free email
+who: [everyone]
+conditions: The 100 GB, 30-day trial needs a company email domain. Sign-ups with Gmail, Yahoo or Outlook.com addresses get 10 GB for 14 days.
+limits: "Company email: 100 GB for 30 days. Free email domain: 10 GB for 14 days."
+card: no
+official_countries: unknown
+source: https://wasabi.com/pricing
+last_checked: 2026-12-26

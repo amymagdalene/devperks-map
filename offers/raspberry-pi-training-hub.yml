@@ -1,0 +1,13 @@
+name: Raspberry Pi Foundation training courses
+provider: Raspberry Pi Foundation
+category: learning
+kind: free-plan
+status: open
+what: Online courses on computing, teaching computing, machine learning and running a coding club
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. All courses are free; you log in with a free Raspberry Pi account to enrol and track progress.
+card: unknown
+official_countries: unknown
+source: https://training-hub.raspberrypi.org/en/courses
+last_checked: 2026-12-26

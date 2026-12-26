@@ -1,0 +1,15 @@
+name: LatLng free tier
+provider: LatLng
+category: apis
+kind: free-plan
+status: open
+what: 500 geocoding and 100 reverse geocoding requests a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. One free account and one API key per person or organisation.
+limits: "Per day: 500 geocoding requests, 100 reverse geocoding requests, 100 places searches, 50 static map images."
+after: Over a quota the API returns a 429 error until the daily reset at UTC midnight.
+card: no
+official_countries: unknown
+source: https://www.latlng.work/
+last_checked: 2026-12-26

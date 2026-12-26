@@ -1,0 +1,15 @@
+name: Stytch free tier
+provider: Stytch
+category: security
+kind: free-plan
+status: open
+what: Authentication for 10,000 monthly active users with 5 SSO or SCIM connections
+duration: No end date
+who: [everyone]
+conditions: No card for testing. Until you add one, some live endpoints are blocked and email goes only to you or coworkers on your sign-up domain. Use above the free amounts is billed.
+card: no
+official_countries: unknown
+limits: 10,000 monthly active users, 5 SSO or SCIM connections, 1,000 machine-to-machine tokens, 10,000 device fingerprints.
+after: There are no hard caps. Use above the free amounts is charged at the listed rates.
+source: https://stytch.com/pricing
+last_checked: 2026-12-26

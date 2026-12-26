@@ -1,0 +1,15 @@
+name: Exceptionless Free
+provider: Exceptionless
+category: monitoring
+kind: free-plan
+status: open
+what: Hosted error and event reporting with 3,000 events a month
+duration: No end date
+who: [everyone]
+conditions: No premium features. The project is open source and can be self-hosted.
+limits: "3,000 events a month, 1 project, 1 user, 3 days of event retention."
+after: You get a notice over the limit. If it keeps happening you are asked to upgrade or the account is closed.
+card: no
+official_countries: unknown
+source: https://exceptionless.com/pricing/
+last_checked: "2026-12-26"

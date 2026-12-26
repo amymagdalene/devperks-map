@@ -1,0 +1,14 @@
+name: Sender Free Forever
+provider: Sender
+category: email
+kind: free-plan
+status: open
+what: Email marketing for up to 2,500 subscribers and 15,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Signing up starts a 14-day Pro trial, after which you can stay on the free plan.
+card: no
+official_countries: unknown
+limits: 2,500 subscribers, 15,000 emails a month.
+source: https://www.sender.net/pricing/
+last_checked: 2026-12-26

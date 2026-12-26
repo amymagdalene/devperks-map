@@ -1,0 +1,14 @@
+name: Appcircle Starter
+provider: Appcircle
+category: devops
+kind: free-plan
+status: open
+what: Mobile CI/CD with 20 builds a month, 1 concurrent build and 100 test-distribution downloads a month
+duration: No end date
+who: [everyone]
+conditions: Each build can run for at most 30 minutes. Higher limits need a paid plan.
+limits: "Per month: 20 builds, 1,000 CodePush updates, 100 testing distribution downloads, 100 enterprise app store downloads, 5 store publishes, 10 AI credits. 1 concurrent build, 30 minutes a build."
+card: unknown
+official_countries: unknown
+source: https://appcircle.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: SuprSend Free
+provider: SuprSend
+category: email
+kind: free-plan
+status: open
+what: Notification infrastructure with 10,000 notifications a month across all channels
+duration: No end date
+who: [everyone]
+conditions: No card needed. New accounts get all features for 30 days, then move to the Free plan. The in-app feed shows SuprSend branding.
+card: no
+official_countries: unknown
+limits: 10,000 notifications a month, unlimited channels.
+after: Sending is not stopped over the limit. SuprSend contacts you to upgrade or agree custom pricing.
+source: https://www.suprsend.com/pricing
+last_checked: 2026-12-26

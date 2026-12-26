@@ -1,0 +1,14 @@
+name: Rendi Free
+provider: Rendi
+category: backend
+kind: free-plan
+status: open
+what: Hosted FFmpeg API with 50 GB of processing a month on 4 vCPUs
+duration: No end date
+who: [everyone]
+conditions: A card is needed to verify identity; one card can back only one free account.
+limits: 50 GB processed a month, commands up to 1 minute long, 4 commands a minute, 5 GB-month of storage.
+card: yes
+official_countries: unknown
+source: https://www.rendi.dev/pricing
+last_checked: 2026-12-26

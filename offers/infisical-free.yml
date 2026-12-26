@@ -1,0 +1,14 @@
+name: Infisical Free
+provider: Infisical
+category: security
+kind: free-plan
+status: open
+what: Hosted secrets manager for 5 identities, with unlimited projects and 3 environments
+duration: No end date
+who: [everyone]
+conditions: Identities count both people and machines such as apps and CI pipelines. Infisical can also be self-hosted; some features there need a license key.
+limits: 5 identities. 3 environments. 10 secret syncs. No secret versioning, point-in-time recovery or audit logs.
+card: unknown
+official_countries: unknown
+source: https://infisical.com/pricing
+last_checked: 2026-12-26

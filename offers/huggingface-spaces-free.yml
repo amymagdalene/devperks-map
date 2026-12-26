@@ -1,0 +1,14 @@
+name: Hugging Face Spaces (free)
+provider: Hugging Face
+category: hosting
+kind: free-plan
+status: open
+what: Free static Spaces for everyone, and up to 2 Gradio Spaces on shared ZeroGPU for free personal accounts
+duration: No end date
+who: [everyone]
+conditions: ZeroGPU hosting needs a verified email and an account older than 30 days. Other Gradio and Docker Spaces need a paid plan to create (PRO, Team or Enterprise).
+limits: ZeroGPU works with the Gradio SDK only, with 5 minutes of GPU time a day for free accounts. Default Space limits are 2 CPU cores, 16 GB RAM and 50 GB non-persistent disk. Spaces on free hardware are suspended after a long time without use, for example two days.
+card: unknown
+official_countries: unknown
+source: https://huggingface.co/docs/hub/spaces-overview
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Jotform Starter
+provider: Jotform
+category: backend
+kind: free-plan
+status: open
+what: Online form builder with 5 forms and 100 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For one user. Forms and signed documents carry Jotform branding.
+limits: 5 forms, 100 monthly submissions, 100 MB storage, 10,000 monthly form views, 500 total stored submissions, 100 fields per form, 1 user.
+after: A paid plan is needed to raise the limits.
+card: unknown
+official_countries: unknown
+source: https://www.jotform.com/pricing/
+last_checked: 2026-12-26

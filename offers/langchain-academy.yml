@@ -1,0 +1,13 @@
+name: LangChain Academy
+provider: LangChain
+category: learning
+kind: free-plan
+status: open
+what: Self-paced courses on building, testing, deploying and monitoring agents with LangChain, LangGraph and LangSmith
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Course content is always free and needs no LangSmith account. The LangChain Certified Agent Engineer exam is paid.
+card: unknown
+official_countries: unknown
+source: https://academy.langchain.com/
+last_checked: 2026-12-26

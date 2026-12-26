@@ -1,0 +1,15 @@
+name: "Okteto Starter"
+provider: "Okteto"
+category: devops
+kind: free-plan
+status: open
+what: "Self-hosted Kubernetes development environments: up to 5 users and 500 environments a month"
+duration: "One-year licence"
+who: [everyone]
+conditions: "You install it on your own Kubernetes cluster, which you pay for. Role-based access, cost controls and ticket support are on paid tiers."
+limits: "5 users, 500 environments a month."
+how: "Sign up on the Okteto site to get a free licence key right away."
+card: no
+official_countries: unknown
+source: https://www.okteto.com/pricing/
+last_checked: 2026-12-26

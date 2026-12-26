@@ -1,0 +1,14 @@
+name: ZeroSSL Free
+provider: ZeroSSL
+category: security
+kind: free-plan
+status: open
+what: 3 TLS certificates from the dashboard, plus free 90-day certificates over ACME
+duration: No end date
+who: [everyone]
+conditions: "The 3 certificates are a lifetime total: the count does not come back when one expires or is revoked. ACME certificates are free on all plans."
+limits: 3 certificates in total through the dashboard.
+card: no
+official_countries: unknown
+source: https://zerossl.com/pricing/
+last_checked: 2026-12-26

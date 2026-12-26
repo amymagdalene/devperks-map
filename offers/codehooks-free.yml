@@ -1,0 +1,14 @@
+name: "Codehooks Free"
+provider: "Codehooks"
+category: backend
+kind: free-plan
+status: open
+what: "JavaScript backend with API, NoSQL database, queues and jobs: 500 calls a day and 150 MB database storage"
+duration: "No end date"
+who: [everyone]
+conditions: "For exploring and prototypes; one developer and one space. Data is stored in the EU."
+limits: "1 API or function call a second and 500 a day, 1 worker per queue, 30-second worker timeout, 150 MB database storage, 1 GB file storage."
+card: no
+official_countries: unknown
+source: https://codehooks.io/
+last_checked: 2026-12-26

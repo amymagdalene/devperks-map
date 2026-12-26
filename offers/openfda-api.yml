@@ -1,0 +1,14 @@
+name: openFDA API
+provider: US Food and Drug Administration
+category: apis
+kind: free-plan
+status: open
+what: Free API key for US drug, device and food data with 120,000 requests a day
+duration: No end date
+who: [everyone]
+conditions: The key is free of charge. HTTPS requests only.
+limits: "With a key: 240 requests a minute and 120,000 a day. Without a key: 240 a minute and 1,000 a day per IP address."
+card: unknown
+official_countries: unknown
+source: https://open.fda.gov/apis/authentication/
+last_checked: 2026-12-26

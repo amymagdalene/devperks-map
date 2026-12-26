@@ -1,0 +1,14 @@
+name: Kollabe Free
+provider: Kollabe
+category: teamwork
+kind: free-plan
+status: open
+what: Planning poker and retrospectives for up to 10 team members per room
+duration: No end date
+who: [everyone]
+conditions: Basic versions of both tools. No sign-up is needed to start. The number of meetings a month is limited but not stated.
+limits: 10 team members per room. 7 days of meeting history. Limited meetings a month.
+card: no
+official_countries: unknown
+source: https://kollabe.com/pricing
+last_checked: 2026-12-26

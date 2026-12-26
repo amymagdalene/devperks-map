@@ -1,0 +1,14 @@
+name: Scaledrone Free
+provider: Scaledrone
+category: backend
+kind: free-plan
+status: open
+what: Realtime messaging service, free for up to 20 concurrent users
+duration: No end date
+who: [everyone]
+conditions: No card needed. Publish and subscribe messaging for web and mobile apps.
+card: no
+official_countries: unknown
+limits: 20 concurrent users, 100,000 events a day.
+source: https://www.scaledrone.com/
+last_checked: 2026-12-26

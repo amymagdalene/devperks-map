@@ -1,0 +1,14 @@
+name: Metashot free tier
+provider: Metashot
+category: apis
+kind: free-plan
+status: open
+what: 1,000 generated social preview images a month
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+limits: "1,000 images a month, 2 API keys, 3 custom templates."
+card: no
+official_countries: unknown
+source: https://metashot.io/
+last_checked: 2026-12-26

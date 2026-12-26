@@ -1,0 +1,15 @@
+name: Localhero.ai Free
+provider: Localhero.ai
+category: tools
+kind: free-plan
+status: open
+what: Automated translations for 1 project with 250 translation credits a month
+duration: No end date
+who: [everyone]
+conditions: Aimed at open-source and side projects. One credit translates one source key of up to 100 characters into one language.
+limits: 1 project, 250 credits a month. Translating 10 keys into 5 languages uses 50 credits; longer keys use more.
+after: Paid plans include 1,250 credits a month or more.
+card: no
+official_countries: unknown
+source: https://localhero.ai/pricing
+last_checked: 2026-12-26

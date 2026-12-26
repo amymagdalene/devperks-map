@@ -1,0 +1,13 @@
+name: Tenor GIF API
+provider: Google
+category: apis
+kind: free-plan
+status: closed
+what: Free API key for GIF search
+duration: Ended on 2026-06-30
+who: [everyone]
+conditions: "Closed: new keys stopped on January 13, 2026 and the API was shut down on June 30, 2026. Requests now fail with an error."
+card: unknown
+official_countries: unknown
+source: https://support.google.com/tenor/answer/10455265
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: "Hanko Startup Plan"
+provider: "Hanko"
+category: security
+kind: program
+status: open
+what: "1 million free monthly active users on Hanko Cloud sign-in and passkeys, plus setup help"
+duration: "For life, or until $500k ARR or $1M in VC funding"
+who: [startups]
+conditions: "For startups, by application. Works on the Free plan or with a Pro subscription ($29 a month). It ends once the startup makes more than $500k a year in recurring revenue or raises more than $1 million in venture funding."
+limits: "1 million monthly active users for one Hanko Cloud organization. Also includes consulting and setup support and a backlink from Hanko's case study page."
+how: "Fill in the form on the Startup Plan page, in English or German, with your company website and your Hanko Cloud organization ID if you have one."
+card: unknown
+official_countries: unknown
+source: https://www.hanko.io/startup-plan
+last_checked: 2026-12-26

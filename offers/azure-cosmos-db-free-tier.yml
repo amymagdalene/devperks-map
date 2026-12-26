@@ -1,0 +1,16 @@
+name: "Azure Cosmos DB lifetime free tier"
+provider: "Microsoft"
+category: database
+kind: free-plan
+status: open
+what: "First 1,000 RU/s of throughput and 25 GB of storage free in one Cosmos DB account"
+duration: "No end date"
+who: [everyone]
+conditions: "One free tier account per Azure subscription, chosen when the account is created; it cannot be turned on later. Lasts for the lifetime of the account. Not available for serverless accounts."
+limits: "1,000 RU/s and 25 GB per account. A shared-throughput database can hold up to 25 containers. With an Azure free account you get 1,400 RU/s and 50 GB for the first 12 months."
+how: "Pick the free tier option while creating the Cosmos DB account in the Azure portal, CLI, PowerShell or an ARM template."
+after: "Throughput above 1,000 RU/s and storage above 25 GB are billed at the regular price."
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/azure/cosmos-db/free-tier
+last_checked: 2026-12-26

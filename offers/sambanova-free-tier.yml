@@ -1,0 +1,13 @@
+name: SambaNova SambaCloud free tier
+provider: SambaNova
+category: ai-api
+kind: free-plan
+status: closed
+what: Free API use of models hosted on SambaCloud without paying
+duration: Ended; date not stated
+who: [everyone]
+conditions: The plans page now says you must add a payment method and buy credits before your first request. The rate limit docs still list an older free tier of 20 requests a day per model.
+card: yes
+official_countries: unknown
+source: https://cloud.sambanova.ai/plans
+last_checked: 2026-12-26

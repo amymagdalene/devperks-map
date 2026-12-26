@@ -1,0 +1,16 @@
+name: OpenRouter for Startups
+provider: OpenRouter
+category: ai-api
+kind: credit
+status: open
+what: Up to $5,000 in inference credits for any model on OpenRouter, plus no processing fees for 12 months
+duration: Credits mostly expire after 6 months; fees waived 12 months
+who: [startups]
+conditions: Pre-Series B startup building an AI product full-time, referred by an approved OpenRouter partner, with a public website, a work email on the company domain and under $500 lifetime OpenRouter spend. One grant per applicant.
+how: Submit the form on the startup program page. Applications are reviewed on a rolling basis and credits go to the account of the applicant's email.
+after: When credits are spent or expire, the account runs at standard prices. The fee waiver still lasts the full 12 months.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://openrouter.ai/startup-program
+last_checked: 2026-12-26

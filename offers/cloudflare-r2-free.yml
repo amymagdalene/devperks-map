@@ -1,0 +1,15 @@
+name: Cloudflare R2 free tier
+provider: Cloudflare
+category: backend
+kind: free-plan
+status: open
+what: 10 GB of S3-compatible object storage a month, with no egress fees
+duration: No end date
+who: [everyone]
+conditions: You must add R2 to your account through a checkout, and Cloudflare needs a card or PayPal on file for that. Covers Standard storage only, not Infrequent Access.
+card: yes
+official_countries: unknown
+limits: "Each month: 10 GB-month of storage, 1 million Class A operations, 10 million Class B operations. Egress is free."
+after: Usage above the free amounts is billed at the listed rates.
+source: https://developers.cloudflare.com/r2/pricing/
+last_checked: 2026-12-26

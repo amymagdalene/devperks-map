@@ -1,0 +1,16 @@
+name: Cerebras free trial credit
+provider: Cerebras
+category: ai-api
+kind: credit
+status: open
+what: "$5 in credit for all public models on Cerebras inference"
+duration: 30 days
+who: [everyone]
+conditions: New accounts, only after adding a verified payment method. Cerebras says it has no lasting free tier.
+limits: "gpt-oss-120b: 5 RPM, 30K uncached TPM, 1M tokens an hour and a day. inkling-2-small: 15 RPM, 30K uncached TPM, 1M a day. qwen-3.8-27b: 300 RPM, 150K uncached TPM, no hourly or daily cap."
+after: API and Playground stop when the credit is used up or expires, until you buy credit. Keys and settings stay.
+trains_on_data: unknown
+card: yes
+official_countries: unknown
+source: https://inference-docs.cerebras.ai/support/rate-limits
+last_checked: 2026-12-26

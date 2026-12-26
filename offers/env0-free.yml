@@ -1,0 +1,14 @@
+name: env zero EZ Deploy Free
+provider: env zero
+category: devops
+kind: free-plan
+status: open
+what: Infrastructure-as-code automation with 250 runs a month and unlimited users
+duration: No end date
+who: [everyone]
+conditions: A run is a successful apply or destroy, and on this plan each drift check also counts as one. Plans do not count. Includes 30 days of the EZ Control Center.
+limits: 250 runs a month, 30 active environments, one self-hosted runner, community support.
+card: unknown
+official_countries: unknown
+source: https://www.envzero.com/pricing
+last_checked: 2026-12-26

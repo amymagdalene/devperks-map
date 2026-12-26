@@ -1,0 +1,14 @@
+name: SQL Server Express
+provider: Microsoft
+category: database
+kind: free-plan
+status: open
+what: Entry-level edition of SQL Server at no cost, for learning and small desktop or server applications
+duration: No end date
+who: [everyone]
+conditions: The limits are for SQL Server 2025 Express, which also includes what used to be Express with Advanced Services. The 2022 edition stops at 10 GB per database.
+limits: The lesser of 1 socket or 4 cores, 1,410 MB of buffer pool memory per instance, 50 GB maximum relational database size.
+card: no
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/sql/sql-server/editions-and-components-of-sql-server-2025
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Zube Free
+provider: Zube
+category: teamwork
+kind: free-plan
+status: open
+what: Agile project boards tied to GitHub issues for up to 4 users and 4 projects
+duration: No end date
+who: [everyone]
+conditions: Small teams only. Larger teams move to a paid plan.
+limits: 4 users. 4 projects.
+card: no
+official_countries: unknown
+source: https://zube.io/pricing
+last_checked: 2026-12-26

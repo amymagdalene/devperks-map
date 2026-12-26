@@ -1,0 +1,14 @@
+name: DBeaver Community
+provider: DBeaver
+category: tools
+kind: free-plan
+status: open
+what: Open-source desktop database management tool
+duration: No end date
+who: [everyone]
+conditions: Applies to the Community edition, which its makers recommend for personal projects. DBeaver PRO is paid.
+how: Download the installer, or use brew or flatpak.
+card: no
+official_countries: unknown
+source: https://dbeaver.io/download/
+last_checked: 2026-12-26

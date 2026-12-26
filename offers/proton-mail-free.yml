@@ -1,0 +1,14 @@
+name: Proton Mail Free
+provider: Proton
+category: email
+kind: free-plan
+status: open
+what: Encrypted mailbox with 500 MB of storage, up to 1 GB after setup steps, and 1 address
+duration: No end date
+who: [everyone]
+conditions: No custom domain on the free plan. Sending is capped per day.
+card: no
+official_countries: unknown
+limits: 500 MB storage, raised to 1 GB by completing a few setup actions; 1 email address; 150 messages a day.
+source: https://proton.me/mail/pricing
+last_checked: 2026-12-26

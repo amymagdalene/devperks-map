@@ -1,0 +1,15 @@
+name: WayMatrix Free plan
+provider: WayMatrix
+category: apis
+kind: free-plan
+status: open
+what: 25,000 distance matrix elements a month for travel time, directions and isochrone APIs
+duration: No end date
+who: [everyone]
+conditions: No card needed. If your app shows the results to people, it must credit WayMatrix and OpenStreetMap.
+limits: 25,000 elements a month, up to 60 requests a minute and 10,000 elements a request. A directions call or address lookup costs 10 elements.
+after: Requests above the monthly allowance are refused, not billed.
+card: no
+official_countries: unknown
+source: https://www.waymatrix.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Houdini Apprentice
+provider: SideFX
+category: design
+kind: free-plan
+status: open
+what: Houdini FX 3D and effects software for personal, non-commercial projects
+duration: No end date; the license renews free every 30 days
+who: [everyone]
+conditions: Open to anyone learning Houdini. No commercial use. Cannot be mixed with commercial or Indie Houdini in one pipeline.
+limits: Renders up to 1920x1080 with a watermark. 1 Karma render license. No third-party renderers and no Houdini Engine. Saves in the .hipnc format.
+how: Download Houdini and keep the free Apprentice license option selected on first launch.
+card: unknown
+official_countries: unknown
+source: https://www.sidefx.com/get/try-houdini/
+last_checked: 2026-12-26

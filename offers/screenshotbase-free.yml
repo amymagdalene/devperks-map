@@ -1,0 +1,14 @@
+name: screenshotbase Free
+provider: screenshotbase
+category: apis
+kind: free-plan
+status: open
+what: 300 website screenshots a month through a screenshot API
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Country targeting is a paid feature; free accounts can try 5 such screenshots in any 5 days.
+limits: 300 screenshots a month, 10 requests a minute, 2 renders at the same time, 1 API key.
+card: no
+official_countries: unknown
+source: https://screenshotbase.com/pricing
+last_checked: 2026-12-26

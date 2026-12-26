@@ -1,0 +1,15 @@
+name: Pexels API
+provider: Pexels
+category: apis
+kind: free-plan
+status: open
+what: Free API to the Pexels stock library with 200 requests an hour and 20,000 a month
+duration: No end date
+who: [everyone]
+conditions: Show a clear link back to Pexels and credit the photographer where possible.
+limits: 200 requests an hour. 20,000 requests a month.
+how: Create a Pexels account and request an API key.
+card: unknown
+official_countries: unknown
+source: https://www.pexels.com/api/documentation/
+last_checked: 2026-12-26

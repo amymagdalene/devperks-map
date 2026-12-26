@@ -1,0 +1,14 @@
+name: Azure Grant for Nonprofits
+provider: Microsoft
+category: cloud
+kind: credit
+status: open
+what: $2,000 a year in donated Azure services credits
+duration: 1 year, offered as an annual grant
+who: [nonprofits]
+conditions: The organization must register with Microsoft and be confirmed as eligible for its nonprofit offers. The Azure page itself does not list the criteria.
+how: Start from the Get started link on the page, then follow the guide for setting up Azure credits.
+card: unknown
+official_countries: unknown
+source: https://www.microsoft.com/en-us/nonprofits/azure
+last_checked: 2026-12-26

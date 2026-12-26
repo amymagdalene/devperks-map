@@ -1,0 +1,14 @@
+name: Svix Free
+provider: Svix
+category: backend
+kind: free-plan
+status: open
+what: Webhook sending service for up to 50,000 messages a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. No uptime SLA on the free plan.
+limits: 50,000 messages a month, 50 a second, payloads kept 7 days. Only attempted messages count; retries and messages Svix filters out do not.
+card: no
+official_countries: unknown
+source: https://www.svix.com/pricing/
+last_checked: 2026-12-26

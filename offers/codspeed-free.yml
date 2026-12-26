@@ -1,0 +1,15 @@
+name: CodSpeed Free
+provider: CodSpeed
+category: testing
+kind: free-plan
+status: open
+what: Performance regression checks on pull requests with $50 of runner credits each month, for up to 5 active contributors
+duration: No end date
+who: [everyone]
+conditions: For side projects and small teams. A contributor is active if they committed or handled a pull request in the last 30 days; on public repos only people with write access count.
+limits: 5 active contributors, 3-month performance history, $50 monthly credits for Macro Runner minutes and the Performance Agent.
+after: When the monthly credits run out, credit-based usage pauses until the next month.
+card: no
+official_countries: unknown
+source: https://codspeed.io/pricing
+last_checked: 2026-12-26

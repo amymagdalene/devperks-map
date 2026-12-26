@@ -1,0 +1,14 @@
+name: Testspace Free
+provider: Testspace
+category: testing
+kind: free-plan
+status: open
+what: Test results dashboard and manual test management on GitHub, free for one personal user and for public open source projects
+duration: No end date
+who: [everyone]
+conditions: Personal accounts are limited to one user; open source use covers public projects. Support is through GitHub issues. Teams pay $249 a month.
+how: Install it from the GitHub Marketplace.
+card: unknown
+official_countries: unknown
+source: https://www.testspace.com/pricing
+last_checked: 2026-12-26

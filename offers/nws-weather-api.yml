@@ -1,0 +1,14 @@
+name: US National Weather Service API
+provider: National Weather Service
+category: apis
+kind: free-plan
+status: open
+what: Free US forecasts, alerts and observations as open data with no API key
+duration: No end date
+who: [everyone]
+conditions: No fees. Each request must send a User-Agent header that identifies your app. Covers the United States.
+limits: Rate limits exist but the number is not published.
+card: no
+official_countries: unknown
+source: https://www.weather.gov/documentation/services-web-api
+last_checked: 2026-12-26

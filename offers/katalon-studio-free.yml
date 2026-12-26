@@ -1,0 +1,14 @@
+name: Katalon Studio Free
+provider: Katalon
+category: testing
+kind: free-plan
+status: open
+what: Desktop tool to write and run web, API and mobile tests on your own machine, with basic record and playback
+duration: No end date
+who: [everyone]
+conditions: One local edition of the paid product. Windows desktop app testing, Gherkin tests and AI script generation need the paid Professional edition.
+how: Download Katalon Studio from the pricing page.
+card: unknown
+official_countries: unknown
+source: https://katalon.com/pricing
+last_checked: 2026-12-26

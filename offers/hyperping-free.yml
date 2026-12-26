@@ -1,0 +1,14 @@
+name: Hyperping Free
+provider: Hyperping
+category: monitoring
+kind: free-plan
+status: open
+what: 20 uptime monitors checked every 5 minutes and 1 basic status page
+duration: No end date
+who: [everyone]
+conditions: For personal projects and trying it out. The AI assistant is not included. Paid plans have a separate 14-day trial.
+limits: 20 monitors (HTTP, port, ping, keyword), 5-minute checks, 1 server agent, 1 basic status page, 1 seat.
+card: no
+official_countries: unknown
+source: https://hyperping.com/pricing
+last_checked: 2026-12-26

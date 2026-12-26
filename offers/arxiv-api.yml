@@ -1,0 +1,14 @@
+name: arXiv API
+provider: arXiv
+category: apis
+kind: free-plan
+status: open
+what: Free API for arXiv paper metadata, at one request every three seconds
+duration: No end date
+who: [everyone]
+conditions: No key needed. Paper metadata is CC0; the papers themselves keep their own licences. Show the thank-you line to arXiv that the terms ask for on your product.
+limits: No more than one request every three seconds, over a single connection.
+card: no
+official_countries: unknown
+source: https://info.arxiv.org/help/api/tou.html
+last_checked: 2026-12-26

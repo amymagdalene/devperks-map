@@ -1,0 +1,16 @@
+name: Airtable Free
+provider: Airtable
+category: teamwork
+kind: free-plan
+status: open
+what: Spreadsheet-style databases with 1,000 records per base and 1 GB of attachments per base
+duration: No end date
+who: [everyone]
+conditions: For individuals and very small teams. A new account's first workspace starts with a 14-day Team trial, then stays on Free.
+limits: "5 editors per workspace. 1,000 records and 1 GB of attachments per base. Per workspace a month: 1,000 API calls and 100 automation runs. 2 weeks of revision history."
+after: Over the record or attachment limit, the data stays but you cannot add more until you upgrade.
+card: unknown
+official_countries: unknown
+excluded_countries: [RU]
+source: https://support.airtable.com/docs/airtable-plans
+last_checked: 2026-12-26

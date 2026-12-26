@@ -1,0 +1,14 @@
+name: Microsoft Entra External ID free tier
+provider: Microsoft
+category: security
+kind: free-plan
+status: open
+what: Customer sign-in and identity management, free for the first 50,000 monthly active users
+duration: No end date
+who: [everyone]
+conditions: Covers the core External ID offer only. Premium add-ons have no free tier and are billed on top. The tenant is linked to an Azure subscription for billing.
+after: Active users above 50,000 in a calendar month are billed per user.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/entra/external-id/customers/faq-customers
+last_checked: 2026-12-26

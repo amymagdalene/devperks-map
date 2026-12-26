@@ -1,0 +1,14 @@
+name: Khalti Payment Gateway sandbox
+provider: Khalti
+category: backend
+kind: free-plan
+status: open
+what: "Test environment for Nepal's Khalti wallet payments, with no real money: 6 test wallet IDs, a test MPIN and a test OTP"
+duration: No end date
+who: [everyone]
+conditions: "A test environment only: payments are simulated and no real money moves. E-banking and card payments do not work in it. Going live needs a separate merchant account, capped at NPR 200 per transaction until the KYC form is accepted."
+how: Sign up as a merchant at dev.khalti.com and use the test Khalti IDs, MPIN and OTP from the documentation.
+card: unknown
+official_countries: [NP]
+source: https://docs.khalti.com/getting-started/
+last_checked: 2026-12-26

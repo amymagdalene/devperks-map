@@ -1,0 +1,14 @@
+name: Steel free credits
+provider: Steel
+category: ai
+kind: credit
+status: open
+what: $30 of one-time credits for cloud browser sessions used by AI agents
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The credit is given once. The next plan is $250 a month plus usage.
+limits: 10 concurrent browser sessions, sessions up to 1 hour, up to 3 seats.
+card: no
+official_countries: unknown
+source: https://steel.dev/pricing
+last_checked: 2026-12-26

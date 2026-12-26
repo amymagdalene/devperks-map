@@ -1,0 +1,15 @@
+name: Backblaze B2 free allowance
+provider: Backblaze
+category: backend
+kind: free-plan
+status: open
+what: The first 10 GB of S3-compatible object storage, with free downloads up to 3 times what you store
+duration: No end date
+who: [everyone]
+conditions: "No card needed to sign up. Pay-as-you-go account: storage above 10 GB and extra egress are billed."
+card: no
+official_countries: unknown
+limits: 10 GB storage. Free egress up to 3 times the average amount stored in the month.
+after: Egress beyond the free amount costs $0.01 per GB.
+source: https://www.backblaze.com/cloud-storage/pricing
+last_checked: 2026-12-26

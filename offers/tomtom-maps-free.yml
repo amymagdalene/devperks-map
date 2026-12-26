@@ -1,0 +1,15 @@
+name: TomTom Maps APIs free tier
+provider: TomTom
+category: apis
+kind: free-plan
+status: open
+what: Free monthly requests for each API, such as 200,000 map tiles, 20,000 routing and 20,000 geocoding requests
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit. All API keys of an account share one allowance. Some APIs (fuel prices, parking, points of interest) have no free amount.
+limits: "Per month: 200K vector tiles, 200K raster tiles, 20K routing, 20K geocoding, 20K reverse geocoding, 10K places suggest, 5K places details, 2.5K search, 2.5K matrix routing, 2.5K snap to roads, 2.5K traffic incidents."
+after: Requests above an allowance are blocked until the next billing cycle, unless you add prepaid credit.
+card: no
+official_countries: unknown
+source: https://docs.tomtom.com/pricing
+last_checked: 2026-12-26

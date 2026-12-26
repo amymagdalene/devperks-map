@@ -1,0 +1,14 @@
+name: "Dynu free dynamic DNS"
+provider: "Dynu Systems"
+category: domains
+kind: free-plan
+status: open
+what: "Free dynamic DNS with a third-level hostname from Dynu or with your own domain name"
+duration: "No end date"
+who: [everyone]
+conditions: "Free accounts do not expire and are not removed for inactivity."
+limits: "Up to 4 hostnames; more hostnames and DNS records need the paid membership at $9.99 a year."
+card: unknown
+official_countries: unknown
+source: https://www.dynu.com/en-US/Membership
+last_checked: 2026-12-26

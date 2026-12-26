@@ -1,0 +1,13 @@
+name: Onshape Free plan
+provider: Onshape
+category: design
+kind: free-plan
+status: open
+what: Onshape cloud CAD and data management for non-commercial designs
+duration: No end date
+who: [everyone]
+conditions: For makers, hobbyists, open-source projects and people learning CAD. Designs made on this plan are public and open source. Commercial use and private data need a paid plan.
+card: unknown
+official_countries: unknown
+source: https://www.onshape.com/en/products/free
+last_checked: 2026-12-26

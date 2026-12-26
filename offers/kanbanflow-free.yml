@@ -1,0 +1,13 @@
+name: KanbanFlow Free
+provider: KanbanFlow
+category: teamwork
+kind: free-plan
+status: open
+what: Kanban boards with unlimited boards and tasks, WIP limits, subtasks, recurring tasks and a Pomodoro timer
+duration: No end date
+who: [everyone]
+conditions: File attachments, search, swimlanes, calendar, API, integrations and two-factor sign-in need Premium at $5 per user a month.
+card: unknown
+official_countries: unknown
+source: https://kanbanflow.com/pricing
+last_checked: 2026-12-26

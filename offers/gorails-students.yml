@@ -1,0 +1,14 @@
+name: GoRails for students
+provider: GoRails
+category: learning
+kind: program
+status: open
+what: Subscription to all GoRails video lessons on Ruby on Rails
+duration: 12 months (GoRails page also says 3 months)
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school. The GitHub page says 12 months; the GoRails page says 3 months in its title and 12 months in the text."
+how: Connect your GitHub account on the GoRails page; it checks your student status and sets up the subscription.
+card: unknown
+official_countries: unknown
+source: https://gorails.com/github-students
+last_checked: 2026-12-26

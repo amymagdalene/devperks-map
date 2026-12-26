@@ -1,0 +1,14 @@
+name: Jina AI free tokens
+provider: Jina AI
+category: ai-api
+kind: credit
+status: open
+what: 10 million free tokens with each new API key for embeddings, reranker, reader and search APIs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The Reader endpoint also works without a key at 20 requests a minute. Search, embeddings and the reranker need a key.
+limits: "Free key: embeddings and reranker 100 requests and 100,000 tokens a minute, Reader 500 requests a minute, Search 100 a minute."
+card: unknown
+official_countries: unknown
+source: https://jina.ai/api-dashboard/rate-limit
+last_checked: 2026-12-26

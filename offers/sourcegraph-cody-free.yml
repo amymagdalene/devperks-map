@@ -1,0 +1,13 @@
+name: Sourcegraph Cody Free
+provider: Sourcegraph
+category: ai
+kind: free-plan
+status: closed
+what: Free plan of the Cody coding assistant for editors
+duration: Ended 23 July 2025
+who: [everyone]
+conditions: Sign-ups for Cody Free and Cody Pro stopped on 25 June 2025 and both plans were discontinued on 23 July 2025. Only Cody Enterprise remains.
+card: unknown
+official_countries: unknown
+source: https://sourcegraph.com/blog/changes-to-cody-free-pro-and-enterprise-starter-plans
+last_checked: 2026-12-26

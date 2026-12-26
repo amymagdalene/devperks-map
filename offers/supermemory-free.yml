@@ -1,0 +1,16 @@
+name: "Supermemory Free"
+provider: "Supermemory"
+category: ai
+kind: free-plan
+status: open
+what: "$5 of credits every month for the memory and search API, enough for about 1 million searches"
+duration: "No end date"
+who: [everyone]
+conditions: "Every plugin and the full search and memory API are included. Advanced PDF extraction is only on the Scale and Enterprise plans."
+limits: "$5 a month covers one of these: 1 million tokens of memory ingestion, 5 million tokens of SuperRAG text, or 1 million searches. Standard PDF extraction, including OCR for scans."
+after: "Usage needs a credit balance. When the credits run out you can buy more in the console."
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://supermemory.ai/pricing/
+last_checked: 2026-12-26

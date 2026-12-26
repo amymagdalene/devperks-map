@@ -1,0 +1,15 @@
+name: Amazon Translate Free Tier
+provider: AWS
+category: apis
+kind: trial
+status: open
+what: Machine translation API with 2 million characters a month free
+duration: 12 months from your first translation request
+who: [everyone]
+conditions: Needs an AWS account. The Translate page still lists this offer, but AWS now gives new accounts Free Tier credit instead and its guide no longer lists 12-month offers, so a new account may not get it.
+limits: 2 million characters a month for real-time text translation, counted over all AWS Regions. Unused characters do not roll over. Real-time document translation is not included.
+after: Pay-as-you-go rates per character apply after 12 months or above the monthly amount.
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/translate/pricing/
+last_checked: 2026-12-26

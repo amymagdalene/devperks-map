@@ -1,0 +1,14 @@
+name: Linear Free
+provider: Linear
+category: teamwork
+kind: free-plan
+status: open
+what: Issue tracker with unlimited members, 2 teams and 250 issues
+duration: No end date
+who: [everyone]
+conditions: Unlimited issues start at $10 per user a month, billed yearly.
+limits: 250 issues. 2 teams. File uploads up to 10 MB.
+card: unknown
+official_countries: unknown
+source: https://linear.app/pricing
+last_checked: 2026-12-26

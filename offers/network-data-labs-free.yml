@@ -1,0 +1,14 @@
+name: Network Data Labs Free plan
+provider: Network Data Labs
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation API requests a month
+duration: No end date
+who: [everyone]
+conditions: Personal and non-commercial use only. Commercial use needs a paid plan.
+limits: 1,000 requests a month, 1 request a second.
+card: unknown
+official_countries: unknown
+source: https://www.networkdatalabs.com/
+last_checked: 2026-12-26

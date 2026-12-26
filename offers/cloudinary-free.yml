@@ -1,0 +1,15 @@
+name: Cloudinary Free
+provider: Cloudinary
+category: backend
+kind: free-plan
+status: open
+what: Image and video hosting and transformation with 25 credits a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. One credit covers 1,000 transformations, 1 GB of storage or 1 GB of bandwidth.
+card: no
+official_countries: unknown
+limits: 25 credits a month, 3 users, 1 account.
+after: If you stay over the monthly credits after several notices, the account is disabled until you change plan.
+source: https://cloudinary.com/pricing
+last_checked: 2026-12-26

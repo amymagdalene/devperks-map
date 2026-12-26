@@ -1,0 +1,14 @@
+name: Observable Free
+provider: Observable
+category: tools
+kind: free-plan
+status: open
+what: Data notebooks with database connections, 1 GB of file attachments a month and embeds
+duration: No end date
+who: [everyone]
+conditions: For individuals. Compute minutes, shared workspaces and private viewers are only on paid plans. Embedded notebooks carry a watermark.
+limits: 1 GB of file attachments a month, a few agent tokens a day, embeds with watermark, standard support. No compute minutes.
+card: unknown
+official_countries: unknown
+source: https://observablehq.com/pricing
+last_checked: 2026-12-26

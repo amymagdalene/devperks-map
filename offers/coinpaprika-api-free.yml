@@ -1,0 +1,14 @@
+name: CoinPaprika API Free
+provider: CoinPaprika
+category: apis
+kind: free-plan
+status: open
+what: 20,000 calls a month to a crypto market data API, without a key or account
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, for personal use only. Commercial use starts at the $99 a month plan.
+limits: 20,000 calls a month per IP address, 2,000 assets, 1 year of daily prices.
+card: no
+official_countries: unknown
+source: https://coinpaprika.com/api/pricing
+last_checked: 2026-12-26

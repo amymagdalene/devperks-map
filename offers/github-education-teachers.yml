@@ -1,0 +1,15 @@
+name: GitHub Team for teachers
+provider: GitHub
+category: tools
+kind: program
+status: open
+what: GitHub Team plan for classes and school clubs, with unlimited users and private repositories
+duration: Not stated on the offer page
+who: [teachers, researchers]
+conditions: For teachers, faculty and researchers with a school email address and proof that they work there. Copilot Pro for verified teachers is listed separately.
+how: Apply to GitHub Education as a teacher with your school email and a document that shows your post.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://github.com/education/teachers
+last_checked: 2026-12-26

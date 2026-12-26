@@ -1,0 +1,14 @@
+name: SMTPfast Free
+provider: SMTPfast
+category: email
+kind: free-plan
+status: open
+what: Email API for testing and side projects, 3,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed and no end date. You request the free plan and SMTPfast reviews the request.
+card: no
+official_countries: unknown
+limits: 3,000 emails a month, 1,000 contacts.
+source: https://smtpfa.st/pricing
+last_checked: 2026-12-26

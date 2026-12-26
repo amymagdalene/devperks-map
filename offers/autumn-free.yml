@@ -1,0 +1,14 @@
+name: Autumn Free
+provider: Autumn
+category: backend
+kind: free-plan
+status: open
+what: Billing layer over Stripe with $25,000 monthly billing volume, 10,000 customers and 10 million API requests
+duration: No end date
+who: [everyone]
+conditions: "For teams still looking for product-market fit. Payments run through your Stripe account and Stripe's fees apply: 2.9% + 30 cents, plus 0.4% or 0.7% for billing."
+limits: "$25,000 monthly billing volume, 10,000 customers and entities, 10 million API requests, CLI and MCP server."
+card: unknown
+official_countries: unknown
+source: https://useautumn.com/pricing
+last_checked: 2026-12-26

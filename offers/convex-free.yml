@@ -1,0 +1,15 @@
+name: Convex Free
+provider: Convex
+category: backend
+kind: free-plan
+status: open
+what: "Backend platform: 1 million function calls, 0.5 GB database and 1 GB file storage"
+duration: No end date
+who: [everyone]
+conditions: For personal projects and prototypes, with teams of 1 to 6 developers. No card to start; the pay-as-you-go Starter plan needs one.
+card: no
+official_countries: unknown
+limits: 1 million function calls, 20 GB-hours of action compute, 0.5 GB database storage, 1 GB file storage, 1 GB database I/O, 1 GB egress.
+after: The Free plan has hard resource caps. Usage beyond them needs the pay-as-you-go Starter plan.
+source: https://www.convex.dev/pricing
+last_checked: 2026-12-26

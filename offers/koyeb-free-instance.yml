@@ -1,0 +1,14 @@
+name: Koyeb Free Instance
+provider: Koyeb
+category: hosting
+kind: free-plan
+status: closed
+what: One free web service instance with 512 MB RAM, 0.1 vCPU and 2 GB SSD, on the pay-as-you-go Starter plan
+duration: Closed to new users; announced 17 February 2026
+who: [everyone]
+conditions: Closed to new users. When Koyeb agreed to join Mistral AI, it limited new signups to paid plans, which start at $29 a month. Organizations already on the Starter plan keep it.
+limits: "For existing users: one Free Instance per organization, in Frankfurt or Washington, D.C. No worker services, volumes or custom scaling. Scales down to zero after 1 hour without traffic."
+card: yes
+official_countries: unknown
+source: https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure
+last_checked: 2026-12-26

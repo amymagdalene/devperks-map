@@ -1,0 +1,15 @@
+name: OSU Open Source Lab Hosting
+provider: Oregon State University
+category: hosting
+kind: program
+status: open
+what: "Hosting for open source projects: virtual machines, CI runners, build servers and websites"
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Project under an OSI-approved license with an open development model, a significant positive effect on the community, active developers or users, and needs beyond what free hosting gives. Small projects are usually refused.
+how: Send the hosting request form and choose the services you need. A reply takes a few days to a week.
+after: Projects are checked from time to time; hosting can end if a project goes inactive or changes its purpose.
+card: unknown
+official_countries: unknown
+source: https://osuosl.org/services/hosting/policy/
+last_checked: 2026-12-26

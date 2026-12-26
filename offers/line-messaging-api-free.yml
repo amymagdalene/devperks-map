@@ -1,0 +1,15 @@
+name: LINE Messaging API free messages
+provider: LY Corporation (LINE)
+category: email
+kind: free-plan
+status: open
+what: Up to 200 messages a month sent through the Messaging API on the free Communication Plan (Japan)
+duration: No end date
+who: [everyone]
+conditions: The figures are for Japan; LINE Official Account plans and free message counts differ by country or region (Japan, Taiwan, Thailand and other regions have their own price pages).
+limits: "Japan: 200 free messages a month and no way to buy more on the free plan. Light Plan JPY 5,000 with 5,000 messages; Standard Plan JPY 15,000 with 30,000."
+after: Sending more needs a paid plan.
+card: unknown
+official_countries: unknown
+source: https://developers.line.biz/en/docs/messaging-api/pricing/
+last_checked: 2026-12-26

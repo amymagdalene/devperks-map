@@ -1,0 +1,15 @@
+name: Deepnote Education plan
+provider: Deepnote
+category: tools
+kind: program
+status: open
+what: Most Team plan features of the Deepnote data notebook
+duration: While you are a student (not stated for teachers)
+who: [students, teachers, researchers]
+conditions: For students, teachers and researchers who connect a school email address. Leaves out advanced machines, scheduling and Deepnote AI. Also listed in the GitHub Student Developer Pack.
+limits: The version in the GitHub pack lists unlimited team members and projects, basic machines with up to 5 GB RAM and 2 vCPU, and 30 days of history.
+how: Sign up and connect your school email address.
+card: unknown
+official_countries: unknown
+source: https://deepnote.com/docs/edu-overview
+last_checked: 2026-12-26

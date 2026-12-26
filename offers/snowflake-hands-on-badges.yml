@@ -1,0 +1,13 @@
+name: Snowflake free on-demand training and badges
+provider: Snowflake
+category: learning
+kind: free-plan
+status: open
+what: Free on-demand Snowflake courses and 6 hands-on badge workshops, from data warehousing to data science
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. The badge workshops give proof of completion.
+card: unknown
+official_countries: unknown
+source: https://learn.snowflake.com/en/
+last_checked: 2026-12-26

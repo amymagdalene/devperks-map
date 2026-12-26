@@ -1,0 +1,52 @@
+<div class="intro">
+  <h1>Free developer offers, and where they work</h1>
+  <p>$open_count open offers, each with its official source. Pick your country to see which ones reach you.</p>
+</div>
+
+<form class="filters" role="search" id="filters">
+  <label class="field field-country">Your country
+    <select name="country"><option value="">Any country</option>$countries</select>
+  </label>
+  <label class="field field-search">Search
+    <input type="search" name="q" autocomplete="off" placeholder="Postgres, domain, GPU">
+  </label>
+  <label class="field">Type
+    <select name="type"><option value="">All types</option>$categories</select>
+  </label>
+  <label class="field">Kind
+    <select name="kind"><option value="">All kinds</option>$kinds</select>
+  </label>
+  <label class="field">For
+    <select name="who"><option value="">Anyone</option>$audiences</select>
+  </label>
+  <label class="check"><input type="checkbox" name="nocard" value="1"> No card needed</label>
+</form>
+
+<div class="views" id="views" role="group" aria-label="Which offers to show">
+  <button type="button" data-view="open" aria-pressed="true">Open <span class="n">$open_count</span></button>
+  <button type="button" data-view="gone" aria-pressed="false">Closed or not real <span class="n">$gone_count</span></button>
+  <button type="button" data-view="stale" aria-pressed="false">Needs a recheck <span class="n"></span></button>
+</div>
+<p class="visually-hidden" id="count" role="status"></p>
+
+<table id="offers">
+  <caption class="visually-hidden">Free developer and AI offers</caption>
+  <thead>
+    <tr>
+      <th scope="col">Offer</th>
+      <th scope="col">How long</th>
+      <th scope="col">For</th>
+      <th scope="col">Card</th>
+      <th scope="col" id="country-head">Where</th>
+      <th scope="col">Last checked</th>
+      <th scope="col"><span class="visually-hidden">Actions</span></th>
+    </tr>
+  </thead>
+  <tbody>$rows
+  </tbody>
+</table>
+<p class="more"><button type="button" class="btn" id="more" hidden></button></p>
+<div class="empty" id="empty" hidden>
+  <p id="empty-text"></p>
+  <button type="button" class="btn" id="clear">Clear the filters</button>
+</div>

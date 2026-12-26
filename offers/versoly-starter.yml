@@ -1,0 +1,14 @@
+name: "Versoly Starter"
+provider: "Versoly"
+category: hosting
+kind: free-plan
+status: open
+what: "Website builder for SaaS sites on a versoly.page subdomain: 1,000 visits a month and 3 static pages"
+duration: "No end date"
+who: [everyone]
+conditions: "Sites sit on a versoly.page subdomain and show a small Versoly popup. A custom domain needs a paid plan."
+limits: "1,000 visits a month, 3 static pages, 50 CMS items, 50 form submissions, SSL included."
+card: unknown
+official_countries: unknown
+source: https://versoly.com/pricing
+last_checked: 2026-12-26

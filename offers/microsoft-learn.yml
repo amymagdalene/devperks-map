@@ -1,0 +1,13 @@
+name: Microsoft Learn
+provider: Microsoft
+category: learning
+kind: free-plan
+status: open
+what: Self-paced modules and learning paths on Azure, .NET, AI and other Microsoft tools
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. A Student Hub collects the student material. Certification exams are separate.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/training/
+last_checked: 2026-12-26

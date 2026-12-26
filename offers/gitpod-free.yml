@@ -1,0 +1,13 @@
+name: "Gitpod free plan (Ona Cloud)"
+provider: "Ona (formerly Gitpod)"
+category: tools
+kind: free-plan
+status: closed
+what: "Hosted cloud development environments (Gitpod, later called Ona Cloud)"
+duration: "Ended"
+who: [everyone]
+conditions: "Gitpod Classic ended on 15 October 2025 and became Ona. Ona Cloud then closed to new users and shut down on 31 October 2026, after the team joined OpenAI."
+card: unknown
+official_countries: unknown
+source: https://ona.com/stories/ona-core-shutdown
+last_checked: 2026-12-26

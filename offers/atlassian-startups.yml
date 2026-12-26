@@ -1,0 +1,15 @@
+name: Atlassian for Startups
+provider: Atlassian
+category: teamwork
+kind: program
+status: open
+what: Premium edition of Atlassian Cloud products at $0 for up to 50 users
+duration: 12 months
+who: [startups]
+conditions: Not a paying Atlassian customer. VC funded or tied to a partner accelerator or incubator, with no more than $10M in outside funding. One 12-month period per startup. Proof of funding may be asked for.
+limits: 50 users per product, but 10 for Service Collection and 10 creators for Jira Product Discovery (unlimited contributors). Growing past that means a paid plan.
+after: Before the 12 months end you choose to renew or cancel each product you use.
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/software/startups
+last_checked: 2026-12-26

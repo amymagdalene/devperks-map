@@ -1,0 +1,15 @@
+name: SignPath Foundation Code Signing
+provider: SignPath Foundation
+category: security
+kind: program
+status: open
+what: Free code signing certificate and SignPath.io subscription for open source releases
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: OSI-approved license with no commercial dual licensing or proprietary parts. Maintained, already released and documented. The team must use multi-factor sign-in and publish a code signing policy.
+limits: The certificate is issued to SignPath Foundation, which appears as publisher. Only binaries built from your own repository can be signed. Tools that find or exploit security holes are not accepted.
+how: Apply at signpath.org/apply.
+card: unknown
+official_countries: unknown
+source: https://signpath.org/terms
+last_checked: 2026-12-26

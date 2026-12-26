@@ -1,0 +1,14 @@
+name: Posit Cloud free plan
+provider: Posit
+category: tools
+kind: free-plan
+status: open
+what: Cloud-based data science projects in the browser with 25 project hours a month
+duration: No end date
+who: [everyone]
+conditions: Posit describes the plan as enough for students. More hours or compute need a paid plan, with discounts for instructors and students.
+limits: 25 project hours a month.
+card: unknown
+official_countries: unknown
+source: https://posit.co/pricing/academic
+last_checked: 2026-12-26

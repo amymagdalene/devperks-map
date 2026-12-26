@@ -1,0 +1,15 @@
+name: Formlane Free
+provider: Smallwerk
+category: backend
+kind: free-plan
+status: open
+what: Form backend for static sites with 250 submissions a month and up to 5 forms
+duration: No end date
+who: [everyone]
+conditions: Submissions are forwarded by email and stored in Frankfurt. The free plan shows a Powered by Formlane link.
+limits: 250 submissions a month, 5 forms, spam filter, CSV export, read-only API.
+after: New submissions are rejected until the next month or an upgrade. Stored data stays.
+card: no
+official_countries: unknown
+source: https://smallwerk.com/formlane
+last_checked: 2026-12-26

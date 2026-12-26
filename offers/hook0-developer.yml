@@ -1,0 +1,15 @@
+name: Hook0 Developer plan
+provider: Hook0
+category: backend
+kind: free-plan
+status: open
+what: Hosted webhook sending service with up to 100 events a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. Meant for side projects.
+limits: "100 events a day, 1 developer, 1 application, 10 event types, 10 subscriptions, 7 days of data kept."
+after: Extra events are blocked.
+card: no
+official_countries: unknown
+source: https://www.hook0.com/pricing
+last_checked: 2026-12-26

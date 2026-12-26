@@ -1,0 +1,14 @@
+name: Amazon SageMaker Studio Lab
+provider: AWS
+category: tools
+kind: free-plan
+status: closed
+what: Free JupyterLab with 15 GB storage, 16 GB RAM and daily CPU and GPU sessions; no longer open to new customers
+duration: "Closed to new customers; no date given"
+who: [everyone]
+conditions: "AWS no longer accepts new customers; its documentation gives no closing date. Existing accounts keep working, with security and availability updates but no new features."
+limits: "CPU: up to 4 hours a session, 8 hours in 24 hours. GPU: up to 4 hours a session, 4 hours in 24 hours. Instance availability is not guaranteed."
+card: unknown
+official_countries: unknown
+source: https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: iximiuz Labs Free
+provider: iximiuz Labs
+category: learning
+kind: free-plan
+status: open
+what: "Linux, container and Kubernetes playgrounds in the browser: 1 hour a day on a 2 CPU / 4 GB VM"
+duration: No end date
+who: [everyone]
+conditions: Daily playground time, VM resources and outbound internet traffic are limited on the free tier. Only some tutorials and skill paths are included.
+limits: 1 playground at a time, 1 hour of total playtime a day, basic VMs with 2 CPU and 4 GB RAM, ephemeral disks only, outbound internet to an approved set of domains.
+card: no
+official_countries: unknown
+source: https://labs.iximiuz.com/pricing
+last_checked: 2026-12-26

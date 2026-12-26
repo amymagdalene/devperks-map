@@ -1,0 +1,15 @@
+name: SimpleBackups Basic
+provider: SimpleBackups
+category: devops
+kind: free-plan
+status: open
+what: "Automated server and database backups: 1 backup job with 1 GB of included storage"
+duration: No end date
+who: [everyone]
+conditions: More jobs can be added as paid add-ons.
+limits: 1 backup job, daily schedule, up to 30 backup copies kept, 1 GB of SimpleStorage. Backups sent to your own storage have no quota.
+after: With auto-scale on, passing a limit adds a paid add-on. Turn it off in the account settings to have backups pause instead.
+card: no
+official_countries: unknown
+source: https://simplebackups.com/pricing
+last_checked: 2026-12-26

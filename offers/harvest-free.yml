@@ -1,0 +1,16 @@
+name: Harvest Free
+provider: Harvest
+category: teamwork
+kind: free-plan
+status: open
+what: Time tracking, invoicing and expense tracking for 1 seat and 2 projects
+duration: No end date
+who: [everyone]
+conditions: For individual freelancers. Sign-up starts a 30-day trial of the paid features, and you then switch to the free plan. Some features can carry fees.
+limits: 1 seat. 2 projects.
+how: Start the trial, keep the account to 1 seat and 2 projects, then pick the free version on the upgrade page.
+after: If you do nothing, the account is deactivated after 30 days. The data is kept and nothing is charged.
+card: no
+official_countries: unknown
+source: https://www.getharvest.com/pricing
+last_checked: 2026-12-26

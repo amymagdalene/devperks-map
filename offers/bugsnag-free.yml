@@ -1,0 +1,14 @@
+name: BugSnag Free
+provider: BugSnag
+category: monitoring
+kind: free-plan
+status: open
+what: "Error and performance monitoring for one user: 7,500 events and 1 million spans a month"
+duration: No end date
+who: [everyone]
+conditions: One user. Aimed at solo developers and personal projects.
+limits: 7,500 events and 1 million spans a month. Data kept for 7 days.
+card: unknown
+official_countries: unknown
+source: https://www.bugsnag.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: "Filess.io Free"
+provider: "Filess.io"
+category: database
+kind: free-plan
+status: open
+what: "Two free hosted databases of 10 MB each: MySQL, PostgreSQL, MariaDB, MongoDB or Valkey"
+duration: "No end date"
+who: [everyone]
+conditions: "SQL Server Express is not on the free plan. The free plan also has an email API with 3,000 emails a month."
+limits: "2 databases of 10 MB each including indexes; 5 connections per MySQL database; Valkey has 25 MB of memory. Weekly backups."
+how: "Create an account, pick the database engine on the Free plan and copy the connection details into your app."
+after: "Access to a database pauses when it reaches its storage limit."
+card: no
+official_countries: unknown
+source: https://filess.io/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Respan Free
+provider: Respan
+category: ai
+kind: free-plan
+status: open
+what: "LLM gateway and observability: 100,000 logs, 1,000 scores, 5 datasets, 2 evaluators and 10 prompts, unlimited seats"
+duration: No end date
+who: [everyone]
+conditions: One workspace. Model calls through the gateway are paid with Respan credits, which you buy from $5. Using your own provider keys needs the Team plan, $199 a month billed yearly.
+limits: 100k logs, 1k scores, 5 datasets, 2 evaluators, 10 prompts, 30-day retention, unlimited seats on one workspace. Every gateway call counts as a log.
+card: no
+official_countries: unknown
+source: https://www.respan.ai/pricing
+last_checked: 2026-12-26

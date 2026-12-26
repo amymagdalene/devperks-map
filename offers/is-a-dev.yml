@@ -1,0 +1,15 @@
+name: is-a.dev subdomain
+provider: is-a.dev
+category: domains
+kind: free-plan
+status: open
+what: A free yourname.is-a.dev subdomain for a developer site
+duration: No end date
+who: [everyone]
+conditions: For developer portfolios and non-commercial software projects. Volunteers review each request, with no fixed waiting time. NS records are approved only in special cases.
+limits: A CNAME record cannot be combined with other record types unless the domain is proxied.
+how: Add a JSON file for your subdomain in a pull request to the is-a-dev/register repository on GitHub.
+card: no
+official_countries: unknown
+source: https://is-a.dev/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Codecov Developer
+provider: Codecov
+category: testing
+kind: free-plan
+status: open
+what: Code coverage reports with unlimited uploads for public repositories and 250 uploads a month for private ones
+duration: No end date
+who: [everyone]
+conditions: One user on private repositories. Uploads from public repositories do not count against the 250.
+limits: 250 private repository uploads a month. Pull request comments, status checks, patch coverage and bundle size reports included.
+card: unknown
+official_countries: unknown
+source: https://about.codecov.io/pricing/
+last_checked: 2026-12-26

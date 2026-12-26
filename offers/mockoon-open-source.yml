@@ -1,0 +1,14 @@
+name: Mockoon Open Source
+provider: Mockoon
+category: tools
+kind: free-plan
+status: open
+what: Desktop app for building and running mock APIs on your own machine
+duration: No end date
+who: [everyone]
+conditions: Local mocking is free. Shared workspaces, cloud deployment and administration are part of the paid Mockoon Pro.
+limits: Includes mock creation with rules, templating, CRUD routes, proxying and recording.
+card: no
+official_countries: unknown
+source: https://mockoon.com/pro/
+last_checked: 2026-12-26

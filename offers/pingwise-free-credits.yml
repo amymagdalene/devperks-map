@@ -1,0 +1,14 @@
+name: PingWise Free
+provider: PingWise
+category: monitoring
+kind: free-plan
+status: open
+what: Uptime checks for about 11 sites every 5 minutes, paid from 200,000 free credits a month
+duration: No end date
+who: [everyone]
+conditions: New accounts get 650,000 credits a month for the month they join and the three after it, then 200,000. Texts and phone calls are paid.
+limits: "200,000 credits a month is about 11 sites every 5 minutes or 4 every minute. Raw results kept 14 days, hourly figures 1 year. Status pages included."
+card: no
+official_countries: unknown
+source: https://pingwise.com/
+last_checked: "2026-12-26"

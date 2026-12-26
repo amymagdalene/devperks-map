@@ -1,0 +1,13 @@
+name: Imgen Open Graph image API
+provider: Jitbit
+category: apis
+kind: free-plan
+status: open
+what: Free API that generates social media cover (Open Graph) images from a GET request
+duration: No end date
+who: [everyone]
+conditions: No account or upload is needed, and the image URL can be hotlinked. Jitbit says it will never charge for the tool.
+card: no
+official_countries: unknown
+source: https://www.jitbit.com/imgen/
+last_checked: 2026-12-26

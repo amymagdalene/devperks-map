@@ -1,0 +1,16 @@
+name: Volcano Ark free inference quota
+provider: Volcano Engine
+category: ai-api
+kind: credit
+status: open
+what: A free inference token quota per model for new users of the Volcano Ark platform, home of the Doubao models
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The quota covers only pay-per-token online inference, not plugins or knowledge bases. The amount per model is shown in the console; the page's example uses 500K tokens. The platform and docs are in Chinese.
+limits: Counted separately for each model and shared across the sub-accounts of one main account.
+how: Register a Volcano Engine account; the quota is added automatically.
+after: Calls fail when the quota is used up, until you pass real-name verification and switch on the paid model service.
+card: unknown
+official_countries: unknown
+source: https://www.volcengine.com/docs/82379/1399514
+last_checked: 2026-12-26

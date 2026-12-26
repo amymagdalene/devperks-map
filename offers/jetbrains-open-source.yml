@@ -1,0 +1,16 @@
+name: JetBrains Licenses for Open Source Projects
+provider: JetBrains
+category: tools
+kind: program
+status: open
+what: Free All Products Pack subscriptions (all JetBrains IDEs) for a project's active contributors
+duration: 1 year, renewal on request
+who: [maintainers]
+conditions: Lead or core contributor of an established, non-commercial open source project that is actively developed and has a broad impact on developers. Licenses go only to people with regular, visible code commits. Reviewed one by one.
+limits: No minimum age, stars or commit count is published. Commits that are not code do not count. One license per person, not for commercial work.
+how: Send the request form with your repository and license links; GitHub activity is checked automatically. Small or new projects can use the free non-commercial licenses without applying.
+after: Ask for renewal before the year ends; JetBrains decides whether to renew.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/community/opensource/
+last_checked: 2026-12-26

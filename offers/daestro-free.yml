@@ -1,0 +1,14 @@
+name: "Daestro Free"
+provider: "Daestro"
+category: devops
+kind: free-plan
+status: open
+what: "Compute job runner: up to 10 concurrent job runs and 1 linked cloud provider"
+duration: "No end date"
+who: [everyone]
+conditions: "Jobs run on your own cloud account or your own servers; you pay that provider yourself."
+limits: "10 concurrent job runs, 2 compute spawns, 1 cloud provider account, 1 day of log retention, 500 MB of logs and metrics."
+card: no
+official_countries: unknown
+source: https://daestro.com/pricing
+last_checked: 2026-12-26

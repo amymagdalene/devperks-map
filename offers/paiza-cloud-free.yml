@@ -1,0 +1,14 @@
+name: PaizaCloud Free
+provider: Paiza
+category: tools
+kind: free-plan
+status: open
+what: Browser-based Linux development server with 2 CPU cores, 2 GB memory and 1 GB disk, kept for 24 hours
+duration: No end date
+who: [everyone]
+conditions: Each server lasts 24 hours and only runs while the browser tab is open. Publishing a service is not possible on this plan.
+limits: 1 server, 24-hour lifetime, at most 4 hours of running at a time. 2 CPU cores, 2 GB memory, 1 GB disk.
+card: unknown
+official_countries: unknown
+source: https://paiza.cloud/en/
+last_checked: 2026-12-26

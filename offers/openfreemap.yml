@@ -1,0 +1,14 @@
+name: OpenFreeMap public instance
+provider: OpenFreeMap
+category: apis
+kind: free-plan
+status: open
+what: Free vector map tiles with no API key, sign-up or request limit
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. Credit to OpenMapTiles and OpenStreetMap must be shown. Run on donations, with no SLA.
+limits: No limit on map views or requests. Offline downloads are limited to 3,000 tiles and 50 MB each.
+card: no
+official_countries: unknown
+source: https://openfreemap.org/
+last_checked: 2026-12-26

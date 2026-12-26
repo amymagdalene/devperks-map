@@ -1,0 +1,13 @@
+name: OpenPanel Cloud trial
+provider: OpenPanel
+category: monitoring
+kind: trial
+status: open
+what: Hosted web and product analytics for 30 days
+duration: "30 days"
+who: [everyone]
+conditions: Paid after the trial. OpenPanel is open source and can be self-hosted.
+card: no
+official_countries: unknown
+source: https://openpanel.dev/pricing
+last_checked: "2026-12-26"

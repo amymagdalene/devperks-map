@@ -1,0 +1,15 @@
+name: Youform Free
+provider: Youform
+category: backend
+kind: free-plan
+status: open
+what: Form and landing page builder with unlimited forms, responses and hosted pages
+duration: No end date
+who: [everyone]
+conditions: Fair use applies. Custom domains, Stripe payments and branding removal need Pro.
+limits: Unlimited forms, responses and landing pages, file uploads up to 10 MB per file, 25 video or audio responses a month, integrations with Google Sheets, Slack, Zapier and webhooks.
+after: Pro is $29 a month, or $20 a month billed yearly.
+card: no
+official_countries: unknown
+source: https://youform.com/pricing
+last_checked: 2026-12-26

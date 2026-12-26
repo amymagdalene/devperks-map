@@ -1,0 +1,14 @@
+name: Prisma Postgres Free
+provider: Prisma
+category: database
+kind: free-plan
+status: open
+what: "Managed Postgres: 200,000 operations a month and 2 GB of storage across up to 50 databases"
+duration: No end date
+who: [everyone]
+conditions: Production use is allowed within the limits. No usage billing on the Free plan.
+card: no
+official_countries: unknown
+limits: "Per workspace: 200,000 database operations a month, 2 GB storage, 50 databases. No daily backups; point-in-time recovery reaches back 12 hours."
+source: https://www.prisma.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Edge Impulse Developer
+provider: Edge Impulse
+category: ai
+kind: free-plan
+status: open
+what: "Platform for training and deploying ML models to edge devices: 3 private projects and unlimited public ones"
+duration: No end date
+who: [everyone]
+conditions: Covers research, prototypes and internal production of up to 1,000 units. Giving the result to third parties needs the custom-priced Enterprise plan.
+limits: 3 private projects, unlimited public projects, 3 collaborators and 10 experiments per project, 60 minutes of compute per job, 16 GB of memory.
+card: unknown
+official_countries: unknown
+source: https://www.edgeimpulse.com/pricing
+last_checked: 2026-12-26

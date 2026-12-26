@@ -1,0 +1,15 @@
+name: Taskade Free
+provider: Taskade
+category: ai
+kind: free-plan
+status: open
+what: Workspace for building AI apps, agents and automations with 2 users and up to 3 published apps
+duration: No end date
+who: [everyone]
+conditions: No monthly AI credits. Credits are earned by cloning a first app, inviting people or sharing Taskade. Projects cannot be shared publicly and apps carry a Taskade badge.
+limits: 2 users. 1 workspace. 3 published apps. 10 automation runs a month. 250 MB of storage. Agents learn from 1 source each.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://www.taskade.com/pricing
+last_checked: 2026-12-26

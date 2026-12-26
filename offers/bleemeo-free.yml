@@ -1,0 +1,14 @@
+name: Bleemeo Free
+provider: Bleemeo
+category: monitoring
+kind: free-plan
+status: open
+what: Server monitoring for up to 3 servers with uptime checks and dashboards
+duration: No end date
+who: [everyone]
+conditions: For personal projects and experiments. Sign-up starts a 15-day trial, then the account moves to Free if no payment method was added.
+limits: "3 servers, 60-second metric resolution, 1 day of metric retention, 100 metrics per server, uptime checks every 5 minutes. Email, push and webhook alerts."
+card: no
+official_countries: unknown
+source: https://bleemeo.com/pricing
+last_checked: "2026-12-26"

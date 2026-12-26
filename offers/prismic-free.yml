@@ -1,0 +1,15 @@
+name: Prismic Free
+provider: Prismic
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS repository with 1 user, unlimited documents, 4 million API calls and 100 GB CDN bandwidth a month
+duration: No end date
+who: [everyone]
+conditions: One user and two locales per repository. If the free allowance is exceeded the project is locked.
+limits: 1 user, 2 locales, 4 million API calls a month, 100 GB CDN bandwidth a month, unlimited documents. Each repository has its own plan.
+after: Over the allowance the project is locked automatically. The next plan is $10 a month.
+card: unknown
+official_countries: unknown
+source: https://prismic.io/pricing
+last_checked: 2026-12-26

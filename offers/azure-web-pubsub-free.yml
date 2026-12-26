@@ -1,0 +1,14 @@
+name: Azure Web PubSub Free tier
+provider: Microsoft
+category: backend
+kind: free-plan
+status: open
+what: Managed WebSocket publish and subscribe service with 20 concurrent connections
+duration: No end date
+who: [everyone]
+conditions: Needs an Azure subscription. Tiers differ by concurrent connections, messages and maximum units.
+card: unknown
+official_countries: unknown
+limits: 20 concurrent connections and 20,000 messages a day per unit.
+source: https://azure.microsoft.com/en-us/pricing/details/web-pubsub/
+last_checked: 2026-12-26

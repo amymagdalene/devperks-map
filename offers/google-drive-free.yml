@@ -1,0 +1,15 @@
+name: Google Account storage (Drive)
+provider: Google
+category: teamwork
+kind: free-plan
+status: open
+what: Up to 15 GB of storage included with every Google account, shared by Drive, Gmail and Google Photos
+duration: No end date
+who: [everyone]
+conditions: Comes with any Google account. More storage is sold through Google One plans.
+limits: 15 GB in total.
+after: Over the limit you cannot create or upload Drive files, and email can be affected. Content may be removed after 2 years over the limit, or after 2 years without using the account.
+card: unknown
+official_countries: unknown
+source: https://one.google.com/about/plans
+last_checked: 2026-12-26

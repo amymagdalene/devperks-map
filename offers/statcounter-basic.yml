@@ -1,0 +1,14 @@
+name: Statcounter Basic
+provider: Statcounter
+category: monitoring
+kind: free-plan
+status: open
+what: Web stats for 5,000 sessions a month with charts, live visitor feeds and basic email reports
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 30-day trial of all features without a card, then can stay on the free Basic plan.
+limits: 5,000 sessions a month, 14 days of data retention, no session recordings.
+card: no
+official_countries: unknown
+source: https://statcounter.com/pricing/
+last_checked: 2026-12-26

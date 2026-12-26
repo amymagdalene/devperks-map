@@ -1,0 +1,14 @@
+name: Stigg Free
+provider: Stigg
+category: backend
+kind: free-plan
+status: open
+what: Entitlements and usage metering with 10,000 managed entities and 5 million usage events a month
+duration: No end date
+who: [everyone]
+conditions: Meant for AI startups starting out. Community support. The next plan is $499 a month, or $399 a month billed yearly.
+limits: 10,000 managed entities, 5 million usage events a month, 1,000 events a second, credits and entitlements engine, Stripe integration.
+card: unknown
+official_countries: unknown
+source: https://www.stigg.io/pricing
+last_checked: 2026-12-26

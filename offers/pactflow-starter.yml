@@ -1,0 +1,14 @@
+name: PactFlow Starter
+provider: SmartBear
+category: testing
+kind: free-plan
+status: open
+what: Hosted contract testing broker with unlimited users and 2 integrations
+duration: No end date
+who: [everyone]
+conditions: Meant for a proof of concept or a small team. More integrations need the Team plan.
+limits: 2 integrations.
+card: no
+official_countries: unknown
+source: https://pactflow.io/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: CockroachDB Cloud free trial
+provider: Cockroach Labs
+category: database
+kind: credit
+status: open
+what: $400 in credit to run CockroachDB Cloud clusters
+duration: 30 days
+who: [everyone]
+conditions: New Cloud organizations only. No card is needed to try the Standard tier; the Mission Critical tier needs one.
+card: no
+official_countries: unknown
+after: When the 30 days or the credit run out, clusters are paused. Add a payment method within a 30-day grace period or they are deleted.
+source: https://www.cockroachlabs.com/pricing/
+last_checked: 2026-12-26

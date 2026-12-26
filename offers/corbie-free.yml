@@ -1,0 +1,15 @@
+name: "Corbie Free"
+provider: "Corbie"
+category: email
+kind: free-plan
+status: open
+what: "Programmable inbound and outbound email with 1,000 tasks each way a month"
+duration: "No end date"
+who: [everyone]
+conditions: "No card needed. Corbie was called mxRaven before, and mxraven.com now leads to corbie.sh. Meant for evaluating the service before a paid plan."
+limits: "1,000 outbound and 1,000 inbound tasks a month, 1,000 inbound scan units, 1 domain, 1 user, 1 workspace."
+after: "The monthly allowance on the free plan is a hard limit."
+card: no
+official_countries: unknown
+source: https://corbie.sh/pricing/
+last_checked: 2026-12-26

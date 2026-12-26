@@ -1,0 +1,14 @@
+name: GrowthBook Cloud Starter
+provider: GrowthBook
+category: backend
+kind: free-plan
+status: open
+what: Feature flags and A/B testing for up to 3 users, with unlimited flags, experiments and traffic
+duration: No end date
+who: [everyone]
+conditions: Hosted cloud plan with 1 project. The self-hosted open-source edition is also free and has unlimited users.
+limits: 3 users, 1 project. Unlimited feature flags, experiments and traffic.
+card: no
+official_countries: unknown
+source: https://www.growthbook.io/pricing
+last_checked: 2026-12-26

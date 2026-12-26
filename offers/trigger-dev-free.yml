@@ -1,0 +1,15 @@
+name: Trigger.dev Free
+provider: Trigger.dev
+category: backend
+kind: free-plan
+status: open
+what: Background jobs platform with $5 of usage credit every month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Up to 5 team members.
+card: no
+official_countries: unknown
+limits: $5 of usage a month, 20 concurrent runs, 5 team members, 10 schedules, 1 day of log retention.
+after: When the monthly credit is used up you must upgrade to keep running tasks.
+source: https://trigger.dev/pricing
+last_checked: 2026-12-26

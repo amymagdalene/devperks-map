@@ -1,0 +1,15 @@
+name: Mapricot free requests
+provider: Mapricot
+category: apis
+kind: free-plan
+status: open
+what: 250,000 requests every 30 days for geocoding, places, routing and IP lookup, plus unmetered vector map tiles
+duration: No end date
+who: [everyone]
+conditions: No card needed. Show the data credits of each response where you display its results.
+limits: 250,000 requests every 30 days, shared by all APIs. Vector tiles and styles for MapLibre do not count.
+after: Requests return an error until you buy prepaid credits, sold in $25 steps and valid for a year. Nothing is charged automatically.
+card: no
+official_countries: unknown
+source: https://mapricot.com/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: "Chatwoot for Open Source"
+provider: "Chatwoot"
+category: email
+kind: program
+status: open
+what: "The hosted Chatwoot Startups plan ($19 per agent a month) free of charge for open source projects"
+duration: "Not stated on the offer page"
+who: [maintainers]
+conditions: "For open source projects. Nonprofits are told to write in as well, but the page does not say what they get. Chatwoot decides after you describe the project."
+limits: "The Startups plan has unlimited conversations, 1 year of data retention and 300 Captain AI credits a month."
+how: "Email hello@chatwoot.com with details of what you are building."
+card: unknown
+official_countries: unknown
+source: https://www.chatwoot.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: BlazeMeter Free Starter
+provider: BlazeMeter
+category: testing
+kind: free-plan
+status: open
+what: Load testing with up to 50 virtual users and 10 tests a month from 1 shared load generator
+duration: No end date
+who: [everyone]
+conditions: Small-scale tests only. Paid plans raise virtual users to 1,000 and more.
+limits: 50 virtual users, 1 shared load generator, 10 tests a month of up to 20 minutes, 1,000 API tests a month, data kept 1 week.
+card: unknown
+official_countries: unknown
+source: https://www.blazemeter.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Formspark Free
+provider: Formspark
+category: backend
+kind: credit
+status: open
+what: Form backend with 250 submissions in total (one time, not monthly), 10 forms and 5 team members
+duration: No expiry; ends when the 250 are used
+who: [everyone]
+conditions: The 250 submissions come once, with your first workspace. Extra workspaces start with none. Spam does not count.
+limits: 250 submissions in total, 10 forms, 5 team members.
+after: A small number of extra submissions are held until you buy a bundle; past that, new ones are discarded. Bundles are a one-time payment for 50,000 submissions.
+card: no
+official_countries: unknown
+source: https://formspark.io/pricing/
+last_checked: 2026-12-26

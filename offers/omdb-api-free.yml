@@ -1,0 +1,14 @@
+name: OMDb API free key
+provider: OMDb API
+category: apis
+kind: free-plan
+status: open
+what: Free movie database API key with 1,000 requests a day
+duration: No end date
+who: [everyone]
+conditions: Choose the free key type on the API key form. Content is licensed CC BY-NC 4.0, so non-commercial use only, with credit.
+limits: 1,000 requests a day.
+card: unknown
+official_countries: unknown
+source: https://www.omdbapi.com/apikey.aspx
+last_checked: 2026-12-26

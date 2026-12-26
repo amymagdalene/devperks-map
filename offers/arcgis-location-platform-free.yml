@@ -1,0 +1,15 @@
+name: ArcGIS Location Platform free tier
+provider: Esri
+category: apis
+kind: free-plan
+status: open
+what: "Free monthly use of location services: 2 million basemap tiles, 20,000 geocodes and 20,000 routes"
+duration: No end date
+who: [everyone]
+conditions: Pay-as-you-go is off for new accounts, and a payment method is needed only to go beyond the free amounts. Each service has its own free amount.
+limits: "Per month: 2M basemap tiles, 20K geocodes (not stored), 20K routes, 5K service areas, 50K elevation points, 500 place searches, 1K static maps, 250 MB feature storage, 250 MB tile and file storage."
+after: Without pay-as-you-go, a service stops once its free amount is used. With it on, extra use is charged at the listed rate, for example $0.50 per 1,000 geocodes. Accounts with no use for 12 months are closed.
+card: no
+official_countries: unknown
+source: https://location.arcgis.com/pricing/
+last_checked: 2026-12-26

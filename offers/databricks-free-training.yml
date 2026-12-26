@@ -1,0 +1,13 @@
+name: Databricks free on-demand training
+provider: Databricks
+category: learning
+kind: free-plan
+status: open
+what: Short on-demand courses on Databricks, AI agents and generative AI fundamentals, each with a badge after a quiz
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Most instructor-led classes are paid, and certification exams are separate from the free badges.
+card: unknown
+official_countries: unknown
+source: https://www.databricks.com/learn/training/home
+last_checked: 2026-12-26

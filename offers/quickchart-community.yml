@@ -1,0 +1,14 @@
+name: QuickChart Community
+provider: QuickChart
+category: apis
+kind: free-plan
+status: open
+what: Free API that renders Chart.js charts and QR codes as images, with no watermark
+duration: No end date
+who: [everyone]
+conditions: A rate limit is enforced and the servers are shared, with no uptime commitment. The software is open source under AGPL v3.
+limits: Rate limited; shared servers with variable latency.
+card: unknown
+official_countries: unknown
+source: https://quickchart.io/pricing/
+last_checked: 2026-12-26

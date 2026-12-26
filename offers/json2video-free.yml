@@ -1,0 +1,15 @@
+name: JSON2Video Free Plan
+provider: JSON2Video
+category: backend
+kind: credit
+status: open
+what: 600 credits, about 10 minutes of finished video, for a video rendering API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Anyone who signs up. Videos made on the free plan carry a watermark.
+limits: One credit is one second of video at any resolution. Outside text-to-speech or transcription services may cost extra.
+after: When the credits run out you can buy a pre-paid pack or a subscription.
+card: no
+official_countries: unknown
+source: https://json2video.com/pricing/
+last_checked: 2026-12-26

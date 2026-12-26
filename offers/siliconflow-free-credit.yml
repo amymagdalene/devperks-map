@@ -1,0 +1,15 @@
+name: SiliconFlow starting credit
+provider: SiliconFlow
+category: ai-api
+kind: credit
+status: open
+what: "$1 in free credit for the SiliconFlow model API"
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The pricing page says you can start with $1 in free credit and there is no minimum commitment. Details of who gets it are not given.
+limits: Rate limits are set per account and per model. Free models have fixed rate limits; paid models depend on the usage tier.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://www.siliconflow.com/pricing
+last_checked: 2026-12-26

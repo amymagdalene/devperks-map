@@ -1,0 +1,15 @@
+name: Posthook Free plan
+provider: Posthook
+category: backend
+kind: free-plan
+status: open
+what: 1,000 scheduled webhooks a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Only scheduling counts toward the quota; retries, deliveries and API calls are included.
+limits: 1,000 hooks a month, 3 projects, 7-day log retention.
+after: Scheduling keeps working up to 150% of the quota; after that new hooks are rejected until the next month. No extra charge.
+card: no
+official_countries: unknown
+source: https://posthook.io/pricing
+last_checked: 2026-12-26

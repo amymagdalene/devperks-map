@@ -1,0 +1,15 @@
+name: Loco Free
+provider: Loco
+category: tools
+kind: free-plan
+status: open
+what: Translation management for up to 2,000 translations with unlimited translators
+duration: No end date
+who: [everyone]
+conditions: Free plan of Loco (localise.biz). Two private projects, each limited to 10 languages and 1,000 translatable assets.
+limits: 2,000 translations, 2 private projects, 1,000 assets per project, 10 languages per project, revision history limited to the previous edit.
+after: Pro raises the limit to 5,000 translations for $5.95 a month.
+card: unknown
+official_countries: unknown
+source: https://localise.biz/plans
+last_checked: 2026-12-26

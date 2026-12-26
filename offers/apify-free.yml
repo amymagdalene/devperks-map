@@ -1,0 +1,15 @@
+name: Apify Free
+provider: Apify
+category: apis
+kind: free-plan
+status: open
+what: $5 of platform usage every month for running web scrapers and automation Actors from the Apify Store
+duration: No end date
+who: [everyone]
+conditions: No pay-as-you-go on this plan, so runs stop when the $5 is used. Apify Proxy works only inside the platform. Store Actors are charged at standard prices.
+limits: $5 of usage a month, no rollover. Unnamed storages are kept for 7 days. Community support.
+after: The Starter plan is $19 a month and includes $19 of usage.
+card: no
+official_countries: unknown
+source: https://apify.com/pricing
+last_checked: 2026-12-26

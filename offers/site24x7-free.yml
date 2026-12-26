@@ -1,0 +1,14 @@
+name: Site24x7 Free
+provider: Zoho
+category: monitoring
+kind: free-plan
+status: open
+what: Uptime monitoring for up to 50 resources with downtime alerts by email
+duration: No end date
+who: [everyone]
+conditions: Free forever plan mentioned on the pricing page. Paid plans start with a 30-day trial.
+limits: Up to 50 monitored resources, email alerts.
+card: unknown
+official_countries: unknown
+source: https://www.site24x7.com/site24x7-pricing.html
+last_checked: 2026-12-26

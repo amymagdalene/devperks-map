@@ -1,0 +1,15 @@
+name: Reducto free credits
+provider: Reducto
+category: ai-api
+kind: credit
+status: open
+what: $150 in free usage of the document parsing, extraction, split and edit APIs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: "On the Standard plan, free usage included, uploaded documents are used to train Reducto's models. Users must be 18 or older. Offered globally except in places under comprehensive US sanctions; the terms name no countries."
+after: Standard rates apply, from $1 per 1,000 pages for the smaller parse model.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://reducto.ai/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Testiny Free
+provider: Testiny
+category: testing
+kind: free-plan
+status: open
+what: Test management (test cases, plans, runs, reporting, issue-tracker integrations) for up to 3 users
+duration: No end date
+who: [everyone]
+conditions: The number of test cases and runs is capped in total, not per month. Paid plans are per seat. Open source projects can ask for a free plan.
+limits: 3 users, 1,000 test cases, plans, runs and executions in total, 5 GB storage, 1 MB per upload.
+card: unknown
+official_countries: unknown
+source: https://www.testiny.io/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Reactive Resume
+provider: Reactive Resume
+category: tools
+kind: free-plan
+status: open
+what: Resume builder with 18 templates, PDF and Word export, ATS checker, cover letters and a job tracker
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Every feature is free and there is no paid tier; it is open source under the MIT License and paid for by donations. It can also be self-hosted with Docker.
+card: unknown
+official_countries: unknown
+source: https://rxresu.me/
+last_checked: 2026-12-26

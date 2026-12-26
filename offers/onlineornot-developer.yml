@@ -1,0 +1,14 @@
+name: OnlineOrNot Developer
+provider: OnlineOrNot
+category: monitoring
+kind: free-plan
+status: open
+what: "3 uptime monitors checked every 3 minutes for one person"
+duration: No end date
+who: [everyone]
+conditions: Sign-up starts a 14-day trial, then the account moves to the free Developer plan unless you subscribe. No SMS, webhooks or on-call integrations.
+limits: "3 monitors, 3-minute interval, 14 days of data, a limited status page, 1 user."
+card: no
+official_countries: unknown
+source: https://onlineornot.com/pricing
+last_checked: "2026-12-26"

@@ -1,0 +1,14 @@
+name: Redis Insight
+provider: Redis
+category: tools
+kind: free-plan
+status: open
+what: Official GUI and CLI tool for browsing, debugging and visualising Redis data
+duration: No end date
+who: [everyone]
+conditions: Works with Redis Software, Redis Cloud, the Community Edition and Redis-compatible services.
+how: Download the desktop app or run the Docker image.
+card: no
+official_countries: unknown
+source: https://redis.io/insight/
+last_checked: 2026-12-26

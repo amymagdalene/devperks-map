@@ -1,0 +1,15 @@
+name: "Sevalla static site hosting"
+provider: "Sevalla"
+category: hosting
+kind: free-plan
+status: open
+what: "Free static site hosting: 100 sites, 100 GB bandwidth and 600 build minutes a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Kinsta's static site hosting now lives at Sevalla. The pricing page says a card on file is required to verify identity."
+limits: "100 sites per account, 1 GB size limit per site, 100 GB bandwidth and 600 build minutes a month."
+after: "Above the included amounts the site keeps running and use is billed: $0.05 per GB of bandwidth and $0.05 per build minute."
+card: yes
+official_countries: unknown
+source: https://sevalla.com/static-site-hosting/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Spreelytics Free
+provider: Spreelytics
+category: monitoring
+kind: free-plan
+status: open
+what: Website and product analytics with 1 million events a month
+duration: No end date
+who: [everyone]
+conditions: Unlimited projects and team members. Session replay is on the paid plan.
+limits: 1M events a month, 13 months of data, unlimited dashboards. Funnels, retention, revenue by channel, API and MCP access.
+after: You are warned at 900,000 events. Collection goes on up to 3 million, then stops.
+card: no
+official_countries: unknown
+source: https://spreelytics.com/pricing
+last_checked: 2026-12-26

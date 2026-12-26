@@ -1,0 +1,14 @@
+name: Hexclave Free (formerly Stack Auth)
+provider: Hexclave
+category: security
+kind: free-plan
+status: open
+what: Hosted open source sign-in and user management for up to 10,000 user accounts; self-hosting is also free
+duration: No end date
+who: [everyone]
+conditions: Every account in the project counts toward the limit, active or not; unused accounts can be deleted. stack-auth.com now redirects to this product.
+limits: 10,000 auth users, 1 dashboard admin, 1,000 emails a month, email, OAuth and magic-link sign-in, community support.
+card: unknown
+official_countries: unknown
+source: https://www.hexclave.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Travis CI for students
+provider: Travis CI
+category: devops
+kind: program
+status: open
+what: Builds for private repositories
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+limits: 1 job at a time, any number of collaborators, under a fair usage rule.
+how: Sign in to Travis CI with the GitHub account that has your student benefits.
+card: unknown
+official_countries: unknown
+source: https://education.github.com/pack
+last_checked: 2026-12-26

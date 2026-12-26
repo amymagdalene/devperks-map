@@ -1,0 +1,14 @@
+name: Working Copy for students
+provider: Working Copy
+category: tools
+kind: program
+status: open
+what: All Pro features of the Git client for iPhone and iPad
+duration: While you are a verified student
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school. Pro features work while you are signed in with your student GitHub account."
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: unknown
+source: https://workingcopy.app/education/
+last_checked: 2026-12-26

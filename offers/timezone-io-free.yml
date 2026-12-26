@@ -1,0 +1,15 @@
+name: timezone.io API Free
+provider: timezone.io
+category: apis
+kind: free-plan
+status: open
+what: 100,000 requests a month to an API for time zones, UTC offsets and time conversion
+duration: No end date
+who: [everyone]
+conditions: Sign up for a free key. Commercial use is allowed and every endpoint is included. A separate current-time endpoint works with no key at all.
+limits: 100,000 requests a month and 5 a second with a key. The endpoint without a key allows 60 requests a minute per IP address.
+after: Over the limit the API answers 429.
+card: no
+official_countries: unknown
+source: https://www.timezone.io/pricing
+last_checked: 2026-12-26

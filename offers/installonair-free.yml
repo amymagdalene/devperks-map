@@ -1,0 +1,14 @@
+name: InstallOnAir free distribution
+provider: InstallOnAir
+category: devops
+kind: free-plan
+status: open
+what: Free upload and over-the-air install links for iOS and Android test builds
+duration: No end date
+who: [everyone]
+conditions: Links from guests expire after 3 days; with a free account they last 7 days. Keeping a link longer costs from $1.89 per build.
+limits: Install links stay active 3 days without an account and 7 days with a free account.
+card: no
+official_countries: unknown
+source: https://www.installonair.com/
+last_checked: 2026-12-26

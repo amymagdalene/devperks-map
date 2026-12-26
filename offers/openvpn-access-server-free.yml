@@ -1,0 +1,15 @@
+name: OpenVPN Access Server Free
+provider: OpenVPN
+category: security
+kind: free-plan
+status: open
+what: Self-hosted VPN server with all features for 2 simultaneous connections
+duration: No end date
+who: [everyone]
+conditions: Sign-up starts with a 14-day trial of 100 connections; after it the account drops to the Free plan with 2 connections by itself.
+limits: 2 VPN connections.
+after: Nothing is charged when the trial ends; the account changes to 2 connections unless you upgrade.
+card: no
+official_countries: unknown
+source: https://openvpn.net/access-server/pricing/
+last_checked: 2026-12-26

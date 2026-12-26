@@ -1,0 +1,14 @@
+name: PDFMonkey Free
+provider: PDFMonkey
+category: apis
+kind: free-plan
+status: open
+what: 20 PDF documents a month generated from templates
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. New accounts start with a 30-day trial of 300 documents and every feature, also without a card.
+limits: 20 documents a month. No external images, fonts, CSS or JS. Documents are kept 1 day.
+card: no
+official_countries: unknown
+source: https://pdfmonkey.io/pricing
+last_checked: 2026-12-26

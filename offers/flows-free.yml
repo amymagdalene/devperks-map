@@ -1,0 +1,15 @@
+name: Flows Free
+provider: Flows
+category: tools
+kind: free-plan
+status: open
+what: Product onboarding and adoption tool with 100 monthly tracked users
+duration: No end date
+who: [everyone]
+conditions: For personal development, prototyping and testing. Pre-built components work on localhost only, and Flows branding is shown.
+limits: 100 monthly tracked users (MTUs), unlimited workflows.
+after: Pro is $30 a month with 600 MTUs; extra MTUs from $0.05 each, less at higher volume.
+card: no
+official_countries: unknown
+source: https://flows.sh/pricing
+last_checked: 2026-12-26

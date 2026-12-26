@@ -1,0 +1,15 @@
+name: Google for Startups Cloud Program
+provider: Google
+category: cloud
+kind: credit
+status: open
+what: Up to $350,000 in Google Cloud credits over two years for funded AI startups; $2,000 Start tier
+duration: 2 years; 1 year on the Start tier
+who: [startups]
+conditions: "Scale: up to 5 years old, venture money raised (Pre-Seed or Seed in the last 5 years, Series A in the last 12 months), at most $5,000 in past credits. Start: under 24 months old, working MVP, no past credits. No agencies or nonprofits."
+limits: Year 1 covers 100% of use up to $100,000 ($250,000 for AI startups); year 2 covers 20% up to another $100,000. Grants, loans, crowdfunding and family money do not count as funding. Third-party models and subscription products are not covered.
+how: Apply with a business email that matches your live website and with your Google Cloud billing account ID. Most answers come in 5-7 days.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/startup/benefits
+last_checked: 2026-12-26

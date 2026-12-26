@@ -1,0 +1,14 @@
+name: Scrapfly Free
+provider: Scrapfly
+category: apis
+kind: free-plan
+status: open
+what: 1,000 API credits a month across Scrapfly's web scraping products
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Meant for prototypes and tests.
+limits: 1,000 credits a month, one key for every product. Unused credits do not roll over.
+card: no
+official_countries: unknown
+source: https://scrapfly.io/pricing
+last_checked: 2026-12-26

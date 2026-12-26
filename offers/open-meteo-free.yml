@@ -1,0 +1,14 @@
+name: Open-Meteo free weather API
+provider: Open-Meteo
+category: apis
+kind: free-plan
+status: open
+what: Weather forecast and history API with no key or sign-up, up to 10,000 calls a day for non-commercial use
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only; commercial use needs a paid plan. Credit to Open-Meteo is required (CC BY 4.0). No uptime guarantee.
+limits: 600 calls a minute, 5,000 an hour, 10,000 a day, 300,000 a month. A request with more than 10 variables or more than 2 weeks of data counts as several calls.
+card: no
+official_countries: unknown
+source: https://open-meteo.com/en/pricing
+last_checked: 2026-12-26

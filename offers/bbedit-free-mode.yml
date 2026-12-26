@@ -1,0 +1,14 @@
+name: BBEdit free mode
+provider: Bare Bones Software
+category: tools
+kind: free-plan
+status: open
+what: macOS text and code editor that keeps its core features after the evaluation ends, with no licence
+duration: No end date
+who: [everyone]
+conditions: macOS only. The first 30 days are a full evaluation; after that the advanced features listed on the comparison page need a licence.
+after: After the 30-day evaluation the app continues in free mode.
+card: unknown
+official_countries: unknown
+source: https://www.barebones.com/products/bbedit/comparison.html
+last_checked: 2026-12-26

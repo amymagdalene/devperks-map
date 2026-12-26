@@ -1,0 +1,15 @@
+name: Wrike Free
+provider: Wrike
+category: teamwork
+kind: free-plan
+status: open
+what: Task and project management for unlimited users with up to 200 active tasks, board and table views and apps
+duration: No end date
+who: [everyone]
+conditions: For individuals and small teams. Paid plans have a 14-day trial.
+limits: 200 active tasks, subtasks included. 2 GB of storage per account. 1 shared space.
+after: At 200 active tasks you cannot create more until some are completed, cancelled or deleted.
+card: no
+official_countries: unknown
+source: https://help.wrike.com/hc/en-us/articles/1500004329142-Free
+last_checked: 2026-12-26

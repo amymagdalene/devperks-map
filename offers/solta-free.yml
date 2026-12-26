@@ -1,0 +1,14 @@
+name: "Solta Free"
+provider: "Solta"
+category: hosting
+kind: free-plan
+status: open
+what: "Turn an HTML file, folder or PDF into a shareable site: 2 live sites at a time"
+duration: "No end date"
+who: [everyone]
+conditions: "Free sites carry a small Solta badge. Your own domain and invite-only access are paid."
+limits: "1 publisher, 2 live sites, 100 MB storage, password on 1 site, 100 form answers a month, 7 days of analytics. Viewers and commenters are free."
+card: no
+official_countries: unknown
+source: https://solta.now/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Storm Glass Free plan
+provider: Storm Glass
+category: apis
+kind: free-plan
+status: open
+what: 10 marine and weather API requests a day
+duration: No end date
+who: [everyone]
+conditions: For evaluation and non-commercial use. No card needed.
+limits: 10 requests a day.
+card: no
+official_countries: unknown
+source: https://stormglass.io/pricing/
+last_checked: 2026-12-26

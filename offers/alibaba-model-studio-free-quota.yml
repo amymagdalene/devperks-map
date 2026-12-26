@@ -1,0 +1,17 @@
+name: Alibaba Cloud Model Studio free quota
+provider: Alibaba Cloud
+category: ai-api
+kind: credit
+status: open
+what: A free token quota for each eligible model, usually 1 million tokens, for new Model Studio users
+duration: 90 days
+who: [everyone]
+conditions: New users only, on first activation, after completing account information. Singapore region only. Many models no longer have a quota for new users, such as qwen3.7-max, kimi-k3 and deepseek-v4-pro.
+limits: "Each model has its own quota (usually 1,000,000 tokens) that cannot be merged or moved. Covers real-time inference only: not batch calls, fine-tuning, deployment or custom models."
+how: Sign up, complete the account information and activate Model Studio in the Singapore region.
+after: Once used up or expired, calls are billed pay-as-you-go. Turn on Free Quota Only beforehand to make the service stop instead.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
+last_checked: 2026-12-26

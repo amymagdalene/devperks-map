@@ -1,0 +1,14 @@
+name: mediastack Free plan
+provider: APILayer
+category: apis
+kind: free-plan
+status: open
+what: 100 news API calls a month with delayed news data
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only.
+limits: 100 calls a month.
+card: unknown
+official_countries: unknown
+source: https://mediastack.com/pricing
+last_checked: 2026-12-26

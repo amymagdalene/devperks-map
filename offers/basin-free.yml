@@ -1,0 +1,15 @@
+name: Basin Free
+provider: Basin
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 1 form endpoint and 50 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For testing and light use. Data is kept for 30 days. Spam does not count toward the limit.
+limits: 1 form endpoint, 50 submissions a month, 30-day data retention, basic spam protection, AJAX support, Zapier integration.
+after: The first paid plan is $12.50 a month.
+card: unknown
+official_countries: unknown
+source: https://usebasin.com/pricing
+last_checked: 2026-12-26

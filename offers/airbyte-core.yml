@@ -1,0 +1,13 @@
+name: Airbyte Core
+provider: Airbyte
+category: tools
+kind: free-plan
+status: open
+what: Self-hosted data integration platform, free to use and modify
+duration: No end date
+who: [everyone]
+conditions: Licensed under the Elastic License 2.0. You run and maintain it yourself with community support. Airbyte Cloud is paid after a 14-day trial with 400 credits.
+card: no
+official_countries: unknown
+source: https://airbyte.com/pricing
+last_checked: 2026-12-26

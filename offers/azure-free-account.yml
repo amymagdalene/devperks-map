@@ -1,0 +1,16 @@
+name: Azure free account
+provider: Microsoft
+category: cloud
+kind: credit
+status: open
+what: $200 in credit for 30 days, 20+ services free for 12 months and 65+ services free with no end date
+duration: 30 days for the credit, 12 months for some free services
+who: [everyone]
+conditions: New Azure customers only, one per person. Needs a phone number and a credit or debit card (not prepaid); only credit cards in Hong Kong and Brazil.
+limits: 12-month services include 750 hours a month each of B1s, B2pts v2 and B2ats v2 virtual machines. Always-free services include App Service (up to 10 apps, 1 GB storage, 1 hour a day) and Static Web Apps (100 GB bandwidth).
+how: Sign up with a Microsoft or GitHub account, then verify by phone and card. A hold of about $1 may appear and is removed.
+after: After 30 days or when the credit is spent, the account and services are disabled unless you move to pay-as-you-go. The card is not charged before that.
+card: yes
+official_countries: azure
+source: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account
+last_checked: 2026-12-26

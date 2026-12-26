@@ -1,0 +1,15 @@
+name: Fireflies Free
+provider: Fireflies.ai
+category: ai
+kind: free-plan
+status: open
+what: Meeting transcription for Zoom, Google Meet and Teams with 400 minutes of storage and 20 AI credits
+duration: No end date
+who: [everyone]
+conditions: AI summaries are limited. Downloading transcripts and recordings, video recording and most integrations need a paid plan.
+limits: 400 minutes of storage per team, 20 AI credits, limited AI summaries.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://fireflies.ai/pricing
+last_checked: 2026-12-26

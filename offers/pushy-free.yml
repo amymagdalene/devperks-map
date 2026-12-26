@@ -1,0 +1,14 @@
+name: Pushy Free
+provider: Pushy
+category: email
+kind: free-plan
+status: open
+what: Push notification delivery for up to 100 devices
+duration: No end date
+who: [everyone]
+conditions: No card needed and no time limit. Meant for trying the service; production use is billed per active device.
+card: no
+official_countries: unknown
+limits: 100 devices.
+source: https://pushy.me/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: SunriseSunset.io API
+provider: SunriseSunset.io
+category: apis
+kind: free-plan
+status: open
+what: JSON API for sunrise, sunset and moon times anywhere on Earth, with no API key or signup
+duration: No end date
+who: [everyone]
+conditions: Free for personal and commercial use if a visible link back to sunrisesunset.io is shown wherever the data appears.
+limits: GET requests only, up to 365 days per request. No enforced rate limit, but results should be cached.
+card: no
+official_countries: unknown
+source: https://sunrisesunset.io/api/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: MaxMind GeoLite
+provider: MaxMind
+category: apis
+kind: free-plan
+status: open
+what: Free IP geolocation and ASN databases to download, plus a web service with 1,000 lookups a day
+duration: No end date
+who: [everyone]
+conditions: Needs a MaxMind account and a licence key. Attribution rules apply. GeoLite is less accurate than the paid GeoIP data.
+limits: "Web service: 1,000 lookups a day per service. Databases: 30 downloads a day."
+card: unknown
+official_countries: unknown
+source: https://dev.maxmind.com/geoip/geolite2-free-geolocation-data/
+last_checked: 2026-12-26

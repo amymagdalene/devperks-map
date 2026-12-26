@@ -1,0 +1,14 @@
+name: Statuspage Free
+provider: Atlassian
+category: monitoring
+kind: free-plan
+status: open
+what: Public status page with 100 subscribers, 25 components and 2 team members
+duration: No end date
+who: [everyone]
+conditions: Free plan for public pages only. SMS and webhook notifications need a paid plan.
+limits: "100 subscribers, 25 components, 2 team members, 2 metrics. Email, Slack and Microsoft Teams notifications, REST API."
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/software/statuspage/pricing
+last_checked: "2026-12-26"

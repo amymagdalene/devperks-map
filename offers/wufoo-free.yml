@@ -1,0 +1,15 @@
+name: Wufoo Free
+provider: Wufoo
+category: backend
+kind: free-plan
+status: open
+what: Form builder with 5 forms, 100 entries a month and 10 fields per form
+duration: No end date
+who: [everyone]
+conditions: For basic forms with a limited number of responses.
+limits: 5 forms, 100 entries a month across all forms, 10 fields, 100 API requests.
+after: Forms are switched off once the month's entries are used up. Starter is $195 a year.
+card: unknown
+official_countries: unknown
+source: https://www.wufoo.com/pricing/
+last_checked: 2026-12-26

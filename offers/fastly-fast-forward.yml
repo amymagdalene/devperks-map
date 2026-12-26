@@ -1,0 +1,15 @@
+name: Fastly Fast Forward
+provider: Fastly
+category: cloud
+kind: program
+status: open
+what: Free or discounted Fastly CDN and edge services
+duration: Not stated on the offer page
+who: [maintainers, nonprofits]
+conditions: Open source projects and the nonprofits that support them. Fastly looks at the license, how open and contributor-friendly the project is, and its security practices. No fixed thresholds are published.
+how: Send the form on the page; Fastly replies to ask about technical needs.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SD, SY]
+source: https://www.fastly.com/fast-forward
+last_checked: 2026-12-26

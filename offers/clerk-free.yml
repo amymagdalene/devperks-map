@@ -1,0 +1,15 @@
+name: Clerk Hobby
+provider: Clerk
+category: security
+kind: free-plan
+status: open
+what: User sign-in and management, free for the first 50,000 monthly retained users per app
+duration: No end date
+who: [everyone]
+conditions: No card needed to start. Limited to 3 dashboard seats and a fixed 7-day session lifetime.
+card: no
+official_countries: unknown
+limits: 50,000 monthly retained users per app, 100 monthly retained organizations, 3 dashboard seats, 5 user impersonations.
+after: Past 50,000 monthly retained users you get a one-month grace period to upgrade to a paid plan.
+source: https://clerk.com/pricing
+last_checked: 2026-12-26

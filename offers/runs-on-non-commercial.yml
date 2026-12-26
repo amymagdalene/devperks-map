@@ -1,0 +1,14 @@
+name: RunsOn free license
+provider: RunsOn
+category: devops
+kind: program
+status: open
+what: Free license for self-hosted GitHub Actions runners on your own AWS account
+duration: No end date
+who: [everyone]
+conditions: For nonprofits, open-source projects, educators and personal projects, in return for a public link back to RunsOn. You still pay AWS for the machines.
+how: Request the free license from the pricing page.
+card: unknown
+official_countries: unknown
+source: https://runs-on.com/pricing/
+last_checked: 2026-12-26

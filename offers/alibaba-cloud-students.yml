@@ -1,0 +1,13 @@
+name: Alibaba Cloud for Students
+provider: Alibaba Cloud
+category: cloud
+kind: program
+status: closed
+what: A free ECS cloud server for one year, plus training and certification
+duration: Closed to new students
+who: [students]
+conditions: Student verification for new users is closed. People who verified their student status earlier can still use the benefits on the page.
+card: unknown
+official_countries: unknown
+source: https://www.alibabacloud.com/developer/students
+last_checked: 2026-12-26

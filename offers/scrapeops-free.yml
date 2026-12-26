@@ -1,0 +1,15 @@
+name: ScrapeOps Free Credits
+provider: ScrapeOps
+category: apis
+kind: credit
+status: open
+what: 1,000 free API credits on a proxy API for web scraping
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Anyone who signs up. The residential proxy product has its own free allowance of 100 MB.
+limits: 1,000 API credits; a standard request costs 1 credit, JavaScript rendering 10.
+after: The account pauses when the credits run out, without a charge.
+card: no
+official_countries: unknown
+source: https://scrapeops.io/pricing/
+last_checked: 2026-12-26

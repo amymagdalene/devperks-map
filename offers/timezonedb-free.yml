@@ -1,0 +1,14 @@
+name: TimeZoneDB free API
+provider: TimeZoneDB
+category: apis
+kind: free-plan
+status: open
+what: Time zone API with no query cap, at one request a second
+duration: No end date
+who: [everyone]
+conditions: Personal and non-commercial use only. Commercial use needs the paid service. Needs a free API key.
+limits: 1 request a second; extra requests are blocked.
+card: unknown
+official_countries: unknown
+source: https://timezonedb.com/api
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Open Exchange Rates Free Plan
+provider: Open Exchange Rates
+category: apis
+kind: free-plan
+status: open
+what: 1,000 currency rate API requests a month with hourly updates
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. USD is the only base currency on the free plan.
+limits: 1,000 requests a month, hourly updates, USD base, daily historical data.
+card: no
+official_countries: unknown
+source: https://openexchangerates.org/signup/free
+last_checked: 2026-12-26

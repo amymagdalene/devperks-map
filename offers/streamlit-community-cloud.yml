@@ -1,0 +1,15 @@
+name: Streamlit Community Cloud
+provider: Streamlit (Snowflake)
+category: hosting
+kind: free-plan
+status: open
+what: Free hosting for Streamlit apps deployed from your GitHub repositories
+duration: No end date
+who: [everyone]
+conditions: Needs a GitHub account. One private app at a time. Apps that process personal information may only be used for personal, non-commercial purposes.
+limits: About 0.078 to 2 CPU cores, 690 MB to 2.7 GB memory and up to 50 GB storage per app (figures from February 2024). An app with no traffic for 12 hours goes to sleep; any visitor can wake it. App updates from GitHub are limited to 5 a minute.
+after: An app over its resource limits may slow down or stop working until it is rebooted.
+card: unknown
+official_countries: unknown
+source: https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app
+last_checked: 2026-12-26

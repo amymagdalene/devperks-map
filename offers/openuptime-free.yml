@@ -1,0 +1,15 @@
+name: OpenUptime Free
+provider: OpenUptime
+category: monitoring
+kind: free-plan
+status: open
+what: "3 uptime monitors and 3 servers with 26,000 checks a month"
+duration: No end date
+who: [everyone]
+conditions: Hosted plan for side projects. The software is open source and can be self-hosted.
+limits: "26,000 checks a month, 3 active monitors, 5-minute minimum interval, 3 servers reporting every 60 seconds, 100 notification emails a month, 30 days of check history, 14 days of alert log."
+after: Checks pause until the next period or an upgrade. Monitors, history and status pages are kept.
+card: no
+official_countries: unknown
+source: https://openuptime.app/pricing
+last_checked: "2026-12-26"

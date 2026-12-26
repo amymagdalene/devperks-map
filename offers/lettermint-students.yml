@@ -1,0 +1,14 @@
+name: Lettermint for students
+provider: Lettermint
+category: email
+kind: program
+status: open
+what: Transactional email on the Starter, Growth or Pro plan with 10,000 emails a month
+duration: 6 months from the day the discount is applied
+who: [students]
+conditions: Students enrolled at an educational institution in Europe, with an email address from it. For school projects only, and only if you have not asked for the student discount before.
+how: Create an account, verify the account, domain and project, then request the student discount.
+card: unknown
+official_countries: unknown
+source: https://lettermint.co/promo-codes-and-discounts/students
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: AnyHook Free
+provider: AnyHook
+category: backend
+kind: free-plan
+status: open
+what: Inbound webhook relay for 1 app with 10,000 delivered events a month
+duration: No end date
+who: [everyone]
+conditions: Meant for testing and for passing events on to your own server. Scripts are a paid feature.
+limits: 1 app, 10,000 deliveries a month, at most 1,000 requests a day, 3 destinations per app, 3 delivery attempts, payloads up to 512 KB, events kept 3 days.
+card: unknown
+official_countries: unknown
+source: https://anyhook.net/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: JSONPlaceholder
+provider: typicode
+category: apis
+kind: free-plan
+status: open
+what: Free fake REST API for prototyping and tests
+duration: No end date
+who: [everyone]
+conditions: Open to everyone. The data it returns is fake.
+how: Call the endpoints directly. No signup or API key.
+card: no
+official_countries: unknown
+source: https://jsonplaceholder.typicode.com/
+last_checked: 2026-12-26

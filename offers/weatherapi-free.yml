@@ -1,0 +1,15 @@
+name: WeatherAPI.com Free plan
+provider: WeatherAPI.com
+category: apis
+kind: free-plan
+status: open
+what: 100,000 weather API calls a month, including a 3-day forecast and the past day of history
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. No card needed.
+limits: 100,000 calls a month, 10 a second. 3-day forecast, 1 day of history, realtime, search, astronomy, IP lookup, weather maps; air quality, alerts and sports are limited.
+after: The API stops returning data until the 1st of the next month, unless you buy a top-up.
+card: no
+official_countries: unknown
+source: https://www.weatherapi.com/pricing.aspx
+last_checked: 2026-12-26

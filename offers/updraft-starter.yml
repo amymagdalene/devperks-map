@@ -1,0 +1,14 @@
+name: Updraft Starter
+provider: Updraft
+category: devops
+kind: free-plan
+status: open
+what: "Mobile app beta distribution: 1 app project, 3 app versions and 100 installs a month"
+duration: No end date
+who: [everyone]
+conditions: The free plan is not a trial. More than 1 app project needs the pay-as-you-go plan, $5 a month plus storage.
+limits: 1 app project, 3 app versions, 500 MB storage, 100 app installations a month.
+card: unknown
+official_countries: unknown
+source: https://getupdraft.com/pricing
+last_checked: 2026-12-26

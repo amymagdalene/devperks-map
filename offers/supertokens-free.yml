@@ -1,0 +1,15 @@
+name: SuperTokens free tier
+provider: SuperTokens
+category: security
+kind: free-plan
+status: open
+what: Managed sign-in service with no user fees under 5,000 monthly active users; the self-hosted open source core is free at any size
+duration: No end date
+who: [everyone]
+conditions: Multi-factor authentication and account linking are paid add-ons with a $100 a month minimum each. The dashboard is free for the first 3 users.
+limits: Managed hosting includes 1 development and 1 production core instance per organization.
+after: At 5,000 monthly active users or more the managed service is billed at $0.02 per user.
+card: unknown
+official_countries: unknown
+source: https://supertokens.com/pricing
+last_checked: 2026-12-26

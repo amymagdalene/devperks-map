@@ -1,0 +1,15 @@
+name: "Azure Functions monthly free grant"
+provider: "Microsoft"
+category: cloud
+kind: free-plan
+status: open
+what: "1 million serverless function executions and 400,000 GB-seconds a month on the Consumption plan"
+duration: "No end date"
+who: [everyone]
+conditions: "Only for paid pay-as-you-go subscriptions, shared by all function apps in the subscription. The storage account each app needs is not included."
+limits: "Consumption plan: 1 million executions and 400,000 GB-s a month. Flex Consumption: 250,000 executions and 100,000 GB-s a month."
+after: "Use above the grant is billed per execution and per GB-second."
+card: yes
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/functions/
+last_checked: 2026-12-26

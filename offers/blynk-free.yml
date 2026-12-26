@@ -1,0 +1,14 @@
+name: Blynk Free
+provider: Blynk
+category: tools
+kind: free-plan
+status: open
+what: IoT platform for 5 devices and 100,000 device messages a month
+duration: No end date
+who: [everyone]
+conditions: One user. Raw data storage is not included.
+limits: 5 devices, 1 user, 100,000 messages a month, 1 week of compressed history, 10 templates, 5 automations, 1 webhook, 1 multi-device dashboard.
+card: no
+official_countries: unknown
+source: https://www.blynk.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Bitbucket Cloud Free
+provider: Atlassian
+category: devops
+kind: free-plan
+status: open
+what: Unlimited public and private repositories for up to 5 users, with 50 Pipelines build minutes and 1 GB of LFS storage
+duration: No end date
+who: [everyone]
+conditions: Up to 5 users per workspace. Build minutes and storage are shared by everyone in the workspace.
+limits: 50 build minutes for Pipelines. 1 GB of Git LFS file storage, on top of 1 GB of storage per repository. A step on a 2x runner uses minutes twice as fast.
+after: More can be bought at $10 a month for 1,000 minutes or 100 GB.
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/software/bitbucket/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Cloudflare Workers AI free allocation
+provider: Cloudflare
+category: ai-api
+kind: free-plan
+status: open
+what: 10,000 Neurons a day of model inference on Workers AI
+duration: No end date
+who: [everyone]
+conditions: Included in both the Workers Free and Workers Paid plans. Cloudflare does not use content sent to Workers AI to train models.
+limits: 10,000 Neurons a day, reset at 00:00 UTC. Neurons measure GPU compute, so the number of requests depends on the model.
+after: On Workers Free, requests fail once the daily allocation is used. On Workers Paid, extra use costs $0.011 per 1,000 Neurons.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/workers-ai/platform/pricing/
+last_checked: 2026-12-26

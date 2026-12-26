@@ -1,0 +1,13 @@
+name: "Aiven free MySQL plan"
+provider: "Aiven"
+category: database
+kind: free-plan
+status: closed
+what: "Free managed MySQL database service"
+duration: "Ended"
+who: [everyone]
+conditions: "New free MySQL services stopped on 6 November 2026. The rest were powered off and their data deleted on 21 December 2026. Aiven's free PostgreSQL plan remains."
+card: unknown
+official_countries: unknown
+source: https://aiven.io/changelog/507f8b1b-dd8f-4841-ac4a-940ac492b688
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: DevOpsLesson Free plan
+provider: DevOpsLesson
+category: learning
+kind: free-plan
+status: open
+what: First 2 levels of all 9 DevOps courses, plus 1 Pro preview level in each, and all tutorials, roadmaps and playgrounds
+duration: No end date
+who: [everyone]
+conditions: Open to anyone with a free account. The other course levels, certificates and career tools are in the paid Pro plan.
+limits: Hands-on terminal labs in the first 3 levels only.
+card: no
+official_countries: unknown
+source: https://devopslesson.com/
+last_checked: 2026-12-26

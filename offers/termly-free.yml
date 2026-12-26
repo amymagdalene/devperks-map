@@ -1,0 +1,14 @@
+name: Termly Free
+provider: Termly
+category: security
+kind: free-plan
+status: open
+what: Cookie banner with script auto-blocking and 1 basic legal policy, for 10,000 banner views a month
+duration: No end date
+who: [everyone]
+conditions: Described as minimal compliance. Cookie scans run quarterly; monthly or weekly scans and more policies are paid.
+limits: 1 basic legal policy, 10,000 banner views a month, quarterly cookie scans.
+card: unknown
+official_countries: unknown
+source: https://termly.io/pricing/
+last_checked: 2026-12-26

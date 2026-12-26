@@ -1,0 +1,14 @@
+name: Infomaniak my kSuite
+provider: Infomaniak
+category: teamwork
+kind: free-plan
+status: open
+what: A free email address with 20 GB of mail storage, 15 GB of kDrive cloud storage, calendar, contacts and video calls
+duration: No end date
+who: [everyone]
+conditions: One free email address per account (@ik.me, @etik.com or @ikmail.com). A phone number from one of the supported countries is required. Data is hosted in Switzerland.
+limits: 20 GB for email, 15 GB for kDrive, limited Mail and kDrive features, standard support. No custom domain on the free address.
+card: unknown
+official_countries: infomaniak-my-ksuite
+source: https://www.infomaniak.com/en/ksuite/myksuite
+last_checked: 2026-12-26

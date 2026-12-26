@@ -1,0 +1,14 @@
+name: Gairė Free
+provider: Gairė
+category: monitoring
+kind: free-plan
+status: open
+what: Web page change monitoring for 10 pages, checked hourly during the day
+duration: No end date
+who: [everyone]
+conditions: Text alerts go only to numbers in Lithuania, Latvia, Estonia, Poland and Portugal.
+limits: "10 pages, hourly daytime checks, 10 texts and 10 WhatsApp alerts a month, 300 emails a month. Telegram, Slack, Discord and webhooks."
+card: no
+official_countries: unknown
+source: https://gaire.lt/en
+last_checked: "2026-12-26"

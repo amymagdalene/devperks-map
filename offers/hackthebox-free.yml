@@ -1,0 +1,13 @@
+name: Hack The Box free access
+provider: Hack The Box
+category: learning
+kind: free-plan
+status: open
+what: "Free security training: the Information Security Foundations path in HTB Academy and selected practice labs in HTB Labs"
+duration: No end date
+who: [everyone]
+conditions: Only part of the content is free; paid plans unlock the rest, and access differs between HTB Academy and HTB Labs.
+card: unknown
+official_countries: unknown
+source: https://www.hackthebox.com/hacker
+last_checked: 2026-12-26

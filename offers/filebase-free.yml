@@ -1,0 +1,14 @@
+name: "Filebase Free"
+provider: "Filebase"
+category: backend
+kind: free-plan
+status: open
+what: "S3-compatible object storage and IPFS pinning: 5 GB storage and 10 GB bandwidth"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for testing and learning, not production."
+limits: "5 GB storage and 10 GB bandwidth per billing period, both shared between S3 and IPFS buckets; 500 pinned files."
+card: no
+official_countries: unknown
+source: https://filebase.com/docs/get-started/sign-up
+last_checked: 2026-12-26

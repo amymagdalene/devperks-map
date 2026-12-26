@@ -1,0 +1,15 @@
+name: JustBlogged Free
+provider: JustBlogged
+category: hosting
+kind: free-plan
+status: open
+what: Hosted blog with unlimited posts and pages, your own domain and automatic HTTPS
+duration: No end date
+who: [everyone]
+conditions: One owner per blog, and you bring your own domain. Team access, editable theme files and branding removal need Pro.
+limits: Up to 5 free blogs per account. Unlimited posts and pages, custom domain with HTTPS, built-in themes, SEO controls, sitemaps, RSS, scheduled publishing, MCP and REST API access. JustBlogged branding is shown.
+after: Pro is $9 a month or $49 a year per blog.
+card: no
+official_countries: unknown
+source: https://justblogged.com/pricing
+last_checked: 2026-12-26

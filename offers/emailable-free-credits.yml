@@ -1,0 +1,13 @@
+name: Emailable Free Credits
+provider: Emailable
+category: apis
+kind: credit
+status: open
+what: 250 email verification credits
+duration: No time limit (credits do not expire)
+who: [everyone]
+conditions: Given with a new account.
+card: unknown
+official_countries: unknown
+source: https://emailable.com/pricing/
+last_checked: 2026-12-26

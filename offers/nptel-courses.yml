@@ -1,0 +1,14 @@
+name: NPTEL online courses
+provider: NPTEL (IITs and IISc)
+category: learning
+kind: free-plan
+status: open
+what: University courses from the IITs and IISc in computer science, engineering and more, free to follow online
+duration: No end date
+who: [everyone]
+conditions: "Open to anyone. Only the learning is free: the optional certificate exam costs INR 1,000 and is taken in person at centres across India. Whether credits transfer depends on your university."
+how: Browse courses on nptel.ac.in and enrol for the coming semester.
+card: unknown
+official_countries: unknown
+source: https://nptel.ac.in/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: OneUptime Free
+provider: OneUptime
+category: monitoring
+kind: free-plan
+status: open
+what: 1 status page with 100 subscribers, incident management and unlimited manual monitors
+duration: No end date
+who: [everyone]
+conditions: Automatic (active) monitors cost $1 a month each and need a payment method, as does telemetry.
+limits: 1 status page, 100 subscribers, unlimited manual monitors, no uptime SLA.
+card: no
+official_countries: unknown
+source: https://oneuptime.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Clappia Free"
+provider: "Clappia"
+category: tools
+kind: free-plan
+status: open
+what: "No-code builder for business process apps: up to 100 users, unlimited apps and 400 submissions a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Aimed at small teams and startups. Includes the Clappia mobile apps."
+limits: "100 users, 400 submissions and 400 workflow step executions a month, 5,000 AI calls, 1 PDF configuration, 1 Google Sheet integration, 20 WhatsApp and 20 SMS messages a month."
+card: unknown
+official_countries: unknown
+source: https://www.clappia.com/pricing
+last_checked: 2026-12-26

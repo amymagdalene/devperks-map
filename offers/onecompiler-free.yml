@@ -1,0 +1,14 @@
+name: OneCompiler Free
+provider: OneCompiler
+category: tools
+kind: free-plan
+status: open
+what: Online compiler with unlimited code runs in more than 150 languages and 100 AI credits a day
+duration: No end date
+who: [everyone]
+conditions: The AI credit pool refills at midnight UTC. The larger AI models and credit resets are on paid plans.
+limits: 100 AI credits a day, Studio cloud workspace for 45 minutes a day, 10 AI mock interviews a day, 25 MB of media storage.
+card: unknown
+official_countries: unknown
+source: https://onecompiler.com/pricing
+last_checked: 2026-12-26

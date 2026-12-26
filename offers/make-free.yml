@@ -1,0 +1,14 @@
+name: Make Free
+provider: Make
+category: tools
+kind: free-plan
+status: open
+what: 1,000 credits a month for visual automation scenarios, with 2 active scenarios
+duration: No end date
+who: [everyone]
+conditions: Most actions in a scenario use one credit. Only 2 scenarios can be active at a time.
+limits: 1,000 credits a month. 2 active scenarios. 512 MB data transfer. 5 MB maximum file size.
+card: unknown
+official_countries: unknown
+source: https://academy-content.make.com/courses/make-foundation-operations-credits/01-introduction-to-operations-and-credits/
+last_checked: 2026-12-26

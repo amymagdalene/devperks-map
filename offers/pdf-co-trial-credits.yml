@@ -1,0 +1,13 @@
+name: PDF.co Trial Credits
+provider: PDF.co
+category: apis
+kind: credit
+status: open
+what: 10,000 trial credits for a PDF conversion, extraction and editing API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Anyone who creates an account. Most API calls cost 10, 25 or 100 credits, so this covers roughly 100 to 1,000 calls.
+card: no
+official_countries: unknown
+source: https://pdf.co/pricing
+last_checked: 2026-12-26

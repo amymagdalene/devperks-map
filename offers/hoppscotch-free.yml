@@ -1,0 +1,13 @@
+name: Hoppscotch Free
+provider: Hoppscotch
+category: tools
+kind: free-plan
+status: open
+what: API client for REST, GraphQL and realtime APIs with collections, scripts and a collection runner
+duration: No end date
+who: [everyone]
+conditions: Personal workspace only on the cloud plan. Team workspaces, API mocking and published docs start at $6 per user a month, billed yearly. It can also be self-hosted from GitHub.
+card: unknown
+official_countries: unknown
+source: https://hoppscotch.com/pricing
+last_checked: 2026-12-26

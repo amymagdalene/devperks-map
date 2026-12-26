@@ -1,0 +1,15 @@
+name: Shotstack free credits
+provider: Shotstack
+category: backend
+kind: credit
+status: open
+what: 10 free credits for the Shotstack video editing API, enough for 10 minutes of rendered video
+duration: 30 days
+who: [everyone]
+conditions: Given once at sign-up. Test videos in the sandbox carry a watermark and use no credits, but need a balance of at least 1 credit.
+limits: 10 credits. AI image, video and audio generation also uses credits.
+after: Unused free credits expire after 30 days. More credits cost from $10, or $39 a month on a plan.
+card: no
+official_countries: unknown
+source: https://shotstack.io/pricing/
+last_checked: 2026-12-26

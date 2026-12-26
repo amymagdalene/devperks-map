@@ -1,0 +1,15 @@
+name: Adapty Free
+provider: Adapty
+category: backend
+kind: free-plan
+status: open
+what: In-app subscription SDK, paywalls and analytics, free until an app first passes $5,000 a month in revenue
+duration: No end date
+who: [everyone]
+conditions: Revenue is counted before store fees. Once you cross $5,000 in 30 days, billing starts and continues even if revenue later drops below $5,000.
+limits: Free under $5,000 a month in tracked revenue. Paid add-ons have their own fees.
+after: 1% of each month's full tracked revenue, with no return to free if revenue falls.
+card: no
+official_countries: unknown
+source: https://adapty.io/pricing/
+last_checked: 2026-12-26

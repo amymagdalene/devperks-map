@@ -1,0 +1,15 @@
+name: "Activepieces Free"
+provider: "Activepieces"
+category: tools
+kind: free-plan
+status: open
+what: "Workflow automation in the cloud: 1,000 credits a month, unlimited flows and up to 5 users"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for trying the product and building light automations."
+limits: "1,000 credits a month, unlimited flows, up to 5 users; includes agents, tables, MCP and API access."
+after: "When the credits are used up, new runs do not go through until the credits refresh the next month."
+card: no
+official_countries: unknown
+source: https://www.activepieces.com/pricing
+last_checked: 2026-12-26

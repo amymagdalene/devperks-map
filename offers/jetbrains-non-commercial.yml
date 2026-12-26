@@ -1,0 +1,16 @@
+name: JetBrains IDEs for non-commercial use
+provider: JetBrains
+category: tools
+kind: free-plan
+status: open
+what: Full versions of WebStorm, Rider, CLion, RustRover, RubyMine and DataGrip at no cost for non-commercial work
+duration: 1 year, renews automatically while in use
+who: [everyone]
+conditions: Individuals aged 13 or older, not organizations. For learning, hobby projects, unpaid open-source work and content creation. Paid work needs a paid licence. Anonymous usage statistics cannot be switched off.
+limits: One licence per product. In DataGrip, Code With Me is not available.
+how: Pick Non-commercial use in the licence dialog when the IDE starts and sign in with a JetBrains Account.
+after: Renews each year if the licence was used at least once in the last 6 months; otherwise you can request a new one.
+card: unknown
+official_countries: unknown
+source: https://sales.jetbrains.com/hc/en-gb/articles/18950890312210-The-free-non-commercial-licensing-FAQ
+last_checked: 2026-12-26

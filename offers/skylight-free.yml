@@ -1,0 +1,15 @@
+name: Skylight Free Traces
+provider: Skylight
+category: monitoring
+kind: free-plan
+status: open
+what: Performance profiling for Ruby and Rails apps with 100,000 traces a month
+duration: No end date
+who: [everyone]
+conditions: Every account gets the free amount each month. Paid tiers start at $20 a month for more.
+limits: "100,000 traces a month across all your apps (web requests and background jobs), 45 days of data."
+after: Accounts above the free amount are moved to a paid tier automatically, and there is no way to set a cap.
+card: no
+official_countries: unknown
+source: https://www.skylight.io/pricing
+last_checked: "2026-12-26"

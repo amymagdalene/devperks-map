@@ -1,0 +1,15 @@
+name: Inspectlet Free
+provider: Inspectlet
+category: monitoring
+kind: free-plan
+status: open
+what: Session replay, heatmaps and A/B testing for 2,500 recorded sessions a month on 3 websites
+duration: No end date
+who: [everyone]
+conditions: No time limit. Data is kept for 1 month.
+limits: "2,500 recorded sessions a month across up to 3 websites, 1 month of retention."
+after: Recording stops at the monthly limit and starts again at the reset. Existing recordings stay available.
+card: no
+official_countries: unknown
+source: https://www.inspectlet.com/plans
+last_checked: "2026-12-26"

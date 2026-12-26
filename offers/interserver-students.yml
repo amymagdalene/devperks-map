@@ -1,0 +1,15 @@
+name: InterServer student web hosting
+provider: InterServer
+category: hosting
+kind: program
+status: open
+what: Standard web hosting plan, paid with hosting credits for the first year
+duration: 1 year
+who: [students]
+conditions: Students who sign up with a qualifying school email address. Other school addresses can ask for a manual review.
+how: Sign up with your school email; after approval the first-year credits are added to the account.
+after: When the credits run out you move to a regular paid hosting plan, move the site elsewhere or archive it.
+card: unknown
+official_countries: unknown
+source: https://www.interserver.net/webhosting/student-webhosting.html
+last_checked: 2026-12-26

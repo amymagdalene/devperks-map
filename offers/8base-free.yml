@@ -1,0 +1,14 @@
+name: "8base Free"
+provider: "8base"
+category: backend
+kind: free-plan
+status: open
+what: "Low-code backend with GraphQL API and serverless functions: 2,500 database rows and 0.5 GB file storage"
+duration: "No end date"
+who: [everyone]
+conditions: "For one developer, with community support only."
+limits: "2,500 database rows, 0.5 GB file storage, 1 GB-hour of serverless computing, 2 GB bandwidth and 100,000 GraphQL calls a month, up to 5 app users."
+card: unknown
+official_countries: unknown
+source: https://www.8base.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: ntail Free
+provider: ntail
+category: backend
+kind: free-plan
+status: open
+what: Serverless Kafka-compatible streaming, about 1,000 events a second at $0
+duration: No end date
+who: [everyone]
+conditions: No card needed, never invoiced and not time-limited.
+card: no
+official_countries: unknown
+limits: 200 KiB/s data in and 400 KiB/s data out (compressed), 1-day retention, up to 10 topics.
+source: https://ntail.io/pricing
+last_checked: 2026-12-26

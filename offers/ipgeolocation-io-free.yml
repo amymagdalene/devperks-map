@@ -1,0 +1,14 @@
+name: IPGeolocation.io Free plan
+provider: IPGeolocation.io
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation API credits a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. Production and commercial use are allowed.
+limits: "1,000 credits a day, reset at 00:00 UTC. No overage charges on the free plan."
+card: no
+official_countries: unknown
+source: https://ipgeolocation.io/pricing.html
+last_checked: 2026-12-26

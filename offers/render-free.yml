@@ -1,0 +1,16 @@
+name: Render free instances
+provider: Render
+category: hosting
+kind: free-plan
+status: open
+what: Free web services, static sites, a 1 GB Postgres database and Key Value, with 750 instance hours a month
+duration: No end date; a free Postgres database expires after 30 days
+who: [everyone]
+conditions: Meant for testing and hobby projects; Render says not to use free instances for production apps. Works without a payment method on the account.
+limits: 750 instance hours a month per workspace. A web service sleeps after 15 minutes without inbound traffic and takes about a minute to wake. One free Postgres (1 GB), deleted 14 days after it expires at day 30. One free Key Value, which loses its data on restart.
+after: "Out of instance hours: free web services are suspended until next month. Over bandwidth with no payment method: free services are suspended for the rest of the month; with one, the extra is billed."
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://render.com/docs/free
+last_checked: 2026-12-26

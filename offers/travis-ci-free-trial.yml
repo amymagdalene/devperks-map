@@ -1,0 +1,14 @@
+name: Travis CI Free Trial Plan
+provider: Travis CI
+category: devops
+kind: credit
+status: closed
+what: 10,000 trial credits for new users, about 1,000 Linux build minutes
+duration: 14 days
+who: [everyone]
+conditions: The billing documentation says Free Trial Plans are currently unavailable. The pricing page lists paid plans only, from $15 a month. Public repositories can ask support for OSS credits.
+limits: When open, it was available once per new user and asked for a card with a $1 hold.
+card: yes
+official_countries: unknown
+source: https://docs.travis-ci.com/user/billing-overview/
+last_checked: 2026-12-26

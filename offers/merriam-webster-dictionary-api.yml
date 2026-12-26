@@ -1,0 +1,14 @@
+name: Merriam-Webster Dictionary API
+provider: Merriam-Webster
+category: apis
+kind: free-plan
+status: open
+what: Free dictionary API with 1,000 queries a day per key
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, and at most two reference APIs. Apps with ads or a paid fee count as commercial.
+limits: 1,000 queries a day per API key; two reference APIs.
+card: unknown
+official_countries: unknown
+source: https://dictionaryapi.com/
+last_checked: 2026-12-26

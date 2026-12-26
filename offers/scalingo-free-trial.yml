@@ -1,0 +1,16 @@
+name: Scalingo free trial
+provider: Scalingo
+category: hosting
+kind: trial
+status: open
+what: 30 days of the Scalingo app platform with 1 app, up to 5 containers and small managed databases
+duration: 30 days
+who: [everyone]
+conditions: For eligible new accounts. A billing profile and a valid payment method must be added before the trial can be used; nothing is charged while it is active.
+limits: 1 application with at most 5 containers of size S or M. No review apps. 1 database per eligible engine, on its smallest plan.
+how: Sign up, fill in the billing profile and add a payment method.
+after: Resources keep running and billing starts automatically on the saved payment method. Delete apps, databases and add-ons before the end to avoid charges; they are not removed for you.
+card: yes
+official_countries: unknown
+source: https://doc.scalingo.com/platform/getting-started/free-trial
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: GreyNoise Free (Community)
+provider: GreyNoise
+category: security
+kind: free-plan
+status: open
+what: "Lookups of IP addresses seen scanning the internet: up to 50 searches a week with Community API access"
+duration: No end date
+who: [everyone]
+conditions: Some functions may need a verified business email. No integrations, extra users or real-time alerts; support is through Slack only.
+limits: 50 searches a week, data refreshed every 8 hours, recall up to 10 days, 3 scheduled alerts, 1 blocklist.
+card: unknown
+official_countries: unknown
+source: https://www.greynoise.io/plans
+last_checked: 2026-12-26

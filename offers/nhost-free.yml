@@ -1,0 +1,15 @@
+name: Nhost Starter
+provider: Nhost
+category: backend
+kind: free-plan
+status: open
+what: "One project with Postgres, GraphQL, auth and storage: 1 GB database and 1 GB of files"
+duration: No end date
+who: [everyone]
+conditions: No card needed. Only 1 project can be active at a time. It is paused after 1 week of inactivity.
+card: no
+official_countries: unknown
+limits: 1 active project, 1 GB database, 1 GB file storage, 5 GB egress, 1 GB-hour of function execution.
+after: The project is paused after 1 week of inactivity. Free projects can be unpaused.
+source: https://nhost.io/pricing
+last_checked: 2026-12-26

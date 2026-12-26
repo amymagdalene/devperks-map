@@ -1,0 +1,13 @@
+name: OrbStack Free
+provider: OrbStack
+category: devops
+kind: free-plan
+status: open
+what: Docker containers and Linux machines on macOS for personal use
+duration: No end date
+who: [everyone]
+conditions: Personal, non-commercial use only. Business and commercial use is on the paid plans.
+card: no
+official_countries: unknown
+source: https://orbstack.dev/pricing
+last_checked: 2026-12-26

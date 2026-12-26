@@ -1,0 +1,14 @@
+name: Vercel Remote Cache
+provider: Vercel
+category: devops
+kind: free-plan
+status: open
+what: Free remote build cache for Turborepo and other monorepo tools, on every Vercel plan
+duration: No end date
+who: [everyone]
+conditions: Free on all plans under fair use limits, even if the apps are not hosted on Vercel.
+limits: "Fair use on Hobby: 100 GB of uploads a month and 100 artifact requests a minute. Artifacts expire after 7 days."
+card: unknown
+official_countries: unknown
+source: https://vercel.com/docs/monorepos/remote-caching
+last_checked: 2026-12-26

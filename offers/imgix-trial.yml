@@ -1,0 +1,14 @@
+name: Imgix free trial
+provider: Imgix
+category: backend
+kind: trial
+status: open
+what: 30 days of the Imgix image and video processing platform with 100 credits
+duration: 30 days
+who: [everyone]
+conditions: After the trial, plans start at $25 a month for 100 credits.
+limits: 100 credits.
+card: no
+official_countries: unknown
+source: https://www.imgix.com/pricing
+last_checked: 2026-12-26

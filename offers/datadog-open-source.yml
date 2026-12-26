@@ -1,0 +1,16 @@
+name: Datadog for Open Source Projects
+provider: Datadog
+category: monitoring
+kind: program
+status: open
+what: Datadog monitoring and security platform at no cost for the project's own infrastructure
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Non-commercial project under an approved open source license, at least 1 year old, with at least 5 regular contributors and at least 2 maintainers who work for different companies. Reviewed case by case.
+limits: Only for infrastructure that directly supports the project. Datadog may cap the number of hosts and telemetry events, and asks you to tell the community how you use it.
+how: Send the application form on the page.
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, RU]
+source: https://www.datadoghq.com/partner/open-source/
+last_checked: 2026-12-26

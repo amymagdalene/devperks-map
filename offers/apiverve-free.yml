@@ -1,0 +1,14 @@
+name: APIVerve Free plan
+provider: APIVerve
+category: apis
+kind: free-plan
+status: open
+what: 200 credits a month across a catalog of utility APIs
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, and credit to APIVerve is required. No card needed.
+limits: "200 credits a month, 5 requests a minute."
+card: no
+official_countries: unknown
+source: https://apiverve.com/pricing
+last_checked: 2026-12-26

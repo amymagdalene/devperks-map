@@ -1,0 +1,14 @@
+name: TemplateFox Free plan
+provider: TemplateFox
+category: apis
+kind: free-plan
+status: open
+what: 60 generated PDFs a month
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+limits: "60 PDFs a month, 3 templates, 50 pages per PDF."
+card: no
+official_countries: unknown
+source: https://templatefox.com/pricing
+last_checked: 2026-12-26

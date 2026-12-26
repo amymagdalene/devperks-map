@@ -1,0 +1,14 @@
+name: Zoho Mail Forever Free
+provider: Zoho
+category: email
+kind: free-plan
+status: open
+what: Email on your own domain for up to 5 users with 5 GB of mail storage each
+duration: No end date
+who: [everyone]
+conditions: "Offered only in some Zoho data centres. Web and mobile app access only: IMAP, POP and ActiveSync are not included. One domain."
+limits: Up to 5 users, 5 GB per user, 1 custom domain. From the sixth user, every user must be on a paid plan.
+card: no
+official_countries: unknown
+source: https://www.zoho.com/mail/zohomail-pricing.html
+last_checked: 2026-12-26

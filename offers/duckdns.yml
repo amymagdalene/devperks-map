@@ -1,0 +1,14 @@
+name: Duck DNS
+provider: Duck DNS
+category: domains
+kind: free-plan
+status: open
+what: "Free dynamic DNS: a duckdns.org subdomain pointed at an IP address of your choice"
+duration: No end date
+who: [everyone]
+conditions: Run by two engineers. You sign in with a GitHub, Google or Twitter account, and must keep the record current with an update URL or script.
+how: Create a subdomain, then call the update URL with your token from a script or router.
+card: unknown
+official_countries: unknown
+source: https://www.duckdns.org/about.jsp
+last_checked: 2026-12-26

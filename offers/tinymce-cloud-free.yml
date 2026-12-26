@@ -1,0 +1,15 @@
+name: TinyMCE Free plan
+provider: Tiny
+category: tools
+kind: free-plan
+status: open
+what: Cloud-hosted rich text editor with 1,000 editor loads a month
+duration: No end date
+who: [everyone]
+conditions: One domain and its subdomains. An editor load is counted each time the editor is loaded.
+limits: 1,000 editor loads a month.
+after: Loads above the monthly amount are priced at $40 per 1,000.
+card: unknown
+official_countries: unknown
+source: https://www.tiny.cloud/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: PVS-Studio free license for open source
+provider: PVS-Studio
+category: testing
+kind: program
+status: open
+what: Free one-year license for the PVS-Studio static analyzer (C, C++, C#, Go, Java, JavaScript, TypeScript)
+duration: 1 year, renewable
+who: [maintainers]
+conditions: For personal open source projects. Not for commercial projects, projects developed by organizations, mirrors or forks. One license per project; you add a PVS-Studio note to the README and mention it in fix commits.
+how: Add the required section to README.md first, then fill in the form on the page.
+card: unknown
+official_countries: unknown
+source: https://pvs-studio.com/en/order/open-source-license/
+last_checked: 2026-12-26

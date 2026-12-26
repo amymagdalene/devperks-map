@@ -1,0 +1,14 @@
+name: Underpass Free plan
+provider: Underpass
+category: security
+kind: free-plan
+status: open
+what: Mesh VPN that links your own computers and servers, free for up to 3 users and 100 devices
+duration: No end date
+who: [everyone]
+conditions: For personal, non-commercial use on Windows, macOS and Linux. Companies pay from $5 per user a month.
+limits: 3 users, 100 devices, 7 days of audit history.
+card: no
+official_countries: unknown
+source: https://getunderpass.com/
+last_checked: 2026-12-26

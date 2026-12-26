@@ -1,0 +1,15 @@
+name: Otter Basic
+provider: Otter.ai
+category: ai
+kind: free-plan
+status: open
+what: "Meeting transcription and notes: 300 transcription minutes a month, up to 30 minutes per conversation"
+duration: No end date
+who: [everyone]
+conditions: Works with Zoom, Microsoft Teams and Google Meet. Only 3 file imports for the life of the account. Otter trains its own models on de-identified recordings and on transcripts.
+limits: 300 minutes a month with no rollover, 30 minutes per conversation, 3 lifetime file imports.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://otter.ai/pricing
+last_checked: 2026-12-26

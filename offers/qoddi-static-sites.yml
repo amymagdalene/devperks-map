@@ -1,0 +1,14 @@
+name: "Qoddi free static sites"
+provider: "Qoddi"
+category: hosting
+kind: free-plan
+status: open
+what: "First 3 static sites free with Git deployments, unlimited bandwidth and unlimited team members"
+duration: "No end date"
+who: [everyone]
+conditions: "Account verification needs a credit or debit card, also for free sites; prepaid cards are not accepted. App hosting is paid from $6 a month."
+limits: "3 static sites; more cost $3 a month each."
+card: yes
+official_countries: unknown
+source: https://qoddi.com/pricing/
+last_checked: 2026-12-26

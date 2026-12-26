@@ -1,0 +1,14 @@
+name: marketstack Free plan
+provider: APILayer
+category: apis
+kind: free-plan
+status: open
+what: 100 stock market data API requests a month
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. End-of-day data with 1 year of history; no intraday data.
+limits: 100 requests a month.
+card: unknown
+official_countries: unknown
+source: https://marketstack.com/pricing
+last_checked: 2026-12-26

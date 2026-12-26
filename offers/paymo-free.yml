@@ -1,0 +1,14 @@
+name: Paymo Free
+provider: Paymo
+category: teamwork
+kind: free-plan
+status: open
+what: Time tracking, invoicing and task lists for 1 user with 1 client and 2 projects
+duration: No end date
+who: [everyone]
+conditions: Single user. Calendar and board views, guest access and in-app support need a paid plan.
+limits: 1 user. 1 client. 2 projects. 1 GB of storage.
+card: no
+official_countries: unknown
+source: https://www.paymoapp.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: KiCad
+provider: KiCad
+category: design
+kind: free-plan
+status: open
+what: Open-source PCB and schematic design suite for Windows, Linux and macOS
+duration: No end date
+who: [everyone]
+conditions: Open to anyone for any use. Licensed under the GNU General Public License; the project runs on donations.
+card: no
+official_countries: unknown
+source: https://www.kicad.org/about/kicad/
+last_checked: 2026-12-26

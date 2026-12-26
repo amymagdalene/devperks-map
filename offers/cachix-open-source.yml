@@ -1,0 +1,15 @@
+name: Cachix Free plan
+provider: Cachix
+category: devops
+kind: free-plan
+status: open
+what: 5 GB of Nix binary cache storage for open-source projects, with unlimited bandwidth
+duration: No end date
+who: [everyone]
+conditions: The free storage is for open-source projects. Paid plans start with a 14-day trial.
+limits: 5 GB storage, Cachix Deploy with 20 agents, unlimited bandwidth.
+after: You get a warning at 85% of the storage. At the limit, the least recently used entries are removed.
+card: unknown
+official_countries: unknown
+source: https://www.cachix.org/pricing
+last_checked: 2026-12-26

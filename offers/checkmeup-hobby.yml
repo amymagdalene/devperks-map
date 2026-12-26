@@ -1,0 +1,15 @@
+name: Checkmeup Hobby
+provider: Checkmeup
+category: monitoring
+kind: free-plan
+status: open
+what: "10 monitors for uptime, cron, SSL, domain, port or DNS with 5-minute checks and a status page"
+duration: No end date
+who: [everyone]
+conditions: Free plan with no end. Paid plans add 1-minute checks, more status pages without branding and SMS alerts.
+limits: "10 monitors of any type in total, 5-minute checks, 1 status page, 5 notification channels. Telegram, email, Slack and webhook alerts."
+after: At the limit a new monitor cannot be added. Existing monitors keep running.
+card: no
+official_countries: unknown
+source: https://checkmeup.net/pricing
+last_checked: "2026-12-26"

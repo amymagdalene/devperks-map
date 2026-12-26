@@ -1,0 +1,16 @@
+name: Fly.io for Startups
+provider: Fly.io
+category: hosting
+kind: credit
+status: open
+what: Up to $1,000 in credits for bootstrapped companies, up to $25,000 or $100,000 for VC or accelerator-backed startups
+duration: 1 year after the credits are added
+who: [startups]
+conditions: A registered business (EIN or local equivalent) or a startup backed by a VC or qualifying accelerator. Angel or friends-and-family money alone does not count for the higher tiers. Not for anyone who had Fly.io startup credits before.
+limits: Credits cover Machines, Sprites, Managed Postgres, volumes and bandwidth, not support plans or Machine reservations. The $100,000 tier needs a qualifying top-tier VC or accelerator.
+how: Create a Fly.io organization with a payment method on file, then apply on the startups page. Review takes about a week.
+after: Apps keep running and you pay standard Fly.io prices.
+card: yes
+official_countries: unknown
+source: https://fly.io/startups/
+last_checked: 2026-12-26

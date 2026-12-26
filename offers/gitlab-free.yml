@@ -1,0 +1,16 @@
+name: GitLab Free
+provider: GitLab
+category: devops
+kind: free-plan
+status: open
+what: Git hosting and CI/CD with 400 compute minutes a month and 10 GiB of storage per project
+duration: No end date
+who: [everyone]
+conditions: Up to 5 users per top-level group with private visibility. Signup needs no card, but GitLab's shared runners need a credit or debit card for a $1 check that is not charged.
+limits: 400 compute minutes per top-level group a month. 10 GiB per project for the Git repository and LFS together.
+after: When the minutes are used you can buy more or upgrade. Your own runners keep working and need no card.
+card: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://about.gitlab.com/pricing/
+last_checked: 2026-12-26

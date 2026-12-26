@@ -1,0 +1,14 @@
+name: ZeroBounce Free
+provider: ZeroBounce
+category: apis
+kind: free-plan
+status: open
+what: 100 email verifications a month
+duration: No end date
+who: [everyone]
+conditions: You must sign up with a business or premium domain email address.
+limits: 100 validations a month, plus 1 inbox test and 1 email server test.
+card: unknown
+official_countries: unknown
+source: https://www.zerobounce.net/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: OpenGraph.io Free
+provider: OpenGraph.io
+category: apis
+kind: free-plan
+status: open
+what: 100 credits a month for link preview, scraping and screenshot APIs
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. The credits work for every product.
+limits: 100 credits a month.
+after: Calls stop until the next month or an upgrade.
+card: no
+official_countries: unknown
+source: https://www.opengraph.io/pricing
+last_checked: 2026-12-26

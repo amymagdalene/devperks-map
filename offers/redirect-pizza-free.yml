@@ -1,0 +1,14 @@
+name: redirect.pizza Free
+provider: redirect.pizza
+category: domains
+kind: free-plan
+status: open
+what: Hosted URL redirects for up to 5 source hostnames and 250,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: Automatic HTTPS and the API are included. Support is limited.
+limits: 5 source hostnames, 250,000 requests a month.
+card: no
+official_countries: unknown
+source: https://redirect.pizza/pricing
+last_checked: 2026-12-26

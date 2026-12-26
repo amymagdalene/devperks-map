@@ -1,0 +1,14 @@
+name: FraudLabs Pro Micro plan
+provider: FraudLabs Pro
+category: security
+kind: free-plan
+status: open
+what: 500 fraud screening queries a month
+duration: No end date
+who: [everyone]
+conditions: For new startups and micro businesses with sales under 25,000 USD a month. An account with no activity for 90 days can be suspended or closed.
+limits: "500 queries a month, 5 validation rules, 10 free SMS verification credits."
+card: unknown
+official_countries: unknown
+source: https://www.fraudlabspro.com/pricing
+last_checked: 2026-12-26

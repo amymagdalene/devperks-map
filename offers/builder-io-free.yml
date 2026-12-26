@@ -1,0 +1,16 @@
+name: Builder.io Free
+provider: Builder.io
+category: design
+kind: free-plan
+status: open
+what: Visual IDE that builds web apps with AI, with 60 agent credits a month for 1 user
+duration: No end date
+who: [everyone]
+conditions: For individuals exploring the platform. Credits stop at 15 a day. AI training on your data is on, and opting out needs the Team plan.
+limits: 60 agent credits a month, 15 a day at most, 1 space, 1 design system, project hosting, connections to GitHub, GitLab, Bitbucket and Figma.
+after: When credits run out you wait for the daily or monthly reset, or move to Pro at $24 per user a month.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.builder.io/pricing
+last_checked: 2026-12-26

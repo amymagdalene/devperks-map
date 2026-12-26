@@ -1,0 +1,15 @@
+name: Parseur Free
+provider: Parseur
+category: ai-api
+kind: free-plan
+status: open
+what: 20 pages a month of data extraction from emails, PDFs and other documents
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 20 pages a month.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://parseur.com/pricing
+last_checked: 2026-12-26

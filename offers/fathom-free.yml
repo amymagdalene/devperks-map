@@ -1,0 +1,15 @@
+name: Fathom Free
+provider: Fathom
+category: ai
+kind: free-plan
+status: open
+what: Meeting recorder with unlimited recordings and transcriptions, instant call summaries, clips and search
+duration: No end date
+who: [everyone]
+conditions: For individuals. Action items need Premium and shared team workspaces need Team. De-identified meeting data may train Fathom's own models unless you opt out in settings.
+limits: Unlimited recordings, storage and transcription. Summary templates and questions to the AI about calls are limited.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.fathom.ai/pricing
+last_checked: 2026-12-26

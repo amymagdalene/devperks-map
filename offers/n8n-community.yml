@@ -1,0 +1,14 @@
+name: n8n Community edition
+provider: n8n
+category: tools
+kind: free-plan
+status: open
+what: Self-hosted workflow automation with almost the complete n8n feature set
+duration: No end date
+who: [everyone]
+conditions: You host it yourself. Some features need a paid licence key. The hosted n8n Cloud is a paid service with a free trial.
+how: Get it from GitHub and run it on your own server. Registering your email unlocks a few extra features at no cost.
+card: no
+official_countries: unknown
+source: https://docs.n8n.io/hosting/community-edition-features/
+last_checked: 2026-12-26

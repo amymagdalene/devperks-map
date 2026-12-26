@@ -1,0 +1,14 @@
+name: Stripe credit for students
+provider: Stripe
+category: backend
+kind: credit
+status: open
+what: $25 in Stripe credit toward fees on Payments, Billing and other products
+duration: Not stated on the offer page
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: stripe
+source: https://education.github.com/pack
+last_checked: 2026-12-26

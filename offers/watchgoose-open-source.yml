@@ -1,0 +1,15 @@
+name: "Watchgoose Open Source Program"
+provider: "Watchgoose"
+category: monitoring
+kind: program
+status: open
+what: "Any paid Watchgoose cron and heartbeat monitoring plan at no charge, matched to the project's needs"
+duration: "No scheduled end while the project stays eligible"
+who: [maintainers, nonprofits]
+conditions: "For public repositories under an OSI-approved license, nonprofits, and community services that run real project infrastructure. Personal dotfiles, private client work and inactive repositories do not qualify. Reviewed once a year."
+limits: "Paid plans: Startup has 100 checks, Business has 1,000. No renewal or new code is needed after approval."
+how: "Email support@watchgoose.com with the project URL, license, what you want to monitor and your account email. You get a code to redeem."
+card: unknown
+official_countries: unknown
+source: https://watchgoose.com/open-source/
+last_checked: 2026-12-26

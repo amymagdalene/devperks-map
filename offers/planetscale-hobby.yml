@@ -1,0 +1,13 @@
+name: PlanetScale Hobby tier
+provider: PlanetScale
+category: database
+kind: free-plan
+status: closed
+what: A free Hobby database tier, which PlanetScale stopped offering
+duration: Ended 8 April 2024
+who: [everyone]
+conditions: No new Hobby databases since 6 March 2024. Ones not upgraded by 8 April 2024 were put to sleep. The current price list has no free option.
+card: unknown
+official_countries: unknown
+source: https://planetscale.com/docs/plans/hobby-plan-deprecation-faq
+last_checked: 2026-12-26

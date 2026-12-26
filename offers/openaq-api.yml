@@ -1,0 +1,14 @@
+name: OpenAQ API
+provider: OpenAQ
+category: apis
+kind: free-plan
+status: open
+what: Free air quality data API with 60 requests a minute
+duration: No end date
+who: [everyone]
+conditions: Needs an account and API key, one per person. Credit to OpenAQ and the original data source is required.
+limits: 60 requests a minute, 2,000 an hour.
+card: unknown
+official_countries: unknown
+source: https://docs.openaq.org/using-the-api/rate-limits
+last_checked: 2026-12-26

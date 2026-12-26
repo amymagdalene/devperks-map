@@ -1,0 +1,15 @@
+name: Scout Monitoring Free
+provider: Scout
+category: monitoring
+kind: free-plan
+status: open
+what: Application performance monitoring with 300,000 transactions, 1 GB of logs and 5,000 errors a month
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 14-day trial, then pick a plan. For Ruby, Python, PHP and Elixir apps. Unlimited users and apps.
+limits: 300K monthly transactions, 1 GB of log data, 5,000 errors, 1 endpoint or job monitored for anomalies.
+after: New transactions stop being recorded in the dashboard until you upgrade or the month resets.
+card: no
+official_countries: unknown
+source: https://www.scoutapm.com/pricing
+last_checked: 2026-12-26

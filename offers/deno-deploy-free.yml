@@ -1,0 +1,15 @@
+name: Deno Deploy Free
+provider: Deno
+category: hosting
+kind: free-plan
+status: open
+what: 1 million requests, 20 GiB egress and 10 hours of active CPU a month for JavaScript and TypeScript apps
+duration: Until the service closes in April 2027
+who: [everyone]
+conditions: "Closing: Deno Deploy shuts down in April 2027, so avoid it for new projects. The Free plan is for personal use and smaller projects."
+limits: "Per month: 1M requests, 20 GiB egress, 10 hours active CPU, 150 GiB-hours memory, KV 1 GiB with 1M read units and 500,000 write units. 10 active deployments, 5 custom domains, 3 team members, 15 builds an hour, 1 day of logs."
+after: The service shuts down in April 2027. Apps must be moved to another host before then.
+card: unknown
+official_countries: unknown
+source: https://deno.com/deploy/pricing
+last_checked: 2026-12-26

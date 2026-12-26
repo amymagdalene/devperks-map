@@ -1,0 +1,14 @@
+name: Northflank Sandbox
+provider: Northflank
+category: hosting
+kind: free-plan
+status: open
+what: 2 services, 2 jobs and 1 database in 2 projects, always on, with up to $20 a month of resources
+duration: No end date
+who: [everyone]
+conditions: A valid payment method is required to prevent abuse. Compute sizes are limited.
+limits: "2 projects, 2 services, 2 jobs, 1 database addon. No sleeping. No horizontal scaling or autoscaling. Bring-your-own-cloud: 1 cluster, with the cloud provider billing its own infrastructure."
+card: yes
+official_countries: unknown
+source: https://northflank.com/pricing
+last_checked: 2026-12-26

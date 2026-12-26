@@ -1,0 +1,15 @@
+name: MongoDB Atlas Free cluster
+provider: MongoDB
+category: database
+kind: free-plan
+status: open
+what: One shared MongoDB cluster with 512 MB of storage
+duration: No end date
+who: [everyone]
+conditions: One free cluster per Atlas project, in a subset of cloud regions. No card needed. No backups on the free tier.
+card: no
+official_countries: unknown
+limits: 512 MB storage, 500 connections, 100 operations a second, 10 GB in and 10 GB out per rolling 7 days, 100 databases and 500 collections, 3-node replica set.
+after: Atlas pauses a free cluster after 30 days with no activity and emails you 7 days before. You can resume it, unless its MongoDB version is too old to restore; then you export the data.
+source: https://www.mongodb.com/pricing
+last_checked: 2026-12-26

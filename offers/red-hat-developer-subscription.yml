@@ -1,0 +1,15 @@
+name: Red Hat Developer Subscription for Individuals
+provider: Red Hat
+category: cloud
+kind: program
+status: open
+what: Red Hat Enterprise Linux on up to 16 physical or virtual systems at no cost
+duration: Not stated on the offer page; renewable
+who: [everyone]
+conditions: Individuals only, not organisations or teams. For development, testing and small production use. Self-supported. One no-cost subscription per Red Hat account.
+limits: 16 physical or virtual nodes, including cloud instances through Cloud Access. x86_64 and Arm (aarch64).
+how: Join the Red Hat Developer programme at developers.redhat.com/register; the subscription is added to the account automatically.
+card: unknown
+official_countries: unknown
+source: https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
+last_checked: 2026-12-26

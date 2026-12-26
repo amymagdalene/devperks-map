@@ -1,0 +1,14 @@
+name: ImprovMX Free
+provider: ImprovMX
+category: email
+kind: free-plan
+status: open
+what: Email forwarding for one custom domain with 25 aliases
+duration: No end date
+who: [everyone]
+conditions: Forwarding only on the free plan. Sending from your domain and higher limits are paid.
+card: no
+official_countries: unknown
+limits: 1 domain, 25 aliases, 500 forwarded emails a day, 7-day email log.
+source: https://improvmx.com/pricing/
+last_checked: 2026-12-26

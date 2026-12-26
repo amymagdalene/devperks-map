@@ -1,0 +1,13 @@
+name: Datadog Learning Center
+provider: Datadog
+category: learning
+kind: free-plan
+status: open
+what: Hands-on Datadog courses that run on real cloud compute instances, with learning paths for the certification exams
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. The learning platform is free, with a badge for each finished learning path; the certification exams are a separate step.
+card: unknown
+official_countries: unknown
+source: https://learn.datadoghq.com/
+last_checked: 2026-12-26

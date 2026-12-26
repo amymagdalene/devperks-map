@@ -1,0 +1,13 @@
+name: Firebase Crashlytics
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: Crash reporting for mobile apps at no cost
+duration: No end date
+who: [everyone]
+conditions: No cost for mobile apps. Web apps are billed at Google Cloud prices.
+card: unknown
+official_countries: unknown
+source: https://firebase.google.com/products/crashlytics
+last_checked: "2026-12-26"

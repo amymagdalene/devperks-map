@@ -1,0 +1,16 @@
+name: AWS Free Tier credits
+provider: AWS
+category: cloud
+kind: credit
+status: open
+what: $100 in credit at signup and up to $100 more for trying key AWS services
+duration: 6 months
+who: [everyone]
+conditions: New customers only; anyone who has or had an AWS account is not eligible. Most people can sign up without a payment method, but AWS may ask some for one to verify identity.
+limits: The Free plan covers 90+ services and leaves out some that could use up the credit at once. Free plan accounts cannot use other promotional credit, such as AWS Activate.
+how: Create an AWS account; it starts on the Free plan with $100. Earn up to $100 more by finishing the activities in the Explore AWS widget within 6 months.
+after: After 6 months, or when the credit is spent, the account is suspended with no charge. You have 90 days to move to the Paid plan before AWS deletes the account and its data.
+card: no
+official_countries: unknown
+source: https://aws.amazon.com/free/free-tier-faqs/
+last_checked: 2026-12-26

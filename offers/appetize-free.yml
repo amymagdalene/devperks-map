@@ -1,0 +1,14 @@
+name: Appetize Free
+provider: Appetize
+category: testing
+kind: free-plan
+status: open
+what: "Android and iOS apps run in the browser on cloud devices: 30 minutes a month for a single user"
+duration: No end date
+who: [everyone]
+conditions: Single user with at most 2 active devices. Paid plans start at $59 a month with 500 minutes.
+limits: 1 user, 2 active devices, 30 minutes refilled every month, 3 minutes per session.
+card: unknown
+official_countries: unknown
+source: https://appetize.io/pricing
+last_checked: 2026-12-26

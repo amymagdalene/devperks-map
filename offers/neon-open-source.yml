@@ -1,0 +1,16 @@
+name: Neon Open Source Program
+provider: Neon
+category: database
+kind: program
+status: open
+what: GitHub Sponsors payment plus Neon credits, an extended Free plan and AI Gateway credits
+duration: 6 months, then you can apply again
+who: [maintainers]
+conditions: Public repository under an OSI-approved license, actively maintained, with an active GitHub Sponsors profile. Commercial projects need a large community and a self-hosted option. Using Neon is not required. You show a Neon badge.
+limits: Payment size, and whether it is one-time or monthly, depends on the project's popularity, uniqueness and repository activity.
+how: Apply on the program page.
+after: Nothing renews by itself. Neon emails about a month before the term ends.
+card: unknown
+official_countries: unknown
+source: https://neon.com/programs/open-source
+last_checked: 2026-12-26

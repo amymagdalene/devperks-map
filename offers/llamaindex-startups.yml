@@ -1,0 +1,17 @@
+name: LlamaIndex for Startups
+provider: LlamaIndex
+category: ai-api
+kind: program
+status: open
+what: $2,000 in LlamaParse credits for document parsing and extraction, plus direct engineer support in Slack
+duration: 1 year
+who: [startups]
+conditions: First-time LlamaIndex customers that raised at least $250K and less than $50M.
+limits: $2,000 covers about 130,000 pages of Agentic parsing at normal rates.
+how: Fill in the short application on the startups page.
+after: You buy more credits or move to a paid plan. Whether jobs pause at zero depends on your billing settings.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://www.llamaindex.ai/startups
+last_checked: 2026-12-26

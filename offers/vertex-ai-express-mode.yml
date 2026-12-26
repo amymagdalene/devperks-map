@@ -1,0 +1,16 @@
+name: Google Cloud Gemini express mode
+provider: Google
+category: ai-api
+kind: trial
+status: open
+what: Up to 90 days of Gemini API use on Google Cloud at no cost, within set quotas, with no billing account
+duration: 90 days
+who: [everyone]
+conditions: For new Google Cloud customers over 18 with a gmail.com account, not government bodies. Business use only and no personal data. Separate from the Google Cloud free trial credit.
+limits: Only the listed Gemini models, for example 10 requests a minute on Gemini 2.5 Pro. No Gemini Live API.
+how: Sign in with a gmail.com Google account and open Express Mode in the Google Cloud console.
+after: Express mode features and APIs stop working until you add a Cloud Billing account.
+card: no
+official_countries: unknown
+source: https://docs.cloud.google.com/gemini/platform/models/start/express-mode
+last_checked: 2026-12-26

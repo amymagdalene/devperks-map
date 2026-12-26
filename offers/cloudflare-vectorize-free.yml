@@ -1,0 +1,14 @@
+name: "Cloudflare Vectorize (Workers Free)"
+provider: "Cloudflare"
+category: database
+kind: free-plan
+status: open
+what: "Vector database for Workers: 30 million queried vector dimensions a month and 5 million stored"
+duration: "No end date"
+who: [everyone]
+conditions: "Included in the Workers Free plan. There is no charge for CPU, memory or idle indexes."
+limits: "30 million queried vector dimensions a month, 5 million stored vector dimensions, 100 indexes."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/vectorize/platform/pricing/
+last_checked: 2026-12-26

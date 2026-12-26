@@ -1,0 +1,14 @@
+name: Claude Free
+provider: Anthropic
+category: ai
+kind: free-plan
+status: open
+what: Claude chat on web, desktop and mobile with web search, file creation, code execution and Artifacts
+duration: No end date
+who: [everyone]
+conditions: Only in countries on Anthropic's supported list. Chats are used to improve models only if you allow it in settings, or if they are flagged for safety review. Claude Code needs a paid plan.
+limits: Limited usage in every 5-hour window and every week; the pricing page gives no numbers.
+card: unknown
+official_countries: claude-ai
+source: https://claude.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: AppFlowy Cloud Personal
+provider: AppFlowy
+category: teamwork
+kind: free-plan
+status: open
+what: Open-source workspace for docs, databases and boards with unlimited guest editors and 100 MB of storage
+duration: No end date
+who: [everyone]
+conditions: "For personal use: one workspace owner and no extra members. AI features are a limited trial. AppFlowy can also be self-hosted."
+limits: 1 workspace owner. 100 MB of storage. 7 MB per file upload. 1 form. 1 chart. 7 days of version history.
+after: If a paid workspace is cancelled it moves to this plan, and use above the free limits may be restricted.
+card: unknown
+official_countries: unknown
+source: https://appflowy.com/pricing
+last_checked: 2026-12-26

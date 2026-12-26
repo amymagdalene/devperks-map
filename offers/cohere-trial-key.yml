@@ -1,0 +1,17 @@
+name: Cohere trial API key
+provider: Cohere
+category: ai-api
+kind: free-plan
+status: open
+what: Free API calls to Cohere chat, embedding, rerank and transcription models, up to 1,000 calls a month
+duration: No end date
+who: [everyone]
+conditions: Not allowed for production or commercial use. Prompts and outputs may be used to train Cohere models unless you switch that off under Data Controls.
+limits: "1,000 API calls a month. Chat: 20 requests a minute per model. Embed: 2,000 inputs a minute (images 5). Rerank: 10 requests a minute. Audio transcription: 20 requests a minute."
+how: Sign up; a trial key is made for the account automatically.
+after: For more, create a production key, which is billed per use. A few newer chat models keep trial limits even then.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://docs.cohere.com/docs/rate-limits
+last_checked: 2026-12-26

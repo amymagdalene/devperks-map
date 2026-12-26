@@ -1,0 +1,16 @@
+name: Amazon Q Developer Free Tier
+provider: AWS
+category: ai
+kind: free-plan
+status: open
+what: 50 agentic requests a month for chat and coding in the IDE or CLI
+duration: No end date stated, but IDE plugins end 30 April 2027
+who: [everyone]
+conditions: Free limits in the IDE are only for AWS Builder ID sign-ins. AWS may use Free Tier content to improve the service unless you opt out. IDE plugin support ends on 30 April 2027.
+limits: 50 agentic requests a month. Java upgrade transformation of 1,000 lines of code a month.
+after: AWS points IDE plugin users to Kiro, its newer coding tool.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://aws.amazon.com/q/developer/pricing/
+last_checked: 2026-12-26

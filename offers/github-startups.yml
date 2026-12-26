@@ -1,0 +1,16 @@
+name: GitHub for Startups
+provider: GitHub
+category: devops
+kind: credit
+status: open
+what: $10,000 in GitHub credits for Enterprise, Copilot, Advanced Security and Actions
+duration: Up to 12 months
+who: [startups]
+conditions: Affiliated with a GitHub for Startups partner, with outside funding up to Series B, not on GitHub Enterprise in the past six months, and never given GitHub credits or Enterprise licenses. A valid payment method is required.
+limits: One time per startup, for one Enterprise Cloud account on GitHub.com. Not for Enterprise Server or data residency. Expect a test charge on your payment method; if it fails, the account is locked.
+after: When credits are used up or expire, active products move to standard paid billing on the payment method on file. Downgrading early forfeits the remaining credits.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://github.com/enterprise/startups
+last_checked: 2026-12-26

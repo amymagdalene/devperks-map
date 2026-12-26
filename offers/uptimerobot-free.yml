@@ -1,0 +1,14 @@
+name: UptimeRobot Free
+provider: UptimeRobot
+category: monitoring
+kind: free-plan
+status: open
+what: 50 uptime monitors checked every 5 minutes, with 1 basic status page
+duration: No end date
+who: [everyone]
+conditions: The pricing page says it is for personal and commercial projects. No team seats.
+limits: 5-minute check interval. HTTP, port, ping and keyword monitors. 3 months of data history. 5 integrations. SSL monitoring is on paid plans only.
+card: no
+official_countries: unknown
+source: https://uptimerobot.com/pricing/
+last_checked: 2026-12-26

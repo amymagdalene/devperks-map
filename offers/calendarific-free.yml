@@ -1,0 +1,14 @@
+name: Calendarific Free plan
+provider: Calendarific
+category: apis
+kind: free-plan
+status: open
+what: 500 public holiday API calls a month
+duration: No end date
+who: [everyone]
+conditions: Credit to Calendarific is required. One language and limited historical data.
+limits: 500 calls a month.
+card: unknown
+official_countries: unknown
+source: https://calendarific.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Loggly Lite
+provider: SolarWinds
+category: monitoring
+kind: free-plan
+status: open
+what: Centralized log management for 200 MB of logs a day
+duration: No end date
+who: [everyone]
+conditions: Sign-up starts a 30-day trial of all features without a card. The account then turns into the free Lite plan. Alerts and API access are paid.
+limits: 200 MB a day, 7 days of retention.
+card: no
+official_countries: unknown
+source: https://www.loggly.com/plans-and-pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Pixabay API
+provider: Pixabay
+category: apis
+kind: free-plan
+status: open
+what: API for searching and retrieving royalty-free Pixabay images and videos, up to 100 requests per 60 seconds
+duration: No end date
+who: [everyone]
+conditions: Needs an API key. Show users that search results come from Pixabay. Images may not be hotlinked permanently, and mass downloads are not allowed.
+limits: 100 requests per 60 seconds by default, tied to the API key. Requests must be cached for 24 hours.
+card: unknown
+official_countries: unknown
+source: https://pixabay.com/api/docs/
+last_checked: 2026-12-26

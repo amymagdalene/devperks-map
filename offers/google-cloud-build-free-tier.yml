@@ -1,0 +1,15 @@
+name: Google Cloud Build free tier
+provider: Google
+category: devops
+kind: free-plan
+status: open
+what: 2,500 free build-minutes a month on Google Cloud Build
+duration: No end date
+who: [everyone]
+conditions: Per billing account, for e2-standard-2 machines in the default pool. Google calls it a promotional free tier whose limit can change.
+limits: 2,500 build-minutes a month. Queue time is not counted.
+after: Extra build-minutes are billed per minute to the billing account.
+card: unknown
+official_countries: unknown
+source: https://cloud.google.com/build/pricing
+last_checked: 2026-12-26

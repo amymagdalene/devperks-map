@@ -1,0 +1,14 @@
+name: Mend Renovate Community Cloud
+provider: Mend.io
+category: devops
+kind: free-plan
+status: open
+what: Hosted dependency update bot for an unlimited number of public and private repositories
+duration: No end date
+who: [everyone]
+conditions: The hosted free edition of the open-source Renovate tool. The Renovate CLI can also be self-hosted at no cost.
+limits: 1 job at a time per organization. Active repositories are checked every 4 hours. Each job gets 1 vCPU, 3 GB of memory, 15 GB of disk and up to 30 minutes.
+card: unknown
+official_countries: unknown
+source: https://docs.renovatebot.com/mend-hosted/overview/
+last_checked: 2026-12-26

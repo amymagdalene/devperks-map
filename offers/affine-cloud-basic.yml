@@ -1,0 +1,14 @@
+name: AFFiNE Cloud Free
+provider: AFFiNE
+category: teamwork
+kind: free-plan
+status: open
+what: Open-source docs and whiteboard workspace with unlimited local workspaces and 10 GB of cloud storage
+duration: No end date
+who: [everyone]
+conditions: The local editor is open source and unlimited. The limits apply to the hosted cloud sync and sharing.
+limits: 10 GB of cloud storage. 10 MB per file. 3 members per workspace. 7 days of cloud version history. 3 login devices.
+card: unknown
+official_countries: unknown
+source: https://affine.pro/pricing
+last_checked: 2026-12-26

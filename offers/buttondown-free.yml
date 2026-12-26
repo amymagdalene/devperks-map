@@ -1,0 +1,14 @@
+name: Buttondown Free
+provider: Buttondown
+category: email
+kind: free-plan
+status: open
+what: Newsletter service, free for your first 100 subscribers
+duration: No end date
+who: [everyone]
+conditions: Only active subscribers are counted. Pricing assumes at most one email a day to the whole list.
+card: unknown
+official_countries: unknown
+limits: 100 subscribers.
+source: https://buttondown.com/pricing
+last_checked: 2026-12-26

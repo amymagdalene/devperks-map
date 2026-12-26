@@ -1,0 +1,15 @@
+name: Web3Forms Free
+provider: Web3Forms
+category: backend
+kind: free-plan
+status: open
+what: Contact form API for static sites with 250 submissions a month, unlimited forms and domains
+duration: No end date
+who: [everyone]
+conditions: File uploads, auto-replies, webhooks and several recipients need a paid plan.
+limits: 250 submissions a month, unlimited forms and domains under fair use, up to 3 email addresses, spam protection, custom redirect page.
+after: New submissions stop until the next month. Pro is $149 a year; a $49 a year plan exists for students, startups and nonprofits who apply.
+card: unknown
+official_countries: unknown
+source: https://web3forms.com/pricing
+last_checked: 2026-12-26

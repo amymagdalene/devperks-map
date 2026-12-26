@@ -1,0 +1,13 @@
+name: JitPack for open source
+provider: JitPack
+category: devops
+kind: free-plan
+status: open
+what: Free builds and Maven hosting of JVM and Android libraries from public Git repositories
+duration: No end date
+who: [everyone]
+conditions: Free for open-source (public) repositories. Building from private repositories needs a paid subscription from $12 a month.
+card: unknown
+official_countries: unknown
+source: https://jitpack.io/private
+last_checked: 2026-12-26

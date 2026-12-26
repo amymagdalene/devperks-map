@@ -1,0 +1,15 @@
+name: Beekeeper Studio Community Edition
+provider: Beekeeper Studio
+category: tools
+kind: free-plan
+status: open
+what: Open-source SQL editor and database manager with a reduced feature set, free to use
+duration: No end date
+who: [everyone]
+conditions: Meant for students, individuals, non-profits and businesses with fewer than 10 employees or under $1 million in yearly revenue. Larger organisations are asked to buy a licence. Some features and databases are paid.
+limits: Free features work on any number of devices with no licence.
+how: Download the app. No account is needed.
+card: no
+official_countries: unknown
+source: https://www.beekeeperstudio.io/pricing/
+last_checked: 2026-12-26

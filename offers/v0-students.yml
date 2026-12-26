@@ -1,0 +1,14 @@
+name: v0 for Students
+provider: Vercel
+category: ai
+kind: program
+status: open
+what: "$20 of v0 credits every month"
+duration: 1 year
+who: [students]
+conditions: Only for students at a school on v0's active list, which v0 describes as US-based universities, though it also shows Waterloo in Canada. You need a valid student email address.
+how: Press Verify student status on the page and confirm with your school email.
+card: unknown
+official_countries: unknown
+source: https://v0.app/students
+last_checked: 2026-12-26

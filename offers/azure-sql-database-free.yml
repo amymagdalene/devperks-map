@@ -1,0 +1,16 @@
+name: "Azure SQL Database free tier"
+provider: "Microsoft"
+category: database
+kind: free-plan
+status: open
+what: "Up to 10 serverless SQL databases, each with 100,000 vCore seconds, 32 GB data and 32 GB backup storage a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Lasts as long as the Azure subscription. New General Purpose databases only; an existing one cannot be converted. Works with most subscription types, but not Azure for Students Starter. No SLA."
+limits: "Per database a month: 100,000 vCore seconds, 32 GB data, 32 GB backup storage. 10 free databases per subscription. Databases pause after 15 idle minutes."
+how: "Create a new database in the Azure portal and choose the free offer; pick whether to pause or keep running at the monthly limit."
+after: "At the monthly limit the database either pauses until the next month or stays online and is billed at serverless rates, as you chose."
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/azure/azure-sql/database/free-offer
+last_checked: 2026-12-26

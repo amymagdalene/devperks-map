@@ -1,0 +1,15 @@
+name: ACCESS Allocations
+provider: ACCESS (US NSF)
+category: cloud
+kind: program
+status: open
+what: "Free time on US research supercomputers and clouds: up to 400,000 ACCESS Credits for a first Explore project"
+duration: 12 months, or the length of the supporting grant if longer
+who: [researchers, teachers]
+conditions: To lead a project you must be a US-based researcher or educator, graduate student or above, linked to an eligible organization. Your institutional email must match it. One project in total for work without a merit-reviewed grant.
+limits: "Credit limits: Explore 400,000, Discover 1,500,000, Accelerate 3,000,000. Half is released on approval and the rest after a short progress report. Credits are exchanged for time on a chosen resource such as Jetstream2."
+how: Create an ACCESS account, submit an Explore request with a title, short overview and CV (graduate students add an advisor letter), then exchange the credits for a resource. Answers usually take 1 to 2 business days.
+card: unknown
+official_countries: [US]
+source: https://allocations.access-ci.org/project-types
+last_checked: 2026-12-26

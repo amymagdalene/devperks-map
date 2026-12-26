@@ -1,0 +1,15 @@
+name: Mailsac free account
+provider: Mailsac
+category: testing
+kind: free-plan
+status: open
+what: Disposable test inboxes with an API key, 1 private address and 1,500 operations a month
+duration: No end date
+who: [everyone]
+conditions: Any @mailsac.com inbox receives mail without sign-up. Public inboxes can be read by anyone, so use made-up data.
+card: unknown
+official_countries: unknown
+limits: 1 private address, 1,500 API operations a month.
+after: Service continues to 125% of the limit, then the API pauses until the 1st of the next month.
+source: https://mailsac.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Jitsi Meet (meet.jit.si)
+provider: 8x8
+category: teamwork
+kind: free-plan
+status: open
+what: Open-source video meetings in the browser with screen sharing, up to 95 minutes each
+duration: No end date
+who: [everyone]
+conditions: Creating a room needs a Google, GitHub or Facebook login; guests join without one. The 95-minute limit began on 9 October 2026 and Jitsi says more changes are coming. The software can also be self-hosted.
+limits: 95 minutes per meeting on meet.jit.si. The terms cap free use at 25 active devices or browser tabs a month across your accounts.
+after: Above the monthly cap 8x8 may limit use or ask you to move to a paid service.
+card: unknown
+official_countries: unknown
+source: https://jitsi.org/
+last_checked: 2026-12-26

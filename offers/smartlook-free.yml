@@ -1,0 +1,13 @@
+name: Smartlook Free
+provider: Splunk
+category: monitoring
+kind: free-plan
+status: closed
+what: Session replay and heatmaps on a product that is being shut down
+duration: Platform is switched off on 30 September 2027
+who: [everyone]
+conditions: Smartlook stopped selling new subscriptions on 31 May 2026. Existing accounts can use the free plan until 30 September 2027, when all data is deleted.
+card: unknown
+official_countries: unknown
+source: https://www.smartlook.com/
+last_checked: "2026-12-26"

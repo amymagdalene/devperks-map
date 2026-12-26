@@ -1,0 +1,15 @@
+name: Twist Free
+provider: Doist
+category: teamwork
+kind: free-plan
+status: open
+what: Thread-based team chat with access to the last month of messages, 5 integrations and 5 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Comments and messages older than one month cannot be viewed or searched on the free plan.
+limits: 1 month of visible history. 5 integrations. 5 GB of file storage. 500 member accounts.
+after: Older messages stay stored and become visible again after an upgrade.
+card: unknown
+official_countries: unknown
+source: https://twist.com/pricing
+last_checked: 2026-12-26

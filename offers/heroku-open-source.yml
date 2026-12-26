@@ -1,0 +1,17 @@
+name: Heroku Open Source Credit Program
+provider: Heroku
+category: hosting
+kind: credit
+status: open
+what: Monthly Heroku credit for 12 months for open source projects, set per project and usually $25 to $500 a month
+duration: 12 months; you can apply again each year
+who: [maintainers]
+conditions: You must be a maintainer, and the project's infrastructure must run or be planned to run on Heroku. The project needs a code of conduct and a standard license. Open worldwide except to Salesforce staff and government officials.
+limits: Credits cover Heroku Dynos, Postgres and Key-Value Store, not paid third-party add-ons. Unused monthly credit is lost and cannot be transferred.
+how: Have a Heroku account verified with a credit or debit card, then send the application form on the program page. Applications are reviewed once a month.
+after: Usage above the monthly credit, and any third-party add-on, is charged to the card on file at standard prices.
+card: yes
+official_countries: all
+excluded_countries: [CU, IR, KP, RU, SY]
+source: https://www.heroku.com/open-source-credit-program/
+last_checked: 2026-12-26

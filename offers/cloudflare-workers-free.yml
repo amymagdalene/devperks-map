@@ -1,0 +1,15 @@
+name: Cloudflare Workers Free
+provider: Cloudflare
+category: hosting
+kind: free-plan
+status: open
+what: 100,000 Worker requests a day with 10 ms CPU time each, plus free daily amounts of KV, D1, Durable Objects and Queues
+duration: No end date
+who: [everyone]
+conditions: No credit card needed to start. Requests for static assets are free and unlimited. Daily limits reset at 00:00 UTC.
+limits: "KV: 100,000 reads and 1,000 writes a day, 1 GB stored. D1: 5 million rows read and 100,000 rows written a day, 5 GB storage. Durable Objects: 100,000 requests a day, SQLite-backed only. Queues: 10,000 operations a day."
+after: Over a daily limit, further operations of that type fail with an error until the reset.
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/workers/platform/pricing/
+last_checked: 2026-12-26

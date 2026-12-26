@@ -1,0 +1,13 @@
+name: Gemini Code Assist for individuals
+provider: Google
+category: ai
+kind: free-plan
+status: closed
+what: Free Gemini coding help in VS Code and JetBrains IDEs with a personal Google account
+duration: Ended 18 June 2026
+who: [everyone]
+conditions: The IDE extensions stopped serving personal accounts, and signing in with Google no longer works there. Google points users to Antigravity.
+card: unknown
+official_countries: unknown
+source: https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals
+last_checked: 2026-12-26

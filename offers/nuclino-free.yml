@@ -1,0 +1,15 @@
+name: Nuclino Free
+provider: Nuclino
+category: teamwork
+kind: free-plan
+status: open
+what: Team wiki and collaborative docs with up to 50 items, 3 canvases and 2 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Items are documents, counted across all workspaces. Version history, publishing and admin tools start on the Starter plan.
+limits: 50 items. 3 canvases. 2 GB of total storage.
+after: A team that lets the 14-day trial of a paid plan end can stay on the free plan without the paid features.
+card: unknown
+official_countries: unknown
+source: https://www.nuclino.com/pricing
+last_checked: 2026-12-26

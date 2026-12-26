@@ -1,0 +1,14 @@
+name: TryHackMe Free
+provider: TryHackMe
+category: learning
+kind: free-plan
+status: open
+what: Browser-based security training with the free rooms and 1 hour a day on the AttackBox practice machine
+duration: No end date
+who: [everyone]
+conditions: Only rooms marked free and limited parts of the learning paths. Students can get a further 20% off the paid annual plan.
+limits: Free rooms only, limited access to learning paths, AttackBox limited to 1 hour a day.
+card: unknown
+official_countries: unknown
+source: https://tryhackme.com/pricing
+last_checked: 2026-12-26

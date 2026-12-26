@@ -1,0 +1,15 @@
+name: PolyDoc Free
+provider: PolyDoc
+category: apis
+kind: free-plan
+status: open
+what: 150 HTML-to-PDF or screenshot conversions a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 150 conversions a month, 50 requests a minute and 5 a second, 30 second timeout, HTML up to 2 MB and the files it loads up to 2 MB in total.
+after: Once the limit and any allowed overage are used up, conversions return HTTP 402 until the next period starts.
+card: no
+official_countries: unknown
+source: https://polydoc.tech/pricing
+last_checked: 2026-12-26

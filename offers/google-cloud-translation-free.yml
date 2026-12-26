@@ -1,0 +1,16 @@
+name: Google Cloud Translation free characters
+provider: Google
+category: ai-api
+kind: free-plan
+status: open
+what: First 500,000 characters of translation each month free, given as a $10 monthly credit
+duration: No end date
+who: [everyone]
+conditions: Needs a Google Cloud project with billing turned on. The credit is shared by Translation Basic and Advanced, does not roll over and does not cover formatted documents.
+limits: 500,000 characters a month.
+after: Characters above the free amount are billed monthly.
+card: yes
+trains_on_data: no
+official_countries: unknown
+source: https://cloud.google.com/translate/pricing
+last_checked: 2026-12-26

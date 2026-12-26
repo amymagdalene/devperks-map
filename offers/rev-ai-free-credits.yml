@@ -1,0 +1,15 @@
+name: Rev AI free credits
+provider: Rev
+category: ai-api
+kind: credit
+status: open
+what: Free credits equal to 5 hours of Reverb speech-to-text, usable on every Rev AI product
+duration: Not stated on the offer page
+who: [everyone]
+conditions: One-time credit at sign-up. The terms let Rev use customer content to train its own speech recognition models, but not generative ones.
+after: Usage is paid as you go.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://www.rev.ai/pricing
+last_checked: 2026-12-26

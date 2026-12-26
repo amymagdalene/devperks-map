@@ -1,0 +1,15 @@
+name: "AWS Amplify Basic plan"
+provider: "AWS"
+category: hosting
+kind: free-plan
+status: open
+what: "Full-stack web app hosting with a Postgres database: up to 25 apps, 100 GB data transfer and 1 million requests a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Needs an AWS account. Teammates can be added at no cost. Other AWS services your app uses, such as S3 or Bedrock, are billed separately."
+limits: "25 apps with 2 environments each, 2 backends, 10 branches; hosting: 5 vCPU-hours and 400 GB-hours; per backend: 100 BCU-hours and 1 GB database storage; 100 GB data transfer, 1 million requests."
+after: "When an allowance runs out, that part pauses until the next month, so a site can stop serving. Amplify itself never bills on Basic."
+card: unknown
+official_countries: unknown
+source: https://aws.amazon.com/amplify/pricing/
+last_checked: 2026-12-26

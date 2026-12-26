@@ -1,0 +1,13 @@
+name: Fontsource
+provider: Fontsource
+category: design
+kind: free-plan
+status: open
+what: Open-source fonts packaged as npm dependencies so you can host them on your own site
+duration: No end date
+who: [everyone]
+conditions: Each font keeps its own licence, mostly the SIL Open Font License, so check it before use. You install a font family as a package and serve the files yourself.
+card: no
+official_countries: unknown
+source: https://fontsource.org/docs/getting-started/introduction
+last_checked: 2026-12-26

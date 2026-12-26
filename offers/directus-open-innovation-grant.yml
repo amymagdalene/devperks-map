@@ -1,0 +1,14 @@
+name: "Directus Open Innovation Grant"
+provider: "Directus"
+category: backend
+kind: program
+status: open
+what: "Free licence to self-host Directus with full access and no feature limits"
+duration: "No end date"
+who: [everyone]
+conditions: "For individuals and organizations with under $5 million annual revenue and fewer than 50 employees. Covers self-hosting only; Directus cloud hosting for grant holders costs $99 a month."
+how: "Request a licence key from the pricing page."
+card: unknown
+official_countries: unknown
+source: https://directus.com/pricing
+last_checked: 2026-12-26

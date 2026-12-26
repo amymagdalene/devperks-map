@@ -1,0 +1,14 @@
+name: OSS-Fuzz
+provider: Google
+category: security
+kind: program
+status: open
+what: Free continuous fuzz testing on Google's infrastructure, with private bug reports to maintainers
+duration: No end date
+who: [maintainers]
+conditions: Open source projects only. A project must have a significant user base or be critical to global IT infrastructure; Google decides case by case.
+how: Open a pull request in the google/oss-fuzz repository that adds your project, then set up the build once it is accepted.
+card: unknown
+official_countries: unknown
+source: https://google.github.io/oss-fuzz/getting-started/accepting-new-projects/
+last_checked: 2026-12-26

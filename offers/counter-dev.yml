@@ -1,0 +1,13 @@
+name: Counter
+provider: Counter
+category: monitoring
+kind: free-plan
+status: open
+what: Simple open source web analytics offered at no charge
+duration: No end date
+who: [everyone]
+conditions: No visit limit is stated. Paying is optional. The code is open source under AGPL-3.0.
+card: unknown
+official_countries: unknown
+source: https://counter.dev/
+last_checked: 2026-12-26

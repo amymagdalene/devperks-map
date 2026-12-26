@@ -1,0 +1,15 @@
+name: Xitoring Free
+provider: Xitoring
+category: monitoring
+kind: free-plan
+status: open
+what: "8 uptime checks, such as ping and HTTP"
+duration: No end date
+who: [everyone]
+conditions: The free plan is not on the price table. The cheapest plan shown there, Solo, is paid. New accounts start with a 14-day trial of a paid plan.
+limits: "8 checks, 1 month of data retention, server metrics every 5 minutes, 1 SLA target."
+after: At the limit you cannot add new monitors. Existing ones keep running.
+card: no
+official_countries: unknown
+source: https://xitoring.com/uptime-monitoring
+last_checked: "2026-12-26"

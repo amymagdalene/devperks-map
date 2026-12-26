@@ -1,0 +1,17 @@
+name: Vulavula API Free plan
+provider: Lelapa AI
+category: ai-api
+kind: free-plan
+status: open
+what: 100 API calls a month for speech to text and translation in African languages such as isiZulu, isiXhosa and Sesotho
+duration: No end date
+who: [everyone]
+conditions: You contact Lelapa AI for an API key, as each new account is set up by hand. Keys expire every 90 days and can be made again on the platform.
+limits: 100 calls a month and 60 requests a minute, shared by all keys in a project. A model that has been idle can take up to 10 minutes to answer its first request.
+how: Ask for an account through the contact link in the docs, then create a key on vulavula.lelapa.ai.
+after: Calls return an error until the allowance resets on the 1st of the month, or you move to a paid plan from $9.99 a month.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://docs.lelapa.ai/overview/plans
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Xirsys Free Developer Account
+provider: Xirsys
+category: backend
+kind: free-plan
+status: open
+what: "WebRTC STUN/TURN service: unlimited STUN and 500 MB of TURN bandwidth a month"
+duration: No end date
+who: [everyone]
+conditions: The first 30 days include all 12 regions and production features. After day 30 the account stays active with one region and 2 channels.
+limits: "After the first 30 days: 1 region, 2 channels, unlimited STUN, 500 MB a month of TURN."
+after: At 500 MB the TURN relay stops until the monthly reset or an upgrade; STUN keeps working.
+card: unknown
+official_countries: unknown
+source: https://xirsys.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,17 @@
+name: OpenAI free daily tokens for shared data
+provider: OpenAI
+category: ai-api
+kind: program
+status: open
+what: Up to 1M tokens a day on top models and 10M on smaller ones, free, for API traffic you share with OpenAI
+duration: No end date; OpenAI gives 30 days notice before ending it
+who: [everyone]
+conditions: Only organizations shown the offer in their data sharing settings. Needs a positive account balance. Shared inputs and outputs are used to evaluate and train models.
+limits: "Launch and Grow organizations: 1M and 10M tokens a day for the two model groups. Build: 250,000 and 2.5M. Shared across each group, reset at 00:00 UTC. Fine-tuned models, evals and tool use are not covered."
+how: Turn on sharing of inputs and outputs in the organization data controls, for all or selected projects.
+after: A request that goes past the daily quota is billed in full at normal rates.
+trains_on_data: yes
+card: unknown
+official_countries: openai-api
+source: https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai
+last_checked: 2026-12-26

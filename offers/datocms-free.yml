@@ -1,0 +1,15 @@
+name: DatoCMS Free
+provider: DatoCMS
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 3 projects, 300 records, 10 GB traffic and 100,000 content API calls a month
+duration: No end date
+who: [everyone]
+conditions: "One collaborator per project. The plan has no overages: when a monthly limit is reached the service stops responding until the next month."
+limits: 3 projects, 1 collaborator, 100 models, 5 locales, 300 records, 10 GB traffic a month, 100k delivery API calls and 25k management API calls a month, 120 minutes of video streaming a month, 200 MB upload size.
+after: The service stops working as expected when a monthly limit is hit. Professional starts at 149 euros a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://www.datocms.com/pricing
+last_checked: 2026-12-26

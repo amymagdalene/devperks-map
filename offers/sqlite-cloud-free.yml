@@ -1,0 +1,13 @@
+name: "SQLite Cloud Free"
+provider: "SQLite AI"
+category: database
+kind: free-plan
+status: closed
+what: "Hosted SQLite database node with 1 CPU, 256 MB RAM and 512 MB storage"
+duration: "Ended"
+who: [everyone]
+conditions: "Closed to new accounts since 8 December 2026, when SQLite AI announced it is joining Akamai. The service shuts down for good on 29 January 2027."
+card: unknown
+official_countries: unknown
+source: https://blog.sqlite.ai/sqliteai-is-joining-akamai
+last_checked: 2026-12-26

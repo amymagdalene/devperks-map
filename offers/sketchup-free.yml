@@ -1,0 +1,14 @@
+name: SketchUp Free
+provider: Trimble
+category: design
+kind: free-plan
+status: open
+what: SketchUp 3D modeler in the web browser with 10 GB of Trimble Connect cloud storage
+duration: No end date
+who: [everyone]
+conditions: "Open to anyone, for personal projects only: no commercial use. Runs in the web browser with nothing to download. SketchUp gives no support to free users."
+limits: 10 GB of cloud storage. Imports SKP, JPG and PNG files; exports SKP, PNG and STL.
+card: unknown
+official_countries: unknown
+source: https://sketchup.trimble.com/en/plans-and-pricing/sketchup-free
+last_checked: 2026-12-26

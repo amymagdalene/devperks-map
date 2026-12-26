@@ -1,0 +1,15 @@
+name: Infomaniak AI Services free credits
+provider: Infomaniak
+category: ai-api
+kind: credit
+status: open
+what: 1 million free credits for open models served from Switzerland through an OpenAI-compatible API
+duration: Not stated on the offer page
+who: [everyone]
+conditions: A valid payment card must be registered to confirm your identity when the account is created. After the credits, use is billed at the end of each month by tokens or generation time.
+after: Pay as you go once the free credits are used.
+card: yes
+trains_on_data: unknown
+official_countries: unknown
+source: https://www.infomaniak.com/en/hosting/ai-services
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Calendly Free
+provider: Calendly
+category: teamwork
+kind: free-plan
+status: open
+what: Scheduling page with one event type, one calendar connection and unlimited one-on-one meetings
+duration: No end date
+who: [everyone]
+conditions: Only one event type and one connected calendar. More event types need the Standard plan.
+limits: 1 event type. 1 calendar connection. One-on-one scheduling only.
+card: no
+official_countries: unknown
+source: https://calendly.com/pricing
+last_checked: 2026-12-26

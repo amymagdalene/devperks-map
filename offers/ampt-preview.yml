@@ -1,0 +1,14 @@
+name: "Ampt Preview tier"
+provider: "Ampt"
+category: hosting
+kind: free-plan
+status: open
+what: "Deploy JavaScript apps to AWS without setup: one developer sandbox and one auto-pausing permanent stage"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for trying Ampt and building a first project. Quotas apply to invocations, compute minutes, bandwidth, data storage and file storage."
+limits: "1 developer sandbox and 1 permanent stage that pauses automatically. Ampt does not publish the quota numbers: its pricing page names the quotas but gives no figures."
+card: unknown
+official_countries: unknown
+source: https://getampt.com/pricing
+last_checked: 2026-12-26

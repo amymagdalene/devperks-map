@@ -1,0 +1,16 @@
+name: Together AI Startup Accelerator
+provider: Together AI
+category: ai-api
+kind: credit
+status: open
+what: Up to $15,000, $30,000 or $50,000 in platform credits by funding stage, plus free engineering time
+duration: Not stated on the offer page
+who: [startups]
+conditions: "Tiers by money raised: up to $5M gives up to $15K and 3 engineering hours, $5M to $10M up to $30K and 6 hours, over $10M up to $50K and 10 hours. Together reviews each application."
+limits: Credits work for serverless inference, dedicated endpoints, fine-tuning and instant clusters, but not for Reserved GPU Clusters.
+how: Fill in the form on the startup accelerator page.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://www.together.ai/startup-accelerator
+last_checked: 2026-12-26

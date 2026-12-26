@@ -1,0 +1,15 @@
+name: deSEC DNS hosting
+provider: deSEC
+category: domains
+kind: free-plan
+status: open
+what: Free DNS hosting with DNSSEC, a REST API and dynamic DNS for domains you own
+duration: No end date
+who: [everyone]
+conditions: "Bring your own domain: new free dedyn.io names were suspended on 21 September 2026, with no date to reopen. The number of domains you may add grows as you secure them with DNSSEC."
+limits: API rate limits apply, for example 300 record changes a day per domain and 2,000 requests a day per user.
+how: Register an account with an email address and a captcha, then add your domain.
+card: unknown
+official_countries: unknown
+source: https://desec.readthedocs.io/en/latest/
+last_checked: 2026-12-26

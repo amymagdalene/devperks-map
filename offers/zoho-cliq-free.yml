@@ -1,0 +1,14 @@
+name: Zoho Cliq Free
+provider: Zoho
+category: teamwork
+kind: free-plan
+status: open
+what: Team chat with unlimited one-to-one and group chats, channels, 100 GB of file storage and 60-minute meetings
+duration: No end date
+who: [everyone]
+conditions: Only the latest 10,000 messages are searchable. External channels and call recording start on the Standard plan.
+limits: 10,000 searchable messages. 100 people per group chat and per channel. 100 GB of file storage per organization. Meetings of up to 100 participants and 60 minutes.
+card: unknown
+official_countries: unknown
+source: https://www.zoho.com/cliq/pricing.html
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Blender
+provider: Blender Foundation
+category: design
+kind: free-plan
+status: open
+what: Free, open-source 3D software licensed under the GNU GPL
+duration: No end date
+who: [everyone]
+conditions: "GPL licence: anyone may use, copy, modify and redistribute it with no limit. Changed versions you distribute must stay under the GPL."
+card: no
+official_countries: unknown
+source: https://docs.blender.org/manual/en/latest/getting_started/about/license.html
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Azure for Students
+provider: Microsoft
+category: cloud
+kind: credit
+status: open
+what: $100 in credit, plus free monthly amounts of 20+ popular services
+duration: 12 months, renewable each year while a student
+who: [students]
+conditions: Age 18 or older and a full-time student at an accredited two-year or four-year school, verified by school email. Microsoft says it covers more than 140 countries but does not list them on the offer page.
+limits: One subscription per student. The credit does not cover support plans, Azure DevOps, Visual Studio subscriptions or Marketplace products. The 20+ popular services are free for new Azure customers only.
+how: Sign up on the Azure for Students page with your school email address.
+after: When the credit is used up, the subscription is disabled unless you move to pay as you go. Compute can be removed after 90 days without activity, with notice.
+card: no
+official_countries: azure
+source: https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p/
+last_checked: 2026-12-26

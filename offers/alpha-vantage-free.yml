@@ -1,0 +1,14 @@
+name: Alpha Vantage free API key
+provider: Alpha Vantage
+category: apis
+kind: free-plan
+status: open
+what: Free stock market data API key with 25 requests a day
+duration: No end date
+who: [everyone]
+conditions: Covers most datasets. Realtime and 15-minute delayed US market data are paid only. Verified open-source or educational projects can get unlimited requests.
+limits: 25 API requests a day.
+card: unknown
+official_countries: unknown
+source: https://www.alphavantage.co/support/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Netlify Open Source Plan
+provider: Netlify
+category: hosting
+kind: program
+status: open
+what: 10,000 credits a month, free production deploys and unlimited team members
+duration: No end date
+who: [maintainers]
+conditions: Non-commercial project (paid support or hosting counts as commercial) with an OSI-approved, attribution or public domain Creative Commons license, a code of conduct and a link to Netlify on the main page or all inner pages.
+how: Fill in the form linked from the policy page; Netlify reviews it.
+after: Sites stay active when credits run out. Extra credits cost the Pro plan rate. Netlify downgrades sites that stop meeting the rules, after notice.
+card: unknown
+official_countries: unknown
+source: https://www.netlify.com/legal/open-source-policy/
+last_checked: 2026-12-26

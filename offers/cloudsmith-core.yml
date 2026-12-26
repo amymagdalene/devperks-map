@@ -1,0 +1,14 @@
+name: Cloudsmith Core
+provider: Cloudsmith
+category: devops
+kind: free-plan
+status: open
+what: Package and container registry with 500 MB of artifact data and 1 GB of package delivery
+duration: No end date
+who: [everyone]
+conditions: Meant for individual developers. Extra data cannot be bought on this plan. Public repositories with an open-source license can ask for a separate free plan with 50 GB of data and 200 GB of delivery.
+limits: 500 MB of artifact data. 1 GB of package delivery. Unlimited packages and repositories, over 30 package formats.
+card: unknown
+official_countries: unknown
+source: https://cloudsmith.com/pricing
+last_checked: 2026-12-26

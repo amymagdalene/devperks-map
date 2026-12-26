@@ -1,0 +1,14 @@
+name: Buypass Go SSL free certificates
+provider: Buypass
+category: security
+kind: free-plan
+status: closed
+what: Free TLS certificates from Buypass, issued through ACME
+duration: Ended 16 October 2025
+who: [everyone]
+conditions: Buypass stopped selling and issuing TLS/SSL certificates. They can no longer be ordered, renewed or replaced.
+after: Existing certificates stay valid until they expire or are revoked; revocation and status services keep running for them.
+card: unknown
+official_countries: unknown
+source: https://www.buypass.com/products/tls-ssl-certificates/go-ssl
+last_checked: 2026-12-26

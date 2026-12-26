@@ -1,0 +1,14 @@
+name: IFTTT Free
+provider: IFTTT
+category: tools
+kind: free-plan
+status: open
+what: 1,000 credits a month for Applet runs, with unlimited Applets and all services
+duration: No end date
+who: [everyone]
+conditions: Applet runs, MCP usage and AI features all draw on the monthly credits. Faster Applets and more credits start at $4.99 a month.
+limits: 1,000 credits a month. Applets that poll check for new triggers every hour. One account per connected service.
+card: unknown
+official_countries: unknown
+source: https://ifttt.ai/plans
+last_checked: 2026-12-26

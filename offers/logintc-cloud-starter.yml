@@ -1,0 +1,13 @@
+name: LoginTC Cloud Starter
+provider: LoginTC
+category: security
+kind: free-plan
+status: open
+what: Two-factor authentication with push approval for up to 3 users, for VPNs and firewalls
+duration: No end date
+who: [everyone]
+conditions: Free for 3 users only. Paid plans are per user with a 15-user minimum, billed yearly.
+card: unknown
+official_countries: unknown
+source: https://www.logintc.com/pricing/
+last_checked: 2026-12-26

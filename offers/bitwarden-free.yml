@@ -1,0 +1,14 @@
+name: Bitwarden Free
+provider: Bitwarden
+category: security
+kind: free-plan
+status: open
+what: Password manager with unlimited passwords on unlimited devices
+duration: No end date
+who: [everyone]
+conditions: Sharing is limited to one other user, through a free two-person organization.
+limits: Includes passkeys, a password generator, encrypted export, Bitwarden Send, and browser, mobile and desktop apps.
+card: unknown
+official_countries: unknown
+source: https://bitwarden.com/pricing/
+last_checked: 2026-12-26

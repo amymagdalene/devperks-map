@@ -1,0 +1,14 @@
+name: WebGazer Hobbyist
+provider: WebGazer
+category: monitoring
+kind: free-plan
+status: open
+what: 50 uptime monitors checked every 5 minutes, with basic status pages
+duration: No end date
+who: [everyone]
+conditions: Single user, community support, for casual and weekend projects. Sign-up starts a 14-day trial of the paid features without a card.
+limits: 50 monitors (HTTP, heartbeat, ping, port), 5-minute interval, e-mail notifications, 3 months of data retention.
+card: no
+official_countries: unknown
+source: https://www.webgazer.io/pricing
+last_checked: 2026-12-26

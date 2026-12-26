@@ -1,0 +1,14 @@
+name: "Posit Connect Cloud Free"
+provider: "Posit"
+category: hosting
+kind: free-plan
+status: open
+what: "Publish Python and R apps and documents on the web: 5 applications, unlimited documents, 4 GB memory, 1 CPU"
+duration: "No end date"
+who: [everyone]
+conditions: "For individuals sharing work publicly. Code must come from public GitHub repositories, Positron or VS Code. Free content shows a Powered by Connect Cloud badge. Community support only."
+limits: "5 applications, unlimited documents, 4 GB memory and 1 CPU per application or document, 20 usage credits a month (the plans page says credit limits are not enforced at present), 7 supported data frameworks."
+card: unknown
+official_countries: unknown
+source: https://connect.posit.cloud/plans
+last_checked: 2026-12-26

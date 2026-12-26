@@ -1,0 +1,14 @@
+name: AWS re/Start
+provider: AWS
+category: learning
+kind: program
+status: open
+what: A free cohort-based training programme in AWS cloud skills that also links learners to employers
+duration: Set by the local training organisation
+who: [everyone]
+conditions: For people aged 18 or older who are unemployed or underemployed and can attend the sessions. No technology background needed. Run by local organisations in the listed countries, each with its own rules.
+how: Open the AWS re/Start page, pick your country in the application list and apply to a local organisation.
+card: unknown
+official_countries: aws-restart
+source: https://aws.amazon.com/training/restart/
+last_checked: 2026-12-26

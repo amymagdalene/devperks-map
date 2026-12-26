@@ -1,0 +1,14 @@
+name: Cypress Cloud Starter
+provider: Cypress
+category: testing
+kind: free-plan
+status: open
+what: Test recording and analytics with 500 test results a month for up to 10 users
+duration: No end date
+who: [everyone]
+conditions: The Cypress test runner itself is open source and free. Public non-commercial projects can apply for a separate open-source plan with 100,000 results a month.
+limits: 500 test results a month. 10 users. Data kept 30 days. Parallel runs included.
+card: no
+official_countries: unknown
+source: https://www.cypress.io/pricing
+last_checked: 2026-12-26

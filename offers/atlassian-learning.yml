@@ -1,0 +1,13 @@
+name: Atlassian Learning
+provider: Atlassian
+category: learning
+kind: free-plan
+status: open
+what: Free courses on Jira, Confluence and other Atlassian tools, plus free community-led online classes
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Atlassian certification exams are a separate step.
+card: unknown
+official_countries: unknown
+source: https://community.atlassian.com/learning
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Catalyst Cloud sign-up credit
+provider: Catalyst Cloud
+category: cloud
+kind: credit
+status: open
+what: The first $300 of services free on a New Zealand OpenStack cloud; the account itself costs nothing
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Given on sign-up. The provider is based in New Zealand and keeps data there; the sign-up page does not say whether accounts from other countries are accepted or which currency the $300 is in.
+how: Fill in the sign-up form with name and email and accept the terms.
+card: unknown
+official_countries: unknown
+source: https://catalystcloud.nz/signup/
+last_checked: 2026-12-26

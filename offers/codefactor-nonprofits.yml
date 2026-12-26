@@ -1,0 +1,14 @@
+name: CodeFactor Pro for non-profits
+provider: CodeFactor
+category: testing
+kind: program
+status: open
+what: CodeFactor Pro plan with 5 private repositories at no cost, or 20% off larger plans
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: The organization must be non-government, non-academic, non-commercial and without religious affiliation.
+how: Use the Request non-profit account link in the pricing FAQ.
+card: unknown
+official_countries: unknown
+source: https://www.codefactor.io/pricing
+last_checked: 2026-12-26

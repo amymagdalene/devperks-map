@@ -1,0 +1,15 @@
+name: GitHub for Nonprofits
+provider: GitHub
+category: devops
+kind: program
+status: open
+what: GitHub Team plan free with unlimited users and private repositories, or 25% off Enterprise Cloud
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Registered 501(c)(3) or equivalent organization that is non-governmental, non-academic, non-commercial and non-political.
+how: Apply in the GitHub for Nonprofits portal. If you are not validated automatically, submit your country, registration ID and proof of status.
+card: unknown
+official_countries: unknown
+excluded_countries: [KP]
+source: https://github.com/solutions/industry/nonprofits
+last_checked: 2026-12-26

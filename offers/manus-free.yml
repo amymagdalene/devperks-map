@@ -1,0 +1,15 @@
+name: Manus Free
+provider: Manus
+category: ai
+kind: free-plan
+status: open
+what: General AI agent with 1,000 credits at sign-up, then 300 credits a day, up to 1,500 a month
+duration: No end date
+who: [everyone]
+conditions: Daily credits work only with the Manus 2.0 Lite model. A task uses credits by its complexity and length. Sign-up credits do not expire.
+limits: 300 daily credits, capped at 1,500 a month; 1 task at a time; 2 scheduled automations.
+after: Pro is $20 a month with 4,000 monthly credits.
+card: unknown
+official_countries: unknown
+source: https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: CloudCertPrep
+provider: CloudCertPrep
+category: learning
+kind: free-plan
+status: open
+what: More than 1,900 practice questions for 2 AWS exams and Azure Fundamentals, with timed mock exams
+duration: No end date
+who: [everyone]
+conditions: Open to anyone with no account; a free account adds progress tracking. Covers AWS Cloud Practitioner, AWS AI Practitioner and Microsoft Azure Fundamentals. Open source under the MIT license, with no ads.
+card: no
+official_countries: unknown
+source: https://www.cloudcertprep.io/
+last_checked: 2026-12-26

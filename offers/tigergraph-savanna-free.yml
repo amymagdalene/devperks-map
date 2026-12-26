@@ -1,0 +1,15 @@
+name: "TigerGraph Savanna free credits"
+provider: "TigerGraph"
+category: database
+kind: credit
+status: open
+what: "Credits to run a managed graph database, with workspaces up to size TG-4"
+duration: "1 year"
+who: [everyone]
+conditions: "There are credits but no permanently free instance. The amount is not stated; onboarding tasks earn more."
+limits: "Free level: 1 read-write and 2 read-only workspaces, up to size TG-4, 1 manual backup."
+after: "When the credits expire, the instance is stopped and later terminated unless you add a payment method. Notice comes by email."
+card: no
+official_countries: unknown
+source: https://www.tigergraph.com/savanna/
+last_checked: 2026-12-26

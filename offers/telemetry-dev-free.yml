@@ -1,0 +1,16 @@
+name: telemetry.dev Free
+provider: telemetry.dev
+category: ai
+kind: free-plan
+status: open
+what: "OpenTelemetry-based tracing for LLM apps: 30,000 ingestion units a month, kept up to 14 days"
+duration: No end date
+who: [everyone]
+conditions: Each span, log record, metric data point or eval write counts as one unit.
+limits: 30,000 ingestion units a month with 20% headroom, 1 project, 2 seats, retention up to 14 days.
+after: Ingestion is rejected above 36,000 units until the 1st of the next month or an upgrade.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://telemetry.dev/pricing
+last_checked: 2026-12-26

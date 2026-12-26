@@ -1,0 +1,15 @@
+name: Retool Free
+provider: Retool
+category: tools
+kind: free-plan
+status: open
+what: Internal tool and app builder for up to 5 users with 250 shared AI credits a month
+duration: No end date
+who: [everyone]
+conditions: Cloud hosting with a production environment only. Git source control, audit logs, SSO and apps for outside users are not included.
+limits: 5 users. 250 pooled AI credits a month, which do not roll over.
+after: Extra AI credit packs cannot be bought on Free; you upgrade to the Team plan first.
+card: unknown
+official_countries: unknown
+source: https://retool.com/pricing
+last_checked: 2026-12-26

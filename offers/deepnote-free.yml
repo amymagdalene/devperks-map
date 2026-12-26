@@ -1,0 +1,14 @@
+name: Deepnote Free
+provider: Deepnote
+category: ai
+kind: free-plan
+status: open
+what: Cloud data notebooks on unlimited basic machines with 5 GB RAM and 2 vCPU
+duration: No end date
+who: [everyone]
+conditions: Up to 3 editors and 5 projects. Deepnote AI is limited on this plan.
+limits: 3 editors, 5 projects, 7-day revision history, basic machines only (5 GB RAM, 2 vCPU).
+card: unknown
+official_countries: unknown
+source: https://deepnote.com/pricing
+last_checked: 2026-12-26

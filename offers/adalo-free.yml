@@ -1,0 +1,14 @@
+name: "Adalo Free"
+provider: "Adalo"
+category: tools
+kind: free-plan
+status: open
+what: "No-code mobile and web app builder for building and testing: unlimited test apps with 500 records each"
+duration: "No end date"
+who: [everyone]
+conditions: "Apps can be built and tested but not published; publishing to the web or app stores needs Builder at $65 a month."
+limits: "Unlimited test apps, 1 app build, 500 records per app, 1 app editor, 5 AI prompts a month."
+card: no
+official_countries: unknown
+source: https://www.adalo.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Webhook.site free URLs
+provider: Webhook.site
+category: tools
+kind: free-plan
+status: open
+what: A unique URL and email address that show every incoming HTTP request and email, with no account
+duration: No end date
+who: [everyone]
+conditions: Each free URL is temporary. Keeping a URL, more requests and workflows need a paid plan.
+limits: A free URL expires after 1 week and keeps up to 50 requests.
+how: "Open the site: a URL is created at once."
+card: no
+official_countries: unknown
+source: https://webhook.site/
+last_checked: 2026-12-26

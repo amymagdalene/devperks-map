@@ -1,0 +1,15 @@
+name: Jitsu Cloud Free
+provider: Jitsu
+category: backend
+kind: free-plan
+status: open
+what: Event collection to your data warehouse with 200,000 active events a month
+duration: No end date
+who: [everyone]
+conditions: Captured events are unlimited. Connector syncs run by hand, with 1 daily active sync.
+limits: 200k active events a month, unlimited connectors, 1 daily active sync.
+after: A paid plan is needed for extra events.
+card: no
+official_countries: unknown
+source: https://jitsu.com/pricing
+last_checked: 2026-12-26

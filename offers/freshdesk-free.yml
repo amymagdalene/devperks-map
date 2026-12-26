@@ -1,0 +1,14 @@
+name: Freshdesk free plan
+provider: Freshworks
+category: teamwork
+kind: free-plan
+status: closed
+what: The self-serve free help desk plan is gone; sign-up now leads to a 14-day trial of the paid plans
+duration: End date not stated on the pricing page
+who: [everyone]
+conditions: Closed to self-serve since 2026. A help article still describes a Free program for 2 agents lasting 6 months, but only a Freshworks customer success manager can switch an account to it.
+after: After the 14-day trial an account without a paid plan is suspended.
+card: unknown
+official_countries: unknown
+source: https://www.freshworks.com/freshdesk/new-features/
+last_checked: 2026-12-26

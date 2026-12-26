@@ -1,0 +1,14 @@
+name: Packagecloud Free plan
+provider: Packagecloud
+category: devops
+kind: free-plan
+status: open
+what: Hosted package repositories with 2 GB of storage and 10 GB of bandwidth
+duration: No end date
+who: [everyone]
+conditions: The plan is limited in storage and download bandwidth. Paid plans start at $89 a month and have 14-day trials.
+limits: 2 GB storage, 10 GB bandwidth. Uploads do not count as bandwidth.
+card: unknown
+official_countries: unknown
+source: https://packagecloud.io/pricing
+last_checked: 2026-12-26

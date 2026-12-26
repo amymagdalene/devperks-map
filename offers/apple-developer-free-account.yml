@@ -1,0 +1,15 @@
+name: Apple developer account without the paid programme
+provider: Apple
+category: tools
+kind: free-plan
+status: open
+what: Xcode, beta OS and Xcode releases, and testing your own apps on your own devices through a Personal Team
+duration: No end date
+who: [everyone]
+conditions: Register with an Apple Account. Publishing on the App Store, TestFlight and most advanced app services need the paid Apple Developer Program.
+limits: Up to 10 App IDs and 3 registered devices, all expiring after 7 days. Up to 3 apps per device. Provisioning profiles expire 7 days after issue, then the app has to be rebuilt and reinstalled.
+how: Sign in to Xcode with your Apple Account; Xcode shows it as a Personal Team.
+card: unknown
+official_countries: unknown
+source: https://developer.apple.com/help/account/basics/about-your-developer-account
+last_checked: 2026-12-26

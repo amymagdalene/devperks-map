@@ -1,0 +1,15 @@
+name: PageCrawl Free Forever
+provider: PageCrawl
+category: monitoring
+kind: free-plan
+status: open
+what: Website change monitoring for 6 pages
+duration: No end date
+who: [everyone]
+conditions: One user and one workspace.
+limits: "6 pages, 220 checks a month, checks every 60 minutes at the fastest, 90 days of history, 30 AI uses a month."
+after: Checks pause when the monthly allowance is used up, until it resets or you upgrade.
+card: no
+official_countries: unknown
+source: https://pagecrawl.io/pricing
+last_checked: "2026-12-26"

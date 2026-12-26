@@ -1,0 +1,13 @@
+name: FusionAuth Community
+provider: FusionAuth
+category: security
+kind: free-plan
+status: open
+what: Self-hosted sign-in and user management server with the core authentication features and no user limit
+duration: No end date
+who: [everyone]
+conditions: You run it on your own infrastructure. Advanced features, hosting by FusionAuth and support are in paid plans.
+card: unknown
+official_countries: unknown
+source: https://fusionauth.io/pricing
+last_checked: 2026-12-26

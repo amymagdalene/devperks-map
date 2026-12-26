@@ -1,0 +1,15 @@
+name: marimo molab
+provider: marimo
+category: ai
+kind: free-plan
+status: open
+what: Free cloud-hosted marimo Python notebooks with built-in AI code generation on open models
+duration: No end date
+who: [everyone]
+conditions: Notebooks are public but not discoverable by default. GPUs go to verified academic users and to others case by case. Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are blocked too.
+limits: Sessions run up to 12 hours and stop after 90 idle minutes. Limited storage. No non-interactive jobs, web hosting or crypto mining.
+card: unknown
+official_countries: unknown
+excluded_countries: [AF, BY, CD, CF, CN, CU, HK, HT, IQ, IR, KH, KP, LB, LY, MM, MO, NI, RU, SD, SO, SY, VE, ZW]
+source: https://docs.marimo.io/guides/molab/
+last_checked: 2026-12-26

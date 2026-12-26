@@ -1,0 +1,14 @@
+name: Hunter Free
+provider: Hunter
+category: apis
+kind: free-plan
+status: open
+what: 50 credits a month for finding and verifying professional email addresses
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: "50 credits a month: a found email costs 1 credit, a verification 0.5. Credits do not roll over. 1 connected email account."
+card: no
+official_countries: unknown
+source: https://hunter.io/pricing
+last_checked: 2026-12-26

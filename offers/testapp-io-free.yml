@@ -1,0 +1,14 @@
+name: TestApp.io Free plan
+provider: TestApp.io
+category: devops
+kind: free-plan
+status: open
+what: Mobile app distribution to testers for 1 app, with unlimited releases and 500 MB of storage
+duration: No end date
+who: [everyone]
+conditions: For 2 team members. Each build stays available for 30 days. Paid plans, from $11 a month billed yearly, remove that time limit.
+limits: 1 mobile app, 2 team members, 500 MB storage, builds expire after 30 days.
+card: unknown
+official_countries: unknown
+source: https://testapp.io/pricing/
+last_checked: 2026-12-26

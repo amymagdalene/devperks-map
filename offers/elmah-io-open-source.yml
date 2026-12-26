@@ -1,0 +1,14 @@
+name: elmah.io for Open Source
+provider: elmah.io
+category: monitoring
+kind: program
+status: open
+what: Small Business subscription for error logging and uptime monitoring at no charge
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: For open source projects, by application. Microsoft MVPs can apply for a free Personal subscription. Everyone else gets a 21-day trial without a card.
+how: Apply from the Open Source section of the pricing page.
+card: unknown
+official_countries: unknown
+source: https://elmah.io/pricing/
+last_checked: "2026-12-26"

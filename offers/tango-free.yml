@@ -1,0 +1,14 @@
+name: Tango Free
+provider: Tango
+category: tools
+kind: free-plan
+status: open
+what: Browser capture that turns clicks into step-by-step how-to guides, with 5 shared workflows
+duration: No end date
+who: [everyone]
+conditions: Browser capture only. Version history, shared private folders and custom branding need a paid plan.
+limits: 5 shared workflows. 10 users per workspace.
+card: no
+official_countries: unknown
+source: https://www.tango.ai/pricing
+last_checked: 2026-12-26

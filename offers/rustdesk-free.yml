@@ -1,0 +1,14 @@
+name: RustDesk free self-hosting
+provider: RustDesk
+category: tools
+kind: free-plan
+status: open
+what: Open-source remote desktop that you can run on your own relay server at no charge
+duration: No end date
+who: [everyone]
+conditions: You host the server yourself. There is no non-profit or education discount; RustDesk points those users to the free plan.
+limits: Community support only.
+card: no
+official_countries: unknown
+source: https://rustdesk.com/pricing/
+last_checked: 2026-12-26

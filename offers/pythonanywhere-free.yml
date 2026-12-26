@@ -1,0 +1,15 @@
+name: PythonAnywhere free account
+provider: PythonAnywhere
+category: hosting
+kind: free-plan
+status: open
+what: One Python web app at your-username.pythonanywhere.com, with 512 MiB of disk and 2 consoles
+duration: No end date; the web app must be renewed every month
+who: [everyone]
+conditions: No custom domain. Outbound internet access only to an allowed list of sites over HTTP(S). Accounts made from 15 January 2026 get no MySQL or scheduled task.
+limits: 100 CPU seconds a day, 512 MiB disk, 1 web app with 1 worker, 2 consoles. The web app expires after 1 month unless extended.
+after: Over the daily CPU allowance, processes keep running at a lower priority.
+card: unknown
+official_countries: unknown
+source: https://help.pythonanywhere.com/pages/FreeAccountsFeatures/
+last_checked: 2026-12-26

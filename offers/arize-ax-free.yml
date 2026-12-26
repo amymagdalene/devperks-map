@@ -1,0 +1,14 @@
+name: Arize AX Free
+provider: Arize AI
+category: ai
+kind: free-plan
+status: open
+what: "LLM tracing and evaluation in the cloud: 25,000 trace spans and 1 GB of ingestion a month, kept for 15 days"
+duration: No end date
+who: [everyone]
+conditions: Hosted SaaS only. The next plan is $50 a month for 50,000 spans and 30 days of retention.
+limits: 25,000 spans a month, 1 GB ingestion a month, 10 Signal issues a month, 15-day retention, unlimited users and evals.
+card: no
+official_countries: unknown
+source: https://arize.com/pricing/
+last_checked: 2026-12-26

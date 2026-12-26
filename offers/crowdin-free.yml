@@ -1,0 +1,15 @@
+name: Crowdin Free
+provider: Crowdin
+category: tools
+kind: free-plan
+status: open
+what: Localization platform with 40,000 hosted words, 1 private project and unlimited public projects
+duration: No end date
+who: [everyone]
+conditions: Translations made on the free plan are donated to Crowdin's translation memory. You can invite your own translators to public projects only.
+limits: 40,000 hosted words (source words times target languages, over all projects), 1 private project, unlimited public projects and collaborators on them.
+after: Pro starts at $75 a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://crowdin.com/pricing
+last_checked: 2026-12-26

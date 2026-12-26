@@ -1,0 +1,14 @@
+name: Zoho Desk Free Edition
+provider: Zoho
+category: teamwork
+kind: free-plan
+status: open
+what: Help desk with email ticketing for up to 3 users
+duration: No end date
+who: [everyone]
+conditions: A new account starts with a 15-day trial of a paid plan and then drops to the free edition by itself.
+limits: 3 users.
+card: no
+official_countries: unknown
+source: https://www.zoho.com/desk/pricing.html
+last_checked: 2026-12-26

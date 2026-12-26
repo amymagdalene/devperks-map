@@ -1,0 +1,14 @@
+name: vatlayer Free
+provider: vatlayer
+category: apis
+kind: free-plan
+status: open
+what: EU VAT number validation and VAT rates API with 100 requests a month
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only. No support, and encrypted (HTTPS) requests are for paid plans.
+limits: 100 API requests a month.
+card: unknown
+official_countries: unknown
+source: https://vatlayer.com/pricing
+last_checked: 2026-12-26

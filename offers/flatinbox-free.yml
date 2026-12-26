@@ -1,0 +1,14 @@
+name: FlatInbox Free
+provider: FlatInbox
+category: email
+kind: free-plan
+status: open
+what: Business email on your own domain with 10 GB of storage and 500 sent emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Every business starts on this plan.
+card: no
+official_countries: unknown
+limits: 500 emails sent a month, 10 GB of storage, unlimited people, addresses and domains.
+source: https://flatinbox.com/pricing
+last_checked: 2026-12-26

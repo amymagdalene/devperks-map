@@ -1,0 +1,15 @@
+name: Clockwork Micro Personal plan
+provider: Clockwork Micro
+category: apis
+kind: free-plan
+status: open
+what: 50,000 API requests and 50,000 map tile requests a month
+duration: No end date
+who: [everyone]
+conditions: Named the Personal plan; the site sells a separate Commercial plan.
+limits: 50,000 API requests and 50,000 tile requests a month.
+after: Extra requests cost 8 cents per 1,000.
+card: unknown
+official_countries: unknown
+source: https://www.clockworkmicro.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Cloudcraft with Datadog
+provider: Datadog
+category: design
+kind: free-plan
+status: open
+what: Live cloud architecture diagrams, included at no extra cost with any Datadog subscription
+duration: No end date
+who: [everyone]
+conditions: Needs a Datadog account; the Datadog free tier and free trial both count. Extra overlays appear only when the organisation uses the matching Datadog products.
+limits: No limit on teammates or mapped environments.
+card: unknown
+official_countries: unknown
+source: https://www.cloudcraft.co/pricing
+last_checked: 2026-12-26

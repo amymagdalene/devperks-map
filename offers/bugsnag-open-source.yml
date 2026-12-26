@@ -1,0 +1,15 @@
+name: BugSnag for Open Source and Nonprofits
+provider: "BugSnag"
+category: monitoring
+kind: program
+status: open
+what: Free Standard error monitoring plan with up to 15,000 events a month and 15 collaborators
+duration: Not stated on the offer page
+who: [maintainers, nonprofits]
+conditions: You need an open source license or a government-issued nonprofit certificate. The project must be non-commercial, non-political, non-offensive and non-religious.
+limits: 15,000 events a month and 15 collaborators. Includes the Releases dashboard and session tracking.
+how: Create a free BugSnag account, add the BugSnag logo with a link back to your README or website, then apply through the form on the open source page.
+card: unknown
+official_countries: unknown
+source: https://www.bugsnag.com/open-source/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Knock Developer
+provider: Knock
+category: email
+kind: free-plan
+status: open
+what: Notification system with 10,000 messages a month
+duration: No end date
+who: [everyone]
+conditions: For evaluation or small deployments. No card needed.
+card: no
+official_countries: unknown
+limits: 10,000 messages a month.
+after: Messages are not hard capped. If you go over, Knock contacts you about adding a billing method for the next month.
+source: https://knock.app/pricing
+last_checked: 2026-12-26

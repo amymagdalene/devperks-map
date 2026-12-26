@@ -1,0 +1,14 @@
+name: "Cloudflare Browser Run (Workers Free)"
+provider: "Cloudflare"
+category: backend
+kind: free-plan
+status: open
+what: "Headless browser sessions run from Workers: 10 minutes of browser time a day"
+duration: "No end date"
+who: [everyone]
+conditions: "Included in the Workers Free plan. The product was called Browser Rendering before."
+limits: "10 browser minutes a day, 3 concurrent browsers."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/browser-run/pricing/
+last_checked: 2026-12-26

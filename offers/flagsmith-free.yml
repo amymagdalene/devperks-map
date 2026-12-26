@@ -1,0 +1,15 @@
+name: Flagsmith Free
+provider: Flagsmith
+category: backend
+kind: free-plan
+status: open
+what: Feature flags with 50,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. One team member. A fair usage policy applies.
+card: no
+official_countries: unknown
+limits: 50,000 requests a month, 100,000 users in experiments, 1 team member.
+after: Past the request limit, flags keep being served and you get 7 days to upgrade before Flagsmith acts.
+source: https://www.flagsmith.com/pricing
+last_checked: 2026-12-26

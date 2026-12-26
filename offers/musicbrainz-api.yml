@@ -1,0 +1,15 @@
+name: MusicBrainz API
+provider: MetaBrainz Foundation
+category: apis
+kind: free-plan
+status: open
+what: Free music metadata API for non-commercial use at about 1 request a second
+duration: No end date
+who: [everyone]
+conditions: Free for non-commercial use with no key; commercial use needs a paid plan. Send a User-Agent that identifies your app.
+limits: On average 1 request a second per IP address.
+after: If the rate is too high, all requests from that address are refused with 503 until it drops.
+card: no
+official_countries: unknown
+source: https://musicbrainz.org/doc/MusicBrainz_API
+last_checked: 2026-12-26

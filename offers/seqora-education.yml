@@ -1,0 +1,14 @@
+name: Seqora Pro for students and open source
+provider: Seqora
+category: database
+kind: program
+status: open
+what: Seqora Pro desktop database client on up to 3 computers
+duration: 1 year; you can ask again afterwards
+who: [students, teachers, maintainers]
+conditions: Students, teachers, and people who own or regularly commit to a public repository with real commits in the last 3 months. One grant per person. Not for companies or commercial teams.
+how: "Email your proof: a school address or a photo of a student or staff ID, or your code profile and repository. Each request is checked by hand in a few days, then a license key arrives."
+card: no
+official_countries: unknown
+source: https://seqora.dev/education/
+last_checked: 2026-12-26

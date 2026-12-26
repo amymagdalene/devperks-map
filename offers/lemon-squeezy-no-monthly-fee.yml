@@ -1,0 +1,14 @@
+name: Lemon Squeezy
+provider: Lemon Squeezy
+category: backend
+kind: free-plan
+status: closed
+what: Merchant of record store that had no monthly charge and took 5% plus 50 cents per sale
+duration: Closed to new sign-ups
+who: [everyone]
+conditions: New sign-ups are closed and the service shuts down on 31 March 2027. The company points new sellers to Stripe Managed Payments.
+after: Existing stores can take payments until 31 March 2027 and must move to another provider before then.
+card: unknown
+official_countries: unknown
+source: https://www.lemonsqueezy.com/
+last_checked: 2026-12-26

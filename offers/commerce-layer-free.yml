@@ -1,0 +1,14 @@
+name: Commerce Layer Free plan
+provider: Commerce Layer
+category: backend
+kind: free-plan
+status: open
+what: Commerce API with 100 live orders a month, unlimited test orders and up to 1,000 SKUs
+duration: No end date
+who: [everyone]
+conditions: No trial period or time limit; the page says it is free for developers.
+limits: 1 organization, 2 users, 2 markets, 1,000 SKUs, 100 live orders a month, unlimited test orders.
+card: unknown
+official_countries: unknown
+source: https://commercelayer.io/pricing
+last_checked: 2026-12-26

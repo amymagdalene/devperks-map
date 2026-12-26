@@ -1,0 +1,15 @@
+name: Phare Free
+provider: Phare
+category: monitoring
+kind: free-plan
+status: open
+what: Uptime monitoring with 100,000 monitoring events a month and public status pages
+duration: No end date
+who: [everyone]
+conditions: Unlimited projects, team members and integrations. No SMS or voice alerts and no single sign-on.
+limits: "100,000 monitoring events a month with no extra usage. Custom domains with SSL for status pages."
+after: You can go 10% over the quota at no charge. A monitor that would push usage past that cannot be saved.
+card: no
+official_countries: unknown
+source: https://phare.io/pricing
+last_checked: "2026-12-26"

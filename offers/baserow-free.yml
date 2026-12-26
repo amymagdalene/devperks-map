@@ -1,0 +1,14 @@
+name: Baserow Free
+provider: Baserow
+category: tools
+kind: free-plan
+status: open
+what: Open-source no-code database with 3,000 rows and 2 GB of storage per workspace
+duration: No end date
+who: [everyone]
+conditions: The limits apply to each workspace on the hosted version.
+limits: 3,000 rows and 2 GB storage per workspace, 2,000 usage credits a month, 2 snapshots per workspace, 500 external application users, 14 days of row change history.
+card: unknown
+official_countries: unknown
+source: https://baserow.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Cartesia Free
+provider: Cartesia
+category: ai-api
+kind: free-plan
+status: open
+what: 20,000 credits a month for text to speech and speech to text, plus $1 a month for voice agents
+duration: No end date
+who: [everyone]
+conditions: "No commercial use: a commercial licence starts with the Pro plan at $5 a month. Voice cloning also needs a paid plan. Content may be used for training unless you ask Cartesia not to."
+limits: 20,000 credits a month; $1 of voice agent use a month, about 33 minutes at $0.03 a minute. 2 text-to-speech requests at a time.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.cartesia.ai/pricing
+last_checked: 2026-12-26

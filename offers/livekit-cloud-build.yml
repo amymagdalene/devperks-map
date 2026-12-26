@@ -1,0 +1,15 @@
+name: LiveKit Cloud Build
+provider: LiveKit
+category: backend
+kind: free-plan
+status: open
+what: Realtime voice, video and agent hosting at $0 a month with 1,000 agent session minutes
+duration: No end date
+who: [everyone]
+conditions: Entry plan for starting a project, with community support. Allowances are shared across all of your free projects.
+card: unknown
+official_countries: unknown
+limits: "Per month: 1,000 agent session minutes, 5,000 WebRTC participant minutes, 50 US local inbound phone minutes, $2.50 of inference credit. 5 concurrent agent sessions, 100 participants, 1 phone number."
+after: "The allowance is a hard cap: new requests fail once it is used up."
+source: https://livekit.com/pricing
+last_checked: 2026-12-26

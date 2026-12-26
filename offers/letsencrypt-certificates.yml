@@ -1,0 +1,16 @@
+name: Let's Encrypt certificates
+provider: Let's Encrypt
+category: security
+kind: free-plan
+status: open
+what: Free TLS certificates for any domain name you control, issued automatically
+duration: No end date
+who: [everyone]
+conditions: Run by the non-profit Internet Security Research Group (ISRG). Certificates last 90 days, so renewal should be automated; a 6-day option also exists.
+limits: 50 certificates per registered domain every 7 days. 5 certificates for the exact same set of names every 7 days. Up to 100 names per certificate. 300 new orders per account every 3 hours.
+how: Use an ACME client such as Certbot on your server or pick a host that has it built in.
+after: At a rate limit, requests are refused until capacity refills over time. Limits cannot be reset on request.
+card: no
+official_countries: unknown
+source: https://letsencrypt.org/docs/rate-limits/
+last_checked: 2026-12-26

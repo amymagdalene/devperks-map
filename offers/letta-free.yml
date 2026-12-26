@@ -1,0 +1,15 @@
+name: Letta Free
+provider: Letta
+category: ai
+kind: free-plan
+status: open
+what: "Platform for stateful agents with long-term memory: up to 3 agents when you bring your own model keys"
+duration: No end date
+who: [everyone]
+conditions: "No model usage is included: you connect your own API keys or an external coding plan, or buy credits for Letta-hosted models and sandboxes."
+limits: 3 stateful agents, 5 MiB of storage per memory repository.
+after: Pro is $20 a month with $20 in credits and 20 agents.
+card: unknown
+official_countries: unknown
+source: https://docs.letta.com/pricing
+last_checked: 2026-12-26

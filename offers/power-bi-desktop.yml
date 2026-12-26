@@ -1,0 +1,13 @@
+name: Power BI Desktop
+provider: Microsoft
+category: tools
+kind: free-plan
+status: open
+what: Power BI Desktop for building data models, queries and reports on your own computer
+duration: No end date
+who: [everyone]
+conditions: A free download for anyone, for Windows 10 or later. Publishing and sharing reports go through the Power BI service, which has its own licenses.
+card: no
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop
+last_checked: 2026-12-26

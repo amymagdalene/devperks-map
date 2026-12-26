@@ -1,0 +1,15 @@
+name: Atlassian Open Source licences
+provider: Atlassian
+category: teamwork
+kind: program
+status: open
+what: 100% off Standard cloud plans of Jira, Confluence, Jira Service Management, Bitbucket, Compass and Loom Business
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: The project must use an OSI-approved licence, have downloadable source code and a public website, and keep its Atlassian site open to the public.
+limits: Same usage allowances as paying customers on the plan. Rovo Dev is 50% off, not free.
+how: Apply with the Open Source licence request form linked from the Atlassian licensing FAQ.
+card: unknown
+official_countries: unknown
+source: https://www.atlassian.com/licensing/purchase-licensing
+last_checked: 2026-12-26

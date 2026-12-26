@@ -1,0 +1,14 @@
+name: Mailjet Free
+provider: Mailjet
+category: email
+kind: free-plan
+status: open
+what: Email API and marketing with 6,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed at sign-up. Limited to 200 emails a day.
+card: no
+official_countries: unknown
+limits: 6,000 emails a month, 200 emails a day, 1,000 contacts.
+source: https://www.mailjet.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: GitBook Free
+provider: GitBook
+category: tools
+kind: free-plan
+status: open
+what: Hosted docs site for one person with a custom domain, GitHub or GitLab sync and API reference pages
+duration: No end date
+who: [everyone]
+conditions: For individuals. Site sections and most team features need a paid plan, from $125 per site a month plus $12 per extra user, billed yearly.
+limits: GitBook Agent is limited to 10 messages a week. AI search and the AI assistant are not included.
+after: Publishing your first site or inviting someone starts a 14-day trial of all features. You can go back to the Free plan when it ends.
+card: no
+official_countries: unknown
+source: https://www.gitbook.com/pricing
+last_checked: 2026-12-26

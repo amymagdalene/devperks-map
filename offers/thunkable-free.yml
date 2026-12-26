@@ -1,0 +1,15 @@
+name: "Thunkable Free"
+provider: "Thunkable"
+category: tools
+kind: free-plan
+status: open
+what: "No-code mobile app builder for building and testing: 3 public projects with 5 screens each"
+duration: "No end date"
+who: [everyone]
+conditions: "No private projects. Publishing to Google Play or the App Store needs a paid plan, from $19 a month."
+limits: "3 public projects, 5 screens per project, 2,000 AI tokens."
+after: "After a downgrade to Free, projects become read-only and may be deleted after long inactivity."
+card: unknown
+official_countries: unknown
+source: https://thunkable.com/pricing
+last_checked: 2026-12-26

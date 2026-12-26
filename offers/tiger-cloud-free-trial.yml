@@ -1,0 +1,14 @@
+name: "Tiger Cloud free trial"
+provider: "Tiger Data (Timescale)"
+category: database
+kind: trial
+status: open
+what: "Managed TimescaleDB and Postgres service: $1,000 credit for a 30-day trial of the Performance or Scale plan"
+duration: "30 days"
+who: [everyone]
+conditions: "For new users. The credit expires after 30 days."
+after: "Leftover credit expires after 30 days, and data may be removed unless you add a payment method."
+card: no
+official_countries: unknown
+source: https://www.tigerdata.com/docs/deploy/tiger-cloud/tiger-cloud-aws/pricing-and-account-management
+last_checked: 2026-12-26

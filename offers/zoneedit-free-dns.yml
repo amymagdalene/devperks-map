@@ -1,0 +1,15 @@
+name: "ZoneEdit Free DNS"
+provider: "ZoneEdit"
+category: domains
+kind: free-plan
+status: open
+what: "Free DNS hosting for a single personal domain, with ACME DNS-01 support"
+duration: "No end date"
+who: [everyone]
+conditions: "Personal, non-commercial use only and no SLA. Failover, backup MX and a third nameserver are paid add-ons."
+limits: "1 personal zone, 100,000 DNS queries a month, 5 email forwarders, dynamic DNS, community support."
+how: "Verify your email, accept the acceptable-use terms and point your domain at ZoneEdit."
+card: unknown
+official_countries: unknown
+source: https://www.zoneedit.com/free-dns/
+last_checked: 2026-12-26

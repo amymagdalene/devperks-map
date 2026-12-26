@@ -1,0 +1,14 @@
+name: CertPost Free
+provider: CertPost
+category: security
+kind: free-plan
+status: open
+what: TLS certificate expiry monitoring for 3 certificates, checked daily, with no agent to install
+duration: No end date
+who: [everyone]
+conditions: Checks run daily on the free tier and hourly on paid ones. Domain registration expiry is checked on every plan.
+limits: 3 certificates, daily checks.
+card: no
+official_countries: unknown
+source: https://www.certpost.ai/
+last_checked: 2026-12-26

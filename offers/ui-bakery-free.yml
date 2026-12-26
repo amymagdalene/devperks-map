@@ -1,0 +1,14 @@
+name: "UI Bakery Free"
+provider: "UI Bakery"
+category: tools
+kind: free-plan
+status: open
+what: "Low-code builder for internal web apps: unlimited apps and data source connections with a hosted database"
+duration: "No end date"
+who: [everyone]
+conditions: "Priced per developer. A small amount of AI trial credit is included each month."
+limits: "Unlimited apps and data sources, public and private apps, unlimited public app users, release history, hosted PostgreSQL database, community support."
+card: unknown
+official_countries: unknown
+source: https://uibakery.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: TimeCamp Free
+provider: TimeCamp
+category: teamwork
+kind: free-plan
+status: open
+what: Time tracking with timesheets and web, desktop and mobile apps for unlimited users and projects
+duration: No end date
+who: [everyone]
+conditions: No time limit. Tasks, invoicing, billable time and budgets need a paid plan.
+limits: Computer activity history is kept for 24 hours.
+card: no
+official_countries: unknown
+source: https://www.timecamp.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Woopra Pro trial
+provider: Woopra
+category: monitoring
+kind: trial
+status: open
+what: Customer journey analytics on the Pro plan for 30 days
+duration: 30 days
+who: [everyone]
+conditions: New projects start on Pro, which is priced from $999 a month for 5 million events.
+limits: 50 user seats, 2 years of data retention.
+after: Billing starts in the second month unless you cancel.
+card: unknown
+official_countries: unknown
+source: https://www.woopra.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Redpanda Serverless free trial
+provider: Redpanda
+category: backend
+kind: credit
+status: open
+what: $100 of credit for Kafka-compatible streaming on Redpanda Serverless
+duration: 30 days
+who: [everyone]
+conditions: No card needed. For new trial customers. Sign-ups through the AWS or Google Cloud marketplaces get $300 instead.
+card: no
+official_countries: unknown
+after: Clusters are suspended when the credit or the 30 days run out. You have seven days to add a card, then the data is permanently deleted.
+source: https://docs.redpanda.com/cloud-data-platform/get-started/cloud-overview/
+last_checked: 2026-12-26

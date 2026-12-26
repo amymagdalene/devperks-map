@@ -1,0 +1,14 @@
+name: Qlty Cloud Free (formerly Code Climate Quality)
+provider: Qlty
+category: testing
+kind: free-plan
+status: open
+what: Linting, code coverage and maintainability checks with 1,000 analysis minutes a month for unlimited contributors
+duration: No end date
+who: [everyone]
+conditions: Covers public and private contributors. More analysis minutes need a higher plan. codeclimate.com/quality now redirects here.
+limits: 1,000 analysis minutes and 100 AI autofixes a month, community support.
+card: unknown
+official_countries: unknown
+source: https://qlty.sh/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "Cloudflare Queues (Workers Free)"
+provider: "Cloudflare"
+category: backend
+kind: free-plan
+status: open
+what: "Message queues for Workers with 10,000 operations a day included"
+duration: "No end date"
+who: [everyone]
+conditions: "Included in the Workers Free plan. Messages are kept for 24 hours and the retention time cannot be changed."
+limits: "10,000 operations a day (a delivered message usually takes 3: write, read, delete). Up to 10,000 queues per account. 24-hour message retention."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/queues/platform/pricing/
+last_checked: 2026-12-26

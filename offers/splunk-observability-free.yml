@@ -1,0 +1,14 @@
+name: Splunk Observability Cloud Free Edition
+provider: Splunk
+category: monitoring
+kind: free-plan
+status: open
+what: Full observability platform for up to 15 hosts with no time limit
+duration: No end date
+who: [everyone]
+conditions: Free Edition of Splunk Observability Cloud. Log monitoring is not part of it yet.
+limits: Up to 15 hosts.
+card: unknown
+official_countries: unknown
+source: https://www.splunk.com/en_us/products/pricing.html
+last_checked: "2026-12-26"

@@ -1,0 +1,15 @@
+name: "Freehostia Chocolate plan"
+provider: "Freehostia"
+category: hosting
+kind: free-plan
+status: open
+what: "Free web hosting with 250 MB disk space, 6 GB monthly traffic and 5 hosted domains"
+duration: "No end date"
+who: [everyone]
+conditions: "One free account per person. Outgoing mail (SMTP) is disabled, and files over 2 MB cannot be uploaded."
+limits: "250 MB disk, 6 GB traffic a month, 5 hosted domains, 3 email accounts, 1 MySQL database of 10 MB."
+after: "A free account expires after 1 year unless you renew it, which is free. Going over the bandwidth limit suspends the account."
+card: unknown
+official_countries: unknown
+source: https://www.freehostia.com/free-cloud-hosting/
+last_checked: 2026-12-26

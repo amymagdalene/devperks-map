@@ -1,0 +1,15 @@
+name: Google Meet (no-cost version)
+provider: Google
+category: teamwork
+kind: free-plan
+status: open
+what: Video meetings for up to 100 participants and up to 60 minutes per meeting with any Google account
+duration: No end date
+who: [everyone]
+conditions: Needs a personal Google account to create a meeting. One-to-one calls are not held to the 60 minutes.
+limits: 100 participants. 60 minutes per group meeting.
+after: A group meeting ends at 60 minutes unless the host upgrades the account. A warning appears at 50 minutes.
+card: unknown
+official_countries: unknown
+source: https://workspace.google.com/products/meet/
+last_checked: 2026-12-26

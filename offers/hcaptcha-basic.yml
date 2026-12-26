@@ -1,0 +1,13 @@
+name: hCaptcha Basic
+provider: hCaptcha
+category: security
+kind: free-plan
+status: open
+what: Bot protection challenge for websites and apps at $0 a month
+duration: No end date
+who: [everyone]
+conditions: Passive mode and custom themes are in Pro. A 14-day Pro trial needs no payment and falls back to the free plan afterwards.
+card: unknown
+official_countries: unknown
+source: https://www.hcaptcha.com/pricing
+last_checked: 2026-12-26

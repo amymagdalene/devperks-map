@@ -1,0 +1,16 @@
+name: Tavily Researcher plan
+provider: Tavily
+category: ai-api
+kind: free-plan
+status: open
+what: 1,000 API credits a month for the Tavily web search API
+duration: No end date
+who: [everyone]
+conditions: Free account with an API key from the dashboard.
+limits: 1,000 credits a month, reset on the first day of each month. 100 requests a minute, shared by all keys in the account.
+after: Requests stop until the monthly reset, unless you turn on pay-as-you-go at $0.008 per credit or move to a paid plan.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, LB, RU, SY]
+source: https://docs.tavily.com/documentation/api-credits
+last_checked: 2026-12-26

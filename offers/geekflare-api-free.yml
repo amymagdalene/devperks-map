@@ -1,0 +1,15 @@
+name: Geekflare API free credits
+provider: Geekflare
+category: apis
+kind: free-plan
+status: open
+what: 500 API credits a month across 16 APIs such as scraping, screenshots and DNS lookups
+duration: No end date
+who: [everyone]
+conditions: No card needed. Commercial use is allowed on the free plan.
+limits: "500 credits a month, 1 request a second. Unused credits do not roll over."
+after: Requests are paused at the limit until the next cycle, unless you buy a credit pack.
+card: no
+official_countries: unknown
+source: https://geekflare.com/api/pricing/
+last_checked: 2026-12-26

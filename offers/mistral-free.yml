@@ -1,0 +1,15 @@
+name: Mistral Vibe Free (formerly Le Chat)
+provider: Mistral AI
+category: ai
+kind: free-plan
+status: open
+what: Limited chat messages, web searches and Vibe coding sessions, plus basic image generation
+duration: No end date
+who: [everyone]
+conditions: Works on web and mobile and with the Vibe coding agent in the terminal. The page gives no exact amounts. Your chats may be used for training unless you opt out in settings.
+limits: Limited messages, web searches and coding sessions. Pro is listed as up to 6 times the free messages and 5 times the free web searches.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://mistral.ai/pricing
+last_checked: 2026-12-26

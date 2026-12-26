@@ -1,0 +1,15 @@
+name: Qdrant Cloud free cluster
+provider: Qdrant
+category: database
+kind: free-plan
+status: open
+what: One vector database cluster with 1 GB RAM, 0.5 vCPU and 4 GB of disk
+duration: No end date
+who: [everyone]
+conditions: You must add a credit card to create a free cluster; it is not charged. Limited choice of cloud providers and regions.
+card: yes
+official_countries: unknown
+limits: "1 node, 1 GB RAM, 0.5 vCPU, 4 GB disk: enough for about 1 million vectors of 768 dimensions."
+after: An unused free cluster is suspended after 1 week and deleted after 4 weeks of inactivity unless reactivated.
+source: https://qdrant.tech/documentation/cloud/create-cluster/
+last_checked: 2026-12-26

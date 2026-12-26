@@ -1,0 +1,15 @@
+name: MongoDB for students
+provider: MongoDB
+category: database
+kind: credit
+status: open
+what: $50 in MongoDB Atlas credit and one free certification exam (listed at $150)
+duration: Not stated on the offer page
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school. The Atlas credit needs a valid credit card or a PayPal account on file. The free exam comes after you finish a certification learning path."
+limits: One free exam voucher per learning path you finish. A missed exam is not replaced.
+how: Verify with GitHub on MongoDB's student page, then apply the Atlas promo code to your organization.
+card: yes
+official_countries: unknown
+source: https://www.mongodb.com/students
+last_checked: 2026-12-26

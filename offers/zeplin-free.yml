@@ -1,0 +1,15 @@
+name: Zeplin Free
+provider: Zeplin
+category: design
+kind: free-plan
+status: open
+what: Design handoff workspace with 1 project, 100 screens and unlimited users
+duration: No end date
+who: [everyone]
+conditions: One project with up to 100 screens. Designers and developers can be invited at no cost.
+limits: 1 project, 100 screens, unlimited users, AI limited to 3 screen reviews and 3 organization runs a week.
+after: The Basic plan starts at $13.75 a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://zeplin.io/pricing
+last_checked: 2026-12-26

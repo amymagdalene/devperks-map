@@ -1,0 +1,14 @@
+name: Microsoft Teams (free)
+provider: Microsoft
+category: teamwork
+kind: free-plan
+status: open
+what: Chat, calls and meetings of up to 60 minutes with up to 100 participants and 5 GB of file storage
+duration: No end date
+who: [everyone]
+conditions: For personal use by one person. Meeting recording, breakout rooms and work-style teams and channels are not included.
+limits: 60 minutes per meeting. 100 participants. 5 GB of file storage. Unlimited chat messages.
+card: unknown
+official_countries: unknown
+source: https://support.microsoft.com/en-us/teams/personal/premium-copilot/learn-more-about-subscriptions-for-microsoft-teams-personal
+last_checked: 2026-12-26

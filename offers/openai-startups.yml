@@ -1,0 +1,16 @@
+name: OpenAI for Startups (VC partner credits)
+provider: OpenAI
+category: ai-api
+kind: credit
+status: open
+what: OpenAI API credits, higher rate limits and time with OpenAI engineers; amounts are not published
+duration: Not stated on the offer page
+who: [startups]
+conditions: Only for portfolio companies of VC firms in OpenAI's partner network, such as Thrive Capital, Sequoia, a16z, Kleiner Perkins and Conviction. There is no direct application; you ask your investor.
+how: Ask your VC for its referral code, then apply with your product description, company contacts, business email, basic funding details and OpenAI org ID.
+after: When the credits run out the account switches to standard billing with no downtime.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://openai.com/business/why-openai/startups/
+last_checked: 2026-12-26

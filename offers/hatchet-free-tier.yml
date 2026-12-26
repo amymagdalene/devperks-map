@@ -1,0 +1,15 @@
+name: "Hatchet Cloud free tier"
+provider: "Hatchet"
+category: backend
+kind: free-plan
+status: open
+what: "Task queue and workflow orchestration: 2,000 runs and 2,000 events a day, or 1 million of each a month with a card"
+duration: "No end date"
+who: [everyone]
+conditions: "Without a card the daily limits apply. The 1 million runs and events a month need a card on file."
+limits: "No card: 2,000 runs and 2,000 events a day, 10 workers, 10 cron jobs, 3 users, 1 tenant, 500 MB of logs, 1 day of history. With a card: 1 million runs and events a month, 100 workers, 50 users, 10 GB of logs, 7 days."
+after: "Without a card, new tasks are rejected at the limit. With a card, extra use costs $30 per million runs and $5 per million events."
+card: no
+official_countries: unknown
+source: https://hatchet.run/pricing
+last_checked: 2026-12-26

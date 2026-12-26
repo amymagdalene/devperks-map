@@ -1,0 +1,14 @@
+name: Semgrep Free
+provider: Semgrep
+category: security
+kind: free-plan
+status: open
+what: Code and dependency scanning for up to 10 contributors and 10 private repositories
+duration: No end date
+who: [everyone]
+conditions: A contributor is anyone with a commit to a scanned private repository in the last 90 days. Secrets scanning is a paid product.
+limits: 10 contributors. 10 repositories. Covers Semgrep Code and Supply Chain. 60 AI credits included.
+card: unknown
+official_countries: unknown
+source: https://semgrep.dev/pricing
+last_checked: 2026-12-26

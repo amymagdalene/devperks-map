@@ -1,0 +1,15 @@
+name: Substack (free publishing)
+provider: Substack
+category: tools
+kind: free-plan
+status: open
+what: Free blog, newsletter, podcast and video hosting with no limit on subscribers or email sends
+duration: No end date
+who: [everyone]
+conditions: Publishing is free. With paid subscriptions Substack keeps 10%, and Stripe takes 2.9% + 30 cents per payment (US cards) plus 0.7% for recurring billing.
+limits: No subscriber or email send limit. A custom domain is a one-time $50. Paid subscriptions need a Stripe account.
+after: You pay nothing until a reader pays you.
+card: unknown
+official_countries: unknown
+source: https://substack.com/pricing
+last_checked: 2026-12-26

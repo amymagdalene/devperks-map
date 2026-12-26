@@ -1,0 +1,14 @@
+name: Bencher Free
+provider: Bencher
+category: testing
+kind: free-plan
+status: open
+what: Continuous benchmarking that tracks performance regressions in CI, free for public projects
+duration: No end date
+who: [everyone]
+conditions: Public projects only; private projects need the Pro plan. Support is through GitHub issues and Discord.
+limits: 65,535 metrics a day; one bare metal benchmark job at a time, up to 5 minutes, in the standard queue.
+card: no
+official_countries: unknown
+source: https://bencher.dev/pricing/
+last_checked: 2026-12-26

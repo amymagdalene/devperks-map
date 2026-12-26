@@ -1,0 +1,16 @@
+name: Cloudflare for Students
+provider: Cloudflare
+category: cloud
+kind: program
+status: open
+what: "Workers Paid plan with the $5 monthly fee waived: 10 million requests and 6,000 build minutes a month"
+duration: 12 months
+who: [students]
+conditions: Students in the United States, age 18 or older, whose billing email is a verified .edu address. A valid credit card must be on the account. Use above the included amounts is billed.
+limits: 10 million requests a month, then $0.30 per million. 20 million logs a month, then $0.60 per million. 6,000 build minutes a month, then $0.005 a minute.
+how: Sign up with your .edu email, add a card and set the billing email to the .edu address, then add Workers Paid on the Workers Plans page.
+after: After 12 months the account goes back to the free plan and is not charged, unless you upgrade to Workers Paid.
+card: yes
+official_countries: [US]
+source: https://www.cloudflare.com/students/
+last_checked: 2026-12-26

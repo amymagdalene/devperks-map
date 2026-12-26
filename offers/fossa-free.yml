@@ -1,0 +1,14 @@
+name: FOSSA Free
+provider: FOSSA
+category: security
+kind: free-plan
+status: open
+what: Open source license and dependency scanning for 5 projects and 10 contributing developers
+duration: No end date
+who: [everyone]
+conditions: Multi-tenant cloud with basic email support. More projects and policy customization need the Business plan.
+limits: 5 projects, 10 contributing developers, 1 release group, 5 dependency levels per scan, 1 quality check, 5 imported SBOMs.
+card: unknown
+official_countries: unknown
+source: https://fossa.com/pricing/
+last_checked: 2026-12-26

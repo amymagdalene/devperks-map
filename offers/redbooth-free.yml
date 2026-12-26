@@ -1,0 +1,14 @@
+name: Redbooth Free plan
+provider: Redbooth
+category: teamwork
+kind: free-plan
+status: open
+what: Project management with Kanban boards and Gantt charts for 2 users and 2 workspaces
+duration: No end date
+who: [everyone]
+conditions: The plan has no deadline. Clients cannot be added as external users, and larger teams pay per user a month.
+limits: 2 users, 2 workspaces, 2 GB storage.
+card: no
+official_countries: unknown
+source: https://redbooth.com/pricing
+last_checked: 2026-12-26

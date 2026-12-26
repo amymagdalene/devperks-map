@@ -1,0 +1,14 @@
+name: Datalore Cloud Free
+provider: JetBrains
+category: tools
+kind: free-plan
+status: open
+what: Hosted Jupyter-style notebooks with 120 hours on the small CPU machine and 10 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Only the CPU S machine is included. Real-time collaboration is a paid feature.
+limits: 120 CPU S machine hours, 10 GB cloud storage, unlimited notebooks with 2 running in parallel, 1 workspace to share, 1 interactive shareable report.
+card: unknown
+official_countries: unknown
+source: https://www.jetbrains.com/datalore/buy/
+last_checked: 2026-12-26

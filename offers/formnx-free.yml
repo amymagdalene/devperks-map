@@ -1,0 +1,14 @@
+name: FormNX Free
+provider: FormNX
+category: backend
+kind: free-plan
+status: open
+what: Form builder with unlimited forms and unlimited submissions
+duration: No end date
+who: [everyone]
+conditions: Forms show FormNX branding. Free accounts pay a 7.5% fee on payments taken through Stripe Connect. Integrations and team workspaces need Pro.
+limits: Unlimited forms and submissions, 100 fields per form, 100 MB storage, uploads up to 10 MB, conditional logic, submission emails.
+card: no
+official_countries: unknown
+source: https://formnx.com/price
+last_checked: 2026-12-26

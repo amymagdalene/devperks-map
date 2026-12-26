@@ -1,0 +1,14 @@
+name: Basecamp Personal
+provider: 37signals
+category: teamwork
+kind: free-plan
+status: open
+what: One Basecamp project with to-dos, messages and files for up to 3 users and 1 GB of storage
+duration: No end date
+who: [everyone]
+conditions: Meant for personal use. More projects, people or storage need a paid package.
+limits: 1 project. 3 users. 1 GB of file storage.
+card: no
+official_countries: unknown
+source: https://basecamp.com/pricing
+last_checked: 2026-12-26

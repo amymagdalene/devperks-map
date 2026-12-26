@@ -1,0 +1,15 @@
+name: Pinecone Starter
+provider: Pinecone
+category: database
+kind: free-plan
+status: open
+what: "Vector database: 2 GB of storage, 2 million write units and 1 million read units a month"
+duration: No end date
+who: [everyone]
+conditions: No card needed. One project, in the AWS us-east-1 region only.
+card: no
+official_countries: unknown
+limits: 2 GB storage, 2 million write units, 1 million read units and 1 GB of egress a month, up to 5 indexes, 1 project, 2 users.
+after: Usage past a monthly allowance is blocked, not billed, until the period resets or you upgrade.
+source: https://www.pinecone.io/pricing/
+last_checked: 2026-12-26

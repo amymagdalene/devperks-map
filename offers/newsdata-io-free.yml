@@ -1,0 +1,14 @@
+name: NewsData.io Free plan
+provider: NewsData.io
+category: apis
+kind: free-plan
+status: open
+what: 200 news API credits a day, with data delayed by 12 hours
+duration: No end date
+who: [everyone]
+conditions: Meant for testing and personal projects. No card needed.
+limits: 200 API credits a day, up to 10 articles per credit. News is delayed by 12 hours and goes back 48 hours.
+card: no
+official_countries: unknown
+source: https://newsdata.io/pricing
+last_checked: 2026-12-26

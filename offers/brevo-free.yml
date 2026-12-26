@@ -1,0 +1,15 @@
+name: Brevo Free
+provider: Brevo
+category: email
+kind: free-plan
+status: open
+what: Email marketing and transactional email (API and SMTP) with 300 emails a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. Sending starts after Brevo approves the account.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+limits: 300 emails a day.
+source: https://www.brevo.com/pricing/
+last_checked: 2026-12-26

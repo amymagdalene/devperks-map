@@ -1,0 +1,14 @@
+name: Snyk for Open Source Maintainers
+provider: Snyk
+category: security
+kind: program
+status: open
+what: Snyk account with full enterprise features and no usage limits, for open source projects only
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Projects not backed by a company. You link to Snyk in the README and on the project site and let Snyk show your logo. Not for corporate or closed-source code.
+how: Fill in the short form behind Apply Now on the page.
+card: unknown
+official_countries: unknown
+source: https://snyk.io/open-source/
+last_checked: 2026-12-26

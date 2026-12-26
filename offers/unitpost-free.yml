@@ -1,0 +1,15 @@
+name: Unitpost Free
+provider: Unitpost
+category: email
+kind: free-plan
+status: open
+what: Transactional and marketing email with 5,000 emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Includes the API, SMTP relay, templates, tracking and webhooks. SMS is on paid plans only.
+card: no
+official_countries: unknown
+limits: 5,000 emails a month, 200 emails a day, 10,000 contacts, 5 domains. Received emails share the monthly allowance.
+after: Sending stops at the monthly or daily limit.
+source: https://www.unitpost.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Dropbox Basic
+provider: Dropbox
+category: teamwork
+kind: free-plan
+status: open
+what: 2 GB of cloud file storage with sync, sharing links and file previews across computers, phones and tablets
+duration: No end date
+who: [everyone]
+conditions: Personal account. Dropbox Transfer sends are limited to 2 GB on Basic.
+limits: 2 GB of storage. 2 GB per Dropbox Transfer. 30 days of version history.
+after: Over the limit you are asked to remove files. If you do not, Dropbox may delete the least recently modified files you own after a notice.
+card: unknown
+official_countries: unknown
+source: https://www.dropbox.com/basic
+last_checked: 2026-12-26

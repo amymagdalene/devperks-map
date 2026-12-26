@@ -1,0 +1,16 @@
+name: Mixpanel for Startups
+provider: Mixpanel
+category: monitoring
+kind: program
+status: open
+what: "First year free on the Startup Plan: 1 billion events and 1 million session replays"
+duration: 12 months
+who: [startups]
+conditions: Company founded less than 5 years ago that has raised no more than $8M in total. Never on a paid Mixpanel plan and no earlier Mixpanel offer. No investor or accelerator referral is needed.
+limits: The page promises 1 million session replays, but its FAQ says 500,000. You must start sending data within 90 days of acceptance or you are removed and cannot rejoin. No BAA (health data agreement).
+how: Confirm eligibility and submit the form; the account is switched to the Startup Plan and the year starts then.
+after: No second free year. You move to the Free, Growth or Enterprise plan. Over the event allowance you choose to upgrade or drop to Free.
+card: unknown
+official_countries: unknown
+source: https://mixpanel.com/startups
+last_checked: 2026-12-26

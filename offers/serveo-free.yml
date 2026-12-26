@@ -1,0 +1,15 @@
+name: Serveo Free plan
+provider: Serveo
+category: devops
+kind: free-plan
+status: open
+what: "SSH-based tunnels to localhost: 3 active tunnels with custom subdomains"
+duration: No end date
+who: [everyone]
+conditions: For hobby use and testing. Visitors see a warning page first. Pro costs $6 a month.
+limits: 3 active tunnels with a free account. Without an account, HTTP tunnels end after 10 minutes.
+how: Create a free account and add your SSH key to it, then open a tunnel with the ssh command.
+card: unknown
+official_countries: unknown
+source: https://serveo.net/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Zoom Workplace Basic
+provider: Zoom
+category: teamwork
+kind: free-plan
+status: open
+what: Unlimited video meetings of up to 40 minutes with up to 100 participants
+duration: No end date
+who: [everyone]
+conditions: Each meeting ends at 40 minutes. Longer meetings, up to 30 hours, need a paid plan.
+limits: 40 minutes per meeting. 100 participants. 3 editable whiteboards. 5 video messages of up to 2 minutes. Recordings are saved to your own computer only.
+card: unknown
+official_countries: all
+excluded_countries: [CU, IR, KP]
+source: https://www.zoom.com/en/products/virtual-meetings/features/free-video-conferencing/
+last_checked: 2026-12-26

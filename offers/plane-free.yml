@@ -1,0 +1,15 @@
+name: Plane Free (cloud)
+provider: Plane
+category: teamwork
+kind: free-plan
+status: open
+what: Open-source project management with projects, work items, cycles, modules and pages for up to 12 users
+duration: No end date
+who: [everyone]
+conditions: A new cloud workspace starts with a 14-day trial of the Business plan, then moves to Free with nothing deleted. Plane can also be self-hosted.
+limits: 12 users.
+after: If the workspace has more than 12 users when a trial or paid plan ends, it is locked until users are removed or a plan is bought.
+card: no
+official_countries: unknown
+source: https://plane.so/pricing
+last_checked: 2026-12-26

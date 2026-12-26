@@ -1,0 +1,15 @@
+name: Tower Pro for students
+provider: Tower
+category: tools
+kind: program
+status: open
+what: Tower Pro Git client for Mac and Windows
+duration: 6 months
+who: [students]
+conditions: Enrolled at an accredited college or university; high school students are not eligible. Verified by academic email or the GitHub Student Developer Pack.
+how: Fill in the form on the Tower education page and verify with GitHub or your academic email.
+after: About a month before the end Tower emails a link to continue at 70% off while enrolled, for up to 4 years, confirmed once a year.
+card: no
+official_countries: unknown
+source: https://www.git-tower.com/education
+last_checked: 2026-12-26

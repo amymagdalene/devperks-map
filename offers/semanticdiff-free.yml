@@ -1,0 +1,14 @@
+name: SemanticDiff Free
+provider: SemanticDiff
+category: testing
+kind: free-plan
+status: open
+what: Language-aware diffs for GitHub pull requests, free for open source and for private repositories with up to 3 seats
+duration: No end date
+who: [everyone]
+conditions: A seat is needed for each developer whose pull requests in private repositories are analyzed; free seats are assigned automatically on first use.
+limits: 3 seats for private repositories; community support through the public issue tracker.
+card: unknown
+official_countries: unknown
+source: https://semanticdiff.com/github/pricing/
+last_checked: 2026-12-26

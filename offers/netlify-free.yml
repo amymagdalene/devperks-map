@@ -1,0 +1,15 @@
+name: Netlify Free
+provider: Netlify
+category: hosting
+kind: free-plan
+status: open
+what: 300 credits a month for deploys, bandwidth, requests and compute, with up to 500 projects
+duration: No end date
+who: [everyone]
+conditions: "One team owner and no other team members. The credit limit is hard: more credits cannot be bought on this plan."
+limits: "Credit costs: production deploy 15, 1 GB bandwidth 20, 10,000 web requests 2, 1 GB-hour of function compute 10. Deploy previews and branch deploys are not metered. 1 concurrent build."
+after: When the month's credits are used up, all projects on the team are paused and show a 'Site not available' page until the next billing cycle or an upgrade. The Free plan is never charged.
+card: unknown
+official_countries: unknown
+source: https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+last_checked: 2026-12-26

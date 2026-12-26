@@ -1,0 +1,14 @@
+name: EuroHPC Supercomputer Access
+provider: EuroHPC Joint Undertaking
+category: cloud
+kind: program
+status: open
+what: Free computing time on EuroHPC supercomputers for open science projects, through access calls
+duration: Set by each access call
+who: [researchers]
+conditions: Universities, research institutes, public bodies, industry and SMEs in an eligible country. Results must be open. The list covers systems bought before 2020; newer ones need a Digital Europe or Horizon Europe country.
+how: Apply to a call on the EuroHPC access calls page. Benchmark and development calls are always open with monthly cut-offs; regular and extreme scale calls have set dates.
+card: unknown
+official_countries: eurohpc
+source: https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-policy-and-faq_en
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Keploy Playground
+provider: Keploy
+category: testing
+kind: free-plan
+status: open
+what: API test generation from OpenAPI or Postman files, runnable locally or in CI; the open source tool is also free
+duration: No end date
+who: [everyone]
+conditions: Starting tier for trying Keploy. Team collaboration, contract testing and load testing are in the paid Pro plan.
+limits: "Each month: 30 test suite generations, 100 test runs, 5,000 integration and sandbox runs, 5 AI credits."
+card: no
+official_countries: unknown
+source: https://keploy.io/pricing
+last_checked: 2026-12-26

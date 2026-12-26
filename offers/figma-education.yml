@@ -1,0 +1,16 @@
+name: Figma for Education
+provider: Figma
+category: design
+kind: program
+status: open
+what: Figma Professional plan, with monthly AI credits
+duration: 1 year for students, 2 years for teachers, then reapply
+who: [students, teachers]
+conditions: Age 13 or older. Students and teachers in higher education, high school or an approved bootcamp, checked by SheerID with a school email. Bootcamp students are added by their course and get six months.
+limits: AI tools are only for higher education and bootcamp users, not high school. Each user can publish one Site file, without a custom domain.
+how: Sign up with your school email, then apply for education status and pass the SheerID check.
+after: If the status runs out, the team drops to the free Starter plan; teams with 4 or more files are locked until you act. Changing the account email also ends the status.
+card: unknown
+official_countries: unknown
+source: https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education-eligibility-application-and-verification
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Beeceptor Free
+provider: Beeceptor
+category: testing
+kind: free-plan
+status: open
+what: "Mock API endpoints with dynamic and conditional responses: 50 requests a day and 3 mock rules per endpoint"
+duration: No end date
+who: [everyone]
+conditions: Works without signing up. Commercial use is allowed within the daily limit. Each endpoint is upgraded and billed on its own.
+limits: 50 requests a day per endpoint, 3 mock rules. An endpoint nobody claimed is removed 30 days after it was made; claiming it with an account keeps it for 90 days from creation.
+card: no
+official_countries: unknown
+source: https://beeceptor.com/pricing/
+last_checked: 2026-12-26

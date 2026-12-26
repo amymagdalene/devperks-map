@@ -1,0 +1,16 @@
+name: Tavily for Startups
+provider: Tavily
+category: ai-api
+kind: program
+status: open
+what: 100,000 Tavily search API credits for 6 months, with direct engineering support
+duration: 6 months
+who: [startups]
+conditions: For early-stage, VC-backed startups that apply. Those not accepted get 10,000 free credits. Input to Tavily's AI features may be used for training.
+how: Apply on the startups page.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, LB, RU, SY]
+source: https://www.tavily.com/startups
+last_checked: 2026-12-26

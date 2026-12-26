@@ -1,0 +1,16 @@
+name: Exa Starter plan
+provider: Exa
+category: ai-api
+kind: free-plan
+status: open
+what: "$10 of API credit a month, plus a one-time $10 bonus, for the Exa web search API"
+duration: No end date
+who: [everyone]
+conditions: Only your first team gets the monthly credit, and the bonus comes after finishing onboarding. Covers all endpoints except Exa Snapshot. Queries may be used to train Exa models.
+limits: "$10 is about 2,500 Lite searches. It resets on the first of each month and does not add up; the bonus does not expire. 10 search queries a second, up to 100 results per search, 50 agent concurrency."
+after: Requests fail with error 402 until the next reset or until you buy credit.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://exa.ai/pricing
+last_checked: 2026-12-26

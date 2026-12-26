@@ -1,0 +1,14 @@
+name: Weatherbit Free plan
+provider: Weatherbit
+category: apis
+kind: free-plan
+status: open
+what: 50 weather API requests a day with current weather and 7-day daily forecasts
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, with a visible follow link to Weatherbit.io.
+limits: 50 requests a day, 1 request a second. No historical data API.
+card: unknown
+official_countries: unknown
+source: https://www.weatherbit.io/pricing
+last_checked: 2026-12-26

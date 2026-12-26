@@ -1,0 +1,15 @@
+name: Qonversion Pro (free up to $7K MTR)
+provider: Qonversion
+category: backend
+kind: free-plan
+status: open
+what: In-app subscription platform with every feature, free while monthly tracked revenue is $7,000 or less
+duration: No end date
+who: [everyone]
+conditions: No trial clock. Once you pass $7,000 MTR the fee is 0.8% of all tracked revenue, not only the part above $7,000.
+limits: Free at or under $7,000 MTR a month. Includes analytics, A/B experiments, paywall builder, integrations and raw data export.
+after: Above $7,000 MTR the bill is 0.8% of total tracked revenue; it drops back to zero in months below the line.
+card: no
+official_countries: unknown
+source: https://qonversion.io/pricing
+last_checked: 2026-12-26

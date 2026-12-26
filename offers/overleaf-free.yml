@@ -1,0 +1,14 @@
+name: Overleaf Free plan
+provider: Overleaf
+category: tools
+kind: free-plan
+status: open
+what: Online LaTeX editor with unlimited projects and 1 collaborator per project
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Compile time is the basic timeout; paid plans get 24 times more and more collaborators.
+limits: 1 invited collaborator per project, counted for each project separately. Basic compile timeout. 5 AI uses a day.
+card: unknown
+official_countries: unknown
+source: https://www.overleaf.com/user/subscription/plans
+last_checked: 2026-12-26

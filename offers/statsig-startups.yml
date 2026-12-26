@@ -1,0 +1,16 @@
+name: Statsig Startup Program
+provider: Statsig
+category: backend
+kind: program
+status: open
+what: All Statsig Enterprise features for 12 months plus 1 billion events, valued by Statsig at over $50,000
+duration: 12 months
+who: [startups]
+conditions: Company founded less than 5 years ago with less than $50 million in funding. Meant for venture-backed companies growing fast, best with over 25,000 monthly users; small new teams are pointed to the free Developer tier.
+limits: 1 billion events. Covers feature flags, product analytics and experimentation.
+how: Use Apply to Startup Program on the startups page.
+after: You choose between the Enterprise, Pro and free tiers.
+card: unknown
+official_countries: unknown
+source: https://statsig.com/startups
+last_checked: 2026-12-26

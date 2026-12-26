@@ -1,0 +1,14 @@
+name: monday.com Free
+provider: monday.com
+category: teamwork
+kind: free-plan
+status: open
+what: "Work management boards for up to 2 seats: 3 boards, 3 docs, 200+ templates and mobile apps"
+duration: No end date
+who: [everyone]
+conditions: Aimed at freelancers and individuals. Only the work management product has a free plan; monday CRM and monday dev only have a 14-day trial.
+limits: 2 seats. 3 boards. 3 docs. 8 column types.
+card: no
+official_countries: unknown
+source: https://monday.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: emailvalidation.io Free
+provider: emailvalidation.io
+category: apis
+kind: free-plan
+status: open
+what: Email validation API with 100 credits a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. A validation costs 1 credit and an email search 10. Catch-all detection needs a paid plan.
+card: no
+official_countries: unknown
+limits: 100 credits a month, 10 requests a minute, 1 API key.
+source: https://emailvalidation.io/pricing/
+last_checked: 2026-12-26

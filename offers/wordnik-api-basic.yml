@@ -1,0 +1,14 @@
+name: Wordnik API Basic plan
+provider: Wordnik
+category: apis
+kind: free-plan
+status: open
+what: Dictionary and word data API with 100 calls an hour
+duration: No end date
+who: [everyone]
+conditions: Free for nonprofit or research use; for commercial use it is only a free trial. Credit to Wordnik is required and caching is not allowed on this plan.
+limits: 100 calls an hour.
+card: unknown
+official_countries: unknown
+source: https://developer.wordnik.com/pricing
+last_checked: 2026-12-26

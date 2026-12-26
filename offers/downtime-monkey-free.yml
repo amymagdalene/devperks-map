@@ -1,0 +1,14 @@
+name: Downtime Monkey Free
+provider: Downtime Monkey
+category: monitoring
+kind: free-plan
+status: open
+what: Uptime monitoring for up to 60 websites, each checked every 5 minutes
+duration: No end date
+who: [everyone]
+conditions: Always free. SMS alerts, 1-minute checks and a choice of checking locations need a paid plan.
+limits: "60 monitors, 5-minute checks from 1 location in the UK, email and Slack alerts, 90 days of uptime stats."
+card: unknown
+official_countries: unknown
+source: https://downtimemonkey.com/website-monitoring-plans.php
+last_checked: "2026-12-26"

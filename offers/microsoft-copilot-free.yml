@@ -1,0 +1,15 @@
+name: Microsoft Copilot (free)
+provider: Microsoft
+category: ai
+kind: free-plan
+status: open
+what: The Copilot assistant for research, writing and answers
+duration: No end date
+who: [everyone]
+conditions: Needs a signed-in Microsoft account. Some features have usage limits that the page does not spell out, and more sit in paid plans. Chats may be used for training unless you opt out.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+excluded_countries: [CN]
+source: https://copilot.com/
+last_checked: 2026-12-26

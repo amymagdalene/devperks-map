@@ -1,0 +1,16 @@
+name: Zendesk for Startups
+provider: Zendesk
+category: teamwork
+kind: program
+status: open
+what: Zendesk Suite Professional and Copilot free for 6 months, up to 2 years through a partner investor, for up to 50 agents
+duration: 6 months; 1 or 2 years through a partner VC or accelerator
+who: [startups]
+conditions: New Zendesk customers with outside funding (angel to Series B), under 10 years old, under 250 employees if referred by a partner or 50 or fewer if not. Zendesk can revoke the free period.
+limits: Up to 50 agents; the number depends on funding profile and partner.
+how: Apply on the startups page. If your investor or accelerator is a Zendesk partner, use their referral link for the longer term.
+after: When the free period ends you must pick a paid plan to keep the account.
+card: no
+official_countries: unknown
+source: https://www.zendesk.com/business/startups/
+last_checked: 2026-12-26

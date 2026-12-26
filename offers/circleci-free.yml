@@ -1,0 +1,14 @@
+name: CircleCI Free
+provider: CircleCI
+category: devops
+kind: free-plan
+status: open
+what: 30,000 credits a month for CI/CD, up to 6,000 build minutes on the smallest Docker machine
+duration: No end date
+who: [everyone]
+conditions: Up to 5 active users a month. Credits expire after a month and do not roll over.
+limits: 30 jobs at once on Docker, Linux, Arm and Windows; 1 on macOS. Machine sizes up to Large, no GPU. 2 GB storage, and 1 GB network for self-hosted runners. Public open-source projects can use up to 400,000 credits a month on Linux, Arm and Docker.
+card: no
+official_countries: unknown
+source: https://circleci.com/pricing/
+last_checked: 2026-12-26

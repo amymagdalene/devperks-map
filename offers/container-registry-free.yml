@@ -1,0 +1,15 @@
+name: "8gears Container Registry Free"
+provider: "Container Registry"
+category: devops
+kind: free-plan
+status: open
+what: "Harbor-based container registry with unlimited private repositories and 1 GB of storage"
+duration: "No end date"
+who: [everyone]
+conditions: "For individuals and friends. Runs on a shared multi-tenant registry with community support."
+limits: "1 GB storage, unlimited private repositories."
+after: "Extra storage is charged per GB."
+card: no
+official_countries: unknown
+source: https://container-registry.com/pricing/
+last_checked: 2026-12-26

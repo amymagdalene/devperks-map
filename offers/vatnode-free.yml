@@ -1,0 +1,15 @@
+name: vatnode Free
+provider: vatnode
+category: apis
+kind: free-plan
+status: open
+what: 100 EU VAT number validation requests a month
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up.
+limits: 100 requests a month.
+after: Requests past the quota get a 429 error until the next period.
+card: no
+official_countries: unknown
+source: https://vatnode.dev/pricing
+last_checked: 2026-12-26

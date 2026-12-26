@@ -1,0 +1,13 @@
+name: Graphite Free
+provider: Graphite
+category: devops
+kind: free-plan
+status: open
+what: Stacked pull request tooling (CLI, VS Code extension, review inbox) for repositories on a personal GitHub account
+duration: No end date
+who: [everyone]
+conditions: Personal account repositories only. AI reviews and Graphite Chat are limited; organization use starts at $20 per user a month.
+card: unknown
+official_countries: unknown
+source: https://graphite.com/pricing
+last_checked: 2026-12-26

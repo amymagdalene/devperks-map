@@ -1,0 +1,14 @@
+name: KwesForms Free
+provider: KwesForms
+category: backend
+kind: free-plan
+status: open
+what: Form backend for 1 form with 100 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For smaller personal projects. You write the form in your own HTML and point it at the KwesForms backend.
+limits: 1 form, 100 submissions a month.
+card: no
+official_countries: unknown
+source: https://kwesforms.com/pricing
+last_checked: 2026-12-26

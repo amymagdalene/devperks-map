@@ -1,0 +1,14 @@
+name: aviationstack Free Plan
+provider: aviationstack
+category: apis
+kind: free-plan
+status: open
+what: 100 requests a month to a real-time flight data API
+duration: No end date
+who: [everyone]
+conditions: Personal, non-commercial use only. Commercial use starts at the paid Basic plan. No support.
+limits: 100 requests a month.
+card: unknown
+official_countries: unknown
+source: https://aviationstack.com/pricing
+last_checked: 2026-12-26

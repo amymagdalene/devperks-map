@@ -1,0 +1,15 @@
+name: Bolt Free
+provider: Bolt
+category: ai
+kind: free-plan
+status: open
+what: 1 million AI tokens a month in the Bolt app builder, with website hosting and databases
+duration: No end date
+who: [everyone]
+conditions: A daily cap of 300,000 tokens, about 3 prompts. No custom domains, and Bolt branding stays on. Projects may be used to train models or be licensed to others unless you opt out in settings.
+limits: 1M tokens a month, 300K a day, no rollover. 10 MB file uploads, 333K web requests a month, up to 3 collaborators, limited hosting capacity.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://bolt.new/pricing
+last_checked: 2026-12-26

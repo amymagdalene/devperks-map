@@ -1,0 +1,14 @@
+name: Chromatic Free
+provider: Chromatic
+category: testing
+kind: free-plan
+status: open
+what: Visual testing of UI components with 5,000 billed snapshots a month on Chrome
+duration: No end date
+who: [everyone]
+conditions: Chrome only. Open-source projects are invited to contact Chromatic about support.
+limits: 5,000 billed snapshots a month, which the page puts at about 9,000 with snapshot reuse. Unlimited projects, users and collaborators.
+card: no
+official_countries: unknown
+source: https://www.chromatic.com/pricing
+last_checked: 2026-12-26

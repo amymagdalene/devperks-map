@@ -1,0 +1,15 @@
+name: OpenGeocoding Free plan
+provider: OpenGeocoding
+category: apis
+kind: free-plan
+status: open
+what: 50,000 geocoding credits a month on the hosted API
+duration: No end date
+who: [everyone]
+conditions: No card needed. Commercial use is allowed. Credit the data sources where you show results.
+limits: 50,000 credits a month, up to 2 requests a second.
+after: Requests pause when the month's credits run out.
+card: no
+official_countries: unknown
+source: https://opengeocoding.com/
+last_checked: 2026-12-26

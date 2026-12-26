@@ -1,0 +1,14 @@
+name: "Restate Cloud Free"
+provider: "Restate"
+category: backend
+kind: free-plan
+status: open
+what: "Managed durable execution engine for workflows: 100,000 durable actions a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Community support. An action that carries data counts once per 64 KiB."
+limits: "100,000 durable actions a month; throughput is rate-limited."
+card: no
+official_countries: unknown
+source: https://restate.dev/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,17 @@
+name: Codex for Open Source
+provider: OpenAI
+category: ai
+kind: program
+status: open
+what: ChatGPT Pro with Codex, plus possible API credits and Codex Security access
+duration: 6 months
+who: [maintainers]
+conditions: Primary or core maintainers of widely used public projects, with a valid ChatGPT account. OpenAI weighs usage, importance, active maintenance and your role; no minimum numbers are published. Others can explain why their project matters.
+limits: OpenAI may grant one or more of the benefits. API credits and Codex Security are reviewed separately. Benefits are personal, and can expire if not redeemed in time.
+how: Send the form with your ChatGPT email and links to your public profile and repository. Applications are reviewed on a rolling basis; selected people get an email.
+after: The program terms do not say what happens when the 6 months end.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://developers.openai.com/community/codex-for-oss
+last_checked: 2026-12-26

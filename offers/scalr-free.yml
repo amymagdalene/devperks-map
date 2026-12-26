@@ -1,0 +1,14 @@
+name: "Scalr free runs"
+provider: "Scalr"
+category: devops
+kind: free-plan
+status: open
+what: "Terraform automation with the first 50 runs a month free"
+duration: "No end date"
+who: [everyone]
+conditions: "A run is a plan or an apply, including plans on pull requests. Drift detection runs and runs that fail on Scalr's side are not counted."
+limits: "50 billable runs a month free; after that $0.99 per run."
+card: unknown
+official_countries: unknown
+source: https://scalr.com/pricing
+last_checked: 2026-12-26

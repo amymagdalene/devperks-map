@@ -1,0 +1,14 @@
+name: Stadia Maps Free plan
+provider: Stadia Maps
+category: apis
+kind: free-plan
+status: open
+what: 200,000 credits a month for map tiles, routing and geocoding APIs, for non-commercial use
+duration: No end date
+who: [everyone]
+conditions: Commercial use is not allowed on the free plan. New accounts first get a 14-day trial of the Professional plan with no card, then stay on the free plan.
+limits: 200,000 credits a month.
+card: no
+official_countries: unknown
+source: https://stadiamaps.com/pricing/
+last_checked: 2026-12-26

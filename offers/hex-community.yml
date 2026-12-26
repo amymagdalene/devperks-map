@@ -1,0 +1,14 @@
+name: Hex Community
+provider: Hex
+category: tools
+kind: free-plan
+status: open
+what: Collaborative SQL and Python notebooks with up to 5 published apps on small compute
+duration: No end date
+who: [everyone]
+conditions: For small personal projects. Shared collections and components start on the paid plans. A 14-day Team trial moves down to Community if you do nothing.
+limits: Up to 5 published apps, 7 days of version history, small compute only (4 GB memory, 0.5 CPU), limited AI credits with a trial of the Hex agent.
+card: unknown
+official_countries: unknown
+source: https://hex.tech/pricing/
+last_checked: 2026-12-26

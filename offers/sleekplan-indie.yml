@@ -1,0 +1,14 @@
+name: Sleekplan Indie
+provider: Sleekplan
+category: teamwork
+kind: free-plan
+status: open
+what: Feedback board and changelog with unlimited feedback and subscribers
+duration: No end date
+who: [everyone]
+conditions: One admin per workspace. Sign-up starts a 30-day Business trial without a card, then the workspace moves to the free plan.
+limits: Single-admin workspace, email and in-app announcements.
+card: no
+official_countries: unknown
+source: https://sleekplan.com/pricing
+last_checked: 2026-12-26

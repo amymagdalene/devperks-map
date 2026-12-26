@@ -1,0 +1,14 @@
+name: Upstream Free plan
+provider: Upstream
+category: devops
+kind: free-plan
+status: open
+what: Git hosting with 100 public or private repositories, code review and merge queues
+duration: No end date
+who: [everyone]
+conditions: Free for individuals and organizations. Larger repository counts and private code search need Pro at $20 a person a month.
+limits: 100 repositories, 1 GiB of LFS storage.
+card: no
+official_countries: unknown
+source: https://upstream.codes/pricing
+last_checked: 2026-12-26

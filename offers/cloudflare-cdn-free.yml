@@ -1,0 +1,14 @@
+name: "Cloudflare Free plan: CDN and DDoS protection"
+provider: Cloudflare
+category: cloud
+kind: free-plan
+status: open
+what: CDN, unmetered DDoS protection and a free managed firewall ruleset for a website, at $0 a month
+duration: No end date
+who: [everyone]
+conditions: Described as a plan for personal or hobby projects that are not business-critical. No uptime SLA on this plan.
+limits: Includes DNS, CDN, Universal SSL certificate and the Free Managed Ruleset. Lossless image optimization starts at Pro.
+card: unknown
+official_countries: unknown
+source: https://www.cloudflare.com/plans/
+last_checked: 2026-12-26

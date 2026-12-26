@@ -1,0 +1,13 @@
+name: Android Studio
+provider: Google
+category: tools
+kind: free-plan
+status: open
+what: The official IDE for Android apps, with the Android SDK and emulator, under a royalty-free licence
+duration: No end date
+who: [everyone]
+conditions: You must accept the Android SDK licence. The SDK may only be used to build apps for compatible implementations of Android. People barred from receiving it under US or local law may not use it.
+card: no
+official_countries: unknown
+source: https://developer.android.com/studio
+last_checked: 2026-12-26

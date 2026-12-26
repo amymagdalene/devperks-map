@@ -1,0 +1,15 @@
+name: CodeAnt Free
+provider: CodeAnt AI
+category: testing
+kind: free-plan
+status: open
+what: Code review and security scanning for up to 10 developers, 10 private repos (250K lines) and all public repos
+duration: No end date
+who: [everyone]
+conditions: A developer counts if they committed to a connected private repo in the last 90 days; bots and public-repo contributors do not count.
+limits: "Per company: 10 contributing developers, 10 private repos up to 250K lines, 50 AI pull request reviews and 10 CVE fix PRs a month, 1 cloud account checked monthly."
+card: no
+official_countries: unknown
+trains_on_data: no
+source: https://codeant.ai/pricing
+last_checked: 2026-12-26

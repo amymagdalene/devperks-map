@@ -1,0 +1,13 @@
+name: Ipregistry Free Credits
+provider: Ipregistry
+category: apis
+kind: credit
+status: open
+what: 20,000 credits for an IP geolocation and threat data API
+duration: No time limit on the credits
+who: [everyone]
+conditions: Given once to every new customer. Making several accounts to get more is not allowed.
+card: no
+official_countries: unknown
+source: https://ipregistry.co/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Upstash QStash Free
+provider: Upstash
+category: backend
+kind: free-plan
+status: open
+what: HTTP message queue and scheduler with 1,000 messages a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. Each retry counts as another message.
+card: no
+official_countries: unknown
+limits: 1,000 messages a day, 50 GB bandwidth a month, 1 MB maximum message size, 10 active schedules, delays up to 7 days.
+after: The daily limit is soft. If you keep going over it, Upstash contacts you and the API may start returning 429 errors.
+source: https://upstash.com/pricing/qstash
+last_checked: 2026-12-26

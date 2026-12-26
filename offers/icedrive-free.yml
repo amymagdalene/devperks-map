@@ -1,0 +1,15 @@
+name: Icedrive Free
+provider: Icedrive
+category: teamwork
+kind: free-plan
+status: open
+what: 10 GB of cloud file storage with apps on 2 desktop and 2 mobile devices
+duration: No end date
+who: [everyone]
+conditions: Client-side encryption and file history are not included in the free plan.
+limits: 10 GB. 2 desktop devices. 2 mobile devices.
+after: A free account unused for 12 months in a row can be suspended or deleted with its files, after reminder emails.
+card: no
+official_countries: unknown
+source: https://icedrive.net/plans
+last_checked: 2026-12-26

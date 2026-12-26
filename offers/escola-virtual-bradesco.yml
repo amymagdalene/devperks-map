@@ -1,0 +1,15 @@
+name: Escola Virtual courses
+provider: Fundação Bradesco
+category: learning
+kind: free-plan
+status: open
+what: Free online courses in Portuguese, including AI, Excel and other technology topics, with a free certificate
+duration: No end date
+who: [everyone]
+conditions: Accounts are limited to one per CPF, the Brazilian tax number, and the form may ask for it. Each course has a deadline; you can enrol again after it passes.
+limits: One account per CPF. A new account with no course enrolment in 45 days can be deleted. Certificates are digital and valid for 2 years.
+how: Create an account on ev.org.br, choose a course and enrol.
+card: unknown
+official_countries: unknown
+source: https://www.ev.org.br/
+last_checked: 2026-12-26

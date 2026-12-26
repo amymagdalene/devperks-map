@@ -1,0 +1,16 @@
+name: Gladia free credits
+provider: Gladia
+category: ai-api
+kind: credit
+status: open
+what: 50 euros of credit for the speech-to-text API, charged at self-serve rates from 0.17 euros an audio hour
+duration: 1 year
+who: [everyone]
+conditions: One-time credit. On free and self-serve accounts audio is used for model training by default; you can opt out in the settings.
+trains_on_data: yes
+limits: The pricing page allows 5 live sessions and 5 pre-recorded jobs at a time; the docs say 1 and 3.
+after: The account moves to Self-serve, and you top up to continue.
+card: unknown
+official_countries: unknown
+source: https://www.gladia.io/pricing
+last_checked: 2026-12-26

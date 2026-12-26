@@ -1,0 +1,15 @@
+name: Proton Drive Free
+provider: Proton
+category: teamwork
+kind: free-plan
+status: open
+what: 5 GB of end-to-end encrypted cloud storage with Proton Docs and Sheets for shared editing
+duration: No end date
+who: [everyone]
+conditions: Free Proton account. Proton says it will always keep a free storage plan.
+limits: 5 GB of storage.
+after: An account that is not used for more than 24 months can be deleted, after reminder emails.
+card: no
+official_countries: unknown
+source: https://proton.me/drive/pricing
+last_checked: 2026-12-26

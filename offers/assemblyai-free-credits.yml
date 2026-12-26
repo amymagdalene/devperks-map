@@ -1,0 +1,17 @@
+name: AssemblyAI free credits
+provider: AssemblyAI
+category: ai-api
+kind: credit
+status: open
+what: "$50 in credit: up to 185 hours of recorded-audio transcription or 333 hours of streaming"
+duration: No expiry
+who: [everyone]
+conditions: For new accounts. The credit does not cover LLM Gateway. Audio may be used to train AssemblyAI models, and only paid accounts can opt out in the dashboard.
+limits: Up to 5 new streaming connections a minute and 5 parallel transcription jobs on the free plan.
+how: Create an account; transcription works straight away.
+after: When the credit is used up, the API stops until you add a card. Unused credit is kept when you upgrade.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://www.assemblyai.com/docs/billing-and-pricing
+last_checked: 2026-12-26

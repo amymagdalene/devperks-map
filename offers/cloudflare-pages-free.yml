@@ -1,0 +1,14 @@
+name: Cloudflare Pages Free
+provider: Cloudflare
+category: hosting
+kind: free-plan
+status: open
+what: Static site hosting with unlimited sites, seats, requests and bandwidth, and 500 builds a month
+duration: No end date
+who: [everyone]
+conditions: Pages Functions requests count against the Workers free quota.
+limits: 500 builds a month, 1 build at a time, 20 minutes per build, 20,000 files per site, 25 MiB per file, 100 custom domains per project, 100 projects per account.
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/pages/platform/limits/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: OpnForm Free
+provider: OpnForm
+category: backend
+kind: free-plan
+status: open
+what: Open-source form builder cloud with unlimited forms and submissions in 1 workspace
+duration: No end date
+who: [everyone]
+conditions: One workspace. OpnForm branding stays on the forms. Data is hosted in France. The software can also be self-hosted for free.
+limits: Unlimited forms and submissions, 1 workspace, file uploads up to 10 MB, form logic, API access, webhooks and basic integrations.
+card: unknown
+official_countries: unknown
+source: https://opnform.com/pricing
+last_checked: 2026-12-26

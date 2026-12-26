@@ -1,0 +1,14 @@
+name: Texterify Free
+provider: Texterify
+category: tools
+kind: free-plan
+status: open
+what: Cloud localization tool for a single user with 1 project, 2 languages and unlimited keys
+duration: No end date
+who: [everyone]
+conditions: Single user only. Cloud plan hosted by Texterify.
+limits: 1 user, 1 project, 2 languages, unlimited keys and translations, online editor, API and CLI.
+card: no
+official_countries: unknown
+source: https://texterify.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Monitorable Lite
+provider: Monitorable
+category: monitoring
+kind: free-plan
+status: open
+what: Linux server health monitoring for up to 3 servers
+duration: No end date
+who: [everyone]
+conditions: Lite plan for personal projects and homelabs. Uses an open source OpenTelemetry agent on each server.
+limits: "3 servers, 15 days of metric history, 3 alert channels (email, Telegram, Discord), 1 team member, 2 API keys."
+card: no
+official_countries: unknown
+source: https://monitorable.io/
+last_checked: "2026-12-26"

@@ -1,0 +1,14 @@
+name: IPLocate Free
+provider: IPLocate
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation requests a day with the same data as paid plans
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up for a key. Free IP-to-country and IP-to-ASN databases, updated daily, can also be downloaded.
+limits: 1,000 requests a day.
+card: no
+official_countries: unknown
+source: https://www.iplocate.io/pricing
+last_checked: 2026-12-26

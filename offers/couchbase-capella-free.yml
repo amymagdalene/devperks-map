@@ -1,0 +1,15 @@
+name: Couchbase Capella free tier
+provider: Couchbase
+category: database
+kind: free-plan
+status: open
+what: One Capella operational cluster with no time limit
+duration: No end date
+who: [everyone]
+conditions: One free tier cluster per organization. No card needed. Idle clusters are turned off and later deleted.
+card: no
+official_countries: unknown
+limits: 1 free tier operational cluster per organization.
+after: After 72 hours without activity the cluster is turned off, and you can turn it back on. After 30 days without activity it is deleted. Warning emails are sent in between.
+source: https://docs.couchbase.com/cloud/get-started/create-account.html
+last_checked: 2026-12-26

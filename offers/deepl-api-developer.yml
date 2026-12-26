@@ -1,0 +1,17 @@
+name: DeepL API Developer
+provider: DeepL
+category: apis
+kind: credit
+status: open
+what: Translation API with 1,000,000 characters in total at no charge
+duration: Not stated on the offer page
+who: [everyone]
+conditions: The allowance is a total, not monthly. DeepL may keep the texts you send for good, and you may not send personal data. The help page also still lists an API Free plan with 500,000 characters a month.
+limits: 1,000,000 characters in total. Each Word, PowerPoint, Excel or PDF file counts as at least 50,000 characters.
+after: To translate more you move to the paid API Growth plan.
+trains_on_data: unknown
+card: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://support.deepl.com/hc/en-us/articles/360020685720-Usage-count-and-billing-in-DeepL-API
+last_checked: 2026-12-26

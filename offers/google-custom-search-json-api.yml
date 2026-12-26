@@ -1,0 +1,14 @@
+name: Google Custom Search JSON API
+provider: Google
+category: apis
+kind: free-plan
+status: closed
+what: 100 free search queries a day, then $5 per 1,000 queries
+duration: Service ends on 2027-01-01
+who: [everyone]
+conditions: Closed to new customers. Existing customers have until January 1, 2027 to move to another product.
+limits: 100 free queries a day; paid use up to 10,000 queries a day.
+card: unknown
+official_countries: unknown
+source: https://developers.google.com/custom-search/v1/overview
+last_checked: 2026-12-26

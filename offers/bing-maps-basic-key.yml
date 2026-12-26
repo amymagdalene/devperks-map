@@ -1,0 +1,13 @@
+name: Bing Maps Basic key
+provider: Microsoft
+category: apis
+kind: free-plan
+status: closed
+what: Free Basic account keys for Bing Maps APIs
+duration: Ended on 2025-06-30
+who: [everyone]
+conditions: "Closed: free (Basic) accounts were retired on June 30, 2025 and their keys no longer work. Microsoft points to Azure Maps instead."
+card: unknown
+official_countries: unknown
+source: https://blogs.bing.com/maps/2025/6/Bing-Maps-for-Enterprise-Basic-Account-shutdown-June-30,2025/
+last_checked: 2026-12-26

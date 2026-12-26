@@ -1,0 +1,16 @@
+name: Grok Build Free (formerly Cursor)
+provider: SpaceXSI (xAI)
+category: ai
+kind: free-plan
+status: open
+what: The Grok Build code editor with limited Agent, Chat and Tab completions
+duration: No end date
+who: [everyone]
+conditions: Cursor became Grok Build on 30 November 2026. Only Grok and Composer models are included. Your code may be used for training unless you turn on Privacy Mode.
+limits: Limited usage, with no numbers published. No third-party models such as Claude or Gemini. Cloud agents and code hosting start at Premium, $30 a month.
+how: Download Grok Build and sign in. The old Cursor Hobby plan works the same way.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://grok.com/help/account-and-billing/pricing
+last_checked: 2026-12-26

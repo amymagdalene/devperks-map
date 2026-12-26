@@ -1,0 +1,13 @@
+name: Gemini CLI free tier
+provider: Google
+category: ai
+kind: free-plan
+status: closed
+what: About 1,000 requests a day with a personal Google account
+duration: Ended 18 June 2026
+who: [everyone]
+conditions: Google moved free individual access to Antigravity CLI. Gemini CLI now serves Gemini Code Assist Standard and Enterprise licences. Many lists still show this one as open.
+card: unknown
+official_countries: unknown
+source: https://github.com/google-gemini/gemini-cli
+last_checked: 2026-12-26

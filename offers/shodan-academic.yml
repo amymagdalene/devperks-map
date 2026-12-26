@@ -1,0 +1,15 @@
+name: Shodan academic membership
+provider: Shodan
+category: security
+kind: program
+status: open
+what: "Shodan Membership upgrade: 100 query credits and 100 scan credits a month, monitoring of 16 IPs"
+duration: Not stated on the offer page
+who: [students, teachers, researchers]
+conditions: Given to accounts registered with an academic email address such as .edu or .ac.uk. Schools without an academic domain can ask by email for a manual check.
+limits: Includes Shodan Maps and Images. The vuln filter works on the website only. Data downloads go through the CLI or API, not the website. The email address cannot be changed.
+how: Sign up with your academic email. If the account is not upgraded, write to academic@shodan.io from that address.
+card: unknown
+official_countries: unknown
+source: https://help.shodan.io/the-basics/academic-upgrade
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Zep Cloud Free
+provider: Zep
+category: ai
+kind: free-plan
+status: open
+what: Agent memory and context service with 10,000 credits a month
+duration: No end date
+who: [everyone]
+conditions: Each episode sent costs 1 credit per 350 bytes. Unused credits do not roll over. The terms let Zep train models on customer data. The first paid plan is $125 a month.
+limits: 10,000 credits a month, 2 projects, 1 Context MCP Server seat, 5 custom entity and edge types. Rate limits vary with load, and episodes are processed at lower priority.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.getzep.com/pricing/
+last_checked: 2026-12-26

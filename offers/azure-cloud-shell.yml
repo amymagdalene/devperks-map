@@ -1,0 +1,14 @@
+name: Azure Cloud Shell
+provider: Microsoft
+category: cloud
+kind: free-plan
+status: open
+what: Browser Bash and PowerShell session for managing Azure, with no charge for the machine that hosts it
+duration: No end date
+who: [everyone]
+conditions: Needs an Azure account. Keeping files between sessions needs a storage account with an Azure Files share, billed at normal storage rates. A session without storage loses its files when it ends.
+limits: A session times out after 20 minutes without interactive activity.
+card: unknown
+official_countries: unknown
+source: https://learn.microsoft.com/en-us/azure/cloud-shell/overview
+last_checked: 2026-12-26

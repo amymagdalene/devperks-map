@@ -1,0 +1,13 @@
+name: WebTerm Learn
+provider: WebTerm
+category: learning
+kind: free-plan
+status: open
+what: Lessons on the Linux terminal, Git and Vim in a simulated terminal in the browser
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Every course and lesson is free with a free account.
+card: unknown
+official_countries: unknown
+source: https://learn.webterm.app/en
+last_checked: 2026-12-26

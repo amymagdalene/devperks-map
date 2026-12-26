@@ -1,0 +1,14 @@
+name: ChartMogul Free
+provider: ChartMogul
+category: monitoring
+kind: free-plan
+status: open
+what: Subscription revenue analytics for companies with up to $10K in monthly recurring revenue
+duration: No end date
+who: [everyone]
+conditions: For early-stage SaaS companies. A paid plan is needed once you pass $10K MRR.
+limits: Up to $10K MRR.
+card: unknown
+official_countries: unknown
+source: https://chartmogul.com/pricing/
+last_checked: "2026-12-26"

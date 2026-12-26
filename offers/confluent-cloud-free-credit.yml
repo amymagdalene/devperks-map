@@ -1,0 +1,14 @@
+name: Confluent Cloud sign-up credit
+provider: Confluent
+category: backend
+kind: credit
+status: open
+what: $400 of credit for managed Kafka on Confluent Cloud, to spend in the first 30 days
+duration: 30 days
+who: [everyone]
+conditions: For new sign-ups. To keep using the service after the promotion you must add a payment method.
+card: unknown
+official_countries: unknown
+after: A payment method is needed to continue after the credit or the 30 days end.
+source: https://www.confluent.io/get-started/
+last_checked: 2026-12-26

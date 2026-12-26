@@ -1,0 +1,14 @@
+name: FreeDNS
+provider: FreeDNS (afraid.org)
+category: domains
+kind: free-plan
+status: open
+what: Free DNS hosting for your own domains, dynamic DNS and up to 5 subdomains on shared domains
+duration: No end date
+who: [everyone]
+conditions: Most shared domains belong to other members and can disappear without warning. Google does not see sites on shared subdomains by default. Premium, at $5 a month, adds 50 subdomains.
+limits: 5 subdomains on shared domains.
+card: unknown
+official_countries: unknown
+source: https://freedns.afraid.org/signup/moreinfo/
+last_checked: 2026-12-26

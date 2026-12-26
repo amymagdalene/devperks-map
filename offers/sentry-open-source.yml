@@ -1,0 +1,15 @@
+name: Sentry for Open Source
+provider: Sentry
+category: monitoring
+kind: program
+status: open
+what: "Sponsored plan with Business features: 5M errors, 1B spans, 100K replays, 5,000 GB of logs"
+duration: No end date
+who: [maintainers, nonprofits]
+conditions: Open source project under a license such as Apache or MIT. Sentry reviews each application. Nonprofits and education projects apply with the same form.
+limits: 500 cron monitors, 25 uptime monitors, 3K continuous profile hours, 150 UI profile hours, 10 GB of attachments, 1,000 size analysis uploads, Seer for 5 active contributors.
+how: Create a Sentry organization, then send the form on the page with the link to your repository and license.
+card: unknown
+official_countries: unknown
+source: https://sentry.io/for/open-source/
+last_checked: 2026-12-26

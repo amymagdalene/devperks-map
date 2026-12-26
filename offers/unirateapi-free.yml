@@ -1,0 +1,14 @@
+name: UniRateAPI Free
+provider: UniRateAPI
+category: apis
+kind: free-plan
+status: open
+what: 200 requests a day to an API for currency and crypto exchange rates, EU VAT rates and IBAN checks
+duration: No end date
+who: [everyone]
+conditions: Personal and commercial use are allowed with attribution; reselling the data is not. Metals, energy and farm commodity rates need the paid plan.
+limits: 200 requests a day, up to 30 a minute.
+card: no
+official_countries: unknown
+source: https://unirateapi.com/
+last_checked: 2026-12-26

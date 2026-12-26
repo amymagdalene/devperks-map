@@ -1,0 +1,16 @@
+name: Bitrise Hobby
+provider: Bitrise
+category: devops
+kind: free-plan
+status: open
+what: 500 build minutes a month for mobile CI/CD on Linux or macOS, 1 private app and unlimited public apps
+duration: No end date
+who: [everyone]
+conditions: A credit card must be verified. It is charged only if you turn on pay-as-you-go.
+limits: A build times out after 90 minutes. Unlimited team members. 1 free on-premises runner.
+after: Optional pay-as-you-go at 1.5 times the minute price, capped at $15 a month. At the cap, no new builds start until the next billing cycle.
+card: yes
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SD, SY]
+source: https://bitrise.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: FireHydrant Free
+provider: FireHydrant
+category: monitoring
+kind: free-plan
+status: open
+what: Incident management for up to 10 responders with 1 public status page
+duration: No end date
+who: [everyone]
+conditions: For teams that want to try FireHydrant. A 14-day Pro trial without a card is also offered.
+limits: Up to 10 responders, 2 runbooks, Slack and Teams chatbot, 1 public status page, 3 integrations.
+card: unknown
+official_countries: unknown
+source: https://firehydrant.com/pricing/
+last_checked: "2026-12-26"

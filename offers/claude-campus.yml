@@ -1,0 +1,13 @@
+name: Claude Campus programs
+provider: Anthropic
+category: ai
+kind: program
+status: closed
+what: Student ambassador and club programs with a $3,600 stipend
+duration: September 2026 to June 2027
+who: [students]
+conditions: Applications closed on 12 September 2026. Applicants must be 18 or older with work authorization in their country of study.
+card: unknown
+official_countries: all
+source: https://claude.com/programs/campus
+last_checked: 2026-12-26

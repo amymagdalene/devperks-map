@@ -1,0 +1,14 @@
+name: Kimi Free
+provider: Moonshot AI
+category: ai
+kind: free-plan
+status: open
+what: The Kimi assistant with 1 agent task at a time, 2 projects and 500 MB of project storage
+duration: No end date
+who: [everyone]
+conditions: Kimi Code, the priority queue, website deployment with a database and premium plugins need a paid plan from $19 a month.
+limits: 1 concurrent agent task, 2 scheduled tasks, 2 widget tasks, 2 projects, 500 MB project storage. Agent credit amounts are not published.
+card: unknown
+official_countries: unknown
+source: https://www.kimi.com/membership/pricing
+last_checked: 2026-12-26

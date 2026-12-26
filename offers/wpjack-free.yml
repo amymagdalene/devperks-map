@@ -1,0 +1,15 @@
+name: WPJack Free
+provider: WPJack
+category: hosting
+kind: free-plan
+status: open
+what: WordPress server control panel for 1 server and 2 sites on your own cloud server
+duration: No end date
+who: [everyone]
+conditions: WPJack manages servers you rent from a cloud provider; the server itself is not included.
+limits: 1 server, 2 sites, free SSL certificates, unlimited cron jobs.
+after: Starter is $7 a month for 2 servers and 5 sites.
+card: no
+official_countries: unknown
+source: https://wpjack.com/
+last_checked: 2026-12-26

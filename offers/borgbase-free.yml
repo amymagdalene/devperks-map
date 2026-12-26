@@ -1,0 +1,14 @@
+name: BorgBase free plan
+provider: BorgBase
+category: backend
+kind: free-plan
+status: open
+what: 10 GB of offsite backup storage for Borg and Restic, with 2 repositories
+duration: No end date
+who: [everyone]
+conditions: No charges for API calls or data transfer. Paid plans start at $30 a year.
+limits: 10 GB, 2 repositories.
+card: no
+official_countries: unknown
+source: https://www.borgbase.com/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: TheAudioDB free music API
+provider: TheAudioDB
+category: apis
+kind: free-plan
+status: open
+what: Music metadata and artwork API with 30 requests a minute
+duration: No end date
+who: [everyone]
+conditions: Uses a shared public key, so no sign-up. For development projects; publishing an app in an app store needs a paid plan.
+limits: "30 requests a minute. Some methods return fewer results than for paying users."
+card: no
+official_countries: unknown
+source: https://www.theaudiodb.com/free_music_api
+last_checked: 2026-12-26

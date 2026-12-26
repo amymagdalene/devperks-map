@@ -1,0 +1,14 @@
+name: Algolia Build
+provider: Algolia
+category: backend
+kind: free-plan
+status: open
+what: Hosted search with 10,000 search requests a month and 50,000 records
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+card: no
+official_countries: unknown
+limits: 10,000 search requests a month, 50,000 records, 5,000 recommendation requests a month, 5,000 crawls a month.
+source: https://www.algolia.com/pricing
+last_checked: 2026-12-26

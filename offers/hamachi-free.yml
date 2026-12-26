@@ -1,0 +1,14 @@
+name: LogMeIn Hamachi free
+provider: LogMeIn
+category: security
+kind: free-plan
+status: open
+what: Hosted VPN that links up to 5 computers in a virtual private network
+duration: No end date
+who: [everyone]
+conditions: Free for networks of up to 5 computers. Larger networks need a paid subscription.
+limits: 5 computers per network.
+card: unknown
+official_countries: unknown
+source: https://www.vpn.net/
+last_checked: 2026-12-26

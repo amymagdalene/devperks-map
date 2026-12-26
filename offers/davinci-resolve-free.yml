@@ -1,0 +1,14 @@
+name: DaVinci Resolve (free version)
+provider: Blackmagic Design
+category: design
+kind: free-plan
+status: open
+what: Free video editing, color correction, visual effects and audio post-production app
+duration: No end date
+who: [everyone]
+conditions: The standard edition is free for Mac, Windows and Linux. 10-bit video, resolutions beyond 4K and the AI tools need the Studio edition at $295.
+limits: 8-bit video at up to 60 fps and Ultra HD (3840 x 2160), with multi-user collaboration and HDR grading.
+card: unknown
+official_countries: unknown
+source: https://www.blackmagicdesign.com/products/davinciresolve
+last_checked: 2026-12-26

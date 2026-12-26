@@ -1,0 +1,15 @@
+name: Honeybadger Developer
+provider: Honeybadger
+category: monitoring
+kind: free-plan
+status: open
+what: "Error tracking for one user: 5,000 errors a month, 1 uptime monitor and 50 MB a day of log data"
+duration: No end date
+who: [everyone]
+conditions: One user, unlimited projects. New accounts start with 30 days of the Team plan, then you pick Developer to stay free.
+limits: Uptime checks every 5 minutes. Errors kept 15 days, logs and events kept 7 days. The one monitor can be an uptime check or a check-in.
+after: Errors are processed up to 125% of the limit, then dropped until the month ends. Log data is not cut off, but you are asked to upgrade if you keep going over.
+card: no
+official_countries: unknown
+source: https://www.honeybadger.io/plans/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: GraphComment Basic
+provider: GraphComment
+category: email
+kind: free-plan
+status: open
+what: Hosted comment system for small sites and blogs, with no ads
+duration: No end date
+who: [everyone]
+conditions: No card needed. Outside WordPress the free plan loads the comments in an iframe.
+card: no
+official_countries: unknown
+limits: 1,000,000 data loads and 100 AI moderation analyses a month.
+source: https://www.graphcomment.com/en/products/graphcomment/pricing
+last_checked: 2026-12-26

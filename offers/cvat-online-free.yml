@@ -1,0 +1,14 @@
+name: CVAT Online Free
+provider: CVAT
+category: ai
+kind: free-plan
+status: open
+what: Hosted image and video annotation tool with the core editor, manual review, API access and annotation export
+duration: No end date
+who: [everyone]
+conditions: Meant for trying CVAT and for small projects. Exports hold annotations only; exporting the images too starts with the paid Solo plan. CVAT is also open source and can be self-hosted.
+limits: "1 GB of uploaded data, 1 cloud storage connection, 100 AI-assisted annotation calls a month. An organization is for evaluation only: 2 members, 1 project, 3 tasks."
+card: no
+official_countries: unknown
+source: https://www.cvat.ai/pricing/cvat-online
+last_checked: 2026-12-26

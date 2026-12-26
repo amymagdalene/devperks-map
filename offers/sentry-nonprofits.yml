@@ -1,0 +1,16 @@
+name: Sentry for Nonprofits
+provider: Sentry
+category: monitoring
+kind: program
+status: open
+what: Sponsored account with 5 million errors, 1 billion spans and 100,000 replays a month
+duration: Not stated on the offer page
+who: [nonprofits]
+conditions: Registered 501(c)(3) organizations. Social enterprises, B-Corps and anything that makes a profit do not qualify. Sentry grants sponsorships at its own discretion.
+limits: "Per month: 5M errors, 5,000 GB each of logs and metrics, 1B spans, 100K replays, 500 cron and 25 uptime monitors, 3K continuous profiling hours, $5 in Seer credits. One sponsorship per organization."
+how: Use Apply as a non-profit on the Sentry for Good page.
+after: For more volume you add a pay-as-you-go budget.
+card: unknown
+official_countries: unknown
+source: https://sentry.io/for/good/
+last_checked: 2026-12-26

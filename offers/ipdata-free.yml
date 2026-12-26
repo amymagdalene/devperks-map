@@ -1,0 +1,14 @@
+name: ipdata Free
+provider: ipdata
+category: apis
+kind: free-plan
+status: open
+what: 1,000 city-level IP geolocation lookups a day, then country-level lookups without a cap
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, without an API key. Commercial use is allowed if you show a visible credit to ipdata.
+limits: 1,000 city-level lookups a day. Includes geolocation, ASN and time zone data.
+card: no
+official_countries: unknown
+source: https://ipdata.co/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Argos Hobby
+provider: Argos
+category: testing
+kind: free-plan
+status: open
+what: Visual regression testing with up to 5,000 screenshots a month
+duration: No end date
+who: [everyone]
+conditions: A Hobby account belongs to one person. Commercial use and private organization repositories are allowed.
+limits: 5,000 screenshots a month.
+after: Uploads pause at the limit.
+card: no
+official_countries: unknown
+source: https://argos-ci.com/pricing
+last_checked: 2026-12-26

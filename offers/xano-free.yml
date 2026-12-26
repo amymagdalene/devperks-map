@@ -1,0 +1,14 @@
+name: "Xano Free"
+provider: "Xano"
+category: backend
+kind: free-plan
+status: open
+what: "No-code backend with a Postgres database of up to 100,000 records, unlimited REST APIs and 1 GB image storage"
+duration: "No end date"
+who: [everyone]
+conditions: "For developing and testing. API requests are rate-limited and stored images carry a watermark."
+limits: "10 API requests per 20 seconds, 100,000 database records, 1 GB image storage, 1 workspace, 1 team member."
+card: unknown
+official_countries: unknown
+source: https://www.xano.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: TVmaze API
+provider: TVmaze
+category: apis
+kind: free-plan
+status: open
+what: Free REST API for TV show, episode and schedule data
+duration: No end date
+who: [everyone]
+conditions: No key needed. Data is licensed CC BY-SA and can be used for any purpose if you credit TVmaze, for example with a link, and share alike.
+limits: At least 20 calls every 10 seconds per IP address.
+card: no
+official_countries: unknown
+source: https://www.tvmaze.com/api
+last_checked: 2026-12-26

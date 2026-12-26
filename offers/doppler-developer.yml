@@ -1,0 +1,15 @@
+name: Doppler Developer
+provider: Doppler
+category: security
+kind: free-plan
+status: open
+what: Secrets manager free for 3 users, with 10 projects and 4 environments
+duration: No end date
+who: [everyone]
+conditions: Free for the first 3 users.
+limits: 10 projects. 4 environments. 5 config syncs. 50 service tokens. Activity logs kept 3 days.
+after: Each extra user costs $8 a month.
+card: no
+official_countries: unknown
+source: https://www.doppler.com/pricing
+last_checked: 2026-12-26

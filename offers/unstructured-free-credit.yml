@@ -1,0 +1,15 @@
+name: Unstructured free credit
+provider: Unstructured
+category: ai-api
+kind: credit
+status: open
+what: $150 in one-time credit for turning documents, images, audio and video into structured data
+duration: Not stated on the offer page
+who: [everyone]
+conditions: Only the Personal plan gets the credit, not the Team plan. Pages cost $0.002 to $0.03 each by processing mode. The platform terms allow training on your documents.
+after: You add balance, from $50, to keep processing.
+trains_on_data: yes
+card: no
+official_countries: unknown
+source: https://unstructured.io/pricing
+last_checked: 2026-12-26

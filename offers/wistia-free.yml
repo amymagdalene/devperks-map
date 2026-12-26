@@ -1,0 +1,14 @@
+name: Wistia Free
+provider: Wistia
+category: backend
+kind: free-plan
+status: open
+what: Video hosting and sharing for 1 user with up to 25 GB of storage and basic video analytics
+duration: No end date
+who: [everyone]
+conditions: Videos carry Wistia branding. The credits are a one-time amount; paid plans get new ones every month.
+limits: 1 user. 25 GB of storage. 200 GB of bandwidth. 3,000+ lifetime credits.
+card: no
+official_countries: unknown
+source: https://wistia.com/pricing
+last_checked: 2026-12-26

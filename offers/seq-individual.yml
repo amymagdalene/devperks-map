@@ -1,0 +1,15 @@
+name: Seq Individual
+provider: Datalust
+category: monitoring
+kind: free-plan
+status: open
+what: Self-hosted log search and analysis server licensed at $0 for one user
+duration: No end date
+who: [everyone]
+conditions: Meant for your developer workstation. Only one person may use the server, even with shared logins. Community support.
+limits: 1 user, 50 GB of storage, up to 100 million metric samples. Unlimited retention time, telemetry sources, dashboards and alerts.
+how: Download Seq from datalust.co and run it locally.
+card: no
+official_countries: unknown
+source: https://datalust.co/pricing
+last_checked: 2026-12-26

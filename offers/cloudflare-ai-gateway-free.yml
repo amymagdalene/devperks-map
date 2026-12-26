@@ -1,0 +1,14 @@
+name: Cloudflare AI Gateway
+provider: Cloudflare
+category: ai-api
+kind: free-plan
+status: open
+what: A proxy in front of model APIs with analytics, caching and rate limiting at no charge
+duration: No end date
+who: [everyone]
+conditions: Needs a Cloudflare account. Model usage is still paid to the model provider. Accounts whose first gateway was made on or after 24 September 2026 keep logs under Workers Logs limits instead.
+limits: "Older accounts on Workers Free: 100,000 stored logs in total across all gateways."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/ai-gateway/reference/pricing/
+last_checked: 2026-12-26

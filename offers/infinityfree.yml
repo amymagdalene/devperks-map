@@ -1,0 +1,14 @@
+name: InfinityFree hosting
+provider: InfinityFree
+category: hosting
+kind: free-plan
+status: open
+what: Free PHP and MySQL web hosting with 5 GB disk space, free SSL and no ads on your site
+duration: No end date
+who: [everyone]
+conditions: Sign up with an email address only. The site must get some visits every month to stay active.
+limits: 5 GB disk space, bandwidth listed as unlimited, 400 MySQL databases, PHP 8.4, MySQL 8.0 or MariaDB 11.4, free subdomains or your own domain.
+card: no
+official_countries: unknown
+source: https://www.infinityfree.com/
+last_checked: 2026-12-26

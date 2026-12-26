@@ -1,0 +1,14 @@
+name: FlareWarden Free
+provider: FlareWarden
+category: monitoring
+kind: free-plan
+status: open
+what: "15 monitors with 5-minute uptime checks from several regions and 1 status page"
+duration: No end date
+who: [everyone]
+conditions: No expiry. Each content check, dependency, cron job or heartbeat uses one monitor from the pool. Not available in countries under comprehensive US sanctions.
+limits: "15 monitors, 5-minute checks, 1 status page, 2 team members, 2 webhooks, email alerts, 90 days of history."
+card: no
+official_countries: unknown
+source: https://flarewarden.com/pricing
+last_checked: "2026-12-26"

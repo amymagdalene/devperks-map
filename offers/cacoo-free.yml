@@ -1,0 +1,14 @@
+name: Cacoo Free
+provider: Nulab
+category: design
+kind: free-plan
+status: open
+what: Online diagram editor with unlimited users, 6 sheets, templates, real-time editing and PNG export
+duration: No end date
+who: [everyone]
+conditions: The plan summary says 6 sheets, while the comparison table on the same page says 1. A paid plan cannot be moved back to the free one.
+limits: 6 sheets (1 in the comparison table). PNG export only. No revision history. 50 activity entries per diagram.
+card: unknown
+official_countries: unknown
+source: https://nulab.com/pricing/cacoo/
+last_checked: 2026-12-26

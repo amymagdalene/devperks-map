@@ -1,0 +1,13 @@
+name: RocketGit hosting
+provider: RocketGit
+category: devops
+kind: free-plan
+status: open
+what: Free Git hosting with unlimited public and private repositories
+duration: No end date
+who: [everyone]
+conditions: Run by the Romanian company Embedromix. It mentions limits on private repositories without listing them, and may set limits on use and storage.
+card: unknown
+official_countries: unknown
+source: https://rocketgit.com/op/pricing
+last_checked: 2026-12-26

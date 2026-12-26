@@ -1,0 +1,14 @@
+name: Logto Cloud Free
+provider: Logto
+category: security
+kind: free-plan
+status: open
+what: Hosted authentication for up to 50,000 monthly active users
+duration: No end date
+who: [everyone]
+conditions: No card needed. Limited to 3 applications.
+card: no
+official_countries: unknown
+limits: 50,000 monthly active users, 50,000 tokens, 3 applications, 1 machine-to-machine app.
+source: https://logto.io/pricing
+last_checked: 2026-12-26

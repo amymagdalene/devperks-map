@@ -1,0 +1,14 @@
+name: Spacelift Free
+provider: Spacelift
+category: devops
+kind: free-plan
+status: open
+what: Infrastructure-as-code automation for 2 users
+duration: No end date
+who: [everyone]
+conditions: For individuals and small teams who want to test or manage infrastructure-as-code projects.
+limits: 2 users. 1 API key. Includes Spaces, VCS integration, single sign-on over OIDC and cloud cost estimation.
+card: unknown
+official_countries: unknown
+source: https://spacelift.io/pricing
+last_checked: 2026-12-26

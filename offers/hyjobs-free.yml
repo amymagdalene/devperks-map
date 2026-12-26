@@ -1,0 +1,14 @@
+name: HyJobs Free plan
+provider: HyJobs
+category: apis
+kind: free-plan
+status: open
+what: 500 job postings and 100 API calls a month from a European jobs API
+duration: No end date
+who: [everyone]
+conditions: No card needed. Job posts may be shown on your own site, also a commercial one. Each job returned counts, even if you already received it.
+limits: "500 jobs and 100 API calls a month, 10 jobs per call, 1 request a second."
+card: no
+official_countries: unknown
+source: https://hyjobs.io/
+last_checked: 2026-12-26

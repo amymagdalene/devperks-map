@@ -1,0 +1,16 @@
+name: Arcjet free plan
+provider: Arcjet
+category: security
+kind: free-plan
+status: open
+what: Bot protection, rate limiting and other app security checks for up to 10,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: Applies after the 15-day trial ends. To remove the cap you set up billing and choose a paid plan.
+limits: 10,000 requests a month.
+how: Start the 15-day trial; when it ends the account moves to the free plan.
+after: The limit is a hard stop, not metered overage, so going over it is never billed.
+card: unknown
+official_countries: unknown
+source: https://arcjet.com/pricing
+last_checked: 2026-12-26

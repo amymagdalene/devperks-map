@@ -1,0 +1,14 @@
+name: Semaphore Cloud free monthly credits
+provider: Semaphore
+category: devops
+kind: free-plan
+status: open
+what: $15 of CI/CD credits every month, about 2,000 minutes on a 2-vCPU Ubuntu machine
+duration: No end date
+who: [everyone]
+conditions: Credits can be spent on any machine type or service. Usage past the credits is pay-as-you-go.
+limits: 20 concurrent jobs by default. Artifacts are free up to 20 GB of egress and 100 GB of storage a month. 9.6 GB of cache per project.
+card: unknown
+official_countries: unknown
+source: https://semaphore.io/pricing
+last_checked: 2026-12-26

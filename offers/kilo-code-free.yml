@@ -1,0 +1,15 @@
+name: Kilo Code free use
+provider: Kilo
+category: ai
+kind: free-plan
+status: open
+what: Open-source coding agent with an Auto Free mode that routes to free models where available
+duration: No end date
+who: [everyone]
+conditions: Free for individuals. Without free models you bring your own provider keys, run local models, or buy Kilo Gateway credits.
+limits: Free models only where Kilo Gateway has them; the pricing page gives no request numbers. Cloud agents and cloud code review are billed by the hour.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://kilo.ai/pricing
+last_checked: 2026-12-26

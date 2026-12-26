@@ -1,0 +1,15 @@
+name: "AWS Lambda free tier"
+provider: "AWS"
+category: cloud
+kind: free-plan
+status: open
+what: "1 million function requests and 400,000 GB-seconds of compute a month"
+duration: "No end date"
+who: [everyone]
+conditions: "For new and existing customers; most sign-ups need no payment method. Provisioned Concurrency is not covered. A new AWS account on the Free plan closes after 6 months or when its credit runs out, unless you upgrade."
+limits: "Per month: 1 million requests, 400,000 GB-seconds, 100 GB of response streaming."
+after: "Use above the allowance is billed at $0.20 per million requests plus the per GB-second rate."
+card: no
+official_countries: unknown
+source: https://aws.amazon.com/lambda/pricing/
+last_checked: 2026-12-26

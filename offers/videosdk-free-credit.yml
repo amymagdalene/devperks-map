@@ -1,0 +1,14 @@
+name: VideoSDK sign-up credit
+provider: VideoSDK
+category: backend
+kind: credit
+status: open
+what: $20 of free credit for audio and video call APIs when you sign up
+duration: No time limit (credits do not expire)
+who: [everyone]
+conditions: A one-time balance for each new account. AI inference services need the pay-as-you-go plan. Calls cost from $0.004 per participant-minute.
+how: Sign up for an account; the $20 balance is added automatically.
+card: no
+official_countries: unknown
+source: https://www.videosdk.live/pricing
+last_checked: 2026-12-26

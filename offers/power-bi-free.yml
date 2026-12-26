@@ -1,0 +1,14 @@
+name: Power BI free account
+provider: Microsoft
+category: tools
+kind: free-plan
+status: open
+what: Power BI service account for building reports and dashboards for your own use
+duration: No end date
+who: [everyone]
+conditions: Needs a work or school email; consumer addresses such as Gmail do not work. Sharing reports with other people needs Power BI Pro or Premium.
+how: Sign up with a work or school account; you get a Microsoft Fabric (Free) licence.
+card: no
+official_countries: unknown
+source: https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing
+last_checked: 2026-12-26

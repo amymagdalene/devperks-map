@@ -1,0 +1,15 @@
+name: Ironfang Render Free Allowance
+provider: Ironfang
+category: apis
+kind: free-plan
+status: open
+what: "Each month: 500 screenshots, 100 PDFs, 250 templated images and 120 seconds of video from a rendering API"
+duration: No end date
+who: [everyone]
+conditions: Every account gets the allowance. Pay as you go is optional and uses the same API.
+limits: Also 120 seconds of site previews a month. PDFs up to 100 pages, 2 browser operations at a time. No watermark. Failed renders and cache hits are not counted.
+after: Requests get a 429 until the first of the next month (UTC) and nothing is charged, unless you switched on pay as you go.
+card: no
+official_countries: unknown
+source: https://ironfang.com/render
+last_checked: 2026-12-26

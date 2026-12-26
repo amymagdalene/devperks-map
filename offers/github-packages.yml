@@ -1,0 +1,16 @@
+name: GitHub Packages and Container registry
+provider: GitHub
+category: devops
+kind: free-plan
+status: open
+what: Free hosting for public packages; container image storage and transfer on ghcr.io is currently free
+duration: No end date
+who: [everyone]
+conditions: Private packages on GitHub Free get 500 MB of storage and 1 GB of data transfer a month. The storage is shared with Actions artifacts.
+limits: Data transferred in is free. The transfer allowance resets every month.
+after: With no payment method on file, private package usage is blocked once the quota is used.
+card: no
+official_countries: unknown
+excluded_countries: [KP]
+source: https://docs.github.com/en/billing/concepts/product-billing/github-packages
+last_checked: 2026-12-26

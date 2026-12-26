@@ -1,0 +1,15 @@
+name: "Cloudflare Hyperdrive (Workers Free)"
+provider: "Cloudflare"
+category: database
+kind: free-plan
+status: open
+what: "Connection pooling and query caching for your own Postgres or MySQL database: 100,000 queries a day"
+duration: "No end date"
+who: [everyone]
+conditions: "Included in the Workers Free plan. You bring the database; Hyperdrive only speeds up access to it from Workers."
+limits: "100,000 database queries a day, counting reads, writes and schema changes. Limits reset daily at 00:00 UTC."
+after: "Over the daily limit, further queries of that type fail with an error until the reset."
+card: no
+official_countries: unknown
+source: https://developers.cloudflare.com/hyperdrive/platform/pricing/
+last_checked: 2026-12-26

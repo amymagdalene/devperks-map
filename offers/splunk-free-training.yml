@@ -1,0 +1,13 @@
+name: Splunk free training courses
+provider: Splunk
+category: learning
+kind: free-plan
+status: open
+what: Self-paced Splunk eLearning courses
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, from any location.
+card: unknown
+official_countries: unknown
+source: https://www.splunk.com/en_us/training/free-courses/overview.html
+last_checked: 2026-12-26

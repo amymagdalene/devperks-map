@@ -1,0 +1,16 @@
+name: AMD Developer Cloud credit
+provider: AMD
+category: ai
+kind: program
+status: open
+what: $100 in cloud credit for AMD Instinct MI300X GPU instances
+duration: 30 days from the date the credit is deposited
+who: [everyone]
+conditions: For independent developers and open-source contributors who join the AMD AI Developer Program and apply with a description of their use. AMD decides who gets credit.
+limits: Covers MI300X GPU time only, not volumes, object storage or backups. A powered-off instance still uses credit until it is destroyed.
+how: Create an AMD AI Developer Program account and apply; credit arrives within three business days of approval.
+after: When the credit ends with no payment method on file, the GPU instance is destroyed and its data is lost. With a card on file, the card is charged.
+card: unknown
+official_countries: unknown
+source: https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html
+last_checked: 2026-12-26

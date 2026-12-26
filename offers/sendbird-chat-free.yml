@@ -1,0 +1,15 @@
+name: Sendbird Chat Developer plan
+provider: Sendbird
+category: email
+kind: free-plan
+status: open
+what: In-app chat API, free for 100 monthly active users after the trial
+duration: No end date
+who: [everyone]
+conditions: No card needed. You start on a free trial with all features, then pick the Developer plan in the Chat subscription settings. Sign in at least once a year to keep it active.
+card: no
+official_countries: unknown
+limits: 100 monthly active users, 10 peak concurrent connections. Community support.
+after: Chat pauses until the next calendar month if you go over a limit.
+source: https://sendbird.com/pricing/chat
+last_checked: 2026-12-26

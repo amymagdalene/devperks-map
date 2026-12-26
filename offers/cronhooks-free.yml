@@ -1,0 +1,14 @@
+name: Cronhooks Free
+provider: Cronhooks
+category: tools
+kind: free-plan
+status: open
+what: Scheduled webhooks through a dashboard or REST API, with 5 one-off schedules
+duration: No end date
+who: [everyone]
+conditions: One-off (ad-hoc) schedules only. Recurring schedules start on the $5 plan.
+limits: 5 schedules, ad-hoc type only, unlimited team members.
+card: unknown
+official_countries: unknown
+source: https://cronhooks.io/
+last_checked: 2026-12-26

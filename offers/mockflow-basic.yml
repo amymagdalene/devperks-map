@@ -1,0 +1,14 @@
+name: MockFlow Basic
+provider: MockFlow
+category: design
+kind: free-plan
+status: open
+what: Wireframing tool with 4 projects and every template and UI kit
+duration: No end date
+who: [everyone]
+conditions: Free for personal and nonprofit use only. Work for a business or for clients needs a paid plan.
+limits: 4 projects, 1 editor plus 1 guest, all templates and UI kits, 100 AI credits a month. An account nobody signs in to for 60 days may be closed.
+card: no
+official_countries: unknown
+source: https://mockflow.com/pricing/
+last_checked: 2026-12-26

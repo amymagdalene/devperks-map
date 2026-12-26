@@ -1,0 +1,14 @@
+name: Mixpanel Free
+provider: Mixpanel
+category: monitoring
+kind: free-plan
+status: open
+what: Product analytics with 1 million events and 10,000 session replays a month
+duration: No end date
+who: [everyone]
+conditions: No card needed.
+card: no
+official_countries: unknown
+limits: 1 million events a month, 10,000 session replays a month.
+source: https://mixpanel.com/pricing/
+last_checked: 2026-12-26

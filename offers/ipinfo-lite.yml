@@ -1,0 +1,14 @@
+name: IPinfo Lite
+provider: IPinfo
+category: apis
+kind: free-plan
+status: open
+what: Free IP data API with unlimited requests, limited to country-level location
+duration: No end date
+who: [everyone]
+conditions: No card needed. Commercial use is allowed, but you must credit IPinfo with a link (CC BY-SA 4.0). Location is country level only.
+limits: Unlimited API requests a month; 50 web lookups.
+card: no
+official_countries: unknown
+source: https://ipinfo.io/pricing
+last_checked: 2026-12-26

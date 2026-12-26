@@ -1,0 +1,17 @@
+name: Heroku for GitHub Students
+provider: Heroku
+category: hosting
+kind: credit
+status: open
+what: $13 a month in platform credit
+duration: 24 months
+who: [students]
+conditions: Age 18 or older with the GitHub Student Developer Pack. Needs a credit or debit card on file. Each student can join once.
+limits: $312 in total, spent at $13 a month. Unused credit does not roll over. Not valid for third-party add-ons or Heroku Teams accounts.
+how: "Join the GitHub Student Developer Pack, then apply on Heroku's student page. Early in the month is best: the first $13 counts from the 1st."
+after: Use above $13 a month is charged to the card. After 24 months you pay for whatever you leave running.
+card: yes
+official_countries: unknown
+excluded_countries: [CU, IR, KP, RU, SY]
+source: https://www.heroku.com/github-students/
+last_checked: 2026-12-26

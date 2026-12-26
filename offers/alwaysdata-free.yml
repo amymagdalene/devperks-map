@@ -1,0 +1,14 @@
+name: alwaysdata Free plan
+provider: alwaysdata
+category: hosting
+kind: free-plan
+status: open
+what: Web hosting with 1 GB of SSD disk, 256 MB of RAM and a quarter of a CPU, without ads
+duration: No end date
+who: [everyone]
+conditions: Meant for personal needs. Sites get an alwaysdata.net address; email works with your own domain names.
+limits: 1 GB SSD disk, 256 MB RAM, 1/4 CPU, 3 days of backups.
+card: unknown
+official_countries: unknown
+source: https://www.alwaysdata.com/en/offers/
+last_checked: 2026-12-26

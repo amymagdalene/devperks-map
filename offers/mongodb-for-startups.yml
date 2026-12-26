@@ -1,0 +1,15 @@
+name: MongoDB for Startups
+provider: MongoDB
+category: database
+kind: credit
+status: open
+what: Up to $15,000 in MongoDB Atlas credits, plus Voyage AI tokens
+duration: 6 months for $500 credits, 12 months for larger amounts
+who: [startups]
+conditions: Company 7 years old or younger, Series B or earlier, building one software product, with a website and LinkedIn profile. Current Atlas users can apply. No agencies or dev shops. The amount depends on stage and investor.
+limits: Credits pay for Atlas products and future charges only. Developer Support is free for the first 30 days, then can be paid with credits.
+how: Apply on the page. If accepted, enter the promo code under Billing in Atlas within 30 days, as Organization Owner or Billing Admin.
+card: unknown
+official_countries: unknown
+source: https://www.mongodb.com/solutions/startups
+last_checked: 2026-12-26

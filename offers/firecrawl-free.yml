@@ -1,0 +1,15 @@
+name: Firecrawl Free plan
+provider: Firecrawl
+category: ai-api
+kind: free-plan
+status: open
+what: "1,000 credits a month: about 500 searches or 1,000 scraped pages"
+duration: No end date
+who: [everyone]
+conditions: Open to anyone with an account.
+limits: 1,000 credits, refreshed monthly, no rollover. A basic page scrape costs 1 credit; a search costs 2 per 10 results. 2 concurrent requests. Low rate limits.
+after: You can turn on pay-as-you-go ($5 for 2,500 credits, with a monthly cap you set) or move to a paid plan.
+card: no
+official_countries: unknown
+source: https://www.firecrawl.dev/pricing
+last_checked: 2026-12-26

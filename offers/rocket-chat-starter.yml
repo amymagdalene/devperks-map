@@ -1,0 +1,14 @@
+name: Rocket.Chat Starter
+provider: Rocket.Chat
+category: teamwork
+kind: free-plan
+status: open
+what: Self-managed team chat workspace with many paid features included, for up to 50 users
+duration: No end date
+who: [everyone]
+conditions: You run it on your own servers. Every new deployment starts on Starter, which is meant for evaluation and small teams. Going past 50 users needs a paid plan.
+limits: 50 users.
+card: unknown
+official_countries: unknown
+source: https://rocketchat.com/install
+last_checked: 2026-12-26

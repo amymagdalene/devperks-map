@@ -1,0 +1,15 @@
+name: Unity Personal
+provider: Unity
+category: tools
+kind: free-plan
+status: open
+what: The Unity game engine at no cost for individuals and small organizations
+duration: No end date
+who: [everyone]
+conditions: Revenue and funds raised must be under $200,000 in the last 12 months. For games and entertainment only. Publishing to consoles or Apple Vision Pro needs Unity Pro.
+limits: Under $200,000 in 12 months. If you work for clients, their combined revenue and funding counts.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://unity.com/products/unity-personal
+last_checked: 2026-12-26

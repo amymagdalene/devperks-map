@@ -1,0 +1,15 @@
+name: Cloudflare D1 free tier
+provider: Cloudflare
+category: database
+kind: free-plan
+status: open
+what: "Serverless SQLite: 5 million rows read and 100,000 rows written a day, 5 GB of storage"
+duration: No end date
+who: [everyone]
+conditions: Part of the Workers Free plan, which needs no card. Daily limits reset at 00:00 UTC.
+card: no
+official_countries: unknown
+limits: 5 million rows read a day, 100,000 rows written a day, 5 GB total storage.
+after: At a daily limit, queries return errors until the reset. At the storage limit, you must delete data before writing more.
+source: https://developers.cloudflare.com/d1/platform/pricing/
+last_checked: 2026-12-26

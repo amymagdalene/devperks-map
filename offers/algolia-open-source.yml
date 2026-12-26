@@ -1,0 +1,16 @@
+name: Algolia for Open Source
+provider: Algolia
+category: backend
+kind: program
+status: open
+what: Hosted search with 200,000 records and 200,000 search requests a month free, a $180 a month value
+duration: Not stated on the offer page
+who: [maintainers, nonprofits]
+conditions: Publicly available software under a valid open source license, or a legally recognized nonprofit or NGO. The project must be non-commercial and give value to the community at no cost. Company-backed projects are judged case by case.
+limits: "200 free units a month on the pay-as-you-go plan: 200,000 records, 200,000 search requests and up to 2,000,000 indexing operations."
+how: Apply from the Algolia for Open Source page. Algolia asks you to show a small Search by Algolia logo with a link in your search results or site.
+after: If the project closes or turns commercial, Algolia works with you to downgrade the account.
+card: unknown
+official_countries: unknown
+source: https://www.algolia.com/for-open-source
+last_checked: 2026-12-26

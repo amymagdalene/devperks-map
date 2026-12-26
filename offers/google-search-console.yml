@@ -1,0 +1,14 @@
+name: Google Search Console
+provider: Google
+category: monitoring
+kind: free-plan
+status: open
+what: Reports on how a site appears in Google Search, with indexing, sitemap and performance tools
+duration: No end date
+who: [everyone]
+conditions: Needs a Google account and proof that you own the site.
+how: Sign in with a Google account, add the site as a property and verify that you own it.
+card: unknown
+official_countries: unknown
+source: https://support.google.com/webmasters/answer/9128668
+last_checked: "2026-12-26"

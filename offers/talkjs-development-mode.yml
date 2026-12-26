@@ -1,0 +1,14 @@
+name: TalkJS development mode
+provider: TalkJS
+category: email
+kind: free-plan
+status: open
+what: Chat API and UI kit with all features free while you build
+duration: No end date
+who: [everyone]
+conditions: Every plan includes a development mode with no end date. Using it in production means going live, which asks for a card and a paid plan.
+card: no
+official_countries: unknown
+after: Going live needs card details and a paid plan priced by monthly active users.
+source: https://talkjs.com/pricing/
+last_checked: 2026-12-26

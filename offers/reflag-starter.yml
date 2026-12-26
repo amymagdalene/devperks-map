@@ -1,0 +1,14 @@
+name: Reflag Starter
+provider: Reflag
+category: backend
+kind: free-plan
+status: open
+what: Feature flags with unlimited seats, 3 environments and 1,000 monthly tracked users
+duration: No end date
+who: [everyone]
+conditions: A tracked user is an end user who sent at least one event in the month. The Pro plan with 10,000 tracked users costs $125 a month.
+limits: 1,000 monthly tracked users, 3 environments.
+card: unknown
+official_countries: unknown
+source: https://reflag.com/pricing
+last_checked: 2026-12-26

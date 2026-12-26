@@ -1,0 +1,14 @@
+name: OpenFIGI API
+provider: OpenFIGI
+category: apis
+kind: free-plan
+status: open
+what: Free API for mapping financial instrument identifiers
+duration: No end date
+who: [everyone]
+conditions: Open to the public without an account. A free API key raises the rate limits.
+limits: "Mapping: 25 requests a minute without a key, 250 with one; 10 or 100 jobs per request. Search: 5 a minute without a key, 20 with one."
+card: no
+official_countries: unknown
+source: https://www.openfigi.com/api/documentation
+last_checked: 2026-12-26

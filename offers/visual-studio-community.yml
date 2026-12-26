@@ -1,0 +1,14 @@
+name: Visual Studio Community
+provider: Microsoft
+category: tools
+kind: free-plan
+status: open
+what: Full Visual Studio IDE at no cost, for free or paid apps
+duration: No end date
+who: [everyone]
+conditions: Any individual developer. Organizations with over 250 PCs or over $1 million a year in revenue may use it only for classroom learning, academic research or open-source work.
+limits: Up to 5 users in a non-enterprise organization. Unlimited users for classroom learning, academic research and open-source contributions.
+card: no
+official_countries: unknown
+source: https://visualstudio.microsoft.com/vs/community/
+last_checked: 2026-12-26

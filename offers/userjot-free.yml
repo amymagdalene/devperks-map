@@ -1,0 +1,14 @@
+name: UserJot Free
+provider: UserJot
+category: teamwork
+kind: free-plan
+status: open
+what: Feedback boards, public roadmap, changelog, help center and live chat with unlimited posts and end users
+duration: No end date
+who: [everyone]
+conditions: A new workspace starts with 14 days of Pro, then moves to Free unless you subscribe.
+limits: 2 admins. 2 feedback boards. 10 help center articles. 100 chat conversations a month.
+card: no
+official_countries: unknown
+source: https://userjot.com/pricing
+last_checked: 2026-12-26

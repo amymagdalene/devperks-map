@@ -1,0 +1,17 @@
+name: AssemblyAI Startup Program
+provider: AssemblyAI
+category: ai-api
+kind: program
+status: open
+what: "$1,500 a month in speech API credit for 12 months, plus 33% off speech-to-text"
+duration: 12 months
+who: [startups]
+conditions: Early-stage startups, bootstrapped to Series A, building a product with voice or audio and launching within six months. The discount does not apply to LLM Gateway or SSO.
+limits: Credit covers the core voice products, including the speech-to-text, streaming and dictation APIs.
+how: Apply on the startup program page (assemblyai.com/contact/startup-program). Decisions take up to a week; credit arrives within 48 hours of approval.
+after: Startup discounts continue for a while, then standard pricing is phased in.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://www.assemblyai.com/docs/billing-and-pricing
+last_checked: 2026-12-26

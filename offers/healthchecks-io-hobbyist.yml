@@ -1,0 +1,14 @@
+name: Healthchecks.io Hobbyist
+provider: Healthchecks.io
+category: monitoring
+kind: free-plan
+status: open
+what: Cron job and background task monitoring for 20 jobs
+duration: No end date
+who: [everyone]
+conditions: Using several accounts to get around the limits counts as abuse. The paid Business plan is free on request for open-source projects and nonprofits.
+limits: 20 jobs. 100 log entries kept per job.
+card: no
+official_countries: unknown
+source: https://healthchecks.io/pricing/
+last_checked: 2026-12-26

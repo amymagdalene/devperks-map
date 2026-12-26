@@ -1,0 +1,14 @@
+name: Inspector Free
+provider: Inspector
+category: monitoring
+kind: free-plan
+status: open
+what: Application monitoring for 30,000 transactions a month
+duration: No end date
+who: [everyone]
+conditions: Data is kept for 3 days, and extra transactions cannot be bought on this plan.
+limits: "30K transactions a month, 3 days of retention, up to 3 users, 1 notification channel, no REST API. The first 7 days have no data limit."
+card: no
+official_countries: unknown
+source: https://inspector.dev/pricing/
+last_checked: "2026-12-26"

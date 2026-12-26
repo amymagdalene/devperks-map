@@ -1,0 +1,13 @@
+name: update.electronjs.org
+provider: Electron
+category: devops
+kind: free-plan
+status: open
+what: Free hosted auto-update service for open-source Electron apps
+duration: No end date
+who: [maintainers]
+conditions: The app must run on macOS or Windows, have a public GitHub repository and publish builds to GitHub Releases. macOS builds must be code-signed.
+card: no
+official_countries: unknown
+source: https://www.electronjs.org/docs/latest/tutorial/updates
+last_checked: 2026-12-26

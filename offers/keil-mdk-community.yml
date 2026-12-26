@@ -1,0 +1,14 @@
+name: Arm Keil MDK-Community edition
+provider: Arm
+category: tools
+kind: free-plan
+status: open
+what: Keil MDK tools for Arm microcontrollers, usable in uVision or Keil Studio
+duration: No end date
+who: [everyone]
+conditions: Free for non-commercial projects only, under the Community Edition license.
+how: In uVision choose Keil MDK Community and press Activate; Keil Studio issues the license automatically.
+card: unknown
+official_countries: unknown
+source: https://www.keil.arm.com/mdk-community/
+last_checked: 2026-12-26

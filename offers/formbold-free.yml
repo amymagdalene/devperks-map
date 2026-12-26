@@ -1,0 +1,15 @@
+name: Formbold Free
+provider: Formbold
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 250 submissions a month and 10 forms
+duration: No end date
+who: [everyone]
+conditions: For personal projects and experiments. File uploads, custom redirects, webhooks and integrations such as Slack or Google Sheets need a paid plan.
+limits: 250 submissions a month, 10 forms, 1 workspace, 1 member, 2 linked email addresses, spam filter, reCAPTCHA, API and MCP access.
+after: Paid plans start at $6 a month billed yearly.
+card: no
+official_countries: unknown
+source: https://formbold.com/pricing
+last_checked: 2026-12-26

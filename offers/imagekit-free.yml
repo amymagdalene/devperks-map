@@ -1,0 +1,14 @@
+name: ImageKit Forever free
+provider: ImageKit
+category: backend
+kind: free-plan
+status: open
+what: Image and video CDN with 20 GB of bandwidth a month and 3 GB of storage
+duration: No end date
+who: [everyone]
+conditions: No card needed. Two user seats.
+card: no
+official_countries: unknown
+limits: 20 GB bandwidth a month, 3 GB storage, 500 video processing units a month, 2 seats.
+source: https://imagekit.io/plans/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: PagerTree Basic
+provider: PagerTree
+category: monitoring
+kind: free-plan
+status: open
+what: On-call schedules and alerting for up to 5 users
+duration: No end date
+who: [everyone]
+conditions: Push, email and Slack notifications only. SMS, voice and WhatsApp are on paid plans.
+limits: Up to 5 users and 2 teams.
+card: unknown
+official_countries: unknown
+source: https://pagertree.com/pricing
+last_checked: "2026-12-26"

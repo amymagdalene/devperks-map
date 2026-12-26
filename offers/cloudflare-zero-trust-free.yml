@@ -1,0 +1,14 @@
+name: Cloudflare Zero Trust Free
+provider: Cloudflare
+category: security
+kind: free-plan
+status: open
+what: Zero Trust network access, secure web gateway and tunnels for up to 50 users
+duration: No end date
+who: [everyone]
+conditions: Limited to 50 users. Setup asks for payment details even for the Free plan, but they are not charged. Larger teams move to pay-as-you-go at $7 a user a month.
+limits: 50 users. Activity logs kept up to 24 hours. No remote browser isolation.
+card: yes
+official_countries: unknown
+source: https://www.cloudflare.com/plans/zero-trust-services/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: GNews Free plan
+provider: GNews
+category: apis
+kind: free-plan
+status: open
+what: 100 news API requests a day, with articles delayed by 12 hours
+duration: No end date
+who: [everyone]
+conditions: Personal, academic, test and other non-commercial projects only. No payment details are asked for.
+limits: 100 requests a day, up to 10 articles each. Articles are delayed by 12 hours, go back 30 days and are cut to 250 characters.
+after: Over the daily quota the API returns a 403 error until 00:00 UTC.
+card: no
+official_countries: unknown
+source: https://gnews.io/pricing
+last_checked: 2026-12-26

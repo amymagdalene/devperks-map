@@ -1,0 +1,16 @@
+name: Parallel free credits
+provider: Parallel
+category: apis
+kind: credit
+status: open
+what: $5 of web search and research API credit every month, plus up to $80 at sign-up
+duration: No end date
+who: [everyone]
+conditions: The monthly $5 needs a card on file. Free credit is spent before any paid balance. The terms let Parallel train its models on customer data. A free hosted search MCP server exists for personal use.
+limits: Up to 5,000 free requests a month; Search and Extract at 600 requests a minute.
+after: Once credits run out you pay the published API rates.
+trains_on_data: yes
+card: yes
+official_countries: unknown
+source: https://parallel.ai/pricing
+last_checked: 2026-12-26

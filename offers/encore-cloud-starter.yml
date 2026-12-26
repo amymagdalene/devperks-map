@@ -1,0 +1,15 @@
+name: "Encore Cloud Starter"
+provider: "Encore"
+category: hosting
+kind: free-plan
+status: open
+what: "Backend framework with 2 free hosted dev environments, CI/CD and 1 million log and trace events a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Sign-up needs only an email. The free environments are for development and small projects, with no SLA; deploying to your own AWS or Google Cloud account needs the Pro plan."
+limits: "2 environments per app, 1 build at a time, 1 million log and trace events a month kept 7 days, 3 million metric data points a month. Fair use per app: 100,000 requests a day, 1 GB database. Cron jobs run at most hourly."
+after: "An environment may be taken offline after about 120 days without a deploy, with emails before that. Redeploy to bring it back. Going over fair use does not stop the app automatically."
+card: no
+official_countries: unknown
+source: https://encore.dev/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: OnlineCompiler.io Free
+provider: OnlineCompiler.io
+category: apis
+kind: free-plan
+status: open
+what: Code execution API with 100,000 runs a month, plus a browser compiler that needs no sign-in
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed on the free plan.
+limits: 100,000 runs a month, 60 a minute, 4 at once, 512 MB of memory a run. Up to 32 test cases in one request.
+how: Request a free API key on the site. The browser editor works without an account.
+card: no
+official_countries: unknown
+source: https://onlinecompiler.io/pricing
+last_checked: 2026-12-26

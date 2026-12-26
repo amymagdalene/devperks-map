@@ -1,0 +1,14 @@
+name: Fullstory Free
+provider: Fullstory
+category: monitoring
+kind: free-plan
+status: open
+what: Session replay and basic analytics for 30,000 sessions a month
+duration: No end date
+who: [everyone]
+conditions: Permanent plan meant for individuals and small teams. Dashboards and StoryAI need a paid plan.
+limits: "30,000 sessions a month, 12 months of data retention, up to 10 users."
+card: no
+official_countries: unknown
+source: https://www.fullstory.com/plans/
+last_checked: "2026-12-26"

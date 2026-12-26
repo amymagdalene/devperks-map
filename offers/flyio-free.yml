@@ -1,0 +1,15 @@
+name: Fly.io Free plan
+provider: Fly.io
+category: hosting
+kind: free-plan
+status: open
+what: $5 of usage every month once a card is added; without a card, a one-time $1 credit that lasts 7 days
+duration: No end date with a card; 7 days without one
+who: [everyone]
+conditions: The $5 a month needs a credit card; without one you only get $1 for 7 days, and each Machine stops after 5 minutes. Personal organization only, one Free plan per card.
+limits: Up to 3 Machines (no performance Machines), 3 Sprites, volumes of up to 5 GB each, 1 member, and 1 Managed Postgres cluster on the Developer plan, whose $4 a month counts toward the $5.
+after: If you use more than $5 in a month, the organization moves to the Developer plan and the whole month's usage is billed at standard rates, not only the part above $5.
+card: no
+official_countries: unknown
+source: https://docs.fly.io/about/free-plan
+last_checked: 2026-12-26

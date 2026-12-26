@@ -1,0 +1,14 @@
+name: "Jam for Open Source"
+provider: "Jam"
+category: testing
+kind: program
+status: open
+what: "Free access to Jam bug reporting for maintainers and contributors of public open source projects"
+duration: "Not stated on the offer page"
+who: [maintainers]
+conditions: "You maintain or contribute to a public open source project and use Jam for bug reports, repros or contributor feedback. Jam checks the repo and your GitHub profile. The page does not say which plan or limits you get."
+how: "Fill in the form on the Jam for Open Source page with your name, email, project repo, GitHub profile and role."
+card: unknown
+official_countries: unknown
+source: https://jam.dev/contact/open-source
+last_checked: 2026-12-26

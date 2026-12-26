@@ -1,0 +1,13 @@
+name: Replit Starter plan
+provider: Replit
+category: hosting
+kind: free-plan
+status: closed
+what: The free Replit plan for building and publishing small apps
+duration: Closed to new users since November 2026
+who: [everyone]
+conditions: Closed to new users. Since November 2026 the Starter plan is only for people already on it; eligible new users get a 3-day trial of Replit Core instead.
+card: unknown
+official_countries: unknown
+source: https://docs.replit.com/billing/plans/starter-plan
+last_checked: 2026-12-26

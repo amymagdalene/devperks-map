@@ -1,0 +1,15 @@
+name: "NextDNS Free"
+provider: "NextDNS"
+category: security
+kind: free-plan
+status: open
+what: "Filtering DNS service with 300,000 queries a month and unlimited devices"
+duration: "No end date"
+who: [everyone]
+conditions: "All features are included, with unlimited devices and configurations and community support."
+limits: "300,000 queries a month."
+after: "Over the monthly quota NextDNS keeps answering queries but stops blocking, like a normal DNS service."
+card: unknown
+official_countries: unknown
+source: https://nextdns.io/pricing
+last_checked: 2026-12-26

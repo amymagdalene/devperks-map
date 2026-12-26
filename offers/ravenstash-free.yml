@@ -1,0 +1,15 @@
+name: Ravenstash Free plan
+provider: Ravenstash
+category: devops
+kind: free-plan
+status: open
+what: Private package registry with 1 GB of storage, unlimited data transfer and one repository
+duration: No end date
+who: [everyone]
+conditions: An individual plan for one person. The repository holds container and Helm artifacts plus one of PyPI, npm or Maven.
+limits: 1 GB storage, 1 repository, 5,000 artifact reads a month. Data transfer is not metered.
+after: "There are no paid overages: at 1 GB new uploads are refused, and at 5,000 reads downloads stop until the next monthly window."
+card: no
+official_countries: unknown
+source: https://ravenstash.com/pricing/
+last_checked: 2026-12-26

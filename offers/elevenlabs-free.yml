@@ -1,0 +1,16 @@
+name: ElevenLabs Free plan
+provider: ElevenLabs
+category: ai-api
+kind: free-plan
+status: open
+what: 10,000 credits a month for text to speech, speech to text, sound effects and music, with API access
+duration: No end date
+who: [everyone]
+conditions: No commercial license; that starts with the Starter plan. Your content is used to improve ElevenLabs models unless you opt out under Data use in the account settings.
+limits: "10,000 credits a month, no rollover: about 10,000 characters on the main speech models or 20,000 on Turbo-class ones. 3 projects in Studio. Voice Library voices do not work through the API."
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU, SY]
+source: https://elevenlabs.io/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Claix Free
+provider: Claix
+category: ai
+kind: free-plan
+status: open
+what: "SQL firewall and scoped database access for AI agents: 50 Retrieve calls and 1,000 Guard Checks a month"
+duration: No end date
+who: [everyone]
+conditions: One connected database. The Basic plan is 25 euros a month plus tax for 1,000 Retrieve calls.
+limits: 50 Retrieve calls and 1,000 Guard Checks a month, 1 database, 1 user, 3 days of logs.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.claix.dev/pricing
+last_checked: 2026-12-26

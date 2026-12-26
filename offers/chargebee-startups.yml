@@ -1,0 +1,16 @@
+name: Chargebee for Startups
+provider: Chargebee
+category: backend
+kind: program
+status: open
+what: Chargebee Billing free until you have billed $1 million in total through it
+duration: Until $1 million in cumulative billing
+who: [startups]
+conditions: New Chargebee customer not on a paid plan, part of a partner accelerator or VC portfolio network, with less than $5 million raised.
+limits: The $1 million counts everything invoiced through Chargebee over time, not yearly or monthly revenue.
+how: Fill in the application form on the startups page. The team replies in 2 to 3 business days.
+after: Past $1 million you move to a pay-as-you-go plan with no annual commitment. Chargebee says it warns you before the threshold.
+card: unknown
+official_countries: unknown
+source: https://www.chargebee.com/startups/
+last_checked: 2026-12-26

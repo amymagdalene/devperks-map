@@ -1,0 +1,14 @@
+name: Row Zero Free
+provider: Row Zero
+category: tools
+kind: free-plan
+status: open
+what: Cloud spreadsheet for very large data sets, 1 workbook with tens of millions of rows
+duration: No end date
+who: [everyone]
+conditions: For individuals getting started. Row Zero was bought by Databricks in 2026.
+limits: 1 workbook. Imports XLSX, CSV, Parquet and JSONL, built-in data connectors, real-time collaboration.
+card: unknown
+official_countries: unknown
+source: https://rowzero.com/pricing
+last_checked: 2026-12-26

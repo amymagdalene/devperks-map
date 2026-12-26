@@ -1,0 +1,15 @@
+name: "12happy for open source"
+provider: "12happy"
+category: monitoring
+kind: program
+status: open
+what: Pro uptime monitoring plan at no charge for open source projects
+duration: "12 months, renewed each year while the project is active"
+who: [maintainers]
+conditions: You maintain a public repository under an OSI-approved or FSF-free license with a commit in the last 90 days. SMS and visual monitors are left out.
+how: Create an account, then apply by email from the account's address to support@12hpy.com. Replies come within 2 working days.
+after: If the project is no longer active, or the account sits unused for 90 days, it goes back to the Free plan and nothing is deleted.
+card: unknown
+official_countries: unknown
+source: https://www.12hpy.com/open-source
+last_checked: "2026-12-26"

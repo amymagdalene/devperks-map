@@ -1,0 +1,13 @@
+name: UNPKG
+provider: UNPKG
+category: hosting
+kind: free-plan
+status: open
+what: Free CDN for every file of every package on npm
+duration: No end date
+who: [everyone]
+conditions: Open source, not affiliated with npm, and offered as is with no SLA. Loading files needs no account.
+card: no
+official_countries: unknown
+source: https://unpkg.com/about
+last_checked: 2026-12-26

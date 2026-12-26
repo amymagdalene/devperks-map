@@ -1,0 +1,16 @@
+name: VirusTotal Public API
+provider: VirusTotal
+category: security
+kind: free-plan
+status: open
+what: "File, URL, domain and IP scanning API at no cost: 500 requests a day, 4 requests a minute"
+duration: No end date
+who: [everyone]
+conditions: Must not be used in commercial products or services, or in business workflows that do not contribute new files. Opening several accounts to get around the limits is not allowed.
+limits: 500 requests a day, 4 requests a minute. Premium-only endpoints are excluded.
+how: Sign up to VirusTotal Community and copy the API key from your profile.
+after: Requests over the quota get an HTTP 429 answer (204 on API v2) until the daily reset at 00:00 UTC.
+card: unknown
+official_countries: unknown
+source: https://docs.virustotal.com/reference/public-vs-premium-api
+last_checked: 2026-12-26

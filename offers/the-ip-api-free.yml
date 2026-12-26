@@ -1,0 +1,14 @@
+name: The IP API Free
+provider: The IP API
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP geolocation requests a day
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed, though the plan is described as for testing. No email support.
+limits: 1,000 requests a day. Includes location, network and company data, updated daily.
+card: no
+official_countries: unknown
+source: https://theipapi.com/pricing
+last_checked: 2026-12-26

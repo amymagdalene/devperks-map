@@ -1,0 +1,14 @@
+name: Maileroo Free
+provider: Maileroo
+category: email
+kind: free-plan
+status: open
+what: SMTP relay and email API with 3,000 outbound emails a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Inbound email is included with its own monthly cap.
+card: no
+official_countries: unknown
+limits: 3,000 outbound and 1,000 inbound emails a month, 2 domains.
+source: https://maileroo.com/pricing
+last_checked: 2026-12-26

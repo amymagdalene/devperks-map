@@ -1,0 +1,14 @@
+name: CurrencyBeacon Free
+provider: CurrencyBeacon
+category: apis
+kind: free-plan
+status: open
+what: 5,000 currency rate API requests a month with hourly rate updates
+duration: No end date
+who: [everyone]
+conditions: Described as a sandbox for prototypes. Time series and choosing the base currency start on a paid plan. Calls made through its MCP server count as normal requests.
+limits: 5,000 requests a month, rates updated hourly.
+card: no
+official_countries: unknown
+source: https://currencybeacon.com/pricing
+last_checked: 2026-12-26

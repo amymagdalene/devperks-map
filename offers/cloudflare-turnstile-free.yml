@@ -1,0 +1,14 @@
+name: Cloudflare Turnstile Free
+provider: Cloudflare
+category: security
+kind: free-plan
+status: open
+what: CAPTCHA alternative for forms and sign-in pages with unlimited challenges and up to 20 widgets
+duration: No end date
+who: [everyone]
+conditions: More than 20 widgets per account needs an Enterprise plan.
+limits: 20 widgets per account, unlimited verification requests.
+card: unknown
+official_countries: unknown
+source: https://developers.cloudflare.com/turnstile/plans/
+last_checked: 2026-12-26

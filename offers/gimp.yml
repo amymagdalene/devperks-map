@@ -1,0 +1,13 @@
+name: GIMP
+provider: GIMP
+category: design
+kind: free-plan
+status: open
+what: Free, open-source image editor for photo retouching, image composition and image authoring
+duration: No end date
+who: [everyone]
+conditions: Community-developed free software under the GNU General Public License.
+card: no
+official_countries: unknown
+source: https://www.gimp.org/about/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Doczilla Free plan
+provider: Doczilla
+category: apis
+kind: free-plan
+status: open
+what: 250 PDF or screenshot API requests a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. The terms limit the service to businesses and professionals.
+limits: "250 requests a month, 30 a minute."
+card: no
+official_countries: unknown
+source: https://doczilla.app/pricing
+last_checked: 2026-12-26

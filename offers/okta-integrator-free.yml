@@ -1,0 +1,16 @@
+name: Okta Integrator Free Plan
+provider: Okta
+category: security
+kind: free-plan
+status: open
+what: Okta org for building and testing sign-in integrations, with up to 10 active users and 5 workflows
+duration: No end date, but deactivates after 90 days without sign-ins
+who: [everyone]
+conditions: Meant for development and testing, not production. Needs a business email that is not used for another org; some addresses are refused based on location. No paid support.
+limits: 10 active users, 5 Workflows, reduced per-minute rate limits, email templates cannot be edited, no Org2Org app integration.
+how: On the Okta developer sign-up page pick the Integrator Free Plan under Workforce Identity and enter name, location and business email.
+after: The org is deactivated if nobody signs in for 90 days in a row, unless an app was submitted to the Okta Integration Network.
+card: unknown
+official_countries: unknown
+source: https://developer.okta.com/docs/reference/org-defaults/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Deepgram for Startups
+provider: Deepgram
+category: ai-api
+kind: credit
+status: open
+what: $1,000 in Deepgram credits for direct applicants, with tiers up to $100,000
+duration: 12 months from the day each grant is issued
+who: [startups]
+conditions: AI builder or early-stage startup in production or launching within 6 months. The amount depends on stage, planned use and partner referral. Over $10M raised is judged case by case. Existing customers can apply. No agencies or consultants.
+how: Apply on the page; the answer usually comes within one week. Credits reach your console 24-48 hours after acceptance.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://deepgram.com/startup-program
+last_checked: 2026-12-26

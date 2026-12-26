@@ -1,0 +1,15 @@
+name: WordPress.com Free
+provider: WordPress.com
+category: hosting
+kind: free-plan
+status: open
+what: A hosted WordPress site on a wordpress.com subdomain with 1 GB storage and unrestricted bandwidth
+duration: No end date
+who: [everyone]
+conditions: No credit card needed to start. Visitors see WordPress.com ads. No custom domain and no plugin installs on the free plan.
+limits: 1 GB storage, unlimited pages and posts, basic stats for the last 7 days, wordpress.com subdomain only.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP]
+source: https://wordpress.com/pricing/
+last_checked: 2026-12-26

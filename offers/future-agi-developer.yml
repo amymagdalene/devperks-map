@@ -1,0 +1,15 @@
+name: Future AGI Developer
+provider: Future AGI
+category: ai
+kind: free-plan
+status: open
+what: "LLM evaluation, tracing and gateway platform: 1 builder, unlimited viewers, 1 GB a month and $20 of one-time credits"
+duration: No end date
+who: [everyone]
+conditions: Usage is hard-capped. Of the one-time credits, $10 comes at sign-up and $10 only after you verify a card. One workspace. The Team plan has a $29 a month minimum.
+limits: 1 builder and unlimited viewers, 1 workspace, 14-day observability retention with 1 GB a month free, gateway at 500 requests a minute.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://futureagi.com/pricing/
+last_checked: 2026-12-26

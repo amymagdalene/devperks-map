@@ -1,0 +1,14 @@
+name: FastCron Free
+provider: FastCron
+category: tools
+kind: free-plan
+status: open
+what: "15 hosted cron jobs and monitors that can run every 3 minutes"
+duration: No end date
+who: [everyone]
+conditions: New accounts start with a 14-day Pro trial without a card, then drop to the free plan.
+limits: "15 cron jobs and monitors, 3-minute interval, 15-second timeout, 50 execution logs."
+card: no
+official_countries: unknown
+source: https://www.fastcron.com/pricing
+last_checked: "2026-12-26"

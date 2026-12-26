@@ -1,0 +1,16 @@
+name: Oracle Cloud Always Free
+provider: Oracle
+category: cloud
+kind: free-plan
+status: open
+what: 2 small AMD virtual machines, Arm compute worth 2 OCPUs and 12 GB memory, 200 GB block storage and 2 free databases
+duration: No end date
+who: [everyone]
+conditions: One free account per person. A credit card, or a debit card that works like one, is needed to verify identity; prepaid and virtual cards are refused.
+limits: "Arm: 1,500 OCPU hours and 9,000 GB hours a month. AMD: 2 VM.Standard.E2.1.Micro instances (1/8 OCPU, 1 GB). Idle instances (under 20% CPU and network use over 7 days, and memory on Arm) may be reclaimed. Accounts idle for 30 days or more may be suspended or closed."
+how: Sign up for Oracle Cloud Free Tier; Always Free resources stay after the 30-day trial ends.
+after: Free resources continue. If a trial account has more Arm instances than the free amount, all its Arm instances are disabled and then deleted after 30 days unless you upgrade.
+card: yes
+official_countries: unknown
+source: https://www.oracle.com/cloud/free/faq/
+last_checked: 2026-12-26

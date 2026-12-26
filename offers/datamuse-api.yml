@@ -1,0 +1,14 @@
+name: Datamuse API
+provider: Datamuse
+category: apis
+kind: free-plan
+status: open
+what: Free word-finding API with up to 100,000 requests a day
+duration: No end date
+who: [everyone]
+conditions: No API key is needed until February 1, 2027; after that every request needs a key.
+limits: 100,000 requests a day.
+card: no
+official_countries: unknown
+source: https://www.datamuse.com/api/
+last_checked: 2026-12-26

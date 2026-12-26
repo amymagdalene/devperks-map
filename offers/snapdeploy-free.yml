@@ -1,0 +1,15 @@
+name: "SnapDeploy Free"
+provider: "SnapDeploy"
+category: hosting
+kind: free-plan
+status: open
+what: "Docker container hosting: up to 4 small containers (512 MB RAM, 0.25 vCPU) with 100 running hours a month"
+duration: "No end date"
+who: [everyone]
+conditions: "One small container per app. Containers sleep when idle; custom domains and always-on apps are paid."
+limits: "4 containers, 100 running hours a month across the account, 5 deploys in any 12 hours (10 a day), image uploads up to 2 GB. Sleeps after 15 minutes without visitors; wakes in 60 to 90 seconds."
+after: "When the 100 hours are used, containers cannot start until the 30-day refresh. Idle apps are not deleted, but a browser visit is needed to wake them: scripts, cron jobs and webhooks cannot."
+card: no
+official_countries: unknown
+source: https://snapdeploy.dev/docs/free-tier
+last_checked: 2026-12-26

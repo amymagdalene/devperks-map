@@ -1,0 +1,15 @@
+name: v0 Free
+provider: Vercel
+category: ai
+kind: free-plan
+status: open
+what: 7 messages a day in the v0 app builder, with deploys to Vercel and GitHub sync
+duration: No end date
+who: [everyone]
+conditions: New users also get $5 in credits once; it does not renew. Your prompts may be used for training unless you opt out in your Vercel team settings.
+limits: 7 messages a day. Not all models; full model access starts at Plus.
+card: unknown
+trains_on_data: yes
+official_countries: unknown
+source: https://v0.app/pricing
+last_checked: 2026-12-26

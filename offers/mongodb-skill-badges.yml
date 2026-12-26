@@ -1,0 +1,13 @@
+name: MongoDB Skill Badges
+provider: MongoDB
+category: learning
+kind: free-plan
+status: open
+what: 37 short MongoDB courses with videos and labs, each ending in a free digital badge
+duration: No end date
+who: [everyone]
+conditions: Open to anyone. Each badge needs a 10-question check. The full certification exams are separate.
+card: unknown
+official_countries: unknown
+source: https://learn.mongodb.com/skills
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Macroscope free usage
+provider: Macroscope
+category: ai
+kind: credit
+status: open
+what: $100 in free usage of AI code review and coding agents for GitHub repositories
+duration: No expiry
+who: [everyone]
+conditions: For eligible new customers, one credit per customer. The $100 does not expire. Source code is not used for training, but other de-identified content may be.
+limits: Every workspace also gets 1,000 Agent credits a month, worth $10; these do not roll over.
+after: Usage draws on a prepaid balance. Work in progress when it runs out is billed as overage, so set a spend limit.
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://docs.macroscope.com/pricing
+last_checked: 2026-12-26

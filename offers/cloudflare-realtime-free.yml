@@ -1,0 +1,15 @@
+name: Cloudflare Realtime free usage
+provider: Cloudflare
+category: backend
+kind: free-plan
+status: open
+what: 1,000 GB a month of free egress on Cloudflare's WebRTC SFU and TURN services
+duration: No end date
+who: [everyone]
+conditions: The SFU and TURN share one allowance. Only data sent from Cloudflare to clients is counted; traffic published into Cloudflare is free.
+limits: 1,000 GB of egress a month across SFU and TURN.
+after: Egress above the free amount costs $0.05 per GB.
+card: unknown
+official_countries: unknown
+source: https://developers.cloudflare.com/realtime/sfu/platform/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Keygen free Dev tier
+provider: Keygen
+category: security
+kind: free-plan
+status: open
+what: Software licensing API with up to 100 active licensed users and 10 product releases; a self-hosted Community Edition is also free
+duration: No end date
+who: [everyone]
+conditions: Meant for integration, development and small side projects. Production use is expected to move to a paid tier.
+limits: 100 active licensed users, 10 product releases.
+after: "The Dev tier has a hard limit: requests over it get an HTTP 402 answer. Paid tiers have soft limits."
+card: unknown
+official_countries: unknown
+source: https://keygen.sh/pricing/
+last_checked: 2026-12-26

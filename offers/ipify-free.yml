@@ -1,0 +1,13 @@
+name: ipify Public IP API
+provider: ipify
+category: apis
+kind: free-plan
+status: open
+what: API that returns the caller's public IP address, with no request limit and no key
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, without an account. The project is open source and says it logs no visitor data.
+card: no
+official_countries: unknown
+source: https://www.ipify.org/
+last_checked: 2026-12-26

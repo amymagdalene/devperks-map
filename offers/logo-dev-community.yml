@@ -1,0 +1,15 @@
+name: Logo.dev Community
+provider: Logo.dev
+category: apis
+kind: free-plan
+status: open
+what: Company logo API with 500,000 logo CDN requests and $5 in API credits every month
+duration: No end date
+who: [everyone]
+conditions: Commercial projects must link back to Logo.dev; personal projects do not have to.
+limits: 500,000 logo CDN requests a month, $5 of API credits a month, API and MCP access, community support.
+after: Logo requests stop until the next month. API calls return an error until credits renew or you buy more, from $5.
+card: no
+official_countries: unknown
+source: https://www.logo.dev/pricing
+last_checked: 2026-12-26

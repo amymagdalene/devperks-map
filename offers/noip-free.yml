@@ -1,0 +1,15 @@
+name: No-IP Free Dynamic DNS
+provider: No-IP
+category: domains
+kind: free-plan
+status: open
+what: 1 dynamic DNS hostname on a choice of 30 No-IP domains
+duration: No end date
+who: [everyone]
+conditions: You must confirm the hostname every 30 days by email link or in your account. Free redirects show ads. No SSL certificate is included.
+limits: 1 hostname. Confirmation every 30 days.
+after: A hostname that is not confirmed in time is deleted. A reminder email comes 7 days before.
+card: no
+official_countries: unknown
+source: https://www.noip.com/free
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: RoundPie (PomoDone) timer for students
+provider: RoundPie
+category: tools
+kind: program
+status: open
+what: Lite plan of the Pomodoro timer that connects to task tools
+duration: While you are a verified student
+who: [students]
+conditions: Needs the GitHub Student Developer Pack. PomoDone is now called RoundPie. GitHub's pack changelog said in August 2024 that PomoDone had stopped operating, but the pack page and RoundPie's page still list the offer.
+limits: Log of the last 6 months and 3 task tool links. No team management and no links to JIRA, Asana, Nozbe, Paymo, Teamwork, Basecamp, ClickUp or Zenkit. The GitHub pack page lists 2 years.
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: unknown
+source: https://theroundpie.com/roundpie-timer-for-students.html
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: BrowserStack for Open Source
+provider: BrowserStack
+category: testing
+kind: program
+status: open
+what: Unlimited desktop and mobile testing in Live, Automate and Percy, for 5 users and 5 parallel tests
+duration: For the life of the project
+who: [maintainers]
+conditions: For open source projects. The page publishes no criteria; the sign-up form asks for the project URL.
+limits: 5 users and 5 parallel tests. Covers 3,500+ browsers and devices.
+how: Sign up on the open source page and give the project URL.
+card: unknown
+official_countries: unknown
+source: https://www.browserstack.com/open-source
+last_checked: 2026-12-26

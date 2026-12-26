@@ -1,0 +1,14 @@
+name: ipapi.is free account
+provider: ipapi.is
+category: apis
+kind: free-plan
+status: open
+what: 1,000 IP lookup API requests a day
+duration: No end date
+who: [everyone]
+conditions: Needs a free account and API key, no card. Commercial use is allowed. One account per person or company.
+limits: 1,000 requests a day.
+card: no
+official_countries: unknown
+source: https://ipapi.is/pricing.html
+last_checked: 2026-12-26

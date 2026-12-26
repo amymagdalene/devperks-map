@@ -1,0 +1,15 @@
+name: Uizard Free
+provider: Uizard
+category: design
+kind: free-plan
+status: open
+what: UI design tool with 2 projects of up to 5 screens and 3 AI generations a month
+duration: No end date
+who: [everyone]
+conditions: Meant for students and hobbyists. Code handoff in React and CSS needs a paid plan.
+limits: 2 projects, 5 screens per project, 3 AI generations a month, 10 templates, 400 components, image and PDF export at 1x resolution, unlimited viewers.
+after: Pro is $12 a month billed yearly.
+card: unknown
+official_countries: unknown
+source: https://uizard.io/pricing/
+last_checked: 2026-12-26

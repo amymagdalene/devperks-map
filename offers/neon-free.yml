@@ -1,0 +1,15 @@
+name: Neon Free
+provider: Neon
+category: database
+kind: free-plan
+status: open
+what: "Serverless Postgres: 100 projects, each with 100 compute-hours a month and 1 GB of storage (20 GB in total)"
+duration: No end date
+who: [everyone]
+conditions: No time limit and no card. Compute per project is capped at 100 CU-hours a month.
+card: no
+official_countries: unknown
+limits: "100 projects. Per project: 100 CU-hours a month, 1 GB of Postgres storage, 5 GB egress, up to 2 CU (8 GB RAM), 10 branches, 5 GB of object storage. Postgres storage is capped at 20 GB across all projects."
+after: Idle projects are not paused or deleted; compute scales to zero after 5 minutes and wakes on the next query. Past the monthly compute or egress quota, that project stops until the next billing period.
+source: https://neon.com/pricing
+last_checked: 2026-12-26

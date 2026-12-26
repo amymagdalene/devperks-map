@@ -1,0 +1,15 @@
+name: Webflow Starter
+provider: Webflow
+category: design
+kind: free-plan
+status: open
+what: Visual site builder with a webflow.io subdomain, 2 static pages, 50 CMS items and 1 GB of bandwidth
+duration: No end date
+who: [everyone]
+conditions: The site is published on a webflow.io subdomain. Paid site plans start at $15 a month, billed yearly.
+limits: 2 static pages. 50 CMS items. 1 GB bandwidth. 50 form submissions per site.
+card: unknown
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://webflow.com/pricing
+last_checked: 2026-12-26

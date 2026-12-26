@@ -1,0 +1,14 @@
+name: reSmush.it API
+provider: reSmush.it
+category: apis
+kind: free-plan
+status: open
+what: Free image compression API for JPEG, PNG and GIF files
+duration: No end date
+who: [everyone]
+conditions: For personal use only; business use needs a separate agreement. Run by ShortPixel since 2024. No account or key is needed.
+limits: Each image must be smaller than 5 MB.
+card: no
+official_countries: unknown
+source: https://resmush.it/api/
+last_checked: 2026-12-26

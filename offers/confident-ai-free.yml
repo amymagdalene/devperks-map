@@ -1,0 +1,16 @@
+name: Confident AI Free
+provider: Confident AI
+category: ai
+kind: free-plan
+status: open
+what: "LLM evaluation platform from the makers of DeepEval: 5 test runs a week, 1 project, 2 seats"
+duration: No end date
+who: [everyone]
+conditions: The next plan is $200 a month.
+limits: 2 user seats, 1 project, 5 test runs a week, 1 GB of observability data a month; tracing, prompt versioning and cloud datasets included.
+after: Test runs over 5 a week are locked and traces over 1 GB are dropped.
+trains_on_data: no
+card: no
+official_countries: unknown
+source: https://www.confident-ai.com/pricing
+last_checked: 2026-12-26

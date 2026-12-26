@@ -1,0 +1,13 @@
+name: VMware Workstation and Fusion
+provider: Broadcom (VMware)
+category: tools
+kind: free-plan
+status: open
+what: VMware Workstation and Fusion desktop hypervisors, free with all the features of the paid version
+duration: No end date
+who: [everyone]
+conditions: Free for commercial, educational and personal use since 11 November 2024. Support tickets are not available; help comes from the community and the documentation.
+card: unknown
+official_countries: unknown
+source: https://blogs.vmware.com/cloud-foundation/2024/11/11/vmware-fusion-and-workstation-are-now-free-for-all-users/
+last_checked: 2026-12-26

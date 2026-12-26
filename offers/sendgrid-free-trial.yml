@@ -1,0 +1,15 @@
+name: SendGrid free trial
+provider: Twilio
+category: email
+kind: trial
+status: open
+what: 100 emails a day through the Email API and 100 a day through Marketing Campaigns
+duration: 60 days
+who: [everyone]
+conditions: For new SendGrid accounts, once. There is no ongoing free plan after it.
+card: no
+official_countries: unknown
+limits: "100 emails a day by API or SMTP. Marketing Campaigns: 100 emails a day and 100 stored contacts."
+after: After 60 days sending stops and API keys are invalidated unless you choose a paid plan.
+source: https://www.twilio.com/en-us/products/email-api/pricing
+last_checked: 2026-12-26

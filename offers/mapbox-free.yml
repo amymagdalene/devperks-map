@@ -1,0 +1,15 @@
+name: Mapbox free tier
+provider: Mapbox
+category: apis
+kind: free-plan
+status: open
+what: "Maps and location APIs: 50,000 web map loads and 25,000 mobile users a month at no charge"
+duration: No end date
+who: [everyone]
+conditions: You can start without a card on demo access, which has much lower usage caps. The full free amounts need a payment method, and use above them is billed.
+card: no
+official_countries: unknown
+limits: "Each month: 50,000 web map loads, 25,000 mobile monthly active users, 100,000 temporary geocoding requests, 100,000 directions requests."
+after: On demo access, reaching a cap cuts off all Mapbox APIs until you upgrade. With a payment method, use above the free amounts is billed per 1,000.
+source: https://www.mapbox.com/pricing
+last_checked: 2026-12-26

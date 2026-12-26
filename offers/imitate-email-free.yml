@@ -1,0 +1,14 @@
+name: Imitate Email Free
+provider: Imitate Email
+category: testing
+kind: free-plan
+status: open
+what: Sandbox email server for testing, 450 test emails a month
+duration: No end date
+who: [everyone]
+conditions: Free with no end date for a solo developer.
+card: unknown
+official_countries: unknown
+limits: 450 emails a month.
+source: https://imitate.email/
+last_checked: 2026-12-26

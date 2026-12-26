@@ -1,0 +1,15 @@
+name: Shortcut Free
+provider: Shortcut
+category: teamwork
+kind: free-plan
+status: open
+what: Issue tracking with stories, epics and Kanban views for teams of up to 10 users
+duration: No end date
+who: [everyone]
+conditions: A new workspace starts with a 14-day trial of the full product, then stays on the free plan if it has 10 users or fewer.
+limits: 10 users. 1 workspace. 1 customizable workflow.
+after: A workspace with more than 10 users at the end of the trial has to subscribe to a paid plan to continue.
+card: no
+official_countries: unknown
+source: https://www.shortcut.com/pricing/
+last_checked: 2026-12-26

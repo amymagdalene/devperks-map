@@ -1,0 +1,14 @@
+name: Factory Free
+provider: Factory
+category: ai
+kind: free-plan
+status: open
+what: Factory's coding agents at no charge when you bring your own model access
+duration: No end date
+who: [everyone]
+conditions: No model usage is included. You sign in with a ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway account, or connect your own API keys or endpoint, and pay that provider.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://factory.com/pricing
+last_checked: 2026-12-26

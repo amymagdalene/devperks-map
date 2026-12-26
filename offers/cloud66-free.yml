@@ -1,0 +1,14 @@
+name: "Cloud 66 Free"
+provider: "Cloud 66"
+category: devops
+kind: free-plan
+status: open
+what: "Deployment platform: 1 deployment server and 1 static site for personal projects"
+duration: "No end date"
+who: [everyone]
+conditions: "For personal projects. No payment details are asked for to start. You connect your own server or cloud account."
+limits: "1 deployment server, 1 static site, 5 deployments in 24 hours, 1 GB of static site traffic a month."
+card: no
+official_countries: unknown
+source: https://www.cloud66.com/pricing/
+last_checked: 2026-12-26

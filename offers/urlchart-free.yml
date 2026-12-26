@@ -1,0 +1,14 @@
+name: UrlChart free tier
+provider: UrlChart
+category: apis
+kind: free-plan
+status: open
+what: "Chart and QR code images from a URL: 1,000 unique renders a month with no API key"
+duration: No end date
+who: [everyone]
+conditions: Meant for evaluation and counted per IP address. Larger charts are scaled down to 1000 px per side. Paid access is $29 a month.
+limits: 60 requests a minute, 1,000 unique renders a month, 1000 px per side (1 MP).
+card: no
+official_countries: unknown
+source: https://urlchart.com/
+last_checked: 2026-12-26

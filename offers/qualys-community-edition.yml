@@ -1,0 +1,14 @@
+name: Qualys Community Edition
+provider: Qualys
+category: security
+kind: free-plan
+status: open
+what: Free cloud version of the Qualys platform for asset discovery, vulnerability scans of your own systems and web app scanning
+duration: No end date
+who: [everyone]
+conditions: Made for the security community; a cut-down version of the paid enterprise platform. Nothing to install because it is a cloud service.
+limits: 16 internal assets, 3 external assets, 1 virtual scanner, 1 web application.
+card: unknown
+official_countries: unknown
+source: https://www.qualys.com/community-edition
+last_checked: 2026-12-26

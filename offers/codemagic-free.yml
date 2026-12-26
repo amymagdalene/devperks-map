@@ -1,0 +1,15 @@
+name: Codemagic Free
+provider: Codemagic
+category: devops
+kind: free-plan
+status: open
+what: 250 build minutes a month on a macOS M2 machine for mobile app CI/CD
+duration: No end date
+who: [everyone]
+conditions: Personal accounts only, with an unlimited number of apps and no collaborators. Teams get no free minutes. Linux and Windows builds are not included.
+limits: 1 build at a time. A build can run for up to 120 minutes. Minutes reset on the 1st of each month.
+after: "More minutes need billing turned on with a card: $0.095 a minute on the Mac mini M2."
+card: unknown
+official_countries: unknown
+source: https://codemagic.io/pricing/
+last_checked: 2026-12-26

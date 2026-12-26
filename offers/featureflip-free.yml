@@ -1,0 +1,15 @@
+name: Featureflip Free plan
+provider: Featureflip
+category: backend
+kind: free-plan
+status: open
+what: Feature flag service for up to 3 people on 1 project, with 10 flags and 2 environments
+duration: No end date
+who: [everyone]
+conditions: The plan does not expire and is allowed for production use. A fourth person or third environment needs the Team plan at $49 a month.
+limits: 1 project, 10 flags per project, 2 environments, 3 team members, 7-day audit logs, 1 webhook endpoint.
+after: Existing flags keep working at the limit; you cannot create more until you upgrade or delete one.
+card: no
+official_countries: unknown
+source: https://featureflip.io/pricing/
+last_checked: 2026-12-26

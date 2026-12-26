@@ -1,0 +1,14 @@
+name: Sweego Free
+provider: Sweego
+category: email
+kind: free-plan
+status: open
+what: Transactional email by API and SMTP, 100 emails a day
+duration: No end date
+who: [everyone]
+conditions: European email provider. The free account is capped per day, not per month.
+card: unknown
+official_countries: unknown
+limits: 100 emails a day by API and SMTP, unlimited domains, 5 templates.
+source: https://www.sweego.io/pricing
+last_checked: 2026-12-26

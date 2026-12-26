@@ -1,0 +1,15 @@
+name: DigitalOcean signup credit
+provider: DigitalOcean
+category: cloud
+kind: credit
+status: open
+what: $5 in credit, added when you create your first team
+duration: 90 days
+who: [everyone]
+conditions: Added automatically to new accounts, with no promo code. A valid payment method must be added before you can create Droplets or other resources.
+limits: Covers all products except SaaS Add-Ons. Cannot be moved to another team.
+after: Unused credit expires 90 days after signup. Use beyond the credit is charged to the payment method.
+card: yes
+official_countries: unknown
+source: https://docs.digitalocean.com/platform/billing/signup-credit/
+last_checked: 2026-12-26

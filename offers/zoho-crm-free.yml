@@ -1,0 +1,14 @@
+name: Zoho CRM Free Edition
+provider: Zoho
+category: teamwork
+kind: free-plan
+status: open
+what: CRM for up to 3 users with leads, deals and contact management, tasks, events and Zoho integrations
+duration: No end date
+who: [everyone]
+conditions: No trial period and no forced upgrade. More users and advanced features need a paid edition.
+limits: 3 users. 5,000 records across all modules. 1 GB of file storage per organization.
+card: no
+official_countries: unknown
+source: https://www.zoho.com/crm/free-crm.html
+last_checked: 2026-12-26

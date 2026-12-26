@@ -1,0 +1,14 @@
+name: Freesound API
+provider: Freesound
+category: apis
+kind: free-plan
+status: open
+what: Sound library API with 2,000 requests a day
+duration: No end date
+who: [everyone]
+conditions: Needs a Freesound account and API key. Commercial use of the API has to be agreed with Freesound, and each sound keeps its own licence.
+limits: 60 requests a minute and 2,000 a day; 30 a minute and 500 a day for downloads and uploads.
+card: unknown
+official_countries: unknown
+source: https://freesound.org/docs/api/overview.html
+last_checked: 2026-12-26

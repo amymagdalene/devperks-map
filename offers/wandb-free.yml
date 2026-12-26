@@ -1,0 +1,15 @@
+name: Weights & Biases Free plan
+provider: CoreWeave
+category: ai-api
+kind: free-plan
+status: open
+what: "Experiment tracking and LLM app tracing: up to 5 model seats, 5 GB storage, 1 GB Weave ingestion a month"
+duration: No end date
+who: [everyone]
+conditions: For personal development and small projects. The pricing page now carries the CoreWeave Forge name.
+limits: Up to 5 model seats. 5 GB of storage a month. 1 GB of Weave data ingestion a month.
+trains_on_data: unknown
+card: unknown
+official_countries: unknown
+source: https://www.coreweave.com/forge-pricing
+last_checked: 2026-12-26

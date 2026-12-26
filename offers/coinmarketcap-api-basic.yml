@@ -1,0 +1,14 @@
+name: CoinMarketCap API Basic
+provider: CoinMarketCap
+category: apis
+kind: free-plan
+status: open
+what: 15,000 API credits a month for crypto rankings, latest prices and listings
+duration: No end date
+who: [everyone]
+conditions: "Anyone who signs up. Includes limited commercial use rights: one product with up to 100,000 users, and no reselling of the data."
+limits: 15,000 credits a month, 50 requests a minute, 1 API key.
+card: unknown
+official_countries: unknown
+source: https://coinmarketcap.com/api/pricing/
+last_checked: 2026-12-26

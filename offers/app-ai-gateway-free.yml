@@ -1,0 +1,16 @@
+name: App AI Gateway Free
+provider: App AI Gateway
+category: ai-api
+kind: free-plan
+status: open
+what: 1,000 requests a month through a proxy that lets iOS apps call AI providers without shipping keys
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. You still pay the AI provider for its own usage. The code is open source, so you can also host it yourself.
+limits: 1,000 requests a month.
+after: Requests get a 429 until the next monthly allowance starts.
+card: no
+trains_on_data: unknown
+official_countries: unknown
+source: https://appaigateway.com/
+last_checked: 2026-12-26

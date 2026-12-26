@@ -1,0 +1,14 @@
+name: Conversion Tools Free
+provider: Conversion Tools
+category: apis
+kind: free-plan
+status: open
+what: 10 file conversions a day (100 a month) up to 20 MB each, plus 100 AI conversion credits a month
+duration: No end date
+who: [everyone]
+conditions: For accounts with a confirmed email address. Without one you get 5 conversions a day, 50 a month, and 10 MB per file.
+limits: Daily and monthly limits both apply. AI credits are a separate monthly quota for the AI converters.
+card: no
+official_countries: unknown
+source: https://conversiontools.io/pricing
+last_checked: 2026-12-26

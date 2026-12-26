@@ -1,0 +1,14 @@
+name: "Backendless Cloud Free"
+provider: "Backendless"
+category: backend
+kind: free-plan
+status: open
+what: "Backend platform with 20 data tables, 1 GB file storage and 50 API requests a minute"
+duration: "No end date"
+who: [everyone]
+conditions: "Meant for exploring and learning. Limits are fixed and cannot be raised. No daily backups and no free SSL certificate."
+limits: "50 API requests a minute, 20 tables with up to 15,000 objects each, 1 GB file storage, 100,000 push notifications, 100,000 pub/sub messages."
+card: no
+official_countries: unknown
+source: https://backendless.com/pricing/backendless-cloud/
+last_checked: 2026-12-26

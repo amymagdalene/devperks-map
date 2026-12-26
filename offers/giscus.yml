@@ -1,0 +1,13 @@
+name: giscus
+provider: giscus
+category: email
+kind: free-plan
+status: open
+what: Open-source comments widget for websites, backed by GitHub Discussions
+duration: No end date
+who: [everyone]
+conditions: Always free, with no ads or tracking. Visitors sign in with GitHub to comment, and comments live in a GitHub repository's Discussions.
+card: no
+official_countries: unknown
+source: https://giscus.app/
+last_checked: 2026-12-26

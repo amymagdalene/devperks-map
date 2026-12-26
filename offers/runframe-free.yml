@@ -1,0 +1,14 @@
+name: Runframe Free
+provider: Runframe
+category: monitoring
+kind: free-plan
+status: open
+what: Incident response in Slack with an on-call schedule and a hosted status page for up to 5 users
+duration: No end date
+who: [everyone]
+conditions: Meant for small teams. Manual incident response only.
+limits: Up to 5 users, 1 service catalog, 1 team, 1 basic schedule, 1 basic hosted status page, 5 AI postmortem drafts, 90 days of data.
+card: no
+official_countries: unknown
+source: https://runframe.io/pricing
+last_checked: "2026-12-26"

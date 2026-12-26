@@ -1,0 +1,15 @@
+name: Currents API Free plan
+provider: Currents
+category: apis
+kind: free-plan
+status: open
+what: 250 news API requests a day
+duration: No end date
+who: [everyone]
+conditions: No card needed. Low-volume commercial use is allowed with credit and a link to the original article.
+limits: 250 requests a day. Article text is a 300-character preview.
+after: Over the daily cap the API returns a 429 error until 00:00 UTC. Nothing is billed.
+card: no
+official_countries: unknown
+source: https://currentsapi.services/en/product/price
+last_checked: 2026-12-26

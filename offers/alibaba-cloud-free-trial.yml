@@ -1,0 +1,15 @@
+name: Alibaba Cloud Free Tier
+provider: Alibaba Cloud
+category: cloud
+kind: credit
+status: open
+what: USD 90 in ECS server credit for 3 months, plus 1-month to 1-year trials and some always-free products
+duration: 3 months for the ECS credit; other trials differ
+who: [everyone]
+conditions: "ECS trials are only for people who have never bought an ECS instance or Simple Application Server. A payment method must be added: credit card, debit card or PayTM; PayPal alone is not accepted."
+how: Register an account, verify phone and email, add a payment method, then claim each trial on the Free Tier page.
+after: If Alibaba Cloud finds you are not eligible, trial instances are stopped and released after 15 days, with a notice 72 hours before the stop.
+card: yes
+official_countries: unknown
+source: https://www.alibabacloud.com/en/free
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: RevenueCat (free under $2,500 MTR)
+provider: RevenueCat
+category: backend
+kind: free-plan
+status: open
+what: In-app purchase and subscription backend, free up to $2,500 in monthly tracked revenue
+duration: No end date
+who: [everyone]
+conditions: All features are included. The sign-up form asks for a card, but you can leave it out until you reach $2,500 in monthly tracked revenue (MTR).
+limits: Free up to $2,500 MTR a month.
+after: In months at or above $2,500 MTR you pay 1% of all tracked revenue. Without a card on file, parts of the product stop working then.
+card: no
+official_countries: unknown
+source: https://www.revenuecat.com/pricing/
+last_checked: 2026-12-26

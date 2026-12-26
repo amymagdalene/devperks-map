@@ -1,0 +1,15 @@
+name: Aiven free PostgreSQL
+provider: Aiven
+category: database
+kind: free-plan
+status: open
+what: A managed PostgreSQL service with 1 CPU, 1 GB RAM and 1 GB of storage
+duration: No end date
+who: [everyone]
+conditions: "Single node, no high availability, support through documentation only. Free plans also exist for OpenSearch and Valkey. The free Kafka tier is retired on 16 January 2027."
+card: no
+official_countries: unknown
+limits: 1 GB storage, 1 GB RAM, 1 CPU, single node.
+after: An idle service is powered off, with a notice sent before. You can power it on again. Aiven may shut down services that stay unused for a long time.
+source: https://aiven.io/free-postgresql-database
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: dbt Developer plan
+provider: dbt Labs
+category: tools
+kind: free-plan
+status: open
+what: "Hosted dbt platform for one developer: 1 project and 3,000 successful models built a month"
+duration: No end date
+who: [everyone]
+conditions: One developer seat only. The semantic layer, API access and the full catalog start on the paid plans.
+limits: 1 developer seat, 1 project, 3,000 successful models built a month. Job scheduling and CI checks on GitHub and GitLab are included.
+card: unknown
+official_countries: unknown
+source: https://www.getdbt.com/pricing
+last_checked: 2026-12-26

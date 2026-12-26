@@ -1,0 +1,14 @@
+name: Jawg Maps Basic plan
+provider: Jawg
+category: apis
+kind: free-plan
+status: open
+what: 25,000 map views, 5,000 static maps, 5,000 place searches and 5,000 navigation requests a month
+duration: No end date
+who: [everyone]
+conditions: Non-commercial use only, on public websites with no login. Credit to Jawg Maps and OpenStreetMap must stay visible.
+limits: "Per month: 25,000 map views, 5,000 static maps, 5,000 place searches, 5,000 navigation and 5,000 elevation requests. 1 custom style. One map view equals 15 raster or vector tiles."
+card: unknown
+official_countries: unknown
+source: https://www.jawg.io/en/pricing/
+last_checked: 2026-12-26

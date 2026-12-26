@@ -1,0 +1,14 @@
+name: balenaCloud Free
+provider: balena
+category: devops
+kind: free-plan
+status: open
+what: "Fleet management and deployment for IoT and edge devices: the first 10 devices are free"
+duration: No end date
+who: [everyone]
+conditions: A full working account. Hardware is not included. More than 10 devices needs a paid plan.
+limits: 10 devices in total across all fleets, any device type that balenaOS supports, unlimited team members, community forum support.
+card: no
+official_countries: unknown
+source: https://www.balena.io/pricing
+last_checked: 2026-12-26

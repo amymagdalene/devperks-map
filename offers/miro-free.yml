@@ -1,0 +1,15 @@
+name: Miro Free
+provider: Miro
+category: teamwork
+kind: free-plan
+status: open
+what: Online whiteboard with 3 editable boards, unlimited team members, templates and 250+ integrations
+duration: No end date
+who: [everyone]
+conditions: You can create unlimited boards, but only the 3 most recent stay editable. Every team member can open them. Private boards need the Starter plan.
+limits: 3 editable boards. 10 AI credits a month.
+card: no
+official_countries: unknown
+excluded_countries: [BY, CU, IR, KP, RU]
+source: https://miro.com/pricing/
+last_checked: 2026-12-26

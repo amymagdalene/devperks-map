@@ -1,0 +1,15 @@
+name: spoonacular Food API Free plan
+provider: spoonacular
+category: apis
+kind: free-plan
+status: open
+what: 50 API points a day for recipe and food data
+duration: No end date
+who: [everyone]
+conditions: A link back to spoonacular is required. Most data may be cached for one hour at most. No SLA. The free plan sold through RapidAPI is separate and does ask for a card.
+limits: 50 points a day, 1 request a second, 2 requests at the same time.
+after: When the day's points are used up, calls return error 402 until the quota resets at midnight UTC.
+card: no
+official_countries: unknown
+source: https://spoonacular.com/food-api/pricing
+last_checked: 2026-12-26

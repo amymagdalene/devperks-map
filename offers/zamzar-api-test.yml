@@ -1,0 +1,14 @@
+name: Zamzar API Test Plan
+provider: Zamzar
+category: apis
+kind: free-plan
+status: open
+what: 100 test conversions a month on a file conversion API, for files up to 1 MB
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. For testing only, because of the 1 MB file limit.
+limits: 100 test conversions a month, 1 MB maximum file size, files stored 1 day, no overages.
+card: no
+official_countries: unknown
+source: https://developers.zamzar.com/faq
+last_checked: 2026-12-26

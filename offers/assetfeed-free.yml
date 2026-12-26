@@ -1,0 +1,15 @@
+name: AssetFeed free credits
+provider: AssetFeed
+category: ai-api
+kind: free-plan
+status: open
+what: "100 credits a month for text reranking, embedding, OCR and AI text detection models"
+duration: No end date
+who: [everyone]
+conditions: API keys work on the free plan. Free accounts pay more credits per call than paid plans for some models.
+limits: "100 credits a month. On the free plan 1 credit covers 2 OCR images, 7,000 embedding tokens or 13,750 rerank tokens."
+card: unknown
+trains_on_data: unknown
+official_countries: unknown
+source: https://assetfeed.com/pricing
+last_checked: 2026-12-26

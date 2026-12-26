@@ -1,0 +1,14 @@
+name: ConfigCat Forever Free
+provider: ConfigCat
+category: backend
+kind: free-plan
+status: open
+what: "Hosted feature flags: 10 flags, 2 environments, 2 products and 5 million config downloads a month"
+duration: No end date
+who: [everyone]
+conditions: Has the same feature set as the paid plans, with unlimited team members. The next plan costs $110 a month.
+limits: 10 feature flags, 2 environments, 2 products, 5 million config JSON downloads a month, 20 GB network traffic a month.
+card: no
+official_countries: unknown
+source: https://configcat.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Pusher Beams Sandbox
+provider: Pusher
+category: email
+kind: free-plan
+status: open
+what: Push notification API for iOS, Android and web with 1,000 subscribers
+duration: No end date
+who: [everyone]
+conditions: Free plan with standard support. Paid plans raise the subscriber count.
+card: unknown
+official_countries: unknown
+limits: 1,000 subscribers.
+source: https://pusher.com/beams/pricing/
+last_checked: 2026-12-26

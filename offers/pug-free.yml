@@ -1,0 +1,15 @@
+name: Pug Cloud Free
+provider: Pug
+category: monitoring
+kind: free-plan
+status: open
+what: Open source product analytics, hosted, with up to 100,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Past the free amount you can subscribe for $1 a month plus usage. Self-hosting has no event limit.
+limits: 100k events a month, 1 year of history while free, no per-seat or per-project fees.
+after: Events over 100,000 are still accepted. A banner asks an admin to subscribe.
+card: no
+official_countries: unknown
+source: https://pug.sh/pricing
+last_checked: 2026-12-26

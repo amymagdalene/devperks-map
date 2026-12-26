@@ -1,0 +1,14 @@
+name: addy.io Free
+provider: addy.io
+category: email
+kind: free-plan
+status: open
+what: "Email aliases: unlimited on your own username subdomain, plus 10 random ones"
+duration: No end date
+who: [everyone]
+conditions: Replying from aliases and using your own domain are paid. Forwarded mail is capped by size each month.
+card: no
+official_countries: unknown
+limits: Unlimited aliases on your username, 10 random aliases, forwards to 1 inbox, 10 MB of forwarded email a month.
+source: https://addy.io/
+last_checked: 2026-12-26

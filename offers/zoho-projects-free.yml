@@ -1,0 +1,14 @@
+name: Zoho Projects Free
+provider: Zoho
+category: teamwork
+kind: free-plan
+status: open
+what: Project management for up to 5 users with 3 projects, subtasks, a whiteboard and 5 GB of storage
+duration: No end date
+who: [everyone]
+conditions: A new account starts on the free plan and can stay there. Data is kept after a downgrade, but paid-only features stop being usable.
+limits: 5 users. 3 projects. 5 GB of storage. 50 workflow action runs a month.
+card: no
+official_countries: unknown
+source: https://www.zoho.com/projects/zohoprojects-pricing.html
+last_checked: 2026-12-26

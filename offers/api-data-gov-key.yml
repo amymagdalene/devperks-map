@@ -1,0 +1,15 @@
+name: api.data.gov API key
+provider: api.data.gov
+category: apis
+kind: free-plan
+status: open
+what: One free API key for US government agency APIs with 1,000 requests an hour
+duration: No end date
+who: [everyone]
+conditions: The key works for all APIs of agencies that take part in api.data.gov, and the limit is counted across them. Some services set other limits.
+limits: 1,000 requests an hour per key. The shared DEMO_KEY allows 30 requests an hour and 50 a day per IP address.
+after: Over the limit the API returns a 429 error and the key is blocked for about an hour.
+card: unknown
+official_countries: unknown
+source: https://api.data.gov/docs/developer-manual/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Tableau Public
+provider: Tableau
+category: tools
+kind: free-plan
+status: open
+what: Web authoring and Tableau Desktop Public Edition for making data visualizations, with free hosting of what you publish
+duration: No end date
+who: [everyone]
+conditions: "Open to anyone. For public data only: everything published can be seen by anyone online. Data refresh is limited."
+card: unknown
+official_countries: unknown
+source: https://public.tableau.com/app/about
+last_checked: 2026-12-26

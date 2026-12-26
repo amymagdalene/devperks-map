@@ -1,0 +1,15 @@
+name: Asana Personal
+provider: Asana
+category: teamwork
+kind: free-plan
+status: open
+what: Task and project management for up to 2 users with unlimited tasks, projects and storage
+duration: No end date
+who: [everyone]
+conditions: Limited to 2 seats. Larger teams need the Starter plan.
+limits: 2 users. Files up to 100 MB each. List, board and calendar views.
+card: no
+official_countries: unknown
+excluded_countries: [CU, IR, KP, SY]
+source: https://asana.com/pricing
+last_checked: 2026-12-26

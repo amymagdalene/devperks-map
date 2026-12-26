@@ -1,0 +1,13 @@
+name: Full Stack Open
+provider: University of Helsinki
+category: learning
+kind: free-plan
+status: open
+what: University course on web development with React, Node.js, GraphQL and TypeScript, with a free certificate
+duration: No end date
+who: [everyone]
+conditions: Open to anyone, self-paced. The certificate needs enough exercises submitted through GitHub. University of Helsinki ECTS credits are also free but need enrolment in the Open University and an exam.
+card: unknown
+official_countries: unknown
+source: https://fullstackopen.com/en/part0/general_info/
+last_checked: 2026-12-26

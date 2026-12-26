@@ -1,0 +1,13 @@
+name: Frontegg Pay as you go (free)
+provider: Frontegg
+category: security
+kind: free-plan
+status: open
+what: Sign-in and user management for up to 7,500 monthly active users with 5 enterprise SSO/SCIM connections
+duration: No end date
+who: [everyone]
+conditions: Includes unlimited organizations, a customized hosted login and a custom domain. Use above the included amounts is paid.
+card: no
+official_countries: unknown
+source: https://frontegg.com/pricing
+last_checked: 2026-12-26

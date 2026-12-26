@@ -1,0 +1,15 @@
+name: DeepInfra DeepStart
+provider: DeepInfra
+category: ai-api
+kind: program
+status: open
+what: Inference credits for startups, described as about 50 billion free tokens at DeepSeek V4 Flash prices
+duration: 1 year after approval
+who: [startups]
+conditions: Raised between $250K and $10M, founded in the last 2 years, with a working website. Apply with a business email. Data is not used for training, except with Google or Anthropic models, where their rules apply.
+how: Apply on the DeepStart page.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://deepinfra.com/deepstart
+last_checked: 2026-12-26

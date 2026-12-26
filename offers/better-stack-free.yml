@@ -1,0 +1,14 @@
+name: Better Stack Free
+provider: Better Stack
+category: monitoring
+kind: free-plan
+status: open
+what: 10 uptime monitors and heartbeats, 1 status page, 3 GB of logs and 100,000 exceptions a month
+duration: No end date
+who: [everyone]
+conditions: Described as free for personal projects.
+limits: "Logs, traces and web events: 3 GB each, kept 3 days. 30 GB of metrics. 5,000 session replays. Alerts by Slack and email only."
+card: unknown
+official_countries: unknown
+source: https://betterstack.com/pricing
+last_checked: 2026-12-26

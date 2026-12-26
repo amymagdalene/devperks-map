@@ -1,0 +1,15 @@
+name: LocalOps free tier
+provider: LocalOps
+category: devops
+kind: free-plan
+status: open
+what: 8,760 vCPU-hours and 17,520 memory GB-hours of managed deployments free every month
+duration: No end date
+who: [everyone]
+conditions: LocalOps manages app environments inside your own AWS, GCP or Azure account, so the cloud provider's bill is still yours. The amount is about two small environments.
+limits: 8,760 vCPU-hours and 17,520 memory GB-hours a month.
+after: "Beyond the free tier: $0.0145834 per vCPU-hour and $0.0076389 per GB-hour."
+card: no
+official_countries: unknown
+source: https://localops.co/pricing
+last_checked: 2026-12-26

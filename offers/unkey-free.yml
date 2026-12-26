@@ -1,0 +1,14 @@
+name: Unkey Free
+provider: Unkey
+category: security
+kind: free-plan
+status: open
+what: API key management and rate limiting with 1,000 API keys and 150,000 valid requests a month
+duration: No end date
+who: [everyone]
+conditions: Logs are kept for 7 days and audit logs for 30 days. Higher volumes are on the paid plan.
+limits: 1,000 API keys, 150,000 valid requests a month, 7-day log retention, 30-day audit log retention.
+card: unknown
+official_countries: unknown
+source: https://www.unkey.com/pricing
+last_checked: 2026-12-26

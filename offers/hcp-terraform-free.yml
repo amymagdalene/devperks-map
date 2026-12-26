@@ -1,0 +1,14 @@
+name: HCP Terraform Free
+provider: HashiCorp
+category: devops
+kind: free-plan
+status: open
+what: Remote Terraform runs and state storage for up to 500 managed resources
+duration: No end date
+who: [everyone]
+conditions: For individuals, small teams and evaluations. Paid plans charge per managed resource per hour.
+limits: 500 managed resources per organization. 1 remote run at a time. Unlimited workspaces and projects. Includes VCS integration, private module registry, single sign-on and run tasks, and one policy set of up to 5 policies.
+card: unknown
+official_countries: unknown
+source: https://developer.hashicorp.com/terraform/cloud-docs/overview
+last_checked: 2026-12-26

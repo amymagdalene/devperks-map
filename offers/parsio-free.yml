@@ -1,0 +1,14 @@
+name: Parsio Sandbox
+provider: Parsio
+category: tools
+kind: free-plan
+status: open
+what: Email and document parser that extracts data, 30 credits a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. All parser types are included.
+card: no
+official_countries: unknown
+limits: 30 credits a month, covering 15 pages or 30 OCR pages.
+source: https://parsio.io/pricing/
+last_checked: 2026-12-26

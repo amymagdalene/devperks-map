@@ -1,0 +1,14 @@
+name: OpenStatus Hobby
+provider: OpenStatus
+category: monitoring
+kind: free-plan
+status: open
+what: "1 uptime monitor and 1 status page with 3 components"
+duration: No end date
+who: [everyone]
+conditions: Sign in with GitHub or Google. A 14-day Starter trial is optional and falls back to Hobby if no card is added.
+limits: "1 monitor, checks every 10 minutes at the fastest, 1 status page with 3 components."
+card: no
+official_countries: unknown
+source: https://www.openstatus.dev/pricing
+last_checked: "2026-12-26"

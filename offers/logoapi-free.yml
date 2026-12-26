@@ -1,0 +1,14 @@
+name: LogoAPI.sh Free
+provider: LogoAPI.sh
+category: apis
+kind: free-plan
+status: open
+what: Company logo API with no key or sign-up, 2 million requests a month per site
+duration: No end date
+who: [everyone]
+conditions: No key, sign-up or attribution, and commercial use is allowed. Copying the whole catalog is not. The site promises 12 months of notice before the free plan changes.
+limits: 2 million requests a month per site.
+card: no
+official_countries: unknown
+source: https://logoapi.sh/
+last_checked: 2026-12-26

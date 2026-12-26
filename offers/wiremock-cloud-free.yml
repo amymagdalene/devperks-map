@@ -1,0 +1,15 @@
+name: WireMock Cloud Free
+provider: WireMock
+category: testing
+kind: free-plan
+status: open
+what: Hosted API mocking for individual users with 1,000 mock API calls a month; the open source WireMock library is also free
+duration: No end date
+who: [everyone]
+conditions: For solo use, proofs of concept and personal projects. Team collaboration and unlimited calls are in the Enterprise plan.
+limits: 1 user, 3 running mock APIs, 1,000 calls a month, 10 requests a second.
+after: Past the monthly limit the mocks stop answering until the quota resets.
+card: unknown
+official_countries: unknown
+source: https://www.wiremock.io/get-pricing
+last_checked: 2026-12-26

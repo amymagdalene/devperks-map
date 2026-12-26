@@ -1,0 +1,15 @@
+name: Forminit Free
+provider: Forminit
+category: backend
+kind: free-plan
+status: open
+what: Headless form backend with 250 submissions a month, 1 form and 100 MB of file storage
+duration: No end date
+who: [everyone]
+conditions: For personal projects and trying the service. Emails carry Forminit branding; the REST API, autoresponder and Google Sheets need Pro.
+limits: 250 submissions a month, 1 form, 100 MB file storage, uploads up to 25 MB per submission, submissions kept until you delete them.
+after: Pro is $19 a month for 5,000 submissions and 10 forms.
+card: no
+official_countries: unknown
+source: https://forminit.com/pricing
+last_checked: 2026-12-26

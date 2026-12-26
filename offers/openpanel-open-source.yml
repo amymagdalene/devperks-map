@@ -1,0 +1,15 @@
+name: OpenPanel Cloud for OSS
+provider: OpenPanel
+category: monitoring
+kind: program
+status: open
+what: Hosted analytics with every cloud feature for open source projects, up to 2.5 million events a month
+duration: For as long as the project qualifies
+who: [maintainers]
+conditions: Public, actively maintained project with an OSI-approved license. It must link to OpenPanel in the README or site footer.
+how: Send one email with your repository and license. They reply within a few working days.
+after: If you go over regularly, they contact you to agree on a solution.
+card: unknown
+official_countries: unknown
+source: https://openpanel.dev/open-source
+last_checked: 2026-12-26

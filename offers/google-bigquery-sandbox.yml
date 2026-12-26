@@ -1,0 +1,16 @@
+name: "BigQuery sandbox"
+provider: "Google"
+category: database
+kind: free-plan
+status: open
+what: "Data warehouse use without a billing account: 10 GiB of storage and 1 TiB of query processing a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Limited feature set. Tables and other objects expire after 60 days. The 10 GiB storage limit is for the lifetime of the sandbox and is not given back when data is deleted."
+limits: "10 GiB storage (lifetime), 1 TiB of processed query data a month, 60-day default table expiration."
+how: "Open BigQuery in the Google Cloud console with a Google account and create a project without adding billing."
+after: "To remove the limits, upgrade the project by adding a billing account."
+card: no
+official_countries: unknown
+source: https://cloud.google.com/bigquery/docs/sandbox
+last_checked: 2026-12-26

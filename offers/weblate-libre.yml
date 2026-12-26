@@ -1,0 +1,14 @@
+name: Hosted Weblate Libre Plan
+provider: Weblate
+category: tools
+kind: program
+status: open
+what: Hosted Weblate translation service at no cost, with the limits of the 160k-string plan
+duration: Not stated on the offer page
+who: [maintainers]
+conditions: Public libre (free software) projects only. You set the project up on Hosted Weblate and request the Libre plan.
+limits: 160,000 hosted strings, counted across all languages, with no cap on projects or languages.
+card: unknown
+official_countries: unknown
+source: https://weblate.org/en/hosting/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Gemini Academic Program
+provider: Google
+category: ai-api
+kind: program
+status: closed
+what: Gemini API credits and higher rate limits for academic research
+duration: Not stated on the offer page
+who: [researchers]
+conditions: "Closed for now: the page says new applications are not being reviewed and the 2026 cycle has ended. It was for faculty, staff and PhD students at academic institutions in supported countries."
+trains_on_data: unknown
+card: unknown
+official_countries: gemini-api
+source: https://aistudio.google.com/docs/gemini-for-research
+last_checked: 2026-12-26

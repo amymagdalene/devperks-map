@@ -1,0 +1,14 @@
+name: Lastest Cloud Free
+provider: Lastest
+category: testing
+kind: free-plan
+status: open
+what: Hosted visual regression testing for 1 project with 500 runner-minutes and 1 concurrent run; self-hosting with Docker is also free
+duration: No end date
+who: [everyone]
+conditions: Runs on a shared runner pool with community support. Cloud plans are billed per team, not per seat or screenshot.
+limits: 1 project, 500 capped runner-minutes, 1 concurrent run.
+card: no
+official_countries: unknown
+source: https://lastest.cloud/
+last_checked: 2026-12-26

@@ -1,0 +1,13 @@
+name: Continue
+provider: Continue
+category: ai
+kind: free-plan
+status: closed
+what: Open-source coding assistant for editors and its hosted service
+duration: Ended; date not stated
+who: [everyone]
+conditions: Continue was acquired by Cursor and its site now shows only a farewell notice. The code stays public, but the repository is read-only and no longer maintained.
+card: unknown
+official_countries: unknown
+source: https://continue.dev/
+last_checked: 2026-12-26

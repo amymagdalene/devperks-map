@@ -1,0 +1,14 @@
+name: Virgil Security Free
+provider: Virgil Security
+category: security
+kind: free-plan
+status: open
+what: End-to-end encryption SDKs and key service for apps with up to 250 users
+duration: No end date
+who: [everyone]
+conditions: Above 250 users the plan is $99 a month up to 5,000 users, then priced per user.
+limits: 250 users.
+card: unknown
+official_countries: unknown
+source: https://virgilsecurity.com/pricing
+last_checked: 2026-12-26

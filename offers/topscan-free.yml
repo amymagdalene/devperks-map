@@ -1,0 +1,14 @@
+name: Topscan.me Free
+provider: Topscan.me
+category: security
+kind: free-plan
+status: open
+what: Weekly full infrastructure vulnerability scan of one host you own, with attack surface discovery and a security score
+duration: No end date
+who: [everyone]
+conditions: One host, one repository and one user. Findings include severity and a fix, as on paid plans.
+limits: 1 host, 1 repository, 1 user, one full scan a week.
+card: no
+official_countries: unknown
+source: https://topscan.me/free-plan
+last_checked: 2026-12-26

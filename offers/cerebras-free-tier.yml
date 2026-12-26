@@ -1,0 +1,13 @@
+name: Cerebras free tier
+provider: Cerebras
+category: ai-api
+kind: free-plan
+status: closed
+what: A no-cost API tier that renews by itself
+duration: Not offered now; end date not stated
+who: [everyone]
+conditions: Cerebras now states it has no free tier that renews and no always-free model allowance. New accounts get a one-time $5 trial credit instead.
+card: unknown
+official_countries: unknown
+source: https://inference-docs.cerebras.ai/support/rate-limits
+last_checked: 2026-12-26

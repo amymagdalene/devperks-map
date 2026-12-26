@@ -1,0 +1,14 @@
+name: Pingbreak Free
+provider: Pingbreak
+category: monitoring
+kind: free-plan
+status: open
+what: Uptime monitoring for any number of sites, sharing 3 checks a minute
+duration: No end date
+who: [everyone]
+conditions: Commercial use is allowed. The 1-minute interval is not guaranteed on the free plan.
+limits: Unlimited sites, 3 checks a minute shared between them (about 15 sites every 5 minutes), 24 hours of history, 1 member.
+card: no
+official_countries: unknown
+source: https://pingbreak.com/pricing
+last_checked: "2026-12-26"

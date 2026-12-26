@@ -1,0 +1,15 @@
+name: Nisuform Free
+provider: Nisuform
+category: backend
+kind: free-plan
+status: open
+what: Form backend with 3 forms and 200 submissions a month
+duration: No end date
+who: [everyone]
+conditions: For portfolios, side projects and first sites. File uploads and auto-replies need Pro.
+limits: 3 forms, 200 submissions a month, spam filtering, email notifications, submission inbox with CSV export.
+after: Pro is $10 a month for unlimited forms and 5,000 submissions.
+card: no
+official_countries: unknown
+source: https://nisuform.com/pricing
+last_checked: 2026-12-26

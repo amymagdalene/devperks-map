@@ -1,0 +1,14 @@
+name: News API Developer
+provider: News API
+category: apis
+kind: free-plan
+status: open
+what: 100 requests a day to search news articles and top headlines
+duration: No end date
+who: [everyone]
+conditions: Development and testing only. It may not be used in staging or production, even internally.
+limits: 100 requests a day with no extra requests. Articles arrive with a 24 hour delay and search goes back one month. CORS works for localhost only.
+card: no
+official_countries: unknown
+source: https://newsapi.org/pricing
+last_checked: 2026-12-26

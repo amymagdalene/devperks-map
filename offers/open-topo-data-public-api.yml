@@ -1,0 +1,14 @@
+name: Open Topo Data public API
+provider: Open Topo Data
+category: apis
+kind: free-plan
+status: open
+what: Free elevation API with 1,000 calls a day
+duration: No end date
+who: [everyone]
+conditions: No key is needed. The software is open source, so you can host it yourself for more.
+limits: 1 call a second, 1,000 calls a day.
+card: no
+official_countries: unknown
+source: https://www.opentopodata.org/
+last_checked: 2026-12-26

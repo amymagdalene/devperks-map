@@ -1,0 +1,14 @@
+name: YouCanBookMe Free
+provider: YouCanBookMe
+category: teamwork
+kind: free-plan
+status: open
+what: Online booking page with 1 calendar connection, 1 booking page and 30 bookings a month
+duration: No end date
+who: [everyone]
+conditions: Booking pages and emails carry a 'Powered for free' button. Sign-up offers a 14-day trial of the paid features, and you can stay on the free version.
+limits: 1 calendar connection. 1 booking page. 30 bookings a month.
+card: no
+official_countries: unknown
+source: https://youcanbook.me/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Contentful Free
+provider: Contentful
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 10 users, 10,000 records and 100,000 API calls a month
+duration: No end date
+who: [everyone]
+conditions: No card needed. Hard caps instead of overage charges.
+card: no
+official_countries: unknown
+excluded_countries: [AF, CU, IR, KP, SY, VE]
+limits: 10 users, 2 locales, 10,000 records, 100,000 API calls a month, 50 GB asset bandwidth a month.
+after: The Free plan has hard caps and no overage charges.
+source: https://www.contentful.com/pricing/
+last_checked: 2026-12-26

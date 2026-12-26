@@ -1,0 +1,14 @@
+name: SimpleLogin Free
+provider: Proton
+category: email
+kind: free-plan
+status: open
+what: Email alias service with 10 aliases that forward to your inbox
+duration: No end date
+who: [everyone]
+conditions: Custom domains and unlimited aliases need the paid plan.
+card: unknown
+official_countries: unknown
+limits: 10 aliases, 1 mailbox, unlimited bandwidth.
+source: https://simplelogin.io/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Stellate Free plan
+provider: Stellate
+category: hosting
+kind: free-plan
+status: open
+what: GraphQL edge caching free for up to 100,000 requests a month
+duration: No end date
+who: [everyone]
+conditions: For indie developers and side projects; a fair use policy applies. Company plans start at $249 a month.
+limits: 100,000 requests a month, 1 day of data retention.
+after: Over the limit Stellate features switch off, but requests to your API are not blocked.
+card: unknown
+official_countries: unknown
+source: https://stellate.co/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Safety Free
+provider: Safety
+category: security
+kind: free-plan
+status: open
+what: Dependency vulnerability scanning for one codebase with 100 scans a month for a single user
+duration: No end date
+who: [everyone]
+conditions: For solo developers on non-commercial projects and for education. Scans use open source vulnerability data, not the full paid database.
+limits: 1 developer seat, 1 codebase, 100 scans a month.
+card: unknown
+official_countries: unknown
+source: https://www.getsafety.com/pricing
+last_checked: 2026-12-26

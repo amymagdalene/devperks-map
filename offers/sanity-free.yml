@@ -1,0 +1,15 @@
+name: Sanity Free
+provider: Sanity
+category: backend
+kind: free-plan
+status: open
+what: Headless CMS with 20 user seats, 10,000 documents and 100 GB of assets
+duration: No end date
+who: [everyone]
+conditions: No card needed. Two datasets, public only.
+card: no
+official_countries: unknown
+limits: 20 seats, 2 public datasets, 10,000 documents, 250,000 API requests and 1 million CDN requests a month, 100 GB assets.
+after: "No overages: when a quota is used up, the affected feature is blocked until it resets or you upgrade."
+source: https://www.sanity.io/pricing
+last_checked: 2026-12-26

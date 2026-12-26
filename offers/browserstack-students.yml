@@ -1,0 +1,14 @@
+name: BrowserStack for students
+provider: BrowserStack
+category: testing
+kind: program
+status: open
+what: BrowserStack Live and Automate Mobile for 1 user and 1 parallel test
+duration: 1 year
+who: [students]
+conditions: "Needs the GitHub Student Developer Pack: age 13 or older and enrolled at an accredited school."
+how: Get the GitHub Student Developer Pack, then open the offer from the pack page while signed in to GitHub.
+card: unknown
+official_countries: unknown
+source: https://www.browserstack.com/github-students
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: "DOM Cloud free plan"
+provider: "DOM Cloud"
+category: hosting
+kind: free-plan
+status: open
+what: "Web hosting with 1.5 GB storage for up to 3 websites and 2 GB of outbound data a month"
+duration: "No end date"
+who: [everyone]
+conditions: "Creating free sites needs an invitation code or a linked GitHub account that is over 6 months old with at least one follower. No payment details needed. Free only while you keep using it."
+limits: "1.5 GB storage, 3 websites, 2 GB outbound data a month. Custom domains allowed. The free dom.my.id address shows a banner page and is for testing only."
+card: no
+official_countries: unknown
+source: https://domcloud.co/docs/intro/free-plan
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Gcore CDN pay-as-you-go free usage
+provider: Gcore
+category: cloud
+kind: free-plan
+status: open
+what: 1 TB of CDN traffic and 1 billion requests free every month, on pay-as-you-go pricing
+duration: No end date
+who: [everyone]
+conditions: Part of the pay-as-you-go CDN package, which has no monthly fee. Use above the included amounts is billed.
+limits: "Per month: 1 TB traffic, 1 billion requests, 10,000 image optimizations. 100 aliases."
+after: "Above the included amounts: 0.01 euros per GB, 0.75 euros per million requests and 1 euro per 10,000 image optimizations."
+card: unknown
+official_countries: unknown
+source: https://docs.gcore.com/cdn/cdn-packages
+last_checked: 2026-12-26

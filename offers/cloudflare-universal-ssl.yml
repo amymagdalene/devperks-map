@@ -1,0 +1,13 @@
+name: Cloudflare Universal SSL
+provider: Cloudflare
+category: security
+kind: free-plan
+status: open
+what: Free, unshared, publicly trusted TLS certificates for every domain added to Cloudflare, issued and renewed automatically
+duration: No end date
+who: [everyone]
+conditions: The domain must be active on Cloudflare. On a full setup the certificate covers the root domain and first-level subdomains only; deeper subdomains need other certificate options.
+card: unknown
+official_countries: unknown
+source: https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Firebase Studio
+provider: Google
+category: ai
+kind: free-plan
+status: closed
+what: Free cloud workspaces for building apps with Gemini
+duration: Sign-ups closed 22 June 2026, shuts down 22 March 2027
+who: [everyone]
+conditions: New sign-ups and new workspaces are disabled. Existing workspaces can be moved to Google AI Studio or Google Antigravity before the shutdown.
+after: Apps already deployed to Firebase keep running after the shutdown date.
+card: unknown
+official_countries: unknown
+source: https://firebase.google.com/docs/studio/get-started-workspace
+last_checked: 2026-12-26

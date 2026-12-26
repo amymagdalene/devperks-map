@@ -1,0 +1,15 @@
+name: Canny Free
+provider: Canny
+category: teamwork
+kind: free-plan
+status: open
+what: Product feedback boards with automatic feedback capture and unlimited feedback for 25 tracked users
+duration: No end date
+who: [everyone]
+conditions: A tracked user is anyone who has posted, voted or commented, including people found by the automatic capture. Set a monthly spend limit to avoid automatic upgrades.
+limits: 25 tracked users. 5 managers. Unlimited boards, contributors and feedback.
+after: Past the limit Canny moves you to the next paid tier and charges a prorated amount, unless a spend limit is set; then it stops tracking feedback from new users.
+card: no
+official_countries: unknown
+source: https://canny.io/pricing
+last_checked: 2026-12-26

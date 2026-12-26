@@ -1,0 +1,14 @@
+name: HetrixTools Free
+provider: HetrixTools
+category: monitoring
+kind: free-plan
+status: open
+what: 15 uptime monitors checked every minute and 32 blacklist monitors
+duration: No end date
+who: [everyone]
+conditions: You must log in at least once every 90 days to keep the free plan.
+limits: 15 uptime and 15 server monitors, 1-minute checks from 4 locations, 32 blacklist monitors for IPs and domains, 15-day activity log. No SMS credits included.
+card: unknown
+official_countries: unknown
+source: https://hetrixtools.com/pricing/uptime-monitor/
+last_checked: 2026-12-26

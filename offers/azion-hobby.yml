@@ -1,0 +1,16 @@
+name: Azion Hobby plan
+provider: Azion
+category: hosting
+kind: free-plan
+status: open
+what: Edge hosting with 1 TB of traffic, 10 million requests and 3 million function calls a month from a Brazilian platform
+duration: No end date
+who: [everyone]
+conditions: Free plan with fixed allowances. Going over them can mean an upgrade or a restricted account; there is no pay-as-you-go on this plan.
+limits: "Per month: 1 TB transfer, 10M requests, 3M function requests, 8 hours of compute, 10 GB object storage, 1 GB SQL storage, 5,000 images, 1M DNS queries. 10 workloads, 10 DNS zones, unlimited users, 1 workspace."
+how: Choose Start free under Hobby on the pricing page and create an account.
+after: If you pass a limit you may have to upgrade to Pro ($25 a month) or the account may be restricted.
+card: unknown
+official_countries: unknown
+source: https://www.azion.com/en/pricing/
+last_checked: 2026-12-26

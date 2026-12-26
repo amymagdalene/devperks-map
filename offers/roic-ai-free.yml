@@ -1,0 +1,14 @@
+name: ROIC.ai free API
+provider: ROIC.ai
+category: apis
+kind: free-plan
+status: open
+what: Company financials API with 5 requests a minute and 2 years of history
+duration: No end date
+who: [everyone]
+conditions: For your own research and personal projects. Commercial use needs a Business licence. No subscription needed.
+limits: "5 API requests a minute; 2 years of history; no quarterly financials."
+card: unknown
+official_countries: unknown
+source: https://www.roic.ai/pricing
+last_checked: 2026-12-26

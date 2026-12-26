@@ -1,0 +1,15 @@
+name: Steam Web API
+provider: Valve
+category: apis
+kind: free-plan
+status: open
+what: Game and player data API with 100,000 calls a day
+duration: No end date
+who: [everyone]
+conditions: You must accept the Steam Web API terms and keep your key private. Valve can change or end access at any time.
+limits: 100,000 calls a day.
+how: Request a key with the API key sign-up form.
+card: unknown
+official_countries: unknown
+source: https://steamcommunity.com/dev/apiterms
+last_checked: 2026-12-26

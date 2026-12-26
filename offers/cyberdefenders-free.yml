@@ -1,0 +1,14 @@
+name: CyberDefenders Free
+provider: CyberDefenders
+category: learning
+kind: free-plan
+status: open
+what: "Blue team (defensive security) practice labs: a limited set of labs with 10 lab hours a month"
+duration: No end date
+who: [everyone]
+conditions: All core labs, advanced labs and unlimited lab hours need a paid plan.
+limits: Limited set of labs, 10 lab hours a month.
+card: no
+official_countries: unknown
+source: https://cyberdefenders.org/pricing/
+last_checked: 2026-12-26

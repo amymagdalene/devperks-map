@@ -1,0 +1,15 @@
+name: SiteDetour Free
+provider: SiteDetour
+category: domains
+kind: free-plan
+status: open
+what: Redirect of one whole domain and its www name over HTTPS
+duration: No end date
+who: [everyone]
+conditions: QR codes, short links, path rules and analytics need a paid plan. Paid plans have a 14-day trial with no card.
+limits: 1 domain plus its www name.
+how: Create an account, then choose the Free plan on the billing page.
+card: no
+official_countries: unknown
+source: https://www.sitedetour.com/pricing
+last_checked: 2026-12-26

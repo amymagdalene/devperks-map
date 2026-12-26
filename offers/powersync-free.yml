@@ -1,0 +1,15 @@
+name: "PowerSync Cloud Free"
+provider: "PowerSync"
+category: database
+kind: free-plan
+status: open
+what: "Data sync service for apps: 2 GB synced a month, 500 MB hosted and 50 concurrent clients"
+duration: "No end date"
+who: [everyone]
+conditions: "Soft limits on usage. Community support."
+limits: "2 GB data synced a month, 500 MB hosted data, 50 peak concurrent clients, 2 service instances, 1 source database per instance."
+after: "Instances with no deploys or client connections for over 7 days are deactivated."
+card: no
+official_countries: unknown
+source: https://powersync.com/pricing
+last_checked: 2026-12-26

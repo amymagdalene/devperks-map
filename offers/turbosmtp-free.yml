@@ -1,0 +1,14 @@
+name: turboSMTP Free
+provider: turboSMTP
+category: email
+kind: free-plan
+status: open
+what: SMTP relay with up to 200 emails a day, about 6,000 a month
+duration: No end date
+who: [everyone]
+conditions: Sending stays free with no end date. Analytics, webhooks and custom tracking work only as a 30-day demo on the free plan.
+card: unknown
+official_countries: unknown
+limits: 200 emails a day.
+source: https://serversmtp.com/pricing/
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: DagsHub Free
+provider: DagsHub
+category: ai
+kind: free-plan
+status: open
+what: "Hosting for ML projects with data versioning and experiment tracking: 20 GB of storage, unlimited public repositories"
+duration: No end date
+who: [everyone]
+conditions: Private repositories are for non-commercial use only on this plan.
+limits: 20 GB storage; in private repositories up to 100 tracked experiments and 2 collaborators; unlimited experiment tracking in public repositories.
+card: unknown
+official_countries: unknown
+source: https://dagshub.com/pricing
+last_checked: 2026-12-26

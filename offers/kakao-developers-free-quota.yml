@@ -1,0 +1,14 @@
+name: Kakao Developers free API quota
+provider: Kakao
+category: apis
+kind: free-plan
+status: open
+what: 3 million API calls a month across Kakao APIs, such as Kakao Login, Kakao Talk messaging and maps
+duration: No end date
+who: [everyone]
+conditions: Daily caps apply per API on top of the monthly quota, and Kakao can change the monthly amount. Kakao Map free quotas go only to the first app activated on a developer account.
+limits: "Daily: Kakao Talk profile 30,000 calls; Map JavaScript SDK 300,000; address to coordinates 100,000; public transit routes 1,000. Messages: 100 a day per sender and per recipient."
+card: unknown
+official_countries: unknown
+source: https://developers.kakao.com/docs/latest/en/getting-started/quota
+last_checked: 2026-12-26

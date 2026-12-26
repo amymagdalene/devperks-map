@@ -1,0 +1,15 @@
+name: Botpress Free
+provider: Botpress
+category: ai
+kind: free-plan
+status: open
+what: "Chatbot and AI agent builder: 100 conversations a month, 3 agents and 3 seats"
+duration: No end date
+who: [everyone]
+conditions: No top-ups or overage on the free plan. The next plan is $150 a month billed yearly.
+limits: 100 conversations a month, 3 AI agents, 3 seats, community support. Storage is capped with no add-ons.
+trains_on_data: no
+card: unknown
+official_countries: unknown
+source: https://botpress.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,15 @@
+name: Logflare Free
+provider: Logflare
+category: monitoring
+kind: free-plan
+status: open
+what: Log ingestion and search for up to 12,960,000 events a month
+duration: No end date
+who: [everyone]
+conditions: Events are kept for up to 3 days. Ingestion stops when the rate limit is passed.
+limits: "12,960,000 events a month, average of 5 events a second over 60 seconds with a burst of 300, up to 3 days of retention, up to 50 fields."
+after: Above the rate limit new events are not ingested, and you get an email and an alert in the interface.
+card: unknown
+official_countries: unknown
+source: https://logflare.app/pricing
+last_checked: "2026-12-26"

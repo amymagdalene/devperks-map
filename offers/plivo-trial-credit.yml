@@ -1,0 +1,13 @@
+name: Plivo free trial credit
+provider: Plivo
+category: email
+kind: credit
+status: open
+what: $10 of credit for Plivo's SMS, voice and agent APIs
+duration: Not stated on the offer page
+who: [everyone]
+conditions: No card needed. For new accounts. Visitors in India are shown 1,000 rupees of credit instead of $10.
+card: no
+official_countries: unknown
+source: https://www.plivo.com/pricing/
+last_checked: 2026-12-26

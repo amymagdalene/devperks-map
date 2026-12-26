@@ -1,0 +1,15 @@
+name: "Hoody Free"
+provider: "Hoody"
+category: cloud
+kind: free-plan
+status: open
+what: "A free shared Linux server for up to 3 cloud computers, which share 2 cores, 3 GB RAM and 20 GB storage"
+duration: "No end date"
+who: [everyone]
+conditions: "One per person and only while capacity lasts; when it is full you join a waiting list. Shared hardware, no region choice, not for production."
+limits: "Shared by all 3 computers: 2 cores, 3 GB RAM, 20 GB storage, 10 Mbit/s. 5 bot links, 2 free subdomains, 2 mailboxes. Outgoing SMTP is blocked by default."
+after: "Free servers are reviewed, mainly after 12 months, and may be ended with notice to make room for new users."
+card: no
+official_countries: unknown
+source: https://hoody.com/pricing/
+last_checked: 2026-12-26

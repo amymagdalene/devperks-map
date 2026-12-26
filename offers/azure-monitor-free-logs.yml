@@ -1,0 +1,15 @@
+name: Azure Monitor free log ingestion
+provider: Microsoft
+category: monitoring
+kind: free-plan
+status: open
+what: First 5 GB of Analytics Logs ingestion each month, plus platform metrics at no charge
+duration: No end date
+who: [everyone]
+conditions: Per billing account, on the pay-as-you-go tier for Analytics Logs. Needs an Azure subscription.
+limits: "5 GB a month per billing account. Platform metrics are free and kept for 90 days. Querying Analytics Logs is free."
+after: Ingestion above 5 GB is billed per GB.
+card: unknown
+official_countries: unknown
+source: https://azure.microsoft.com/en-us/pricing/details/monitor/
+last_checked: "2026-12-26"

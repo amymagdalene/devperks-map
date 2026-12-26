@@ -1,0 +1,14 @@
+name: MyMemory translation API
+provider: Translated
+category: apis
+kind: free-plan
+status: open
+what: "Free translation API: 5,000 characters a day with no sign-up, 50,000 with an email address"
+duration: No end date
+who: [everyone]
+conditions: No account or key is needed. Usage is counted in characters, not requests.
+limits: 5,000 characters a day anonymously; 50,000 a day if you pass a valid email in the de parameter.
+card: no
+official_countries: unknown
+source: https://mymemory.translated.net/doc/usagelimits.php
+last_checked: 2026-12-26

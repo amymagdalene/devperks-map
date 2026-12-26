@@ -1,0 +1,15 @@
+name: USDA FoodData Central API
+provider: US Department of Agriculture
+category: apis
+kind: free-plan
+status: open
+what: Free food and nutrient data API with 1,000 requests an hour
+duration: No end date
+who: [everyone]
+conditions: Anyone may use it. Each request needs a data.gov API key.
+limits: 1,000 requests an hour per IP address.
+after: Over the limit the key is blocked for 1 hour.
+card: unknown
+official_countries: unknown
+source: https://fdc.nal.usda.gov/api-guide
+last_checked: 2026-12-26

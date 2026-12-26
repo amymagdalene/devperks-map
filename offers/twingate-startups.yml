@@ -1,0 +1,16 @@
+name: Twingate for Startups
+provider: Twingate
+category: security
+kind: program
+status: open
+what: One year of the Enterprise for Startups plan free for up to 50 users, worth up to $10,000
+duration: 1 year
+who: [startups]
+conditions: First-time customer applying with a work email. Series A or earlier with 100 employees or fewer; a bootstrapped startup must be under 5 years old. Places in the yearly cohort are limited.
+limits: Up to 50 users. Includes DNS filtering and exit networks.
+how: Apply on the startup program page.
+after: You can move to the regular Enterprise plan or pick another plan.
+card: unknown
+official_countries: unknown
+source: https://www.twingate.com/startup-program
+last_checked: 2026-12-26

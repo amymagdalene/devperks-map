@@ -1,0 +1,16 @@
+name: Laminar Free
+provider: Laminar
+category: ai
+kind: free-plan
+status: open
+what: "Tracing and evaluation for AI agents: 1 GB of data a month, 1 project, 1 seat"
+duration: No end date
+who: [everyone]
+conditions: Pro is $30 a month. Trace content from the Signals feature may be used for training unless the workspace owner turns on Privacy Mode, which is off by default on Free.
+limits: 1 GB data, 7-day data access, 1 project, 1 seat.
+after: "There is no overage: this plan does not go past 1 GB a month."
+trains_on_data: yes
+card: unknown
+official_countries: unknown
+source: https://laminar.sh/pricing
+last_checked: 2026-12-26

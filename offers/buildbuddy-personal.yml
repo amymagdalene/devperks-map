@@ -1,0 +1,14 @@
+name: BuildBuddy Personal
+provider: BuildBuddy
+category: devops
+kind: free-plan
+status: open
+what: Bazel build cache and remote execution with 100 GB of cache transfer and up to 80 cores
+duration: No end date
+who: [everyone]
+conditions: For individual developers, small teams and open-source projects. The Team plan charges for cache transfer above 100 GB.
+limits: 10 users, 100 GB of cache transfer, up to 80 Linux cores for remote builds, community support. The page does not say what period the 100 GB covers.
+card: unknown
+official_countries: unknown
+source: https://www.buildbuddy.io/pricing/
+last_checked: 2026-12-26

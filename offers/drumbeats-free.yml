@@ -1,0 +1,15 @@
+name: Drumbeats Free
+provider: Drumbeats
+category: monitoring
+kind: free-plan
+status: open
+what: "50 cron, heartbeat or uptime monitors with 200,000 beats a month and unlimited seats"
+duration: No end date
+who: [everyone]
+conditions: Usage is counted in beats (pings and checks), not in monitors. No overage on the free plan.
+limits: "200K beats a month, 50 monitors, 3 projects, 1-minute minimum interval, 100 KB payload. About 23 cron jobs every 5 minutes or 5 uptime monitors every minute."
+after: Past the limit you first get a warning, then payloads are dropped, then pings are rejected until the monthly cycle resets. No charge.
+card: no
+official_countries: unknown
+source: https://drumbeats.io/pricing
+last_checked: "2026-12-26"

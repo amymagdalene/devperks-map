@@ -1,0 +1,14 @@
+name: CookieScript Free
+provider: CookieScript
+category: security
+kind: free-plan
+status: open
+what: Cookie consent banner with 10,000 pageviews a month and scans of 10 pages per domain
+duration: No end date
+who: [everyone]
+conditions: The free plan does not include all GDPR tools. Paid plans from 9 euros a month have unlimited pageviews.
+limits: 10,000 monthly pageviews, 10 pages scanned per domain.
+card: unknown
+official_countries: unknown
+source: https://cookie-script.com/pricing
+last_checked: 2026-12-26

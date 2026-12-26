@@ -1,0 +1,13 @@
+name: Duo Free
+provider: Cisco Duo
+category: security
+kind: free-plan
+status: open
+what: Multi-factor authentication for teams of 10 users or fewer, covering any number of cloud and on-premises applications
+duration: No end date
+who: [everyone]
+conditions: Limited to 10 users. Larger teams and extra controls need the paid Essentials, Advantage or Premier editions.
+card: unknown
+official_countries: unknown
+source: https://duo.com/editions-and-pricing/duo-free
+last_checked: 2026-12-26

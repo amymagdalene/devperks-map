@@ -1,0 +1,15 @@
+name: SonarQube Cloud Free
+provider: Sonar
+category: testing
+kind: free-plan
+status: open
+what: Code quality and security analysis for private projects of up to 50,000 lines of code
+duration: No end date
+who: [everyone]
+conditions: For private projects. The free tier has no expiry. Open-source organizations can pick the separate OSS plan, which covers public repositories only.
+limits: 50,000 lines of code across an organization's private projects. Up to 5 organization members. Only the largest branch of each project counts.
+after: Sonar warns you near the line limit, then you need a paid plan or fewer lines.
+card: no
+official_countries: unknown
+source: https://www.sonarsource.com/plans-and-pricing/sonarcloud/
+last_checked: 2026-12-26

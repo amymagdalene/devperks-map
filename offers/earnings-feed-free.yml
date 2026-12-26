@@ -1,0 +1,14 @@
+name: Earnings Feed API Free
+provider: Earnings Feed
+category: apis
+kind: free-plan
+status: open
+what: 500 requests a month to an API for SEC filings, insider trades and institutional holdings
+duration: No end date
+who: [everyone]
+conditions: Anyone who signs up. Every endpoint is included.
+limits: 10 requests a minute, 500 requests per UTC month.
+card: no
+official_countries: unknown
+source: https://earningsfeed.com/api
+last_checked: 2026-12-26

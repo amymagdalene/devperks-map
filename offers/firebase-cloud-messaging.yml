@@ -1,0 +1,13 @@
+name: Firebase Cloud Messaging
+provider: Google
+category: email
+kind: free-plan
+status: open
+what: Push notifications to Android, iOS and web apps, listed as no-cost on every plan
+duration: No end date
+who: [everyone]
+conditions: Needs a Firebase project. The Spark plan asks for no payment method. Other Firebase products used alongside it have their own quotas.
+card: no
+official_countries: unknown
+source: https://firebase.google.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,14 @@
+name: Zenkit free plan
+provider: Zenkit
+category: teamwork
+kind: free-plan
+status: closed
+what: Zenkit no longer offers a free version to new accounts; they start with a 14-day trial
+duration: End date not stated on the pricing page
+who: [everyone]
+conditions: Closed for new sign-ups. Free accounts that already exist can still be used.
+after: After the 14-day trial access may be cut to data export only, and stored data may be removed later.
+card: unknown
+official_countries: unknown
+source: https://zenkit.com/en/pricing/
+last_checked: 2026-12-26

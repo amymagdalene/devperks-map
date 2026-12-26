@@ -1,0 +1,14 @@
+name: Tolgee Cloud Free
+provider: Tolgee
+category: tools
+kind: free-plan
+status: open
+what: Hosted localization platform with 30,000 words and 3 seats
+duration: No end date
+who: [everyone]
+conditions: Free plan of Tolgee Cloud. Tolgee is also open source and can be self-hosted free of charge.
+limits: 30,000 words, 3 seats. Includes the standard localization features, integrations and machine translation.
+card: no
+official_countries: unknown
+source: https://tolgee.io/pricing
+last_checked: 2026-12-26

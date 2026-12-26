@@ -1,0 +1,15 @@
+name: "SeaTable Cloud Free"
+provider: "SeaTable"
+category: teamwork
+kind: free-plan
+status: open
+what: "Spreadsheet-style database for teams of up to 25 users: 10,000 rows and 2 GB of file storage"
+duration: "No end date"
+who: [everyone]
+conditions: "Registering creates the Free subscription. No limit on the number of bases and tables."
+limits: "10,000 rows per team, 2 GB file storage, 1 month of snapshots; per user a month: 3,000 API calls, 100 automations, 100 Python script runs."
+after: "At the row or storage limit you keep access to your data but cannot add rows or upload files."
+card: unknown
+official_countries: unknown
+source: https://seatable.com/prices/
+last_checked: 2026-12-26

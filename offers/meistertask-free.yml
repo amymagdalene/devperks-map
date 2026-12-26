@@ -1,0 +1,14 @@
+name: MeisterTask Free
+provider: Meister
+category: teamwork
+kind: free-plan
+status: open
+what: Kanban task boards with unlimited tasks, up to 3 projects and 5 notes per team
+duration: No end date
+who: [everyone]
+conditions: For individuals and small teams. Up to 5 people can create and manage projects and notes; other team members are unlimited. Integrations and private projects need a paid plan.
+limits: 3 projects per team. 5 notes per team. 5 content manager seats. 20 AI credits.
+card: no
+official_countries: unknown
+source: https://www.meistertask.com/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,16 @@
+name: Gemini API free tier
+provider: Google
+category: ai-api
+kind: free-plan
+status: open
+what: Free input and output tokens on Gemini Flash, Flash-Lite, Live, TTS, embedding and Gemma models through the API
+duration: No end date
+who: [everyone]
+conditions: Age 18+. Some projects need verification. Pro, image, video and music models are paid only. Free prompts and replies are used to improve Google products. Apps for users in the EEA, UK or Switzerland must use the paid tier.
+limits: "Counted per project; daily quotas reset at midnight Pacific. Limits for text models are shown only in AI Studio. Listed in the docs: Transcribe 1 30 RPM and 300 RPD; Live 1 5 RPM and 20 RPD. No batch mode."
+how: Create an API key in Google AI Studio.
+trains_on_data: yes
+card: unknown
+official_countries: gemini-api
+source: https://aistudio.google.com/docs/pricing
+last_checked: 2026-12-26

@@ -1,0 +1,17 @@
+name: Google Antigravity Individual
+provider: Google
+category: ai
+kind: free-plan
+status: open
+what: The Antigravity coding app, CLI, IDE extensions and SDK with a baseline agent quota
+duration: No end date
+who: [everyone]
+conditions: Age 18 or older with a personal Google Account from a supported country. Google may use your interactions to improve its products and machine learning.
+limits: Agent quota refreshed weekly; Google does not publish its size. Gemini Helium and Gemini Hydrogen models only.
+how: Download the app or CLI and sign in with a personal Google Account.
+after: When the quota runs out you wait for the weekly refresh or move to Google AI Pro. AI credit top-ups are for paid plans only.
+card: unknown
+trains_on_data: yes
+official_countries: antigravity
+source: https://antigravity.google/pricing
+last_checked: 2026-12-26

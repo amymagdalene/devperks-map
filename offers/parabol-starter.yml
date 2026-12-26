@@ -1,0 +1,14 @@
+name: Parabol Starter
+provider: Parabol
+category: teamwork
+kind: free-plan
+status: open
+what: Retrospectives, stand-ups and sprint poker meetings for up to 2 teams with unlimited users
+duration: No end date
+who: [everyone]
+conditions: Up to 2 teams per company and 10 meetings a month.
+limits: 2 teams per company. 10 meetings a month. 30 days of meeting history. 2 custom templates.
+card: no
+official_countries: unknown
+source: https://www.parabol.co/pricing/
+last_checked: 2026-12-26

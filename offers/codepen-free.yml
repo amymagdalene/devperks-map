@@ -1,0 +1,14 @@
+name: CodePen Free
+provider: CodePen
+category: tools
+kind: free-plan
+status: open
+what: "Browser playground for HTML, CSS and JavaScript: unlimited Pens with up to 3 files each"
+duration: No end date
+who: [everyone]
+conditions: Media files, collaborators on a Pen and custom domains for deployed Pens are PRO features. The API is open to every account, with limits set by plan.
+limits: 3 files per Pen, 1 MB per text file, no media files, 0 custom domains.
+card: unknown
+official_countries: unknown
+source: https://blog.codepen.io/docs/pens/limitations/
+last_checked: 2026-12-26

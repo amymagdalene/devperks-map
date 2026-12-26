@@ -1,0 +1,14 @@
+name: Geokeo free geocoding API
+provider: Geokeo
+category: apis
+kind: free-plan
+status: open
+what: 2,500 geocoding API requests a day
+duration: No end date
+who: [everyone]
+conditions: No card needed to sign up.
+limits: 2,500 requests a day.
+card: no
+official_countries: unknown
+source: https://geokeo.com/
+last_checked: 2026-12-26

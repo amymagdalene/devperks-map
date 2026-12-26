@@ -1,0 +1,14 @@
+name: Zoho Forms Free
+provider: Zoho
+category: backend
+kind: free-plan
+status: open
+what: Form builder with 3 forms and 500 submissions a month for 1 user
+duration: No end date
+who: [everyone]
+conditions: One user. Payment collection is limited to 10 payment submissions.
+limits: 1 user, 3 forms, 500 submissions a month, 200 MB file storage, 10 payment submissions, unlimited form views.
+card: unknown
+official_countries: unknown
+source: https://www.zoho.com/forms/pricing.html
+last_checked: 2026-12-26

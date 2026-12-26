@@ -1,0 +1,14 @@
+name: Mockaroo Free
+provider: Mockaroo
+category: tools
+kind: free-plan
+status: open
+what: "Test data generator and mock APIs: up to 1,000 rows a file and 200 API requests a day"
+duration: No end date
+who: [everyone]
+conditions: All features are included, at the lowest generation speed, hosted on mockaroo.com.
+limits: 1,000 rows a file, 200 API requests a day, 1x speed. No daily limit on files downloaded from the browser.
+card: unknown
+official_countries: unknown
+source: https://www.mockaroo.com/pricing
+last_checked: 2026-12-26

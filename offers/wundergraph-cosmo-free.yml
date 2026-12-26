@@ -1,0 +1,14 @@
+name: "WunderGraph Cosmo Free"
+provider: "WunderGraph"
+category: backend
+kind: free-plan
+status: open
+what: "Managed GraphQL federation control plane: 1 federated graph and up to 10 million requests a month"
+duration: "No end date"
+who: [everyone]
+conditions: "For individual developers and small projects. You host the router yourself; support is through the Discord community."
+limits: "1 federated graph with up to 10 subgraphs, 10 million requests a month, 3 team members, 7 days of data retention."
+card: no
+official_countries: unknown
+source: https://wundergraph.com/pricing
+last_checked: 2026-12-26
