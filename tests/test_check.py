@@ -144,6 +144,35 @@ class BuildTest(unittest.TestCase):
         self.assertNotIn('b="2"', html)
         self.assertIn("&lt;script&gt;x", html)
 
+    def test_country_pages_sort_offers_by_what_the_company_says(self):
+        lists = {"shared": {"countries": ["NP"]}}
+        for official, excluded, expected in (
+            ("all", [], "yes"), (["NP"], [], "yes"), ("shared", [], "yes"), (["US"], [], "no"),
+            ("all", ["NP"], "no"), ("unknown", ["NP"], "no"), ("unknown", ["CU"], "unlisted"), ("unknown", [], "unknown"),
+        ):
+            with self.subTest(official=official, excluded=excluded):
+                offer = {**self.offer, "official_countries": official, "excluded_countries": excluded}
+                self.assertEqual(build.country_status(offer, "NP", lists), expected)
+
+    def test_country_page_escapes_text_and_leaves_out_closed_offers(self):
+        offers = {"a": {**self.offer, "official_countries": "all"},
+                  "b": {**self.offer, "name": "Gone", "official_countries": "all", "status": "closed"}}
+        reports = {"a": [{"country": c, "user": "u", "works": "yes", "date": "2026-12-26", "note": f"<i>{c}</i>"}
+                         for c in ("NP", "IN")]}
+        html, count = build.country_page("NP", offers, reports, {}, {"NP": "Nepal", "IN": "India"}, TODAY)
+        self.assertEqual(count, 1)
+        self.assertIn("&lt;b&gt;A&lt;/b&gt;", html)
+        self.assertIn("&lt;i&gt;NP&lt;/i&gt;", html)
+        self.assertNotIn("&lt;i&gt;IN", html)
+        self.assertNotIn("Gone", html)
+
+    def test_every_country_has_its_own_file(self):
+        names = check.load_countries().values()
+        files = {build.country_file(name) for name in names}
+        self.assertEqual(len(files), len(names))
+        self.assertTrue({"nepal.html", "cote-divoire.html"} <= files, files)
+        self.assertFalse(files & {"index.html", ".html"})
+
     def test_offer_closes_after_its_last_day(self):
         offer = {**self.offer, "ends": "2026-12-26"}
         self.assertEqual(build.state_of(offer, TODAY), "open")

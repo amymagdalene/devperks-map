@@ -6,8 +6,10 @@ import csv
 import datetime as dt
 import io
 import json
+import re
 import shutil
 import sys
+import unicodedata
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -34,6 +36,8 @@ WHO_LABELS = {
     "everyone": "Everyone", "students": "Students", "teachers": "Teachers", "researchers": "Researchers",
     "maintainers": "Maintainers", "startups": "Startups", "nonprofits": "Nonprofits",
 }
+# Countries whose English name takes "the" in a sentence, besides the endings in in_country().
+THE_COUNTRIES = {"Bahamas", "British Indian Ocean Territory", "Caribbean Netherlands", "Comoros", "Gambia", "Isle of Man", "Maldives", "Netherlands", "Philippines"}
 TRAINS_LABELS = {"yes": "Yes, on this plan", "no": "No", "unknown": "Not stated"}
 
 
@@ -73,6 +77,29 @@ def scope_of(offer, lists):
     if official in lists:
         return lists[official]["countries"], lists[official]
     return ("all" if official == "all" else None), None
+
+
+def country_status(offer, code, lists):
+    """What the company says: yes, no, unlisted (it names other countries it leaves out) or unknown."""
+    codes, _ = scope_of(offer, lists)
+    excluded = offer.get("excluded_countries", [])
+    if code in excluded:
+        return "no"
+    if codes:
+        return "yes" if codes == "all" or code in codes else "no"
+    return "unlisted" if excluded else "unknown"
+
+
+def country_file(name):
+    """Côte d’Ivoire -> cote-divoire.html"""
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", plain).strip("-") + ".html"
+
+
+def in_country(name):
+    the = name in THE_COUNTRIES or name.startswith("United ") or (
+        name.endswith((" Islands", " Republic", " Territories")) and not name.startswith(("South Georgia", "Heard")))
+    return f"the {name}" if the else name
 
 
 def scope_text(offer, lists, countries):
@@ -202,6 +229,66 @@ def offer_page(slug, offers, reports, lists, countries, today):
 </article>"""
 
 
+def country_table(slugs, offers):
+    rows = []
+    for slug in slugs:
+        offer = offers[slug]
+        ends = f'<span class="ends">Claim by <time>{offer["ends"]}</time></span>' if "ends" in offer else ""
+        rows.append(
+            f'<tr><th scope="row"><a class="name" href="../offer/{slug}.html">{escape(offer["name"])}</a>'
+            f'<span class="what">{escape(offer["what"])}</span></th>'
+            f'<td data-label="How long">{escape(offer["duration"])}{ends}</td>'
+            f'<td data-label="For">{who_text(offer)}</td>'
+            f'<td data-label="Card">{CARD_LABELS[offer["card"]]}</td></tr>')
+    return ('<table><thead><tr><th scope="col">Offer</th><th scope="col">How long</th><th scope="col">For</th>'
+            f'<th scope="col">Card</th></tr></thead><tbody>{"".join(rows)}</tbody></table>')
+
+
+def country_page(code, offers, reports, lists, countries, today):
+    """Return (body, number of open offers that officially include the country)."""
+    place = escape(in_country(countries[code]))
+    found = {"yes": [], "unlisted": [], "no": [], "unknown": []}
+    order = list(CATEGORY_LABELS)
+    for slug in sorted(offers, key=lambda s: (order.index(offers[s]["category"]), offers[s]["name"].lower())):
+        if state_of(offers[slug], today) == "open":
+            found[country_status(offers[slug], code, lists)].append(slug)
+    told = "".join(
+        f'<h3><a href="../offer/{slug}.html">{escape(offers[slug]["name"])}</a></h3>{report_items(mine, countries)}'
+        for slug in sorted(reports) if (mine := [r for r in reports[slug] if r["country"] == code]))
+    parts = [f"<section><h2>Reports from {place}</h2>" + (
+        told or "<p>Nobody has reported a plan from here yet. If you tried one, open its page and press "
+                "Works for me or Didn’t work.</p>") + "</section>"]
+    if found["yes"]:
+        parts.append(f"<section><h2>Officially available in {place}</h2>"
+                     f"<p>The company lists the country, or says the offer is worldwide.</p>{country_table(found['yes'], offers)}</section>")
+    if found["unlisted"]:
+        parts.append(f"<section><h2>No ban listed for {place}</h2>"
+                     f"<p>The company names the countries it leaves out, and this isn’t one of them.</p>{country_table(found['unlisted'], offers)}</section>")
+    if found["no"]:
+        links = "".join(f'<li><a href="../offer/{s}.html">{escape(offers[s]["name"])}</a></li>' for s in found["no"])
+        parts.append(f'<section><h2>Not offered in {place}</h2><ul class="plain columns">{links}</ul></section>')
+    body = f"""
+<article class="offer">
+  <p class="back"><a href="./">All countries</a></p>
+  <h1>Free developer offers in {place}</h1>
+  <p class="lead">Officially available: {len(found["yes"]):,}. No ban listed: {len(found["unlisted"]):,}. Not offered: {len(found["no"]):,}. For the other {len(found["unknown"]):,} open offers, the company doesn’t say.</p>
+  <p class="actions"><a class="btn btn-primary" href="../?country={code}">Search all offers for this country</a><a class="btn" href="{REPO}/blob/main/CONTRIBUTING.md#report-your-country">How to send a report</a></p>
+  {"".join(parts)}
+</article>"""
+    return body, len(found["yes"])
+
+
+def country_index(counts, countries):
+    links = "".join(f'<li><a href="{country_file(countries[c])}">{escape(countries[c])}</a> <span class="n">{counts[c]:,}</span></li>'
+                    for c in sorted(countries, key=lambda c: country_file(countries[c])))
+    return f"""
+<article class="offer">
+  <h1>Free developer offers by country</h1>
+  <p class="lead">The number is how many open offers officially include the country.</p>
+  <section><ul class="plain columns">{links}</ul></section>
+</article>"""
+
+
 def read_site(name):
     return Template((ROOT / "site" / name).read_text("utf-8"))
 
@@ -240,8 +327,9 @@ def main():
     today = dt.datetime.now(dt.timezone.utc).date()
     countries = load_countries()
     dist = ROOT / "dist"
-    shutil.rmtree(dist / "offer", ignore_errors=True)
-    (dist / "offer").mkdir(parents=True)
+    for folder in ("offer", "country"):
+        shutil.rmtree(dist / folder, ignore_errors=True)
+        (dist / folder).mkdir(parents=True)
 
     def write(path, text):
         (dist / path).write_text(text, "utf-8", newline="\n")
@@ -251,6 +339,16 @@ def main():
         path = f"offer/{slug}.html"
         body = offer_page(slug, offers, reports.get(slug, []), lists, countries, today)
         write(path, page(body, f'{offer["name"]}: card, limits and countries', offer["what"], path, countries, today))
+    counts = {}
+    for code, name in countries.items():
+        path = f"country/{country_file(name)}"
+        body, counts[code] = country_page(code, offers, reports, lists, countries, today)
+        write(path, page(body, f"Free developer offers in {in_country(name)}",
+                         f"Free plans, credits and student offers for developers in {in_country(name)}, with card rules, "
+                         "official sources and a last-checked date.", path, countries, today))
+    write("country/index.html", page(country_index(counts, countries), "Free developer offers by country",
+                                     "Pick a country to see which free developer offers officially include it.",
+                                     "country/", countries, today))
     write("404.html", page(f'<article class="offer"><h1>Page not found</h1><p><a href="{SITE}">See all offers</a></p></article>',
                            "Page not found", "This page does not exist.", "", countries, today)
           .replace("<head>", f'<head>\n<base href="{SITE}">'))
@@ -258,7 +356,8 @@ def main():
     write("offers.json", json.dumps({
         "built": today.isoformat(), "offers": {s: {**o, "state": state_of(o, today)} for s, o in offers.items()},
         "reports": reports, "country_lists": lists}, ensure_ascii=False))
-    urls = "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in ["", *(f"offer/{s}.html" for s in offers)])
+    urls = "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in [
+        "", "country/", *(f"country/{country_file(n)}" for n in countries.values()), *(f"offer/{s}.html" for s in offers)])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     for asset in (ROOT / "site").iterdir():

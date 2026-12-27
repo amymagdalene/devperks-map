@@ -120,6 +120,11 @@ summary { width: fit-content; cursor: pointer; }
 summary:hover { color: var(--color-accent); }
 details p { margin-block: var(--space-xs); color: var(--color-ink-2); }
 .reports, .plain { display: grid; gap: var(--space-xs); padding: 0; list-style: none; }
+.offer > :is(.lead, .actions) + section { margin-top: var(--space-xl); }
+.offer tbody th { width: 45%; }
+.columns { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); column-gap: var(--space-lg); }
+.columns .n { color: var(--color-muted); font-family: var(--font-measured); font-size: var(--text-sm); }
+.offer h3 { margin-bottom: 0; font-size: var(--text-md); font-weight: 500; }
 .empty { display: grid; justify-items: start; gap: var(--space-md); padding-block: var(--space-xl); color: var(--color-ink-2); }
 footer { padding-block: var(--space-xl) var(--space-2xl); color: var(--color-muted); font-size: var(--text-sm); }
 footer p { max-width: 75ch; }
@@ -149,6 +154,7 @@ dialog .quiet { font-size: var(--text-sm); }
   .actions .btn { width: auto; }
   .actions .btn + .btn { margin: 0; }
   .offer dl > div { grid-template-columns: minmax(0, 1fr); }
+  .offer tbody th { width: auto; }
   summary { padding-block: var(--space-sm); }
 }
 @media (max-width: 40rem) {
