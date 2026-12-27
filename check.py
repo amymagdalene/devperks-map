@@ -49,6 +49,8 @@ class Loader(yaml.BaseLoader):
 def _mapping(loader, node, deep=False):
     seen = set()
     for key, _ in node.value:
+        if not isinstance(key, yaml.ScalarNode):
+            raise yaml.YAMLError("a field name must be plain text")
         if key.value in seen:
             raise yaml.YAMLError(f"'{key.value}' is there twice")
         seen.add(key.value)
@@ -152,7 +154,7 @@ def check_offer(data, countries, lists, today):
     official = data.get("official_countries", "unknown")
     if isinstance(official, list):
         problems += check_country_list(official, "official_countries", countries)
-    elif official not in ("all", "unknown") and official not in lists:
+    elif not isinstance(official, str) or (official not in ("all", "unknown") and official not in lists):
         problems.append("official_countries: use all, unknown, a list such as [NP, IN], or a name from country-lists/")
     if "excluded_countries" in data:
         problems += check_country_list(data["excluded_countries"], "excluded_countries", countries)

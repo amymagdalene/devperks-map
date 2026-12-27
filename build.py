@@ -104,11 +104,11 @@ def in_country(name):
 
 def scope_text(offer, lists, countries):
     codes, _ = scope_of(offer, lists)
+    excluded = offer.get("excluded_countries", [])
     if codes == "all":
-        return "Worldwide"
+        return "Worldwide, with exceptions" if excluded else "Worldwide"
     if codes:
         return f"{countries[codes[0]]} only" if len(codes) == 1 else f"{len(codes)} countries"
-    excluded = offer.get("excluded_countries", [])
     return f"Not in {len(excluded)} countries" if len(excluded) > 1 else (
         f"Not in {countries[excluded[0]]}" if excluded else "Not stated")
 
@@ -164,7 +164,7 @@ def country_details(offer, lists, countries):
     excluded = offer.get("excluded_countries", [])
     parts = []
     if codes == "all":
-        parts.append("Worldwide, according to the official page.")
+        parts.append(f"{scope_text(offer, lists, countries)}, according to the official page.")
     elif codes:
         names = ", ".join(sorted(escape(countries[c]) for c in codes))
         if len(codes) <= 8:

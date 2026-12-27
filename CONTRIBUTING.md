@@ -1,6 +1,6 @@
 # Contributing
 
-Everything here can be done on github.com. GitHub makes the fork and the pull request for you.
+Reports, offers and country lists can all be done on github.com. GitHub makes the fork and the pull request for you. For code, see [Work on the code](#work-on-the-code).
 
 ## Report your country
 
@@ -73,6 +73,21 @@ countries: [AF, AL, DZ]
 ## Recheck an offer
 
 Offers not checked for 90 days appear under **Needs a recheck**. Read the official page, correct what changed and update `last_checked`.
+
+## Work on the code
+
+1. Pick an [open issue](https://github.com/brishabkc24/devperks-map/issues). If it is for one person, check that nobody has commented on it or opened a pull request for it.
+2. Comment on it before you start, so two people don't do the same work. The first person to comment gets it.
+3. Make the change, then run what the check on your pull request runs:
+
+```
+pip install -r requirements.txt
+python -m unittest discover tests
+python check.py
+python build.py
+```
+
+4. Write `Fixes #` and the issue number in the pull request, unless the issue says it stays open for many people.
 
 ## What gets merged
 

@@ -110,6 +110,8 @@ class CheckTest(unittest.TestCase):
             ("card: no", "card: no\ncard: yes", "is there twice"),
             ("card: no", "card: no\nprice: 3", "price: not a known field"),
             ("[NO, NP]", "[Nepal]", "unknown country code"),
+            ("[NO, NP]", "{NP: yes}", "official_countries: use all"),
+            ("card: no", "card: no\n? [a, b]\n: c", "a field name must be plain text"),
             ("[students]", "students", "who: use a list"),
             ("https://", "http://", "source: use the full"),
             ("https://example.com/free", "javascript:alert(1)", "source: use the full"),
@@ -184,6 +186,14 @@ class BuildTest(unittest.TestCase):
             with self.subTest(official=official, excluded=excluded):
                 offer = {**self.offer, "official_countries": official, "excluded_countries": excluded}
                 self.assertEqual(build.country_status(offer, "NP", lists), expected)
+
+    def test_worldwide_offers_say_when_countries_are_left_out(self):
+        countries = {"NP": "Nepal", "CU": "Cuba"}
+        offer = {**self.offer, "official_countries": "all"}
+        self.assertEqual(build.scope_text(offer, {}, countries), "Worldwide")
+        offer["excluded_countries"] = ["CU"]
+        self.assertEqual(build.scope_text(offer, {}, countries), "Worldwide, with exceptions")
+        self.assertIn("Not in Cuba.", build.country_details(offer, {}, countries))
 
     def test_country_page_escapes_text_and_leaves_out_closed_offers(self):
         offers = {"a": {**self.offer, "official_countries": "all"},
