@@ -9,6 +9,10 @@ permissions:
   contents: read
   issues: write
 
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
 jobs:
   links:
     runs-on: ubuntu-latest
@@ -19,18 +23,28 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements.txt
       - name: Look for dead links and keep one issue up to date
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           status=0
           python links.py > report.md || status=$?
           cat report.md
           # Anything but 0 (fine) or 1 (dead links) is a fault in the check itself.
           if [ "$status" -gt 1 ] || [ ! -s report.md ]; then exit 1; fi
-          if [ "$status" -eq 0 ]; then exit 0; fi
-          number=$(gh issue list --state open --search 'in:title "Dead source links"' --json number --jq '.[0].number // empty')
-          if [ -n "$number" ]; then
-            gh issue edit "$number" --body-file report.md
-          else
-            gh issue create --title "Dead source links" --body-file report.md
-          fi
+          want=closed; if [ "$status" -eq 1 ]; then want=open; fi
+          bash .github/issue.sh write "Dead source links" report.md "$want"
+
+  ended:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Look for pages that say their offer ended and keep one issue up to date
+        run: |
+          title="Offers that may have ended"
+          bash .github/issue.sh read "$title" old.md
+          python ended.py old.md new.md
+          cat new.md
+          want=closed; if grep -q '^- \[ \] ' new.md; then want=open; fi
+          bash .github/issue.sh write "$title" new.md "$want" "good first issue,help wanted"

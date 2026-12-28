@@ -27,6 +27,15 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
+      - name: Get what earlier nights found about pages that are gone
+        run: |
+          curl -fsS --retry 3 --retry-all-errors -o gone.json https://brishabkc24.github.io/devperks-map/gone.json || {
+            echo "::warning::No gone.json on the site, so the count of missing pages starts again"
+            echo '{}' > gone.json
+          }
+      - name: Look for official pages that are gone
+        if: github.event_name != 'push'
+        run: python gone.py gone.json
       - run: python build.py
       - uses: actions/upload-pages-artifact@v5
         with:

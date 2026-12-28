@@ -59,6 +59,8 @@ last_checked: 2026-12-26
 
 Country codes are in [`data/countries.json`](data/countries.json). If a value has a colon followed by a space, put it in double quotes.
 
+No offer in mind? The issue "Possible new offers" lists finds that nobody has checked yet. Comment with the one you take, read the company's own page, and add it if it fits [what gets merged](#what-gets-merged).
+
 ## Add an official country list
 
 When a company publishes the countries it serves, save the list once in `country-lists/` and point offers to it. Every visitor from those countries then sees "Officially yes".

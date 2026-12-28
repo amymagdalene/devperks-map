@@ -7,6 +7,7 @@ open by hand.
 usage: python links.py [name ...]    (exit code 1 when a link is dead)
 """
 import argparse
+import http.client
 import socket
 import sys
 import urllib.error
@@ -27,9 +28,9 @@ def look(url):
     except urllib.error.HTTPError as error:
         return ("dead" if error.code in (404, 410) else "unsure"), f"answered {error.code}"
     except urllib.error.URLError as error:
-        gone = isinstance(error.reason, socket.gaierror)
+        gone = isinstance(error.reason, socket.gaierror) and error.reason.errno != socket.EAI_AGAIN
         return ("dead" if gone else "unsure"), str(error.reason)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, http.client.HTTPException) as error:
         return "unsure", str(error) or type(error).__name__
 
 

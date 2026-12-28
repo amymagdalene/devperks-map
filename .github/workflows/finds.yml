@@ -1,0 +1,32 @@
+name: Possible new offers
+
+on:
+  schedule:
+    - cron: "50 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  finds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Look for new offers and keep one issue up to date
+        run: |
+          title="Possible new offers"
+          bash .github/issue.sh read "$title" old.md
+          python finds.py old.md new.md
+          cat new.md
+          want=closed; if grep -q '^- \[ \] ' new.md; then want=open; fi
+          bash .github/issue.sh write "$title" new.md "$want" "good first issue,help wanted"

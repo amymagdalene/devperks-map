@@ -1,6 +1,8 @@
 """Build the site into dist/ from the files in offers/, reports/ and country-lists/.
 
 usage: python build.py
+
+When gone.json from gone.py is here, offers whose official page is gone are closed.
 """
 import csv
 import datetime as dt
@@ -15,6 +17,7 @@ from html import escape
 from pathlib import Path
 from string import Template
 
+import gone
 from check import ROOT, load_all, load_countries
 
 REPO = "https://github.com/brishabkc24/devperks-map"
@@ -42,10 +45,18 @@ TRAINS_LABELS = {"yes": "Yes, on this plan", "no": "No", "unknown": "Not stated"
 
 
 def state_of(offer, today):
-    """An open offer closes by itself once its last day has passed."""
-    if offer["status"] == "open" and offer.get("ends", "9999-12-31") < today.isoformat():
+    """An open offer closes by itself once its last day has passed or its official page is gone."""
+    if offer["status"] == "open" and (offer.get("ends", "9999-12-31") < today.isoformat() or "gone_since" in offer):
         return "closed"
     return offer["status"]
+
+
+def mark_gone(offers, seen):
+    """Note on each open offer since when its official page is gone."""
+    gone_pages = gone.confirmed(seen)
+    for offer in offers.values():
+        if offer["status"] == "open" and offer["source"] in gone_pages:
+            offer["gone_since"] = gone_pages[offer["source"]]
 
 
 def offers_csv(offers, today):
@@ -216,11 +227,14 @@ def offer_page(slug, offers, reports, lists, countries, today):
         f'<section><h2>More from {e["provider"]}</h2><ul class="plain">' + "".join(
             f'<li><a href="{s}.html">{escape(offers[s]["name"])}</a> {tag(state_of(offers[s], today))}</li>'
             for s in siblings) + "</ul></section>")
+    closed = "" if "gone_since" not in offer else (
+        f'<p class="closed-note">Its official page has been gone since <time>{e["gone_since"]}</time>, so this offer counts as closed. '
+        f'If the page only moved, <a href="{REPO}/edit/main/offers/{slug}.yml">add its new address</a>.</p>')
     return f"""
 <article class="offer" data-slug="{slug}">
   <p class="back"><a href="../?type={offer["category"]}">{CATEGORY_LABELS[offer["category"]]}</a></p>
   <h1><span class="name">{e["name"]}</span> {tag(state)}</h1>
-  <p class="lead">{e["what"]}</p>
+  <p class="lead">{e["what"]}</p>{closed}
   <p class="actions"><a class="btn btn-primary" href="{e["source"]}" rel="nofollow noopener">Official page</a>{report_buttons(state)}</p>
   <dl>{rows}</dl>
   {told}
@@ -325,6 +339,9 @@ def main():
         print("\nNot built: fix these first")
         return 1
     today = dt.datetime.now(dt.timezone.utc).date()
+    seen_file = ROOT / "gone.json"
+    seen = json.loads(seen_file.read_text("utf-8")) if seen_file.exists() else {}
+    mark_gone(offers, seen)
     countries = load_countries()
     dist = ROOT / "dist"
     for folder in ("offer", "country"):
@@ -356,6 +373,8 @@ def main():
     write("offers.json", json.dumps({
         "built": today.isoformat(), "offers": {s: {**o, "state": state_of(o, today)} for s, o in offers.items()},
         "reports": reports, "country_lists": lists}, ensure_ascii=False))
+    # The next nightly check picks this up from the site.
+    write("gone.json", json.dumps(seen))
     urls = "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in [
         "", "country/", *(f"country/{country_file(n)}" for n in countries.values()), *(f"offer/{s}.html" for s in offers)])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'

@@ -1,3 +1,4 @@
+import http.client
 import io
 import socket
 import sys
@@ -29,6 +30,12 @@ class LinkTests(unittest.TestCase):
     def test_unknown_host(self, urlopen):
         urlopen.side_effect = URLError(socket.gaierror("unknown host"))
         self.assertEqual(links.look(URL), ("dead", "unknown host"))
+
+    def test_faults_on_the_way_are_inconclusive(self, urlopen):
+        for error in (URLError(socket.gaierror(socket.EAI_AGAIN, "try again")), http.client.BadStatusLine("x")):
+            with self.subTest(error=error):
+                urlopen.side_effect = error
+                self.assertEqual(links.look(URL)[0], "unsure")
 
     def test_timeout_is_inconclusive(self, urlopen):
         for error in (socket.timeout("timed out"), URLError(socket.timeout("timed out"))):

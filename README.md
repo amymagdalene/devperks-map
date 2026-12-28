@@ -22,6 +22,12 @@ Three ways to add something, all from the browser with no setup:
 
 [CONTRIBUTING.md](CONTRIBUTING.md) explains all three. Download [the full data set as JSON](https://brishabkc24.github.io/devperks-map/offers.json) or [the offers as a CSV spreadsheet](https://brishabkc24.github.io/devperks-map/offers.csv).
 
+## What updates itself
+
+- **Every night** an offer closes when its last day has passed, or when its official page has been missing on two different days. It opens again if the page comes back.
+- **Every day** a script looks for new offers on public lists and in company news, and keeps them in the issue "Possible new offers". A person checks each one before it goes on the site.
+- **Every week** two more issues list the dead links and the official pages that seem to say an offer has ended.
+
 ## Run it on your computer
 
 Needs Python 3.11 or newer.
@@ -40,6 +46,10 @@ python -m http.server 8000 --directory dist
 | `country-lists/*.yml` | Official lists of served countries, shared by offers |
 | `check.py` | Checks the format of all three |
 | `links.py` | Looks for dead source links, weekly |
+| `gone.py` | Remembers which official pages are gone, nightly |
+| `ended.py` | Lists official pages that say an offer ended, weekly |
+| `finds.py` | Lists possible new offers, daily |
+| `ticklist.py` | Keeps the ticks in the lists of the last two |
 | `build.py` | Builds the site into `dist/` |
 
 ## License
