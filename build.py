@@ -6,6 +6,8 @@ When gone.json from gone.py is here, offers whose official page is gone are clos
 """
 import csv
 import datetime as dt
+import functools
+import hashlib
 import io
 import json
 import re
@@ -18,11 +20,12 @@ from pathlib import Path
 from string import Template
 
 import gone
-from check import ROOT, load_all, load_countries
+from check import ROOT, load_all, load_countries, load_well_known
 
 REPO = "https://github.com/brishabkc24/devperks-map"
 SITE = "https://brishabkc24.github.io/devperks-map/"
 STALE_DAYS = 90
+FIRST_ROWS = 50  # app.js shows as many, and as many again for each "Show more"
 STATES = ("open", "closed", "not-real")
 CATEGORY_LABELS = {
     "ai": "AI apps and coding", "ai-api": "AI models and APIs", "cloud": "Cloud", "hosting": "Hosting",
@@ -143,19 +146,40 @@ def who_text(offer):
     return ", ".join(WHO_LABELS[w] for w in offer["who"])
 
 
-def row(slug, offer, reports, lists, countries, today):
+def in_list_order(offers, today, well_known=()):
+    """Open offers first, and the well-known ones before the rest of them, which go by type and name."""
+    categories = list(CATEGORY_LABELS)
+    place = {slug: number for number, slug in enumerate(well_known)}
+    return sorted(offers, key=lambda s: (
+        STATES.index(state_of(offers[s], today)), place.get(s, len(place)),
+        categories.index(offers[s]["category"]), offers[s]["name"].lower()))
+
+
+def list_entry(slug, offer, reports, lists, countries, today):
+    """What app.js needs to search, filter and draw one offer. Empty values are left out."""
+    codes, _ = scope_of(offer, lists)
+    entry = {
+        "slug": slug, "state": state_of(offer, today), "ends": offer.get("ends"), "checked": offer["last_checked"],
+        # To filter by
+        "category": offer["category"], "kind": offer["kind"], "who": offer["who"], "card": offer["card"],
+        "only": ["*"] if codes == "all" else codes, "not": offer.get("excluded_countries"), "tally": tally(reports),
+        # To show
+        "name": offer["name"], "what": offer["what"], "conditions": offer["conditions"],
+        "duration": offer["duration"], "who_text": who_text(offer), "card_text": CARD_LABELS[offer["card"]],
+        "where": scope_text(offer, lists, countries), "source": offer["source"],
+        # Also searched, besides the texts above
+        "search": " ".join([offer["provider"], CATEGORY_LABELS[offer["category"]], KIND_LABELS[offer["kind"]]]),
+    }
+    return {key: value for key, value in entry.items() if value}
+
+
+def row(slug, offer, lists, countries, today):
+    """One of the first rows of the list. app.js draws the later ones as copies of these."""
     e = {k: escape(v) for k, v in offer.items() if isinstance(v, str)}
     state = state_of(offer, today)
-    codes, _ = scope_of(offer, lists)
-    # app.js also searches the text in the first cell, so only the rest goes here.
-    search = " ".join([offer["provider"], who_text(offer), CATEGORY_LABELS[offer["category"]], KIND_LABELS[offer["kind"]]])
     ends = f'<span class="ends">Claim by <time>{e["ends"]}</time></span>' if "ends" in offer and state == "open" else ""
-    only = "*" if codes == "all" else " ".join(codes or [])
     return f"""
-<tr id="{slug}" data-state="{state}" data-category="{offer["category"]}" data-kind="{offer["kind"]}"
-    data-who="{" ".join(offer["who"])}" data-card="{offer["card"]}" data-checked="{offer["last_checked"]}"
-    data-ends="{offer.get("ends", "")}" data-only="{only}" data-not="{" ".join(offer.get("excluded_countries", []))}"
-    data-tally="{escape(json.dumps(tally(reports), separators=(",", ":")))}" data-search="{escape(search)}">
+<tr id="{slug}">
   <th scope="row">
     <a class="name" href="offer/{slug}.html">{e["name"]}</a> {tag(state)}
     <span class="what">{e["what"]}</span>
@@ -303,24 +327,44 @@ def country_index(counts, countries):
 </article>"""
 
 
+def all_offers(offers, today):
+    """Every open offer by name, for browsers without JavaScript and for search engines."""
+    parts = []
+    for category, label in CATEGORY_LABELS.items():
+        names = {s: o["name"] for s, o in offers.items() if o["category"] == category and state_of(o, today) == "open"}
+        if names:
+            links = "".join(f'<li><a href="offer/{s}.html">{escape(names[s])}</a></li>'
+                            for s in sorted(names, key=lambda s: names[s].lower()))
+            parts.append(f'<section><h2>{label}</h2><ul class="plain columns">{links}</ul></section>')
+    return f"""
+<article class="offer">
+  <h1>All free developer offers</h1>
+  <p class="lead">Every open offer by type and name. To filter by country, card or audience, <a href="./">search the list</a>.</p>
+  {"".join(parts)}
+</article>"""
+
+
 def read_site(name):
     return Template((ROOT / "site" / name).read_text("utf-8"))
+
+
+@functools.cache
+def version():
+    """Changes with the style and the script, so that no browser mixes an old one with a new page."""
+    return hashlib.sha256(b"".join((ROOT / "site" / name).read_bytes() for name in ("style.css", "app.js"))).hexdigest()[:8]
 
 
 def page(main, title, description, path, countries, today):
     return read_site("page.html").substitute(
         main=main, title=escape(title), description=escape(description), url=SITE + path, site=SITE,
         root="../" if "/" in path else "", repo=REPO, stale_days=STALE_DAYS, built=today.isoformat(),
-        countries=options(countries),
+        version=version(), countries=options(countries),
     )
 
 
-def render_index(offers, reports, lists, countries, today):
+def render_index(offers, order, lists, countries, today):
     states = Counter(state_of(o, today) for o in offers.values())
-    categories = list(CATEGORY_LABELS)
-    order = sorted(offers, key=lambda s: (STATES.index(state_of(offers[s], today)),
-                                          categories.index(offers[s]["category"]), offers[s]["name"].lower()))
-    rows = "".join(row(s, offers[s], reports.get(s, []), lists, countries, today) for s in order)
+    rows = "".join(row(s, offers[s], lists, countries, today) for s in order[:FIRST_ROWS])
     used = {o["category"] for o in offers.values()}
     main = read_site("index.html").substitute(
         rows=rows, countries=options(countries), kinds=options(KIND_LABELS), audiences=options(WHO_LABELS),
@@ -351,7 +395,13 @@ def main():
     def write(path, text):
         (dist / path).write_text(text, "utf-8", newline="\n")
 
-    write("index.html", render_index(offers, reports, lists, countries, today))
+    order = in_list_order(offers, today, load_well_known())
+    write("index.html", render_index(offers, order, lists, countries, today))
+    write("list.json", json.dumps([list_entry(s, offers[s], reports.get(s, []), lists, countries, today) for s in order],
+                                  ensure_ascii=False, separators=(",", ":")))
+    write("all.html", page(all_offers(offers, today), "All free developer offers by type",
+                           "Every open free plan, credit and program for developers on one page, by type and name.",
+                           "all.html", countries, today))
     for slug, offer in offers.items():
         path = f"offer/{slug}.html"
         body = offer_page(slug, offers, reports.get(slug, []), lists, countries, today)
@@ -376,7 +426,7 @@ def main():
     # The next nightly check picks this up from the site.
     write("gone.json", json.dumps(seen))
     urls = "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in [
-        "", "country/", *(f"country/{country_file(n)}" for n in countries.values()), *(f"offer/{s}.html" for s in offers)])
+        "", "all.html", "country/", *(f"country/{country_file(n)}" for n in countries.values()), *(f"offer/{s}.html" for s in offers)])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     for asset in (ROOT / "site").iterdir():

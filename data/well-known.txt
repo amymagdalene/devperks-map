@@ -1,0 +1,33 @@
+# The offers most developers have heard of. The list on the front page starts with these, in this order.
+# One file name from offers/ on each line, without .yml.
+github-copilot-free
+gemini-api-free
+cloudflare-workers-free
+azure-for-students
+jetbrains-students
+vercel-hobby
+supabase-free
+github-pro-students
+google-colab-free
+aws-free-tier
+oracle-cloud-always-free
+figma-education
+github-codespaces-free
+google-cloud-free-tier
+mongodb-atlas-free
+netlify-free
+github-copilot-student
+kaggle-notebooks
+firebase-spark
+notion-education
+neon-free
+render-free
+chatgpt-free
+claude-free
+openrouter-free-models
+groq-free
+postman-free
+docker-personal
+github-pages
+freecodecamp
+cs50x

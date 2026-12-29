@@ -3,6 +3,9 @@
 const repo = document.body.dataset.repo;
 const today = new Date().toISOString().slice(0, 10);
 const filters = document.getElementById("filters");
+// The address of this script carries the site's version, and the list has to match it.
+const LIST = "list.json" + new URL(document.currentScript.src).search;
+const number = (n) => n.toLocaleString("en");
 
 const remembered = {
   get country() {
@@ -16,52 +19,95 @@ const remembered = {
 if (filters) startList();
 startReports();
 
-/* The list on the front page. */
+/* The list on the front page. The page comes with its first rows, and list.json brings every offer after that. */
 
 function startList() {
-  const PAGE = 50;
   const staleDays = Number(document.body.dataset.staleDays);
   const views = document.getElementById("views");
-  const tbody = document.querySelector("#offers tbody");
+  const table = document.getElementById("offers");
+  const tbody = table.tBodies[0];
   const countryHead = document.getElementById("country-head");
+  const count = document.getElementById("count");
   const empty = document.getElementById("empty");
   const more = document.getElementById("more");
+  const fold = document.getElementById("fold");
+  const PAGE = tbody.rows.length;
   let view = "open";
   let limit = PAGE;
-  let sortedFor = "";
+  let offers = null;
+  let loading = false;
+  let sortedFor = null;
 
-  const offers = [...tbody.rows].map((row, order) => {
-    const d = row.dataset;
-    // The page may have been built before an offer's last day.
-    if (d.state === "open" && d.ends && d.ends < today) {
-      d.state = "closed";
-      row.querySelector(".name").insertAdjacentHTML("afterend", ' <span class="tag tag-closed">Closed</span>');
-      row.querySelector(".ends")?.remove();
-      row.querySelectorAll("[data-report]").forEach((button) => button.remove());
+  // Every row is a copy of the first one on the page, so its HTML stays in build.py alone.
+  const sample = tbody.rows[0].cloneNode(true);
+  sample.querySelectorAll(".ends, .tag").forEach((part) => part.remove());
+
+  function draw(offer) {
+    const row = sample.cloneNode(true);
+    const [about, duration, who, card, , checked, actions] = row.cells;
+    const name = about.querySelector(".name");
+    row.id = offer.slug;
+    name.textContent = offer.name;
+    name.href = `offer/${offer.slug}.html`;
+    about.querySelector(".what").textContent = offer.what;
+    about.querySelector(".catch").textContent = offer.conditions;
+    duration.textContent = offer.duration;
+    who.textContent = offer.who_text;
+    card.textContent = offer.card_text;
+    checked.querySelector("time").textContent = offer.checked;
+    actions.querySelector("a").href = offer.source;
+    if (offer.gone) {
+      const label = offer.state === "closed" ? "Closed" : "Not real";
+      name.insertAdjacentHTML("afterend", ` <span class="tag tag-${offer.state}">${label}</span>`);
+      actions.querySelectorAll("[data-report]").forEach((button) => button.remove());
+    } else if (offer.ends) {
+      duration.insertAdjacentHTML("beforeend", `<span class="ends">Claim by <time>${offer.ends}</time></span>`);
     }
-    const age = (Date.parse(today) - Date.parse(d.checked)) / 86400000;
-    const cell = row.querySelector(".country");
-    return {
-      row,
-      order,
-      cell,
-      scope: cell.textContent,
-      gone: d.state !== "open",
-      stale: d.state === "open" && age > staleDays,
-      tally: JSON.parse(d.tally),
-      only: d.only.split(" ").filter(Boolean),
-      not: d.not.split(" ").filter(Boolean),
-      who: d.who.split(" "),
-      text: `${row.cells[0].textContent} ${d.search}`.toLowerCase(),
-      rank: 0,
-    };
-  });
+    return row;
+  }
+
+  function prepare(entry, order) {
+    const offer = { only: [], not: [], tally: {}, ...entry, order };
+    // The list may have been built before an offer's last day.
+    if (offer.state === "open" && offer.ends < today) offer.state = "closed";
+    offer.gone = offer.state !== "open";
+    offer.stale = !offer.gone && (Date.parse(today) - Date.parse(offer.checked)) / 86400000 > staleDays;
+    offer.text = [offer.name, offer.what, offer.conditions, offer.who_text, offer.search].join(" ").toLowerCase();
+    offer.row = offer.gone ? null : tbody.rows.namedItem(offer.slug);
+    return offer;
+  }
+
+  function load() {
+    // The rows on the page are the right ones until somebody filters.
+    const filtered = location.search !== "";
+    table.setAttribute("aria-busy", String(filtered));
+    table.hidden = false;
+    count.textContent = filtered ? "Loading all offers" : "";
+    count.classList.toggle("visually-hidden", !filtered);
+    more.hidden = true;
+    if (loading) return;
+    loading = true;
+    fetch(LIST).then((answer) => (answer.ok ? answer.json() : Promise.reject(answer))).then((entries) => {
+      offers = entries.map(prepare);
+      table.removeAttribute("aria-busy");
+      count.classList.add("visually-hidden");
+      update();
+    }, () => {
+      loading = false;
+      table.hidden = location.search !== "";
+      count.textContent = "The full list didn’t load.";
+      count.classList.remove("visually-hidden");
+      more.hidden = false;
+      more.textContent = "Load it again";
+    });
+  }
 
   const inView = (offer, name) =>
     name === "gone" ? offer.gone : name === "stale" ? offer.stale : !offer.gone;
 
+  /* What the "Where" column says for a country, its colour, and its place in the order. */
   function countryStatus(offer, code) {
-    if (!code) return [offer.scope, "", 0];
+    if (!code) return [offer.where, "", 0];
     const [yes, no] = offer.tally[code] || [0, 0];
     if (yes + no) {
       const tone = yes > no ? "good" : no > yes ? "bad" : "";
@@ -78,58 +124,63 @@ function startList() {
   function sortFor(code) {
     if (code === sortedFor) return;
     sortedFor = code;
-    const label = code ? `In ${filters.country.selectedOptions[0].text}` : "Where";
-    countryHead.textContent = label;
-    for (const offer of offers) {
-      const [text, tone, rank] = countryStatus(offer, code);
-      offer.cell.textContent = text;
-      offer.cell.dataset.tone = tone;
-      offer.cell.dataset.label = label;
-      offer.rank = rank;
-    }
+    countryHead.textContent = code ? `In ${filters.country.selectedOptions[0].text}` : "Where";
+    for (const offer of offers) offer.status = countryStatus(offer, code);
     // Reported first, then official, then not banned, then unconfirmed; not offered goes last.
-    offers.sort((a, b) => a.rank - b.rank || a.order - b.order);
-    tbody.append(...offers.map((offer) => offer.row));
+    offers.sort((a, b) => a.status[2] - b.status[2] || a.order - b.order);
+  }
+
+  function show(found) {
+    const rows = found.map((offer) => {
+      offer.row ??= draw(offer);
+      const cell = offer.row.querySelector(".country");
+      [cell.textContent, cell.dataset.tone] = offer.status;
+      cell.dataset.label = countryHead.textContent;
+      return offer.row;
+    });
+    // Left alone when nothing changes, so that nobody loses their place.
+    if (rows.length !== tbody.rows.length || rows.some((row, i) => row !== tbody.rows[i])) tbody.replaceChildren(...rows);
   }
 
   function update() {
-    const code = filters.country.value;
-    sortFor(code);
+    const params = new URLSearchParams([...new FormData(filters)].filter(([, value]) => value));
+    if (view !== "open") params.set("view", view);
+    const query = params.toString();
+    history.replaceState(null, "", (query ? `?${query}` : location.pathname) + location.hash);
+
+    const folded = [...document.querySelectorAll("#folded [name]")].filter((field) => params.has(field.name)).length;
+    fold.textContent = folded ? `More filters (${folded})` : "More filters";
+    if (!offers) return load();
+
+    sortFor(filters.country.value);
     const words = filters.q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    const matching = offers.filter(({ row: { dataset: d }, who, text }) =>
-      words.every((word) => text.includes(word)) &&
-      (!filters.type.value || d.category === filters.type.value) &&
-      (!filters.kind.value || d.kind === filters.kind.value) &&
-      (!filters.who.value || who.includes(filters.who.value)) &&
-      (!filters.nocard.checked || d.card === "no"));
-
+    const matching = offers.filter((offer) =>
+      words.every((word) => offer.text.includes(word)) &&
+      (!filters.type.value || offer.category === filters.type.value) &&
+      (!filters.kind.value || offer.kind === filters.kind.value) &&
+      (!filters.who.value || offer.who.includes(filters.who.value)) &&
+      (!filters.nocard.checked || offer.card === "no"));
     const found = matching.filter((offer) => inView(offer, view));
-    const shown = new Set(found.slice(0, limit));
-    for (const offer of offers) offer.row.hidden = !shown.has(offer);
+    show(found.slice(0, limit));
 
-    for (const button of views.children) {
+    for (const button of views.querySelectorAll("button")) {
       button.querySelector(".n").textContent =
-        matching.filter((offer) => inView(offer, button.dataset.view)).length;
+        number(matching.filter((offer) => inView(offer, button.dataset.view)).length);
       button.setAttribute("aria-pressed", String(button.dataset.view === view));
     }
 
-    const left = found.length - shown.size;
+    const left = found.length - limit;
     more.hidden = left <= 0;
-    more.textContent = `Show ${Math.min(PAGE, left)} more of ${left}`;
+    more.textContent = `Show ${Math.min(PAGE, left)} more of ${number(left)}`;
 
     const noneStale = view === "stale" && !offers.some((offer) => offer.stale);
-    document.getElementById("count").textContent = `${found.length} offer${found.length === 1 ? "" : "s"} found`;
-    document.getElementById("offers").hidden = !found.length;
+    count.textContent = `${number(found.length)} offer${found.length === 1 ? "" : "s"} found`;
+    table.hidden = !found.length;
     empty.hidden = found.length > 0;
     document.getElementById("clear").hidden = noneStale;
     document.getElementById("empty-text").textContent = noneStale
       ? `Every open offer was checked in the last ${staleDays} days.`
       : "No offer matches these filters.";
-
-    const params = new URLSearchParams([...new FormData(filters)].filter(([, value]) => value));
-    if (view !== "open") params.set("view", view);
-    const query = params.toString();
-    history.replaceState(null, "", (query ? `?${query}` : location.pathname) + location.hash);
   }
 
   const restart = () => { limit = PAGE; update(); };
@@ -139,6 +190,9 @@ function startList() {
     restart();
   });
   filters.addEventListener("submit", (event) => event.preventDefault());
+  fold.addEventListener("click", () => {
+    fold.setAttribute("aria-expanded", String(fold.getAttribute("aria-expanded") === "false"));
+  });
   views.addEventListener("click", (event) => {
     const button = event.target.closest("button");
     if (!button) return;
@@ -146,10 +200,11 @@ function startList() {
     restart();
   });
   more.addEventListener("click", () => {
-    const first = offers.map((offer) => offer.row).filter((row) => !row.hidden).length;
+    if (!offers) return load();
+    const first = tbody.rows.length;
     limit += PAGE;
     update();
-    offers.map((offer) => offer.row).filter((row) => !row.hidden)[first]?.querySelector("a").focus();
+    tbody.rows[first]?.querySelector("a").focus();
   });
   document.getElementById("clear").addEventListener("click", () => {
     const code = filters.country.value;

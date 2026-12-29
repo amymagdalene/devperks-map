@@ -64,6 +64,12 @@ def load_countries(root=ROOT):
     return json.loads((root / "data" / "countries.json").read_text("utf-8"))
 
 
+def load_well_known(root=ROOT):
+    """The offers that the list on the front page starts with."""
+    lines = (root / "data" / "well-known.txt").read_text("utf-8").splitlines()
+    return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+
+
 def read(path):
     """Return (data, problem)."""
     try:
@@ -218,6 +224,9 @@ def load_all(root=ROOT, today=None):
             else:
                 first_offer[key] = path.relative_to(root).as_posix()
             offers[path.stem] = data
+
+    add(root / "data" / "well-known.txt", [f"there is no offer called {slug}" for slug in load_well_known(root)
+                                           if not (root / "offers" / f"{slug}.yml").is_file()])
 
     for path in sorted((root / "reports").rglob("*")):
         if path.is_dir() or path.name == ".gitkeep":

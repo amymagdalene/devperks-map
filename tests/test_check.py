@@ -38,6 +38,7 @@ class CheckTest(unittest.TestCase):
         for folder in ("offers", "reports/sample", "data", "country-lists"):
             (self.root / folder).mkdir(parents=True)
         shutil.copy(ROOT / "data" / "countries.json", self.root / "data")
+        self.write("data/well-known.txt", "# Shown first\nsample\n")
         self.write("offers/sample.yml", OFFER)
 
     def write(self, name, text):
@@ -149,6 +150,11 @@ class CheckTest(unittest.TestCase):
         self.write("country-lists/sample-regions.yml", shared.replace("NP", "Nepal"))
         self.assert_problem("unknown country code Nepal")
 
+    def test_well_known_offers_exist(self):
+        self.assertEqual(self.load()[3], [])
+        self.write("data/well-known.txt", "sample\nrenamed\n")
+        self.assertEqual(self.load()[3], ["data/well-known.txt: there is no offer called renamed"])
+
     def test_offer_file_name(self):
         self.write("offers/Bad Name.yml", OFFER)
         self.assert_problem("small letters, digits and hyphens")
@@ -170,12 +176,44 @@ class BuildTest(unittest.TestCase):
     def test_text_is_escaped(self):
         reports = [{"country": "NP", "user": "a", "works": "yes", "date": "2026-12-26", "note": "<script>x</script>"}]
         offers = {"a": self.offer}
-        html = build.render_index(offers, {"a": reports}, {}, {"NP": "Nepal"}, TODAY)
+        html = build.render_index(offers, ["a"], {}, {"NP": "Nepal"}, TODAY)
         html += build.offer_page("a", offers, reports, {}, {"NP": "Nepal"}, TODAY)
+        html += build.all_offers(offers, TODAY)
         self.assertIn("&lt;b&gt;A&lt;/b&gt;", html)
         self.assertNotIn("<script>x", html)
         self.assertNotIn('b="2"', html)
         self.assertIn("&lt;script&gt;x", html)
+
+    def test_list_starts_with_open_well_known_offers(self):
+        offers = {
+            "rest-b": {**self.offer, "name": "B"},
+            "rest-a": {**self.offer, "name": "a"},
+            "cloud": {**self.offer, "name": "A", "category": "cloud"},
+            "known": {**self.offer, "name": "Z", "category": "domains"},
+            "known-closed": {**self.offer, "status": "closed"},
+        }
+        self.assertEqual(build.in_list_order(offers, TODAY, ["known-closed", "known"]),
+                         ["known", "rest-a", "rest-b", "cloud", "known-closed"])
+
+    def test_page_carries_only_the_first_rows(self):
+        order = [f"offer-{n}" for n in range(build.FIRST_ROWS + 5)]
+        html = build.render_index(dict.fromkeys(order, self.offer), order, {}, {"NP": "Nepal"}, TODAY)
+        self.assertEqual(html.count("<tr id="), build.FIRST_ROWS)
+        self.assertIn(f"Open <span class=\"n\">{len(order)}</span>", html)
+
+    def test_list_entry_has_what_the_filters_need(self):
+        offer = {**self.offer, "ends": "2026-12-25", "excluded_countries": ["CU"]}
+        reports = [{"country": "NP", "works": "yes"}, {"country": "NP", "works": "no"}]
+        entry = build.list_entry("a", offer, reports, {}, {"CU": "Cuba"}, TODAY)
+        self.assertEqual((entry["state"], entry["ends"], entry["not"], entry["tally"]),
+                         ("closed", "2026-12-25", ["CU"], {"NP": [1, 1]}))
+        self.assertNotIn("only", entry)
+        self.assertEqual(build.list_entry("a", {**offer, "official_countries": "all"}, [], {}, {"CU": "Cuba"}, TODAY)["only"], ["*"])
+
+    def test_page_of_all_offers_leaves_out_closed_ones(self):
+        html = build.all_offers({"a": self.offer, "b": {**self.offer, "status": "closed"}}, TODAY)
+        self.assertIn('href="offer/a.html"', html)
+        self.assertNotIn('href="offer/b.html"', html)
 
     def test_country_pages_sort_offers_by_what_the_company_says(self):
         lists = {"shared": {"countries": ["NP"]}}

@@ -65,6 +65,8 @@ time { font-family: var(--font-measured); font-size: var(--text-sm); font-varian
 .field textarea { resize: vertical; }
 .filters { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)) auto; align-items: end; gap: var(--space-md); padding: var(--space-md); border: 1px solid var(--color-rule); border-radius: var(--radius-panel); background: var(--color-paper-2); }
 .field-country select { border-color: var(--color-accent); }
+.folded { display: contents; }
+#fold { display: none; }
 .check { display: flex; align-items: center; gap: var(--space-xs); min-height: var(--control); font-size: var(--text-sm); white-space: nowrap; cursor: pointer; }
 .check input { width: 18px; height: 18px; margin: 0; accent-color: var(--color-accent); }
 
@@ -77,6 +79,8 @@ time { font-family: var(--font-measured); font-size: var(--text-sm); font-varian
 .views .n { margin-left: var(--space-2xs); color: var(--color-muted); font-family: var(--font-measured); font-weight: 400; }
 
 /* Offers */
+.notice, #count:not(.visually-hidden) { margin-top: var(--space-lg); color: var(--color-ink-2); }
+#offers[aria-busy="true"] { opacity: 0.4; }
 table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
 th, td { padding: var(--space-md) var(--space-md) var(--space-md) 0; border-bottom: 1px solid var(--color-rule); text-align: left; vertical-align: top; font-weight: 400; }
 thead th { padding-block: var(--space-sm); color: var(--color-muted); font-weight: 500; white-space: nowrap; }
@@ -141,7 +145,11 @@ dialog .quiet { font-size: var(--text-sm); }
 @media (max-width: 60rem) {
   :root { --gutter: 24px; --control: 44px; }
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .field-country, .field-search { grid-column: 1 / -1; }
+  /* Country, search and the card box stay in sight. The button opens the rest below them. */
+  #fold { display: inline-flex; justify-self: start; grid-row: 2; }
+  .filters .check { grid-row: 2; }
+  .folded { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: var(--space-md); }
+  #fold[aria-expanded="false"] + .folded { display: none; }
   /* Each row becomes a labelled block. */
   table, tbody, tr, tbody th, tbody td { display: block; width: auto; }
   thead { display: none; }
@@ -160,7 +168,11 @@ dialog .quiet { font-size: var(--text-sm); }
 }
 @media (max-width: 40rem) {
   :root { --gutter: 16px; }
-  .bar nav { gap: var(--space-md); }
+  .bar nav, .views { gap: var(--space-md); }
+  .field-country, .field-search { grid-column: 1 / -1; }
+  #fold, .filters .check { grid-row: 3; }
+  .filters .check { justify-self: end; }
+  .intro { padding-top: var(--space-lg); }
   .wide-only { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {

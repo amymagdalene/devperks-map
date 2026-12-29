@@ -44,7 +44,8 @@ python -m http.server 8000 --directory dist
 | `offers/*.yml` | One file per offer |
 | `reports/<offer>/<country>-<username>.yml` | One file per country report |
 | `country-lists/*.yml` | Official lists of served countries, shared by offers |
-| `check.py` | Checks the format of all three |
+| `data/well-known.txt` | The offers that the list on the front page starts with |
+| `check.py` | Checks the format of all of these |
 | `links.py` | Looks for dead source links, weekly |
 | `gone.py` | Remembers which official pages are gone, nightly |
 | `ended.py` | Lists official pages that say an offer ended, weekly |

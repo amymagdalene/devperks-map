@@ -10,24 +10,28 @@
   <label class="field field-search">Search
     <input type="search" name="q" autocomplete="off" placeholder="Postgres, domain, GPU">
   </label>
-  <label class="field">Type
-    <select name="type"><option value="">All types</option>$categories</select>
-  </label>
-  <label class="field">Kind
-    <select name="kind"><option value="">All kinds</option>$kinds</select>
-  </label>
-  <label class="field">For
-    <select name="who"><option value="">Anyone</option>$audiences</select>
-  </label>
+  <button type="button" class="btn" id="fold" aria-expanded="false" aria-controls="folded">More filters</button>
+  <div class="folded" id="folded">
+    <label class="field">Type
+      <select name="type"><option value="">All types</option>$categories</select>
+    </label>
+    <label class="field">Kind
+      <select name="kind"><option value="">All kinds</option>$kinds</select>
+    </label>
+    <label class="field">For
+      <select name="who"><option value="">Anyone</option>$audiences</select>
+    </label>
+  </div>
   <label class="check"><input type="checkbox" name="nocard" value="1"> No card needed</label>
 </form>
 
 <div class="views" id="views" role="group" aria-label="Which offers to show">
   <button type="button" data-view="open" aria-pressed="true">Open <span class="n">$open_count</span></button>
-  <button type="button" data-view="gone" aria-pressed="false">Closed or not real <span class="n">$gone_count</span></button>
+  <button type="button" data-view="gone" aria-pressed="false">Closed<span class="wide-only"> or not real</span> <span class="n">$gone_count</span></button>
   <button type="button" data-view="stale" aria-pressed="false">Needs a recheck <span class="n"></span></button>
 </div>
 <p class="visually-hidden" id="count" role="status"></p>
+<noscript><p class="notice">Search and filters need JavaScript. Without it, see <a href="all.html">all offers by name</a> or <a href="country/">by country</a>.</p></noscript>
 
 <table id="offers">
   <caption class="visually-hidden">Free developer and AI offers</caption>
